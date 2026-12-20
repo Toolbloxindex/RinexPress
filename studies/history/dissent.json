@@ -1,0 +1,209 @@
+{
+  "post_hoc": true,
+  "cases": [
+    {
+      "site": "NRMD",
+      "id": 22,
+      "original_sha256": "720f5ed99b4fc4b1f7d26fbb7182b6490675802383925b843a2b3820c7efd59d",
+      "conversion": {
+        "epochs": 2879,
+        "events": 0,
+        "satellite_lines": 124400,
+        "normalized": 0,
+        "original_rinex_sha256": "139c3e236edf87be7eac5924b588a2db47de4bdbb481c46b993e4b35c8e33dba",
+        "normalized_rinex_sha256": "139c3e236edf87be7eac5924b588a2db47de4bdbb481c46b993e4b35c8e33dba",
+        "diagnostic_bytes": 0
+      },
+      "original_vs_expanded": {
+        "status": 0,
+        "error_lines": 0,
+        "lines": 0,
+        "features": {},
+        "signals": {}
+      },
+      "original.crx": {
+        "encode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "decode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "self": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_encoded": {
+          "status": 1,
+          "error_lines": 0,
+          "lines": 46036,
+          "features": {
+            "observation_groups": 11509,
+            "changed_number": 34527,
+            "changed_ssi": 11509,
+            "changed_lli": 34
+          },
+          "signals": {
+            "C1C": 11509,
+            "L1C": 11509,
+            "S1C": 11509
+          }
+        },
+        "vs_restored": {
+          "status": 1,
+          "error_lines": 0,
+          "lines": 46036,
+          "features": {
+            "observation_groups": 11509,
+            "changed_number": 34527,
+            "changed_ssi": 11509,
+            "changed_lli": 34
+          },
+          "signals": {
+            "C1C": 11509,
+            "L1C": 11509,
+            "S1C": 11509
+          }
+        }
+      },
+      "expanded.rnx": {
+        "encode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "decode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "self": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_encoded": {
+          "status": 1,
+          "error_lines": 0,
+          "lines": 46036,
+          "features": {
+            "observation_groups": 11509,
+            "changed_number": 34527,
+            "changed_ssi": 11509,
+            "changed_lli": 34
+          },
+          "signals": {
+            "C1C": 11509,
+            "L1C": 11509,
+            "S1C": 11509
+          }
+        },
+        "vs_restored": {
+          "status": 1,
+          "error_lines": 0,
+          "lines": 46036,
+          "features": {
+            "observation_groups": 11509,
+            "changed_number": 34527,
+            "changed_ssi": 11509,
+            "changed_lli": 34
+          },
+          "signals": {
+            "C1C": 11509,
+            "L1C": 11509,
+            "S1C": 11509
+          }
+        }
+      }
+    },
+    {
+      "site": "MARS",
+      "id": 20,
+      "original_sha256": "97c207aa638e248b1b9a995b4cd09d3622b8f656c1039dba755864603456165e",
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 88493,
+        "normalized": 0,
+        "original_rinex_sha256": "f9d93e85a58c95c185ee811a5c58e3c2fa83408a0a5ed99bb738be8c08f6e85c",
+        "normalized_rinex_sha256": "f9d93e85a58c95c185ee811a5c58e3c2fa83408a0a5ed99bb738be8c08f6e85c",
+        "diagnostic_bytes": 0
+      },
+      "original_vs_expanded": {
+        "status": 0,
+        "error_lines": 0,
+        "lines": 0,
+        "features": {},
+        "signals": {}
+      },
+      "original.crx": {
+        "encode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "decode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "self": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_encoded": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_restored": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        }
+      },
+      "expanded.rnx": {
+        "encode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "decode": {
+          "status": 0,
+          "error_lines": 0
+        },
+        "self": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_encoded": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        },
+        "vs_restored": {
+          "status": 0,
+          "error_lines": 0,
+          "lines": 0,
+          "features": {},
+          "signals": {}
+        }
+      }
+    }
+  ],
+  "cpu_s": 7.9701906000000005,
+  "wall_s": 8.210927409003489
+}
