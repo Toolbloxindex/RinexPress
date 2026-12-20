@@ -25,7 +25,7 @@ All original digests matched after writing and rereading each restored file. The
 
 ## The earlier Node result differs at 5 Mbit/s
 
-The source and packet wire hashes and index hash match the [earlier Windows experiment](../link/) at `af1ca20`. Its packet path used 10.06–10.89 seconds of receiver wall time. It passed at 1 Mbit/s but lost 2.74% and 5.88% at 5 Mbit/s. Its 5,314,600 software bytes before framing, plus 20.12 seconds of sender preparation, brought first use at 1 Mbit/s to 111.45 seconds. Both implementations lost the fast case. The operating system, filesystem, native libraries and runtime all changed, so the timings cannot isolate one cause.
+The source and packet wire hashes and index hash match the [earlier Windows experiment](../link/), registered at `af1ca20` with results in `e89e9de`. Its packet path used 10.06–10.89 seconds of receiver wall time. It passed at 1 Mbit/s but lost 2.74% and 5.88% at 5 Mbit/s. Its 5,314,600 software bytes before framing, plus 20.12 seconds of sender preparation, brought first use at 1 Mbit/s to 111.45 seconds. Both implementations lost the fast case. The operating system, filesystem, native libraries and runtime all changed, so the timings cannot isolate one cause.
 
 At 5 Mbit/s the exact reduction in wire volume buys about 9.38 seconds of work. The native implementation’s observed extra warm receiver time fit inside that budget. The Node implementation’s did not. The separate [receiver selection experiment](../receiver/) tests whether software volume can also change the first-use result. It cannot change this trial’s decision.
 
