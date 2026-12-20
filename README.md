@@ -10,7 +10,7 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 
 ## Current evidence
 
-**Go for a limited private trial of a second copy. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
+**Go for a limited private trial of a second copy. Keep the originals.** On 292 new station files, the latest daily study passed both of its targets for BKG and Australia. It stopped in Brazil, where even 59 exact wins in 60 files fell short of the required median improvement. These networks differ in sampling rate, receiver mix and processing.
 
 | Locked study | Samples | Decision | Key observation |
 |---|---:|---|---|
@@ -19,8 +19,9 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 | [Two difficult patterns · v0.4](studies/edges/) | 87 selected, 192 controls | Go for the specific changes | 32/32 padded and 7/7 zero-heavy payloads improved. Most other inputs were unchanged in length. |
 | [European networks · v0.4](studies/west/) | 144 | Go for the registered test | 53.67% saved on downloads. The 1.13% aggregate lead over the strongest tested alternatives is sensitive to which providers are represented. |
 | [Historical writers · v0.5](studies/writers/) | 192 reused | Development | Two more writers and mode 129 recover all 192 previous downloads. The old decisions stand. |
+| [Eight years and two external networks · v0.5](studies/history/) | 292 | Stop the broad claim | Exact savings versus best comparison had medians of 9.61% at BKG, 13.00% in Australia and 4.52% in Brazil. Only BKG and Australia passed both modes. |
 
-Testing on [new dates and external sites](studies/history/plan.json) has a separate decision protocol. Each set of results describes exactly the revision tested. See the [recovery specification](docs/format.md) and [browser build](docs/offline-demo.md).
+All 784 measured downloads appear in the evidence explorer. Each historical build has its own recovery capabilities. Each set of results describes exactly the revision tested. See the [recovery specification](docs/format.md) and [browser build](docs/offline-demo.md).
 
 The [independent review](studies/review/) found only a 1.15% aggregate European saving against a practical fixed comparison, SRNX default with Zstandard 19. Full delivery recovery used 8.77 times its measured decoding CPU. The products differ in fidelity and access. A small offsite archive can save too little to justify engineering work.
 

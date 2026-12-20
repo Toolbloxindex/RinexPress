@@ -11,8 +11,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 STUDIES = ROOT / "studies"
-CORE = ("transfer", "replication", "west")
-EXTRA = "history"
+CORE = ("transfer", "replication", "west", "history")
 REQUIRED = {
     "classic",
     "development",
@@ -106,8 +105,6 @@ def run_checks(directory, node, demo):
     check_package()
     check_plans()
     trials = list(CORE)
-    if (STUDIES / EXTRA / "measurements.jsonl").exists():
-        trials.append(EXTRA)
     py("analyze", "--source", "studies/transfer", "--check")
     py("compatibility")
     py("repeat_check")
@@ -117,6 +114,7 @@ def run_checks(directory, node, demo):
         py(trial + "_analysis", "--check")
         py("cross_audit", trial)
     py("west_influence", "--check")
+    py("history_sensitivity", "--check")
     py("copy_study", "check")
     py("link", "check")
     path = directory / "study.json"

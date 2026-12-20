@@ -103,7 +103,9 @@ if(typeof document!=="undefined" && hasStudy) (() => {
     if(t.id==="west")note="The combined European test passed. The archive was 1.13% smaller overall than the strongest comparisons, with a follow-up 95% interval spanning a 5.38% loss to a 5.93% saving. In Spain it was 3.07% larger.";
     if(t.id==="replication")note="The overall test stopped because only 76 of 144 global downloads could be regenerated. The Australian download result was exploratory.";
     if(t.id==="transfer")note="The overall test stopped. The 96 daily BKG downloads saved 21.00% in total against a 30% requirement. The other groups were secondary.";
-    if(partial)note="This decision covers the full "+sources[group.value]+" sample in the selected recovery mode. "+t.note;
+    if(partial)note="The broad test stopped. "+(group.value==="RBMC"?
+      "Brazil missed the 5% median target against the smallest verified alternatives in both modes. Its text also missed the 10% target against direct SRNX.":
+      group.value==="BKG"?"BKG passed across dates. Of 160 global sites, 124 had appeared in full and 35 in screening.":"Australia passed on 72 new sites. Brazil fell short on the separate 15-second sample.")+" The badge applies to this source and recovery mode.";
     contents("evComment",note);
     contents("evMeaning","The comparison and receiver filters change the displayed figures only. "+
       (full?"Every original byte must be recovered.":"Only the text inside gzip must be recovered."));

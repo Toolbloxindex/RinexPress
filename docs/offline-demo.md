@@ -8,7 +8,8 @@ Open the single `RinexPress.html` file from the delivery package in a current de
 2. Open **Field results** and choose the European trial. Compare **Exact download** against **Original download**. The aggregate saving should read 53.67%.
 3. Switch to **Best verified option**. The aggregate should read 1.13%. Select Spain to see why the pooled result is fragile. Inspect SMDV to see the actual byte counts and underlying source address.
 4. Choose **Initial transfer** and **Unpaired** in the station table. The six BKG daily records with incomplete specialist comparisons are displayed. Their literal storage costs remain in the gross download comparison.
-5. The group export contains every measured row for the chosen trial, provider and receiver. Search narrows the on-screen table only. Opening a station also offers a single-record export. Review the JSON hashes against the evidence in this repository.
+5. Choose **Eight years and two external networks** and **RBMC · Brazil**. Compare the 59 exact wins against the 4.52% median savings. The 5% gate failed. The 51.22% gross comparison answers a different question.
+6. The group export contains every measured row for the chosen trial, provider and receiver. Search narrows the on-screen table only. Opening a station also offers a single-record export. Review the JSON hashes against the evidence in this repository.
 
 ## Rebuild
 
@@ -20,7 +21,7 @@ python tools/build_compat.py
 python tools/build_writers.py --web
 python tools/web_compile.py
 python tools/web_fixture.py
-python tools/web_dataset.py --trials transfer replication west
+python tools/web_dataset.py --trials transfer replication west history
 node tools/web_dataset_test.cjs
 python tools/web_bundle.py --study build/web/study.json
 node --max-old-space-size=150 tools/bundle_test.cjs build/web/RinexPress.html

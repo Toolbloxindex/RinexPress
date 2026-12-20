@@ -9,7 +9,7 @@ python tools/verify_evidence.py
 python tools/verify_evidence.py --node
 ```
 
-The first command requires only Python 3.11 or later. It checks every listed package file, reopens the frozen plans, recalculates the comparative trial results from the per-file measurements and compares the embedded demo records with the regenerated tables. It also recomputes the special-case tests, the timing repeat, compatibility analysis and European sensitivity checks. In a source checkout the manifest and bundled demo are optional. The program treats a trial with only a manifest as pending.
+The first command requires only Python 3.11 or later. It checks every listed package file, reopens the frozen plans, recalculates the comparative trial results from the per-file measurements and compares the embedded demo records with the regenerated tables. It also recomputes the special-case tests, the timing repeat, compatibility analysis and European and historical sensitivity checks. All four daily comparison studies must be present. In a source checkout the manifest and bundled demo are optional.
 
 The second command additionally uses Node.js to audit the receipts independently, exercise the data filters and, when present, run the embedded WebAssembly worker on the synthetic fixture. Run it on a trusted package only. The worker must pack and restore the whole download, extract the inner text, and reject a deliberately changed archive. JavaScript and native builds share codec source. These checks do not redownload station data, repeat the measurements or prove independence of the algorithm.
 
