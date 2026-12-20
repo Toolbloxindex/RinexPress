@@ -1,0 +1,93 @@
+{
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "platform": "Linux",
+  "kernel": "6.18.58.1",
+  "zstd": "1.5.7",
+  "compiler": "15.2.0",
+  "hashing": "SHA-256",
+  "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+  "max_seconds": 120,
+  "threads_per_record": 1,
+  "mode": "relay",
+  "artifacts": {
+    "compare.py": "ee78a393cc5c8b50ced2e41172283a17637582588609a5b8cb1e7d46833444f1",
+    "core.py": "d24a2d8882ec8af058b0648a7f4d177fee4632522778ad0e6d357b97154f16e7",
+    "archive.py": "fc5c90204513f2c16b5a5a231b10809a51f50cdc55d36e5d906b9361ae1a84fd",
+    "codec.c": "31e75ab943406ebc0871f3e5ec2dfa5aaa5050bef6e13a312c7e090f1dac0ddd",
+    "_native.so": "c64e4b3a6b04aa440e240fba88a2466f6d7838368362fd8c2c25855e62dd6b4d",
+    "_regzip": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+    "rnx2srnx": "c42b7fdcb50fbde0037982333dffa851676993b42d73a2c61950ebb2f17d17b4",
+    "srnx2rnx": "b285cc685f85eefad2c36e126292cd2cc8b7f592524dc10df8e4b6f85b9482ca",
+    "rnxcmp": "985aef207974474711cefb2d2034ccf9e1e23094c4de0f8ba1ab2e49770a538f",
+    "relay_compare.py": "35c11dfb7d5b260b756c67f02b2d042ea2c90ef4d66cb6357358b52c52d38b80",
+    "crx2rnx": "dc2c7d3507c85e55a82933e3ef96114d2cd2c8835a2568553ac253f206fcc4ca",
+    "_regzip27": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+    "_classic.so": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+    "_parallel": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+    "_kp20": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+    "normalize.py": "519d6c3142d8574f5419ed6d90497615f289f1e9b66606ef8be35decfd45c313",
+    "fetch.py": "0312d4d544bf22193120449ddba97b61f4824d199051b55ad988595119b0d110",
+    "relay_package.py": "05bf0379b7de88b6a804a86e243fd851fea05f1de7354d36a68d2434fe48419b",
+    "relay_bench.py": "af540c397fc6fc7e7b85bc34026e8e333f3984f1a1e93807cb6597890c7ed536",
+    "relay_select.py": "4ee012bdcb63a06215f5d4e27a24bddfa32ef869d90da074f2da51ff01aa3c9a",
+    "relay_fetch.py": "eabca2481dcab54168e03ba385ef62b19b83e2047a2c3542d35e1f88137ef982",
+    "compare_headers.py": "507d8f16447e282ffeafc583fa04971c402ced87dd19c2f09d5e8456d562edf5",
+    "corrected_rnx2srnx": "0d84fe6c2391aa5c66d5eb74a9c608b0ce49370be149a5efbe06f43643b42a37",
+    "corrected_srnx2rnx": "7e5439c8994e7b1fd79251e55ca380afafc563bc7af47d6decf69d8f848c5c8e",
+    "corrected_rnxcmp": "ca889114d1640dac34824f1bd5ee3232d3c035909a2efb4a3ce1fb5c0dead4b7"
+  },
+  "receiver": {
+    "sha256": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+    "bytes": 3354701,
+    "files": {
+      "__init__.py": {
+        "sha256": "d1a6ef271d53fe9516804d50be9f6b36b844172e1880e979c92a74b7480373c0",
+        "bytes": 108
+      },
+      "__main__.py": {
+        "sha256": "ed9f6b5e2fd884fc00d1cdd314bdb16346a9013dafb7df134af8fa87b3067db5",
+        "bytes": 5598
+      },
+      "archive.py": {
+        "sha256": "fc5c90204513f2c16b5a5a231b10809a51f50cdc55d36e5d906b9361ae1a84fd",
+        "bytes": 11906
+      },
+      "core.py": {
+        "sha256": "d24a2d8882ec8af058b0648a7f4d177fee4632522778ad0e6d357b97154f16e7",
+        "bytes": 5007
+      },
+      "_native.so": {
+        "sha256": "c64e4b3a6b04aa440e240fba88a2466f6d7838368362fd8c2c25855e62dd6b4d",
+        "bytes": 36624
+      },
+      "_classic.so": {
+        "sha256": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+        "bytes": 72144
+      },
+      "_regzip": {
+        "sha256": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+        "bytes": 1818786
+      },
+      "_regzip27": {
+        "sha256": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+        "bytes": 1802400
+      },
+      "_parallel": {
+        "sha256": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+        "bytes": 1876128
+      },
+      "_kp20": {
+        "sha256": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+        "bytes": 1863840
+      }
+    }
+  },
+  "study": {
+    "plan.json": "e8f205b0649364ccec950c79b2082b09c3093c78409636a33d2e73ddc80f9fe6",
+    "inventory.json": "10ccae43cd7652a57b2a2a10c9fa7614504b4f21c09645ff2642cfef09b2fd95",
+    "selection.json": "a93498936e70990227b46778b97973cd43e8812f8b25539bc94682c56cc68071",
+    "inputs.json": "6819d519702a0b039394786ef9cea5d19be3893adc02837bd5c4beb0b4f342ad"
+  },
+  "fingerprint": "7d61a852cfcac1b8b493bb12b3571b5532e9f4e12aeb54a7979c4b56cfbacffa"
+}
