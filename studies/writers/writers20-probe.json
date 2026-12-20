@@ -1,0 +1,1025 @@
+[
+  {
+    "id": 0,
+    "site": "VILL",
+    "header": "1f8b0800000000000003",
+    "tail": "9739bafe2f",
+    "size": 3966992,
+    "probes": {
+      "classic6": {
+        "first_difference": 3966992,
+        "probe_bytes": 3966992,
+        "full": true,
+        "exact": true,
+        "tail": "9739bafe2f",
+        "seconds": 1.1560000001918525
+      },
+      "zlib1": {
+        "first_difference": 1,
+        "probe_bytes": 114886,
+        "full": false,
+        "exact": false,
+        "tail": "41fffbff0b",
+        "seconds": 0.0
+      },
+      "go26-1": {
+        "first_difference": 0,
+        "probe_bytes": 113371,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.2029999999795109
+      },
+      "go27-1": {
+        "first_difference": 0,
+        "probe_bytes": 107239,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.21899999980814755
+      },
+      "zlib2": {
+        "first_difference": 1,
+        "probe_bytes": 110825,
+        "full": false,
+        "exact": false,
+        "tail": "fee3ebff00",
+        "seconds": 0.0
+      },
+      "go26-2": {
+        "first_difference": 0,
+        "probe_bytes": 105783,
+        "full": false,
+        "exact": false,
+        "tail": "050000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-2": {
+        "first_difference": 0,
+        "probe_bytes": 105289,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.03100000019185245
+      },
+      "zlib3": {
+        "first_difference": 1,
+        "probe_bytes": 106831,
+        "full": false,
+        "exact": false,
+        "tail": "a56fdefe0f",
+        "seconds": 0.015999999828636646
+      },
+      "go26-3": {
+        "first_difference": 0,
+        "probe_bytes": 103247,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-3": {
+        "first_difference": 0,
+        "probe_bytes": 104266,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.030999999959021807
+      },
+      "zlib4": {
+        "first_difference": 1,
+        "probe_bytes": 105932,
+        "full": false,
+        "exact": false,
+        "tail": "e99bf37f00",
+        "seconds": 0.01600000006146729
+      },
+      "go26-4": {
+        "first_difference": 0,
+        "probe_bytes": 102281,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-4": {
+        "first_difference": 0,
+        "probe_bytes": 107240,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.030999999959021807
+      },
+      "zlib5": {
+        "first_difference": 1,
+        "probe_bytes": 102501,
+        "full": false,
+        "exact": false,
+        "tail": "5afae6fcff",
+        "seconds": 0.01500000013038516
+      },
+      "go26-5": {
+        "first_difference": 0,
+        "probe_bytes": 99095,
+        "full": false,
+        "exact": false,
+        "tail": "0a0000ffff",
+        "seconds": 0.06299999984912574
+      },
+      "go27-5": {
+        "first_difference": 0,
+        "probe_bytes": 105110,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.0470000000204891
+      },
+      "zlib6": {
+        "first_difference": 1,
+        "probe_bytes": 100435,
+        "full": false,
+        "exact": false,
+        "tail": "d637e7ff01",
+        "seconds": 0.030999999959021807
+      },
+      "go26-6": {
+        "first_difference": 0,
+        "probe_bytes": 98322,
+        "full": false,
+        "exact": false,
+        "tail": "040000ffff",
+        "seconds": 0.06300000008195639
+      },
+      "go27-6": {
+        "first_difference": 0,
+        "probe_bytes": 104791,
+        "full": false,
+        "exact": false,
+        "tail": "2d31370300",
+        "seconds": 0.04600000008940697
+      },
+      "zlib7": {
+        "first_difference": 1,
+        "probe_bytes": 99874,
+        "full": false,
+        "exact": false,
+        "tail": "5bdf9cff03",
+        "seconds": 0.031999999890103936
+      },
+      "go26-7": {
+        "first_difference": 0,
+        "probe_bytes": 98096,
+        "full": false,
+        "exact": false,
+        "tail": "3f0000ffff",
+        "seconds": 0.0779999999795109
+      },
+      "go27-7": {
+        "first_difference": 0,
+        "probe_bytes": 99987,
+        "full": false,
+        "exact": false,
+        "tail": "66fdff0700",
+        "seconds": 0.0470000000204891
+      },
+      "zlib8": {
+        "first_difference": 1,
+        "probe_bytes": 99386,
+        "full": false,
+        "exact": false,
+        "tail": "b4f5cdfc7f",
+        "seconds": 0.06199999991804361
+      },
+      "go26-8": {
+        "first_difference": 2,
+        "probe_bytes": 97901,
+        "full": false,
+        "exact": false,
+        "tail": "070000ffff",
+        "seconds": 0.07800000021234155
+      },
+      "go27-8": {
+        "first_difference": 2,
+        "probe_bytes": 99107,
+        "full": false,
+        "exact": false,
+        "tail": "9bf5ff1900",
+        "seconds": 0.06299999984912574
+      },
+      "zlib9": {
+        "first_difference": 1,
+        "probe_bytes": 99301,
+        "full": false,
+        "exact": false,
+        "tail": "1a7d33ff1f",
+        "seconds": 0.06200000015087426
+      },
+      "go26-9": {
+        "first_difference": 1,
+        "probe_bytes": 97844,
+        "full": false,
+        "exact": false,
+        "tail": "0f0000ffff",
+        "seconds": 0.0779999999795109
+      },
+      "go27-9": {
+        "first_difference": 2,
+        "probe_bytes": 97794,
+        "full": false,
+        "exact": false,
+        "tail": "f7f1ff1f00",
+        "seconds": 0.06299999984912574
+      }
+    }
+  },
+  {
+    "id": 16,
+    "site": "SPT0",
+    "header": "1f8b080000096e8800ff",
+    "tail": "00ffff0300",
+    "size": 3833804,
+    "probes": {
+      "classic6": {
+        "first_difference": 0,
+        "probe_bytes": 103398,
+        "full": false,
+        "exact": false,
+        "tail": "3dd7f5ff01",
+        "seconds": 0.03100000019185245
+      },
+      "zlib1": {
+        "first_difference": 0,
+        "probe_bytes": 116755,
+        "full": false,
+        "exact": false,
+        "tail": "bffdcbff06",
+        "seconds": 0.0
+      },
+      "go26-1": {
+        "first_difference": 0,
+        "probe_bytes": 114894,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-1": {
+        "first_difference": 0,
+        "probe_bytes": 108539,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.031999999890103936
+      },
+      "zlib2": {
+        "first_difference": 0,
+        "probe_bytes": 113017,
+        "full": false,
+        "exact": false,
+        "tail": "bffde5ff00",
+        "seconds": 0.014999999897554517
+      },
+      "go26-2": {
+        "first_difference": 0,
+        "probe_bytes": 107553,
+        "full": false,
+        "exact": false,
+        "tail": "0c0000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-2": {
+        "first_difference": 0,
+        "probe_bytes": 106793,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.03100000019185245
+      },
+      "zlib3": {
+        "first_difference": 0,
+        "probe_bytes": 108990,
+        "full": false,
+        "exact": false,
+        "tail": "1ddc75fd2f",
+        "seconds": 0.0
+      },
+      "go26-3": {
+        "first_difference": 0,
+        "probe_bytes": 105265,
+        "full": false,
+        "exact": false,
+        "tail": "020000ffff",
+        "seconds": 0.04699999978765845
+      },
+      "go27-3": {
+        "first_difference": 0,
+        "probe_bytes": 105756,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.03100000019185245
+      },
+      "zlib4": {
+        "first_difference": 0,
+        "probe_bytes": 108359,
+        "full": false,
+        "exact": false,
+        "tail": "1261f8bf00",
+        "seconds": 0.0
+      },
+      "go26-4": {
+        "first_difference": 0,
+        "probe_bytes": 104804,
+        "full": false,
+        "exact": false,
+        "tail": "090000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-4": {
+        "first_difference": 0,
+        "probe_bytes": 109748,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.031999999890103936
+      },
+      "zlib5": {
+        "first_difference": 0,
+        "probe_bytes": 105164,
+        "full": false,
+        "exact": false,
+        "tail": "48f3bafe1f",
+        "seconds": 0.014999999897554517
+      },
+      "go26-5": {
+        "first_difference": 0,
+        "probe_bytes": 101604,
+        "full": false,
+        "exact": false,
+        "tail": "0d0000ffff",
+        "seconds": 0.07800000021234155
+      },
+      "go27-5": {
+        "first_difference": 0,
+        "probe_bytes": 107665,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.04699999978765845
+      },
+      "zlib6": {
+        "first_difference": 0,
+        "probe_bytes": 103103,
+        "full": false,
+        "exact": false,
+        "tail": "90eee3fa3f",
+        "seconds": 0.03100000019185245
+      },
+      "go26-6": {
+        "first_difference": 0,
+        "probe_bytes": 101148,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-6": {
+        "first_difference": 0,
+        "probe_bytes": 107339,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.031999999890103936
+      },
+      "zlib7": {
+        "first_difference": 0,
+        "probe_bytes": 102685,
+        "full": false,
+        "exact": false,
+        "tail": "a4fbb8fe17",
+        "seconds": 0.030999999959021807
+      },
+      "go26-7": {
+        "first_difference": 0,
+        "probe_bytes": 101026,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-7": {
+        "first_difference": 0,
+        "probe_bytes": 102491,
+        "full": false,
+        "exact": false,
+        "tail": "a5a6ffcf00",
+        "seconds": 0.0470000000204891
+      },
+      "zlib8": {
+        "first_difference": 0,
+        "probe_bytes": 102257,
+        "full": false,
+        "exact": false,
+        "tail": "ba3fd7ff05",
+        "seconds": 0.04600000008940697
+      },
+      "go26-8": {
+        "first_difference": 0,
+        "probe_bytes": 100824,
+        "full": false,
+        "exact": false,
+        "tail": "1f0000ffff",
+        "seconds": 0.06299999984912574
+      },
+      "go27-8": {
+        "first_difference": 0,
+        "probe_bytes": 101695,
+        "full": false,
+        "exact": false,
+        "tail": "5ceeffcf00",
+        "seconds": 0.0470000000204891
+      },
+      "zlib9": {
+        "first_difference": 0,
+        "probe_bytes": 102142,
+        "full": false,
+        "exact": false,
+        "tail": "ddefebff06",
+        "seconds": 0.0470000000204891
+      },
+      "go26-9": {
+        "first_difference": 0,
+        "probe_bytes": 100749,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0779999999795109
+      },
+      "go27-9": {
+        "first_difference": 0,
+        "probe_bytes": 100665,
+        "full": false,
+        "exact": false,
+        "tail": "a5e07f0300",
+        "seconds": 0.06200000015087426
+      }
+    },
+    "more": {
+      "gzip_-1": {
+        "first_difference": 0,
+        "probe_bytes": 107660,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.26500000013038516
+      },
+      "gzip_1": {
+        "first_difference": 0,
+        "probe_bytes": 108539,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.04699999978765845
+      },
+      "gzip_2": {
+        "first_difference": 0,
+        "probe_bytes": 106792,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.0470000000204891
+      },
+      "gzip_3": {
+        "first_difference": 0,
+        "probe_bytes": 105751,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.03100000019185245
+      },
+      "gzip_4": {
+        "first_difference": 0,
+        "probe_bytes": 109744,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.04699999978765845
+      },
+      "gzip_5": {
+        "first_difference": 0,
+        "probe_bytes": 107660,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.0470000000204891
+      },
+      "gzip_6": {
+        "first_difference": 0,
+        "probe_bytes": 107334,
+        "full": false,
+        "exact": false,
+        "tail": "3132200300",
+        "seconds": 0.03100000019185245
+      },
+      "gzip_7": {
+        "first_difference": 0,
+        "probe_bytes": 102490,
+        "full": false,
+        "exact": false,
+        "tail": "a5a6ff7b00",
+        "seconds": 0.06299999984912574
+      },
+      "gzip_8": {
+        "first_difference": 0,
+        "probe_bytes": 101694,
+        "full": false,
+        "exact": false,
+        "tail": "2ef7ff3300",
+        "seconds": 0.0470000000204891
+      },
+      "gzip_9": {
+        "first_difference": 0,
+        "probe_bytes": 100665,
+        "full": false,
+        "exact": false,
+        "tail": "5029f8df00",
+        "seconds": 0.0779999999795109
+      },
+      "pgzip_-1": {
+        "first_difference": 0,
+        "probe_bytes": 107665,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_1": {
+        "first_difference": 0,
+        "probe_bytes": 108544,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.030999999959021807
+      },
+      "pgzip_2": {
+        "first_difference": 0,
+        "probe_bytes": 106797,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_3": {
+        "first_difference": 0,
+        "probe_bytes": 105756,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_4": {
+        "first_difference": 0,
+        "probe_bytes": 109749,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_5": {
+        "first_difference": 0,
+        "probe_bytes": 107665,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.04600000008940697
+      },
+      "pgzip_6": {
+        "first_difference": 0,
+        "probe_bytes": 107339,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.031999999890103936
+      },
+      "pgzip_7": {
+        "first_difference": 0,
+        "probe_bytes": 102495,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.06199999991804361
+      },
+      "pgzip_8": {
+        "first_difference": 0,
+        "probe_bytes": 101699,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.06300000008195639
+      },
+      "pgzip_9": {
+        "first_difference": 0,
+        "probe_bytes": 100671,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0779999999795109
+      }
+    }
+  },
+  {
+    "id": 128,
+    "site": "QUIN",
+    "header": "1f8b08000000000000ff",
+    "tail": "f7f6ff0300",
+    "size": 3124418,
+    "probes": {
+      "classic6": {
+        "first_difference": 1,
+        "probe_bytes": 93984,
+        "full": false,
+        "exact": false,
+        "tail": "2342adfc3f",
+        "seconds": 0.030999999959021807
+      },
+      "zlib1": {
+        "first_difference": 1,
+        "probe_bytes": 108143,
+        "full": false,
+        "exact": false,
+        "tail": "90ffe7ff03",
+        "seconds": 0.0
+      },
+      "go26-1": {
+        "first_difference": 2,
+        "probe_bytes": 107213,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.030999999959021807
+      },
+      "go27-1": {
+        "first_difference": 1,
+        "probe_bytes": 101245,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.0470000000204891
+      },
+      "zlib2": {
+        "first_difference": 2,
+        "probe_bytes": 104163,
+        "full": false,
+        "exact": false,
+        "tail": "eab3fffa2f",
+        "seconds": 0.0
+      },
+      "go26-2": {
+        "first_difference": 2,
+        "probe_bytes": 99523,
+        "full": false,
+        "exact": false,
+        "tail": "1f0000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-2": {
+        "first_difference": 1,
+        "probe_bytes": 99312,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.030999999959021807
+      },
+      "zlib3": {
+        "first_difference": 2,
+        "probe_bytes": 100537,
+        "full": false,
+        "exact": false,
+        "tail": "d459feff00",
+        "seconds": 0.0
+      },
+      "go26-3": {
+        "first_difference": 2,
+        "probe_bytes": 97104,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-3": {
+        "first_difference": 2,
+        "probe_bytes": 98343,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.0470000000204891
+      },
+      "zlib4": {
+        "first_difference": 2,
+        "probe_bytes": 99629,
+        "full": false,
+        "exact": false,
+        "tail": "e1d455fe3f",
+        "seconds": 0.0
+      },
+      "go26-4": {
+        "first_difference": 1,
+        "probe_bytes": 96247,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-4": {
+        "first_difference": 2,
+        "probe_bytes": 100584,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.030999999959021807
+      },
+      "zlib5": {
+        "first_difference": 2,
+        "probe_bytes": 95636,
+        "full": false,
+        "exact": false,
+        "tail": "470bb5f27f",
+        "seconds": 0.01600000006146729
+      },
+      "go26-5": {
+        "first_difference": 2,
+        "probe_bytes": 92398,
+        "full": false,
+        "exact": false,
+        "tail": "010000ffff",
+        "seconds": 0.0470000000204891
+      },
+      "go27-5": {
+        "first_difference": 1,
+        "probe_bytes": 97616,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.04600000008940697
+      },
+      "zlib6": {
+        "first_difference": 2,
+        "probe_bytes": 93656,
+        "full": false,
+        "exact": false,
+        "tail": "11a156fe0f",
+        "seconds": 0.015999999828636646
+      },
+      "go26-6": {
+        "first_difference": 1,
+        "probe_bytes": 91489,
+        "full": false,
+        "exact": false,
+        "tail": "030000ffff",
+        "seconds": 0.06300000008195639
+      },
+      "go27-6": {
+        "first_difference": 2,
+        "probe_bytes": 96924,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.030999999959021807
+      },
+      "zlib7": {
+        "first_difference": 2,
+        "probe_bytes": 93042,
+        "full": false,
+        "exact": false,
+        "tail": "e108b5fa7f",
+        "seconds": 0.030999999959021807
+      },
+      "go26-7": {
+        "first_difference": 1,
+        "probe_bytes": 91117,
+        "full": false,
+        "exact": false,
+        "tail": "030000ffff",
+        "seconds": 0.06300000008195639
+      },
+      "go27-7": {
+        "first_difference": 1,
+        "probe_bytes": 93712,
+        "full": false,
+        "exact": false,
+        "tail": "6ae5ff3b00",
+        "seconds": 0.04600000008940697
+      },
+      "zlib8": {
+        "first_difference": 2,
+        "probe_bytes": 92301,
+        "full": false,
+        "exact": false,
+        "tail": "3842adfe1f",
+        "seconds": 0.0470000000204891
+      },
+      "go26-8": {
+        "first_difference": 1,
+        "probe_bytes": 90900,
+        "full": false,
+        "exact": false,
+        "tail": "030000ffff",
+        "seconds": 0.0779999999795109
+      },
+      "go27-8": {
+        "first_difference": 1,
+        "probe_bytes": 92462,
+        "full": false,
+        "exact": false,
+        "tail": "2bff9f0100",
+        "seconds": 0.0470000000204891
+      },
+      "zlib9": {
+        "first_difference": 2,
+        "probe_bytes": 92242,
+        "full": false,
+        "exact": false,
+        "tail": "3842adfe1f",
+        "seconds": 0.06299999984912574
+      },
+      "go26-9": {
+        "first_difference": 1,
+        "probe_bytes": 90863,
+        "full": false,
+        "exact": false,
+        "tail": "000000ffff",
+        "seconds": 0.0779999999795109
+      },
+      "go27-9": {
+        "first_difference": 1,
+        "probe_bytes": 90541,
+        "full": false,
+        "exact": false,
+        "tail": "8ea5ffff00",
+        "seconds": 0.0779999999795109
+      }
+    },
+    "more": {
+      "gzip_-1": {
+        "first_difference": 3124418,
+        "probe_bytes": 3124418,
+        "full": true,
+        "exact": true,
+        "tail": "f7f6ff0300",
+        "seconds": 0.23400000017136335
+      },
+      "gzip_1": {
+        "first_difference": 2,
+        "probe_bytes": 101241,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.031999999890103936
+      },
+      "gzip_2": {
+        "first_difference": 2,
+        "probe_bytes": 99307,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.04600000008940697
+      },
+      "gzip_3": {
+        "first_difference": 2,
+        "probe_bytes": 98340,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.031999999890103936
+      },
+      "gzip_4": {
+        "first_difference": 2,
+        "probe_bytes": 100583,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.030999999959021807
+      },
+      "gzip_5": {
+        "first_difference": 3124418,
+        "probe_bytes": 3124418,
+        "full": true,
+        "exact": true,
+        "tail": "f7f6ff0300",
+        "seconds": 0.2660000000614673
+      },
+      "gzip_6": {
+        "first_difference": 2,
+        "probe_bytes": 96920,
+        "full": false,
+        "exact": false,
+        "tail": "3020310300",
+        "seconds": 0.030999999959021807
+      },
+      "gzip_7": {
+        "first_difference": 1,
+        "probe_bytes": 93711,
+        "full": false,
+        "exact": false,
+        "tail": "b5f2ff0c00",
+        "seconds": 0.0470000000204891
+      },
+      "gzip_8": {
+        "first_difference": 1,
+        "probe_bytes": 92462,
+        "full": false,
+        "exact": false,
+        "tail": "2bff9f0100",
+        "seconds": 0.06199999991804361
+      },
+      "gzip_9": {
+        "first_difference": 1,
+        "probe_bytes": 90539,
+        "full": false,
+        "exact": false,
+        "tail": "8ea5ff6700",
+        "seconds": 0.07800000021234155
+      },
+      "pgzip_-1": {
+        "first_difference": 411592,
+        "probe_bytes": 3124592,
+        "full": true,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.25
+      },
+      "pgzip_1": {
+        "first_difference": 2,
+        "probe_bytes": 101246,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.031999999890103936
+      },
+      "pgzip_2": {
+        "first_difference": 2,
+        "probe_bytes": 99312,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.04600000008940697
+      },
+      "pgzip_3": {
+        "first_difference": 2,
+        "probe_bytes": 98345,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.031999999890103936
+      },
+      "pgzip_4": {
+        "first_difference": 2,
+        "probe_bytes": 100588,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.030999999959021807
+      },
+      "pgzip_5": {
+        "first_difference": 411592,
+        "probe_bytes": 3124592,
+        "full": true,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.2190000000409782
+      },
+      "pgzip_6": {
+        "first_difference": 2,
+        "probe_bytes": 96925,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.030999999959021807
+      },
+      "pgzip_7": {
+        "first_difference": 1,
+        "probe_bytes": 93716,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_8": {
+        "first_difference": 1,
+        "probe_bytes": 92467,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0470000000204891
+      },
+      "pgzip_9": {
+        "first_difference": 1,
+        "probe_bytes": 90544,
+        "full": false,
+        "exact": false,
+        "tail": "00ffff0300",
+        "seconds": 0.0779999999795109
+      }
+    }
+  }
+]

@@ -33,7 +33,11 @@ def main(cache, binary):
             for level in [-1, 1, 2, 3, 4, 5, 6, 7, 8, 9]:
                 key = f"{source}_{level}"
                 data = candidate(
-                    lambda b: writer(b, binary, source, level, 1 << 20), raw, t
+                    lambda b, source=source, level=level: writer(
+                        b, binary, source, level, 1 << 20
+                    ),
+                    raw,
+                    t,
                 )
                 probe["more"][key] = data
                 if data["first_difference"] > 4:

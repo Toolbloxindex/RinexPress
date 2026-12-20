@@ -29,7 +29,6 @@ def program(name):
 def calculate(cache):
     started = time.perf_counter()
     before = time.process_time()
-    keys = {}
     ver = ROOT / "studies/replication"
     rows = json.loads((ver / "inputs.json").read_bytes())
     table = list(csv.DictReader((ver / "by_site.csv").open()))
@@ -41,14 +40,14 @@ def calculate(cache):
         key = m["recipe"]
         size = int(m["delivery_bytes"])
         site = r["site"]
-        rec = dict(
-            site=site,
-            id=r["id"],
-            published=r["published_bytes"],
-            best=int(m["best_bytes"]),
-            year=m["year"],
-            example=site in SELECTED,
-        )
+        rec = {
+            "site": site,
+            "id": r["id"],
+            "published": r["published_bytes"],
+            "best": int(m["best_bytes"]),
+            "year": m["year"],
+            "example": site in SELECTED,
+        }
         if key == "stored":
             data = (cache / r["url"].split("/")[-1]).read_bytes()
             raw = gzip.decompress(data)
@@ -95,26 +94,26 @@ def calculate(cache):
     p, e, b = [sum(r[k] for r in results) for k in ("published", "estimate", "best")]
     wins = sum(r["vs_best"] > 0 for r in results)
     require(p == 545041700 and b == 272280349)
-    summary = dict(
-        verified_unprobed=matches,
-        verified_all_68=sum(r["match"] for r in literal),
-        published=p,
-        estimate=e,
-        saving=1 - e / p,
-        best=b,
-        vs_best=1 - e / b,
-        median=statistics.median(r["vs_best"] for r in results),
-        wins=wins,
-        pass_development=(
+    summary = {
+        "verified_unprobed": matches,
+        "verified_all_68": sum(r["match"] for r in literal),
+        "published": p,
+        "estimate": e,
+        "saving": 1 - e / p,
+        "best": b,
+        "vs_best": 1 - e / b,
+        "median": statistics.median(r["vs_best"] for r in results),
+        "wins": wins,
+        "pass_development": (
             matches >= 60 and 1 - e / p >= 0.45 and wins >= 116 and e < b
         ),
-        by_year={
+        "by_year": {
             y: dict(collections.Counter(r["recipe"] for r in results if r["year"] == y))
-            for y in sorted(set(r["year"] for r in results))
+            for y in sorted({r["year"] for r in results})
         },
-        seconds=time.perf_counter() - started,
-        parent_cpu_s=time.process_time() - before,
-    )
+        "seconds": time.perf_counter() - started,
+        "parent_cpu_s": time.process_time() - before,
+    }
     print(summary)
     OUT.mkdir(exist_ok=True, parents=True)
     write(OUT / "projections.json", results)

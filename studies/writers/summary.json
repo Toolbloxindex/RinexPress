@@ -1,0 +1,33 @@
+{
+  "verified_unprobed": 65,
+  "verified_all_68": 68,
+  "published": 545041700,
+  "estimate": 242913892,
+  "saving": 0.5543205373093472,
+  "best": 272280349,
+  "vs_best": 0.10785375113501117,
+  "median": 0.11749453684375666,
+  "wins": 129,
+  "pass_development": true,
+  "by_year": {
+    "2023": {
+      "classic6": 16,
+      "pgzip-default-1MiB": 15,
+      "gzip-go-1.26.12": 1
+    },
+    "2024": {
+      "gzip-go-1.26.12": 11,
+      "pgzip-default-1MiB": 21
+    },
+    "2025": {
+      "gzip-go-1.26.12": 24,
+      "gzip-go-1.27.5": 8
+    },
+    "2026": {
+      "gzip-go-1.27.5": 32,
+      "kp1204-default": 16
+    }
+  },
+  "seconds": 36.665351500036195,
+  "parent_cpu_s": 26.03125
+}

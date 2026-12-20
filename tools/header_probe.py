@@ -41,14 +41,14 @@ def candidate(fn, raw, target):
         ),
         min(32768, len(full) - n, len(target) - n),
     )
-    return dict(
-        first_difference=n,
-        probe_bytes=len(full),
-        full=match,
-        exact=target == full,
-        tail=full[-5:].hex(),
-        seconds=time.monotonic() - t,
-    )
+    return {
+        "first_difference": n,
+        "probe_bytes": len(full),
+        "full": match,
+        "exact": target == full,
+        "tail": full[-5:].hex(),
+        "seconds": time.monotonic() - t,
+    }
 
 
 def go(path, l, raw):
@@ -82,25 +82,25 @@ def main(cache):
         print(r["site"], h.hex(), t[-5:].hex(), len(t))
         probes = {}
 
-        def add(key, fn):
+        def add(key, fn, probes=probes, raw=raw, t=t):
             probes[key] = candidate(fn, raw, t)
             if probes[key]["first_difference"] > 4:
                 print(key, probes[key])
 
         add("classic6", lambda b: a._classic(b, 6))
         for l in [1, 2, 3, 4, 5, 6, 7, 8, 9]:
-            add("zlib" + str(l), lambda b: a._deflate(b, l))
-            add("go26-" + str(l), lambda b: go(a.HELPER, l, b))
-            add("go27-" + str(l), lambda b: go(a.HELPER27, l, b))
+            add("zlib" + str(l), lambda b, l=l: a._deflate(b, l))
+            add("go26-" + str(l), lambda b, l=l: go(a.HELPER, l, b))
+            add("go27-" + str(l), lambda b, l=l: go(a.HELPER27, l, b))
         out.append(
-            dict(
-                id=r["id"],
-                site=r["site"],
-                header=h.hex(),
-                tail=t[-5:].hex(),
-                size=len(t),
-                probes=probes,
-            )
+            {
+                "id": r["id"],
+                "site": r["site"],
+                "header": h.hex(),
+                "tail": t[-5:].hex(),
+                "size": len(t),
+                "probes": probes,
+            }
         )
         if len(seen) == 3:
             break
