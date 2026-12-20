@@ -29,7 +29,7 @@ Every control at a level must verify to count as a complete pair. The [analysis]
 
 ## Time and verification
 
-One worker runs all methods sequentially on each file and rotates the order of the candidate, reference and generic blocks. Two Linux workers process disjoint queues on separate logical processors, with a two-GiB address space limit per worker. The script sets Go’s process count to one. Each timed codec call uses a 120-second soft alarm. The registered elapsed limit for the full reference panel is seven hours. A terminal candidate error prevents resumption. Only fully written, matching prior receipts can be reused after interruption.
+One worker runs all methods sequentially on each file and rotates the order of the candidate, reference and generic blocks. Two Linux workers process disjoint queues on separate logical processors, with a two-GiB address space limit per worker. The script sets `GOMAXPROCS=1`. Each timed codec call uses a 120-second soft alarm. The registered elapsed limit for the full reference panel is seven hours. A terminal candidate error prevents resumption. Only fully written, matching prior receipts can be reused after interruption.
 
 Stage costs include temporary-file operations and child CPU. Sequential stacks add the measured work of both stages and successful input conversion on encode where used. They omit the cost of unsuccessful attempts and of choosing the smallest compressor. Extraction of exact CRX from a delivery archive is timed as a separate path. The whole worker duration includes reference checks. Timings are descriptive on a shared host.
 
