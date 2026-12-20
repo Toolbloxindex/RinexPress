@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval' blob:; style-src 'unsafe-inline'; worker-src blob:; connect-src 'none'; img-src data: blob:; object-src 'none'; base-uri 'none'; form-action 'none'">
+  <meta name="color-scheme" content="light">
+  <title>RinexPress · Local GNSS archiver</title>
+  <style>@@STYLE@@</style>
+</head>
+<body>
+@@ICONS@@
+<a class="skip" href="#content">Skip to workspace</a>
+<header class="mast">
+ <div class="wrap bar">
+  <a class="brand" href="#archive" aria-label="RinexPress home">
+   <svg width="35" height="35" viewBox="0 0 36 36" aria-hidden="true">
+     <rect width="36" height="36" rx="9" fill="#134641"/>
+     <g stroke="#d3f37e" stroke-width="2.8" stroke-linecap="round">
+      <path d="M7.5 9.5h8l5 4H28M7.5 26.5h8l5-4H28M7.5 18H28"/>
+     </g>
+   </svg>
+   RinexPress
+  </a>
+  <nav aria-label="Main views">
+   <a href="#archive" data-tab="archive" aria-current="page">Archive</a>
+   <a href="#study" data-tab="study" id="navStudy">Field results</a>
+   <a href="#guide" data-tab="guide">Format guide</a>
+  </nav>
+  <span class="offline"><span></span>Offline</span>
+ </div>
+</header>
+<main id="content" class="wrap">
+ <div id="archive" data-page="archive">
+  <div class="heading">
+    <div><p class="kicker">GNSS &nbsp;/&nbsp; Local workspace</p>
+    <h1>Compact RINEX archives</h1>
+    <p class="lede">Pack a station file or restore an archive. Each file stays on this device.</p></div>
+    <div class="tag"><svg class="icon"><use href="#ico-lock"/></svg> Local processing</div>
+  </div>
+  <div class="bench">
+    <section class="source" aria-label="Source file">
+      <div class="row"><h2>Input file</h2><button id="sample" class="link"><svg class="icon"><use href="#ico-repeat"/></svg>Run example</button></div>
+      <input id="choose" type="file" accept=".crx,.crx.gz,.gz,.rxp" hidden>
+      <button id="drop" type="button" class="drop">
+        <svg class="icon drop-icon"><use href="#ico-folder"/></svg>
+        <span class="pick">Choose or drop a file</span>
+        <span class="muted small">.crx &nbsp;·&nbsp; .crx.gz &nbsp;·&nbsp; .rxp &nbsp; / &nbsp; 48 MiB limit</span>
+      </button>
+      <div class="current">
+        <svg class="icon"><use href="#ico-file"/></svg>
+        <div class="current-text"><strong id="filename">Loading example</strong><span id="filedesc">Preparing local engine</span></div>
+        <button id="clear" class="plain" aria-label="Clear file" title="Clear file"><svg class="icon"><use href="#ico-close"/></svg></button>
+      </div>
+      <div class="choice">
+        <label for="payload"><input type="checkbox" id="payload"><span>Keep only the CRX payload</span></label>
+        <p id="choiceHelp">Off preserves the exact download, including gzip.</p>
+      </div>
+      <button class="primary" id="go"><span>Pack &amp; verify</span><svg class="icon"><use href="#ico-arrow"/></svg></button>
+      <button class="secondary" id="cancel" hidden>Cancel operation</button>
+    </section>
+    <section class="display" aria-label="Verification and sizes">
+     <div id="waiting" class="waiting">
+      <div class="scan-mark" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+      <h2 id="statusTitle">Preparing local engine</h2>
+      <p id="statusInfo">Starting with a synthetic file.</p>
+     </div>
+     <div id="result" hidden>
+      <div class="row"><p class="kicker" id="resultTitle">Archive size</p>
+       <span class="verified"><svg class="icon"><use href="#ico-circle"/></svg><span id="verification">Verified</span></span></div>
+      <div class="readout"><strong id="percent"></strong><span id="smaller"></span></div>
+      <div class="caption" id="sizeNote"></div>
+      <div class="ruler">
+       <div class="row"><span id="firstLabel">Original</span><span class="val" id="before"></span></div>
+       <div class="rail"><i class="normal" id="firstBar"></i></div>
+       <div class="row"><span>RXP1 archive</span><span class="val" id="after"></span></div>
+       <div class="rail"><i class="archive-bar" id="lastBar"></i></div>
+      </div>
+      <div class="timings"><div><span>Recipe</span><strong id="recipe"></strong></div><div><span id="timeLabel">Pack</span><strong id="packTime"></strong></div><div><span>Restore</span><strong id="decodeTime"></strong></div></div>
+      <div class="actions">
+        <button class="save" id="save"><svg class="icon"><use href="#ico-download"/></svg><span>Save archive</span></button>
+        <button id="exampleFile" class="subtle">Save original</button>
+      </div>
+     </div>
+    </section>
+  </div>
+  <div class="sr" id="announce" role="status" aria-live="polite"></div>
+  <aside class="notice" id="scope" hidden><svg class="icon"><use href="#ico-info"/></svg><span id="scopeText"></span></aside>
+  <details class="proof" id="verificationPanel" hidden>
+   <summary><span><svg class="icon"><use href="#ico-circle"/></svg>Verification details</span><span class="summary-right"><span id="summaryHash"></span><svg class="icon"><use href="#ico-down"/></svg></span></summary>
+   <div class="proof-body">
+    <div><h3 id="verifyTitle">Restored bytes</h3><p id="verifyDetail" class="muted"></p><div id="parts"></div></div>
+    <div class="digits">
+     <h3 id="hashLabel">Original SHA-256</h3><code id="originalHash"></code>
+     <h3>Archive SHA-256</h3><code id="archiveHash"></code>
+     <button id="receipt" class="link"><svg class="icon"><use href="#ico-download"/></svg>Save verification record</button>
+    </div>
+   </div>
+  </details>
+  <div id="warning" class="safety">
+   <div class="notice"><svg class="icon"><use href="#ico-info"/></svg>
+   <span>Research prototype for trusted inputs. Keep your originals. For larger files up to 256 MiB use the command line.</span></div>
+   <a class="link" href="#study" id="fieldShortcut">Explore station results <svg class="icon"><use href="#ico-arrow"/></svg></a>
+  </div>
+ </div>
+ <div id="study" data-page="study" hidden></div>
+ <div id="guide" data-page="guide" hidden>
+   <div class="heading"><div><p class="kicker">RXP1 &nbsp;/&nbsp; Recovery</p><h1>What the archive keeps</h1>
+   <p class="lede">Each file has a recovery recipe. You can see which one was used after packing.</p></div></div>
+   <div class="guide-grid">
+    <article>
+     <h2>Keep the original download</h2>
+     <p>Leave the payload option off. For ordinary Compact RINEX text, RinexPress preserves every character. For gzip, it first tries to reproduce the original compressed bytes. It retains a smaller encoding only after a complete match.</p>
+     <p>Files that cannot shrink or use an unknown gzip encoder are stored literally. A literal archive is 88 bytes larger than the input. The original remains intact.</p>
+     <h2>Extract a payload</h2>
+     <p>Choose the payload option if only the uncompressed CRX is needed. This deliberately discards the original gzip representation when packing. While restoring a matched gzip archive, the option verifies the inner CRX independently.</p>
+     <h2>Validate a copy</h2>
+     <p>After packing, save the archive. Open it again here and save the restored file. Compare the output to an independent copy of the input. The command line can perform the same direct comparison.</p>
+     <pre><code>python rxp.py verify station.rxp --against station.crx.gz</code></pre>
+     <p>The checksums can reveal damage. They cannot establish who supplied an archive. This is an experimental whole-file format. Retain the original and a tested reader, including the matching gzip writer.</p>
+    </article>
+    <aside class="paper">
+     <p class="kicker">Archive structure</p>
+     <h2>88-byte RXP1 header</h2>
+     <div class="frame"><i>1</i><i>2</i><i>3</i><i>4</i></div>
+     <ol class="spec">
+      <li><b>Recipe</b><span>Magic, algorithm, level and header length</span><em>8 B</em></li>
+      <li><b>Lengths</b><span>Original and stored content</span><em>16 B</em></li>
+      <li><b>Source</b><span>SHA-256 of the original bytes</span><em>32 B</em></li>
+      <li><b>Archive</b><span>SHA-256 of the other archive bytes</span><em>32 B</em></li>
+     </ol>
+     <hr>
+     <h3>Inside a modeled payload</h3>
+     <p>RinexPress uses already decoded satellite observations to predict the next integers. It records the differences and any exceptions. The layout, including spacing and quality flags, has its own compressed stream.</p>
+     <p class="small muted">Browser build with Go 1.26.12, Zstandard 1.5.7 and zlib 1.3.2. The browser accepts single-member gzip files. Both input and expanded data must fit the file limit.</p>
+    </aside>
+   </div>
+   <details class="proof"><summary><span>Third-party notices</span><svg class="icon"><use href="#ico-down"/></svg></summary><pre class="license">@@NOTICES@@</pre></details>
+ </div>
+</main>
+<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build</span></footer>
+<script id="workerSource" type="application/x-rxp-worker">@@WORKER@@</script>
+<script id="demoData" type="application/x-rxp-data">@@EXAMPLE@@</script>
+<script id="studyData" type="application/json">@@STUDY@@</script>
+<script>@@APP@@</script>
+<script>@@REPORT@@</script>
+</body>
+</html>

@@ -1,0 +1,1 @@
+/* Study controls are only included once the full records are available. */

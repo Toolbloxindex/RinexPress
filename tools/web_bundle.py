@@ -1,0 +1,94 @@
+"""Bundle the offline web application and all runtime notices. No external URLs are fetched."""
+
+import argparse
+import base64
+import gzip
+import hashlib
+import html
+import json
+from pathlib import Path
+
+from web_deps import OUT, ROOT, ZLIB, ZSTD
+
+APP = ROOT / "web"
+
+
+def b64(b):
+    return base64.b64encode(b).decode("ascii")
+
+
+def asset(name):
+    return b64(gzip.compress((OUT / name).read_bytes(), compresslevel=9, mtime=0))
+
+
+def read(p):
+    return p.read_text(encoding="utf-8").replace("\r\n", "\n")
+
+
+def notice():
+    items = []
+    for label, p in [
+        ("Go 1.26.12", OUT / "COPYING-go.txt"),
+        ("Zstandard 1.5.7", OUT / ZSTD / "LICENSE"),
+        ("zlib 1.3.2", OUT / ZLIB / "LICENSE"),
+    ]:
+        items.append(label + "\n" + read(p).strip())
+    return "\n\n".join(items)
+
+
+def safe_json(obj):
+    return json.dumps(
+        obj, ensure_ascii=True, separators=(",", ":"), allow_nan=False
+    ).replace("<", "\\u003c")
+
+
+def worker():
+    pieces = [
+        OUT / "wasm_exec.js",
+        APP / "runtime.js",
+        APP / "archive.js",
+        APP / "worker.js",
+    ]
+    js = "\n;\n".join(read(p) for p in pieces)
+    return js.replace("@@ENGINE@@", asset("engine.wasm")).replace(
+        "@@DEFLATE@@", asset("deflate.wasm")
+    )
+
+
+def render(study=None):
+    info = json.loads(study.read_bytes()) if study else None
+    page = read(APP / "index.html")
+    for marker, val in [
+        ("STYLE", read(APP / "style.css")),
+        ("ICONS", read(APP / "icons.svg")),
+        ("NOTICES", html.escape(notice())),
+        ("WORKER", worker()),
+        ("EXAMPLE", b64((OUT / "sample-6.gz").read_bytes())),
+        ("STUDY", safe_json(info)),
+        ("APP", read(APP / "app.js")),
+        ("REPORT", read(APP / "study.js")),
+    ]:
+        token = "@@" + marker + "@@"
+        if page.count(token) != 1:
+            raise ValueError(f"{marker} marker missing or repeated")
+        if "</script" in val.lower():
+            raise ValueError("Unexpected script end")
+        page = page.replace(token, val)
+    if "@@" in page:
+        raise ValueError("Unresolved asset")
+    return page
+
+
+def bundle(out, study=None):
+    out.parent.mkdir(exist_ok=True, parents=True)
+    data = render(study).encode("utf-8")
+    out.write_bytes(data)
+    print(out.name, len(data), hashlib.sha256(data).hexdigest())
+
+
+if __name__ == "__main__":
+    p = argparse.ArgumentParser(description=__doc__)
+    p.add_argument("--out", type=Path, default=OUT / "RinexPress.html")
+    p.add_argument("--study", type=Path)
+    a = p.parse_args()
+    bundle(a.out, a.study)
