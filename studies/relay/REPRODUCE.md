@@ -10,11 +10,14 @@ python tools/relay_inventory_check.py --check
 python tools/relay_analysis.py --check
 python tools/relay_pipeline.py --check
 python tools/window_analysis.py --check
+node tools/relay_audit.cjs
 python tools/native_link.py check
 python tools/receiver_trial.py check
 ```
 
 These checks recompute the decisions from recorded measurements and check the recorded identities. They cannot establish that the hardware or data are still available. To repeat the measurements, use a separate checkout with no prior measurements or build artifacts. Commit `9fc219e` contains all four protocols, input manifests, the size audit and analysis tools before any main-panel timing. Never use a fresh run to replace a published receipt.
+
+The [Node check](../../tools/relay_audit.cjs) is a second implementation for the serial exact-delivery point estimates on the whole panel and each date, plus every primary five-minute arrival. It includes the exact 300-second boundary, missing observations, altered digests and failed text extraction as artificial tests. It reads the stored interval endpoints. Only the Python checks repeat the bootstrap. Use `--serial` for the serial comparison alone or `--test` for the artificial checks.
 
 ## Build the measurement system
 
