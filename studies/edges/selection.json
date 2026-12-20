@@ -1,0 +1,785 @@
+[
+  {
+    "id": 0,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "NLND",
+    "station": "NLND00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/NLND00AUS_S_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 1,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2024041",
+    "site": "BADH",
+    "station": "BADH00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2024/041/BADH00DEU_R_20240410000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 2,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "PRKW",
+    "station": "PRKW00USA",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/PRKW00USA_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 3,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2023186",
+    "site": "LMMF",
+    "station": "LMMF00MTQ",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2023/186/LMMF00MTQ_R_20231860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 4,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "5RVP",
+    "station": "5RVP00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/5RVP00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 5,
+    "category": "padded",
+    "cohort": "EUREF",
+    "group": "2024041",
+    "site": "MAN2",
+    "station": "MAN200FRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2024/041/MAN200FRA_R_20240410000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 6,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "IPS3",
+    "station": "IPS300AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/IPS300AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 7,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026303",
+    "site": "POPI",
+    "station": "POPI00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/303/POPI00ITA_R_20263030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 8,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "HUEL",
+    "station": "HUEL00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/HUEL00ESP_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 9,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "GRNV",
+    "station": "GRNV00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/GRNV00AUS_R_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 10,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "DGEE",
+    "station": "DGEE00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/DGEE00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 11,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "KINO",
+    "station": "KINO00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/KINO00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 12,
+    "category": "zeros",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "VARS",
+    "station": "VARS00NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/VARS00NOR_S_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 13,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "SAS2",
+    "station": "SAS200DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/SAS200DEU_R_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 14,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026303",
+    "site": "TRMI",
+    "station": "TRMI00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/303/TRMI00ITA_R_20263030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 15,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2024122",
+    "site": "INGH",
+    "station": "INGH00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2024/122/INGH00AUS_R_20241220000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 16,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "CUDG",
+    "station": "CUDG00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/CUDG00AUS_S_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 17,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2024041",
+    "site": "LIL2",
+    "station": "LIL200FRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2024/041/LIL200FRA_R_20240410000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 18,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026201",
+    "site": "SMLA",
+    "station": "SMLA00UKR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/201/SMLA00UKR_S_20262010000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 19,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026201",
+    "site": "OLK2",
+    "station": "OLK200FIN",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/201/OLK200FIN_R_20262010000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 20,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "7STH",
+    "station": "7STH00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/7STH00AUS_R_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 21,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2023186",
+    "site": "LCK3",
+    "station": "LCK300IND",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2023/186/LCK300IND_R_20231860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 22,
+    "category": "zeros",
+    "cohort": "IGS",
+    "group": "2025119",
+    "site": "NYA1",
+    "station": "NYA100NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/119/NYA100NOR_S_20251190000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 23,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "HOB5",
+    "station": "HOB500AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/HOB500AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 24,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "GGTN",
+    "station": "GGTN00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/GGTN00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 25,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026318",
+    "site": "ABGR",
+    "station": "ABGR00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/318/ABGR00AUS_R_20263180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 26,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2022270",
+    "site": "MRO1",
+    "station": "MRO100AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2022/270/MRO100AUS_R_20222700000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 27,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "5MTN",
+    "station": "5MTN00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/5MTN00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 28,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "5CL3",
+    "station": "5CL300AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/5CL300AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 29,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "HBY2",
+    "station": "HBY200AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/HBY200AUS_S_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 30,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "SPBY",
+    "station": "SPBY00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/SPBY00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 31,
+    "category": "zeros",
+    "cohort": "EUREF",
+    "group": "2023047",
+    "site": "TRDS",
+    "station": "TRDS00NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2023/047/TRDS00NOR_S_20230470000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 32,
+    "category": "ordinary",
+    "cohort": "IGS",
+    "group": "2025119",
+    "site": "MELI",
+    "station": "MELI00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/119/MELI00ESP_R_20251190000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 33,
+    "category": "ordinary",
+    "cohort": "IGS",
+    "group": "2023186",
+    "site": "STK2",
+    "station": "STK200JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2023/186/STK200JPN_R_20231860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 34,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026201",
+    "site": "GELL",
+    "station": "GELL00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/201/GELL00DEU_R_20262010000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 35,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2024122",
+    "site": "LOON",
+    "station": "LOON00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2024/122/LOON00AUS_S_20241220000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 36,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "5STR",
+    "station": "5STR00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/5STR00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 37,
+    "category": "zeros",
+    "cohort": "IGS",
+    "group": "2026332",
+    "site": "WUHN",
+    "station": "WUHN00CHN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/332/WUHN00CHN_R_20263320000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 38,
+    "category": "ordinary",
+    "cohort": "IGS",
+    "group": "2026135",
+    "site": "STFU",
+    "station": "STFU00USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/135/STFU00USA_S_20261350000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 39,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2024122",
+    "site": "GROT",
+    "station": "GROT00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2024/122/GROT00AUS_R_20241220000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 40,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "DILL",
+    "station": "DILL00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/DILL00DEU_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 41,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "SPRN",
+    "station": "SPRN00HUN",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/SPRN00HUN_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 42,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "NORS",
+    "station": "NORS00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/NORS00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 43,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "MLNY",
+    "station": "MLNY00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/MLNY00AUS_R_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 44,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "LURA",
+    "station": "LURA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/LURA00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 45,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026318",
+    "site": "LILY",
+    "station": "LILY00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/318/LILY00AUS_R_20263180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 46,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "GASC",
+    "station": "GASC00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/GASC00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 47,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2023186",
+    "site": "JNAV",
+    "station": "JNAV00VNM",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2023/186/JNAV00VNM_R_20231860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 48,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "YNKI",
+    "station": "YNKI00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/YNKI00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 49,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "JERV",
+    "station": "JERV00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/JERV00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 50,
+    "category": "zeros",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "OSLS",
+    "station": "OSLS00NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/OSLS00NOR_S_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 51,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "LIAW",
+    "station": "LIAW00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/LIAW00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 52,
+    "category": "ordinary",
+    "cohort": "IGS",
+    "group": "2024286",
+    "site": "AREG",
+    "station": "AREG00PER",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2024/286/AREG00PER_R_20242860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 53,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "PALB",
+    "station": "PALB00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/PALB00ITA_R_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 54,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "BRLA",
+    "station": "BRLA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/BRLA00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 55,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "YULA",
+    "station": "YULA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/YULA00AUS_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 56,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026201",
+    "site": "TERS",
+    "station": "TERS00NLD",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/201/TERS00NLD_R_20262010000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 57,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "DUTH",
+    "station": "DUTH00GRC",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/DUTH00GRC_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 58,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "LONA",
+    "station": "LONA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/LONA00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 59,
+    "category": "padded",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "ALME",
+    "station": "ALME00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/ALME00ESP_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 60,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "IAMA",
+    "station": "IAMA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/IAMA00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 61,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2025103",
+    "site": "PFA3",
+    "station": "PFA300AUT",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2025/103/PFA300AUT_R_20251030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 62,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2024122",
+    "site": "CLON",
+    "station": "CLON00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2024/122/CLON00AUS_R_20241220000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 63,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2024041",
+    "site": "ARIS",
+    "station": "ARIS00GBR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2024/041/ARIS00GBR_S_20240410000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 64,
+    "category": "zeros",
+    "cohort": "IGS",
+    "group": "2025119",
+    "site": "TRO1",
+    "station": "TRO100NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/119/TRO100NOR_S_20251190000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 65,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "TBOB",
+    "station": "TBOB00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/TBOB00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 66,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026201",
+    "site": "KRA1",
+    "station": "KRA100POL",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/201/KRA100POL_R_20262010000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 67,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026318",
+    "site": "NAMB",
+    "station": "NAMB00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/318/NAMB00AUS_R_20263180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 68,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026303",
+    "site": "LEON",
+    "station": "LEON00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/303/LEON00ESP_R_20263030000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 69,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2022270",
+    "site": "CKIS",
+    "station": "CKIS00COK",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2022/270/CKIS00COK_R_20222700000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 70,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "LNGR",
+    "station": "LNGR00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/LNGR00AUS_S_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 71,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2026135",
+    "site": "GMSD",
+    "station": "GMSD00JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/135/GMSD00JPN_R_20261350000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 72,
+    "category": "zeros",
+    "cohort": "EUREF",
+    "group": "2023047",
+    "site": "STAS",
+    "station": "STAS00NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2023/047/STAS00NOR_S_20230470000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 73,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2023220",
+    "site": "CMRE",
+    "station": "CMRE00IDN",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2023/220/CMRE00IDN_R_20232200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 74,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2024041",
+    "site": "VALA",
+    "station": "VALA00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2024/041/VALA00ESP_R_20240410000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 75,
+    "category": "ordinary",
+    "cohort": "IGS",
+    "group": "2023186",
+    "site": "JFNG",
+    "station": "JFNG00CHN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2023/186/JFNG00CHN_R_20231860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 76,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2023047",
+    "site": "UNPG",
+    "station": "UNPG00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2023/047/UNPG00ITA_R_20230470000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 77,
+    "category": "padded",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "CEU1",
+    "station": "CEU100ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/CEU100ESP_R_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 78,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "TAGO",
+    "station": "TAGO00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/TAGO00AUS_R_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 79,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2026318",
+    "site": "LKYA",
+    "station": "LKYA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/318/LKYA00AUS_R_20263180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 80,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "DODA",
+    "station": "DODA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/DODA00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 81,
+    "category": "ordinary",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "DGOR",
+    "station": "DGOR00MNE",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/DGOR00MNE_S_20260810000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 82,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026179",
+    "site": "5PTA",
+    "station": "5PTA00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/179/5PTA00AUS_R_20261790000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 83,
+    "category": "ordinary",
+    "cohort": "GA",
+    "group": "2026031",
+    "site": "EUNG",
+    "station": "EUNG00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2026/031/EUNG00AUS_S_20260310000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 84,
+    "category": "padded",
+    "cohort": "GA",
+    "group": "2025037",
+    "site": "BDLE",
+    "station": "BDLE00AUS",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/daily/2025/037/BDLE00AUS_R_20250370000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 85,
+    "category": "padded",
+    "cohort": "IGS",
+    "group": "2024286",
+    "site": "CMUM",
+    "station": "CMUM00THA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2024/286/CMUM00THA_R_20242860000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 86,
+    "category": "padded",
+    "cohort": "EUREF",
+    "group": "2026081",
+    "site": "VIGO",
+    "station": "VIGO00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/EUREF/obs/2026/081/VIGO00ESP_R_20260810000_01D_30S_MO.crx.gz"
+  }
+]
