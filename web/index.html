@@ -103,7 +103,80 @@
    <a class="link" href="#study" id="fieldShortcut">Explore station results <svg class="icon"><use href="#ico-arrow"/></svg></a>
   </div>
  </div>
- <div id="study" data-page="study" hidden></div>
+ <div id="study" data-page="study" hidden>
+   <div class="heading ev-heading">
+    <div><p class="kicker" id="evKicker">Field results</p><h1>How much space did we save?</h1>
+     <p class="lede">Compare the original downloads and the observation text. Each bar is one station file.</p>
+    </div>
+    <button class="link" id="evExport"><svg class="icon"><use href="#ico-download"/></svg>Save group data</button>
+   </div>
+   <div class="ev-filters">
+    <label>Trial<select id="evTrial"></select></label>
+    <label>Data source<select id="evGroup"></select></label>
+    <label>Receiver family<select id="evFamily"></select></label>
+    <label>Compare with<select id="evRef">
+     <option value="best">Best verified option</option><option value="published">Original download</option>
+     <option value="direct">Best direct SRNX</option><option value="generic">Best generic option</option>
+    </select></label>
+   </div>
+   <div class="ev-main">
+    <section class="ev-left" aria-label="Comparison results">
+      <div class="ev-toggle" role="group" aria-label="Bytes to recover"><button id="evFull" aria-pressed="true">Exact download</button><button id="evText" aria-pressed="false">CRX text</button></div>
+      <p class="ev-label" id="evSavingHead">Total reduction</p>
+      <div class="ev-big" id="evGross"></div>
+      <div id="evVolume" class="ev-amount"></div>
+      <div class="ev-kpis"><div><p>Median per file</p><b id="evMedian"></b></div><div><p>Smaller files</p><b id="evWins"></b></div></div>
+      <p id="evConfidence" class="ev-foot"></p>
+    </section>
+    <section class="ev-right">
+      <div class="row"><h2>Saving by station</h2><span class="ev-legend"><i></i>Smaller<i></i>Larger</span></div>
+      <div id="evBars" role="img"></div>
+      <div class="ev-scrub"><label for="evSelect" class="sr">Select a station by size ranking</label><input id="evSelect" type="range" min="0" max="1" value="0" step="1"></div>
+      <div class="row ev-endpoints"><span id="evMin">Lowest saving</span><span id="evMax">Highest saving</span></div>
+      <div class="ev-spot">
+        <div><p class="kicker" id="evSite"></p><b id="evSiteResult"></b></div>
+        <button class="link" id="evInspect">Inspect file <svg class="icon"><use href="#ico-arrow"/></svg></button>
+      </div>
+      <p id="evCount" class="small muted"></p>
+    </section>
+   </div>
+   <p class="sr" id="evLive" aria-live="polite"></p>
+   <aside class="ev-notes" aria-label="Registered decision"><div id="evDecision"></div><div><p id="evComment"></p><p id="evMeaning"></p></div></aside>
+   <details class="proof ev-method"><summary><span>How to read this comparison</span><svg class="icon"><use href="#ico-down"/></svg></summary>
+    <div class="proof-body"><div>
+      <h3>What each option keeps</h3><p>Exact download restores every byte of the original gzip file. The CRX text option restores the precise observation text and discards the outer gzip stream. A literal copy preserves the file and adds 88 bytes.</p>
+      <h3>Which alternatives count?</h3><p>Best direct SRNX picks the smaller verified standard or exhaustive result. SRNX preserves observation content and supports indexed access. The comparison gives it credit without charging for the original text layout or gzip stream.</p>
+      <p>Best generic picks the smallest download, gzip 9, XZ 6, Zstandard 9 or 19, or Brotli 9 on the text. Best verified option also includes direct SRNX and XZ, Zstandard or Brotli on SRNX. The first trial applied these extra passes to exhaustive SRNX alone. Later trials use both presets.</p>
+    </div><div class="digits">
+      <h3>What the numbers mean</h3><p>Total reduction uses the sum of bytes for both sides on the same files. The median gives every file equal weight. Positive percentages mean RinexPress used fewer bytes. Gross savings against the published file include every literal copy.</p>
+      <p>Missing specialist comparisons are shown separately. The original decision counts these as zero wins. Date and station bootstrap intervals, where shown, describe the full recorded group. A filter cannot change the trial verdict. Exact bytes do not imply suitability for untrusted files or fast random access.</p>
+      <h3>Plan SHA-256</h3><code id="evPlanHash"></code><h3>Measurements SHA-256</h3><code id="evMetricHash"></code>
+    </div></div>
+   </details>
+   <section class="ev-list">
+    <div class="row ev-logHead">
+     <h2>Station records</h2>
+     <div><label class="sr" for="evSearch">Find station or receiver</label><input id="evSearch" type="search" placeholder="Station or receiver" maxlength="60" autocomplete="off">
+       <label class="sr" for="evOutcome">Filter records</label><select id="evOutcome">
+         <option value="all">All records</option><option value="loss">Larger or tied</option><option value="win">Smaller</option><option value="literal">Literal downloads</option><option value="unpaired">Unpaired</option>
+       </select>
+     </div>
+    </div>
+    <p class="small muted" id="evLogDesc"></p>
+    <div class="ev-table"><table aria-describedby="evLogDesc">
+     <thead><tr><th>Station</th><th>Date</th><th>Receiver</th><th>RinexPress</th><th>Comparison</th><th>Saving</th></tr></thead>
+     <tbody id="evRows"></tbody></table>
+    </div>
+    <div class="row ev-page"><p id="evPages" class="small muted"></p><div>
+     <button id="evPrev" class="link">Previous</button><button id="evNext" class="link">Next</button></div></div>
+   </section>
+   <dialog id="evModal" aria-labelledby="evFileTitle">
+     <div class="row"><h2 id="evFileTitle"></h2><button class="plain" id="evClose" aria-label="Close station record"><svg class="icon"><use href="#ico-close"/></svg></button></div>
+     <p id="evDetails" class="muted"></p><div id="evFileMetrics"></div><p id="evCaveat"></p>
+     <div id="evHashes" class="digits"></div>
+     <button id="evFileExport" class="link"><svg class="icon"><use href="#ico-download"/></svg>Save this record</button>
+   </dialog>
+ </div>
  <div id="guide" data-page="guide" hidden>
    <div class="heading"><div><p class="kicker">RXP1 &nbsp;/&nbsp; Recovery</p><h1>What the archive keeps</h1>
    <p class="lede">Each file has a recovery recipe. You can see which one was used after packing.</p></div></div>
@@ -132,13 +205,13 @@
      <hr>
      <h3>Inside a modeled payload</h3>
      <p>RinexPress uses already decoded satellite observations to predict the next integers. It records the differences and any exceptions. The layout, including spacing and quality flags, has its own compressed stream.</p>
-     <p class="small muted">Browser build with Go 1.26.12, Zstandard 1.5.7 and zlib 1.3.2. The browser accepts single-member gzip files. Both input and expanded data must fit the file limit.</p>
+     <p class="small muted">Version 0.5 includes Go 1.26.12 and 1.27.5, Zstandard 1.5.7, zlib 1.3.2, a classic writer, parallel gzip and the November 2026 Klauspost gzip writer. The browser accepts single-member gzip files. Both input and expanded data must fit the file limit.</p>
     </aside>
    </div>
    <details class="proof"><summary><span>Third-party notices</span><svg class="icon"><use href="#ico-down"/></svg></summary><pre class="license">@@NOTICES@@</pre></details>
  </div>
 </main>
-<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build</span></footer>
+<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build &nbsp; / &nbsp; v0.5</span></footer>
 <script id="workerSource" type="application/x-rxp-worker">@@WORKER@@</script>
 <script id="demoData" type="application/x-rxp-data">@@EXAMPLE@@</script>
 <script id="studyData" type="application/json">@@STUDY@@</script>

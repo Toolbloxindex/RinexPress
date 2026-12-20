@@ -1,7 +1,8 @@
 /* File UI. Each operation gets a fresh worker, including a fresh WASM heap. */
 "use strict";
 const $ = id => document.getElementById(id);
-const hasStudy = !!JSON.parse($("studyData").textContent);
+const stationEvidence = JSON.parse($("studyData").textContent);
+const hasStudy = !!stationEvidence;
 $("navStudy").hidden = !hasStudy;
 $("fieldShortcut").hidden = !hasStudy;
 

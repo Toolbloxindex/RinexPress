@@ -4,15 +4,17 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 
 ## Current evidence
 
-**Proceed with the two targeted prediction changes. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
+**Go for a limited private trial of a second copy. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
 
 | Locked study | Samples | Decision | Key observation |
 |---|---:|---|---|
 | [Transfer · v0.2](studies/transfer/) | 156 | Stop | The primary 96 delivered files saved 21.00%, below 30%. |
 | [New dates and operators · v0.3](studies/replication/) | 192 | Stop | The 144 BKG deliveries saved 28.00%, below 45%. Their CRX payloads beat the strongest tested comparison for 129 sites, with 11.75% median savings. |
 | [Two difficult patterns · v0.4](studies/edges/) | 87 selected, 192 controls | Go for the specific changes | 32/32 padded and 7/7 zero-heavy payloads improved. Most other inputs were unchanged in length. |
+| [European networks · v0.4](studies/west/) | 144 | Go for the registered test | 53.67% saved on downloads. The 1.13% aggregate lead over the strongest tested alternatives is sensitive to which providers are represented. |
+| [Historical writers · v0.5](studies/writers/) | 192 reused | Development | Two more writers and mode 129 recover all 192 previous downloads. The old decisions stand. |
 
-A fourth [gzip recipe](studies/classic/) is being evaluated on European sources. Per-site outcomes matter. Results from older versions belong to the implementations tested, including every literal fallback.
+Testing on [new dates and external sites](studies/history/plan.json) has a separate decision protocol. Each set of results describes exactly the revision tested. See the [recovery specification](docs/format.md) and [browser build](docs/offline-demo.md).
 
 ## Try a local file
 
@@ -25,7 +27,7 @@ python rxp.py verify station.rxp --against station.crx.gz
 python rxp.py unpack station.rxp -o restored.crx.gz
 ```
 
-Enable optional writers using `python tools/build.py --gzip --gzip27` with `GO` and `GO27` set to the Go 1.26.12 and 1.27.5 executables. `python tools/build_compat.py` builds the optional classic writer from pinned zlib. Use `--payload-only` deliberately if the desired data product is the text inside gzip. A missing helper or unrecognized gzip stream can make the default output 88 bytes larger than the original. Check the recipe. See [format and recovery](docs/format.md) and [cross-build checks](studies/portability/README.md).
+Enable optional writers using `python tools/build.py --gzip --gzip27` with `GO` and `GO27` set to the Go 1.26.12 and 1.27.5 executables. `python tools/build_compat.py` builds the optional classic writer from pinned zlib. `python tools/build_writers.py` adds the two pinned historical helpers. Use `--payload-only` deliberately if the desired data product is the text inside gzip. A missing helper or unrecognized gzip stream can make the default output 88 bytes larger than the original. Check the recipe. See [format and recovery](docs/format.md) and [cross-build checks](studies/portability/README.md).
 
 ## Initial development study
 

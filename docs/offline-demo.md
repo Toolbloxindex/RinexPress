@@ -1,0 +1,31 @@
+# Offline application and evidence view
+
+Open the single `RinexPress.html` file from the delivery package in a current desktop browser. It contains the actual compressor, decoder, a synthetic observation sample, local license notices and selected numerical records. No runtime network requests or external scripts are needed. The browser worker verifies the recovered data before offering an output. The example runs automatically and is excluded from all trial statistics.
+
+## What to try
+
+1. Save the example archive and its original. Load the archive again and save the recovered file. Compare the original with the recovered file.
+2. Open **Field results** and choose the European trial. Compare **Exact download** against **Original download**. The aggregate saving should read 53.67%.
+3. Switch to **Best verified option**. The aggregate should read 1.13%. Select Spain to see why the pooled result is fragile. Inspect SMDV to see the actual byte counts and underlying source address.
+4. Choose **Initial transfer** and **Unpaired** in the station table. The six BKG daily records with incomplete specialist comparisons are displayed. Their literal storage costs remain in the gross download comparison.
+5. The group export contains every measured row for the chosen trial, provider and receiver. Search narrows the on-screen table only. Opening a station also offers a single-record export. Review the JSON hashes against the evidence in this repository.
+
+## Rebuild
+
+Use a native Python 3.12 environment. Install `requirements.txt` and `ziglang==0.14.1`. Set `GO` to an absolute path for the Go 1.26.12 executable and `GO27` to Go 1.27.5. On Windows include the `--zig` option in the first two commands below. The first build fetches pinned zlib, Zstandard and Go modules. Subsequent builds of the compatibility and web tools can use `--offline` with these caches. Node is used to test the result.
+
+```sh
+python tools/build.py --gzip --gzip27
+python tools/build_compat.py
+python tools/build_writers.py --web
+python tools/web_compile.py
+python tools/web_fixture.py
+python tools/web_dataset.py --trials transfer replication west
+node tools/web_dataset_test.cjs
+python tools/web_bundle.py --study build/web/study.json
+node --max-old-space-size=150 tools/bundle_test.cjs build/web/RinexPress.html
+```
+
+The example generator checks the native code. WebAssembly uses the C transform and browser equivalents of the historical writers. The Node test runs the embedded worker from the final HTML and verifies payload extraction, exact reconstruction and damage detection. The independent JS audit, CPU comparisons and exchange files provide other kinds of checks. A shared implementation can still have a common defect.
+
+Sources are referenced by URL and SHA-256. The explorer carries only measured sizes, identifiers, times and related metadata. No measured station payloads are bundled. Unsupported downloads can be stored literally. Early trials used different algorithms and do not estimate the performance of the browser build on a new file.

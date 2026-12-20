@@ -22,6 +22,7 @@ def demo(study=None):
     $("drop").onclick=()=>{};
     $("choose").onchange=()=>{};
     $("save").onclick=$("receipt").onclick=$("exampleFile").onclick=()=>{};
+    $("evExport").onclick=$("evFileExport").onclick=()=>{};
     const rxp=Uint8Array.from(atob("RXP_B64"),c=>c.charCodeAt(0));
     const raw=Uint8Array.from(atob("CRX_B64"),c=>c.charCodeAt(0));
     async function fixture(arr,n){await selectFile(new File([arr],n));await start();}

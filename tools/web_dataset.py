@@ -148,8 +148,8 @@ def load(name):
             "comparison status",
         )
         rows.append(f)
-    for k in FAMILIES:
-        if not any(r["group"] == k for r in rows):
+    for k in (["all", *FAMILIES] if name == "west" else FAMILIES):
+        if k != "all" and not any(r["group"] == k for r in rows):
             continue
         g = groups[k]
         checks = stats["acceptance"][k] if name == "history" else {}
