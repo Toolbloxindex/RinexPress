@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T19:40:15+00:00",
+  "sha256": "41ef30bebf083b8f7fda628098b990f5e72fc495058add569fbb2246205221ad",
+  "snapshot": {
+    "run": "writer-families",
+    "created_utc": "2026-12-20T19:40:15+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can three additional deterministic, pinned gzip implementations recover the 68 previously unsupported BKG deliveries in the v0.3 test?",
+    "user_and_decision": "A storage scientist needs to know whether a fresh international trial could plausibly justify maintaining extra reproducible writers.",
+    "closest_work_and_urls": "https://github.com/klauspost/compress/releases/tag/v1.20.4 https://github.com/klauspost/pgzip/tree/v1.2.6 https://github.com/microsoft/preflate-rs https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f",
+    "novel_difference": "Use classic 32K token writer for OS3, pgzip with 1MiB chunks on older nonzero timestamp, klauspost v1.20.4 on zero timestamp. Accept only exact equality. All three are off-the-shelf or compatibility routines. Test as a combined development hypothesis only.",
+    "data_version_access_and_rights": "Prior 144 BKG site-days of rxp-replication https://igs.bkg.bund.de/root_ftp/IGS/obs/ . Hash-pinned locally cached sources. Code and derived metrics only.",
+    "ground_truth_and_limitations": "Entire published bytes including header and trailer and decompressed payload. Reuse earlier sizes of mode 127 plus precise header cost. Do not mix in results of a different mode in the primary calculation.",
+    "independent_unit_and_split": "The three signatures and dates were seen after unsealing all 192 previous outcomes. VILL, SPT0 and QUIN were used to develop the three choices. Test all 65 other former literal BKG records and report separately. Existing 76 successes unchanged.",
+    "baselines_and_budget": "Literal v0.3 plus 88 bytes versus fixed one extra attempt per literal. No intermediate combinations, no reference migration. Compare against original full set of verified references as well.",
+    "primary_metric_and_minimum_effect": "At least 60 of the 65 unprobed former fallbacks match and projected whole BKG saving >=45%, >=80% of 144 better than strongest competitor per file and positive aggregate saving against same. Log each recipe and interval of years represented.",
+    "stop_condition": "Fail if missed, any incorrect accepted bytes, or use of untested strategies. No GO from these data.",
+    "negative_control": "Flip a bit in each candidate output. Never accept. Decompress regenerated delivery. Hash both source and payload before comparing. Keep tested exemplars in overall totals.",
+    "cost_ceiling_and_time_limit": "0 CU, one worker, <=20 minutes. Read only the original local inputs. Writer logic locked for this test.",
+    "command": "python tools/writer_families.py --cache ../RinexNext/cache/replication"
+  }
+}
