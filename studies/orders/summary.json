@@ -1,0 +1,77 @@
+{
+  "version": "130",
+  "status": "PROMISING",
+  "gates": {
+    "payload": true,
+    "delivery": true,
+    "controls": true
+  },
+  "targets": {
+    "SPAB": {
+      "original": 2731136,
+      "old": 4451506,
+      "new": 1053700,
+      "delivery": 1053749,
+      "recipe": "gzip-classic-32k",
+      "strongest": "scan_xz6",
+      "minimum": 1147016,
+      "payload_saving": 0.7632935909779747,
+      "delivery_saving": 0.6141719050241365,
+      "payload_vs_minimum": 0.0813554475264513,
+      "delivery_vs_minimum": 0.08131272798287037
+    },
+    "TALV": {
+      "original": 3030396,
+      "old": 4938835,
+      "new": 1212367,
+      "delivery": 1212416,
+      "recipe": "gzip-classic-32k",
+      "strongest": "srnx_xz6",
+      "minimum": 1299216,
+      "payload_saving": 0.7545236882787135,
+      "delivery_saving": 0.5999149946079654,
+      "payload_vs_minimum": 0.06684723710299134,
+      "delivery_vs_minimum": 0.06680952205022106
+    },
+    "SMDV": {
+      "original": 2623383,
+      "old": 4276202,
+      "new": 958050,
+      "delivery": 958099,
+      "recipe": "gzip-classic-32k",
+      "strongest": "srnx_xz6",
+      "minimum": 1088972,
+      "payload_saving": 0.7759577307152469,
+      "delivery_saving": 0.6347849322801893,
+      "payload_vs_minimum": 0.12022531341485365,
+      "delivery_vs_minimum": 0.12018031684928543
+    }
+  },
+  "control_changes": [
+    0,
+    141,
+    0
+  ],
+  "largest_control_change": 0,
+  "total": {
+    "old": 152876544,
+    "new": 142434118,
+    "minimum": 151072926
+  },
+  "median_native_cpu_ratio": 1.0,
+  "zero_baseline_cpu": 0,
+  "exchange": {
+    "web": {
+      "cpu_s": 19.297,
+      "wall_s": 19.1899475
+    },
+    "restore": {
+      "cpu_s": 6.1157379,
+      "wall_s": 6.258362255990505
+    }
+  },
+  "native_measurements": {
+    "cpu_s": 266.859375,
+    "wall_s": 291.71100000012666
+  }
+}

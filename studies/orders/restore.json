@@ -1,0 +1,25 @@
+{
+  "records": [
+    {
+      "id": 76,
+      "site": "SPAB",
+      "delivery": "d0dc2a4739db92d71b3a36e8f73e5cd1e95f83ec0c94a97e7718338bcfb08419",
+      "new": "e23b6c1e539f3c9c99deb0248c53f9eaa1dc5547e4328ba1f4d6c03e57533250"
+    },
+    {
+      "id": 82,
+      "site": "TALV",
+      "delivery": "237462c343a68bb61564e8d84d101619278aebe7a6267d4d3d6ebb689ff6c617",
+      "new": "86b18d053b833c1d0d2f1ddaecb7c6757ab7ab484f31ae06e76d7416c5abcf06"
+    },
+    {
+      "id": 140,
+      "site": "SMDV",
+      "delivery": "f978b3632ecd5e0b26a341982820bac46ad66cfc4c5a674dcc8f025455279b98",
+      "new": "5134d07dae85255aac47ed555195f0feede04d609f5a8b2aa58014507042de0d"
+    }
+  ],
+  "platform": "linux",
+  "cpu_s": 6.1157379,
+  "wall_s": 6.258362255990505
+}
