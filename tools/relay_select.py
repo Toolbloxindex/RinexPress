@@ -104,15 +104,18 @@ def parse(day, data):
         "Incomplete size metadata",
     )
     calendar = defaultdict(int)
+    off_grid = []
     labels = Counter()
     for n, size in pairs:
         require(n[12:19] == day, "Wrong date")
         k = int(n[19:21]) * 4 + int(n[21:23]) // 15
-        require(0 <= k < 96 and n[19:23] == slot(k), "Unexpected quarter")
-        calendar[n[:11]] |= 1 << k
+        if 0 <= k < 96 and n[19:23] == slot(k):
+            calendar[n[:11]] |= 1 << k
+        else:
+            off_grid.append(n)
         labels[size] += 1
     masks = {key: f"{value:024x}" for key, value in sorted(calendar.items())}
-    require(sorted(names) == expand(day, masks), "Calendar mismatch")
+    require(sorted(names) == sorted(expand(day, masks) + off_grid), "Calendar mismatch")
     return {
         "url": url(day),
         "listing_bytes": len(data),
@@ -121,6 +124,7 @@ def parse(day, data):
         "files": len(names),
         "sites": len({n[:4] for n in names}),
         "calendar": masks,
+        "off_grid": sorted(off_grid),
         "size_counts": dict(sorted(labels.items())),
         "volume": estimate(labels),
     }
@@ -156,7 +160,8 @@ def choose(records):
     rows = []
     for index, (day, hour) in enumerate(SCHEDULE.items()):
         r = records[day]
-        names = expand(day, r["calendar"])
+        names = expand(day, r["calendar"]) + r["off_grid"]
+        require(len(names) == len(set(names)), "Duplicate quarter")
         require(
             r["url"] == url(day)
             and len(names) == r["files"] == sum(r["size_counts"].values())
