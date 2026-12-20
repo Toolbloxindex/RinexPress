@@ -78,24 +78,22 @@ TABLE = [
     "UFPR",
     "VICO",
 ]
-ELIGIBLE = set(
-    [
-        "CEFT",
-        "MABA",
-        "MGMC",
-        "MGUB",
-        "MSDR",
-        "MTJI",
-        "PAAR",
-        "PBJP",
-        "PERC",
-        "PITN",
-        "RIOB",
-        "SCCR",
-        "SJSP",
-        "TOGU",
-    ]
-)
+ELIGIBLE = {
+    "CEFT",
+    "MABA",
+    "MGMC",
+    "MGUB",
+    "MSDR",
+    "MTJI",
+    "PAAR",
+    "PBJP",
+    "PERC",
+    "PITN",
+    "RIOB",
+    "SCCR",
+    "SJSP",
+    "TOGU",
+}
 PRODUCTS = {"observations": "MO.crx.gz", "navigation": "MN.rnx.gz"}
 
 
