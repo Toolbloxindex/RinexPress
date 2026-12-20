@@ -35,7 +35,7 @@ async function nativeEngine(wasm) {
   const { instance } = await WebAssembly.instantiate(wasm, {});
   const e = instance.exports;
   e._initialize();
-  requireTrue(e.codec_version() === 3, "The WebAssembly transform has an incompatible version.");
+  requireTrue(e.codec_version() === 4, "The WebAssembly transform has an incompatible version.");
   function memoryScope(fn) {
     const ptrs = [];
     function alloc(n) {

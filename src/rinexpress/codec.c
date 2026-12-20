@@ -29,10 +29,12 @@ typedef uint32_t u32;
 #define F_SHAPE 64
 #define F_ZERO 128
 #define F_PAD 256
+#define F_ARC 512
 typedef struct {
     i64 a, d1, d2, drift, ema;
     int step, trained;
     int e[3];
+    u8 lower_order;
 } State;
 typedef struct {
     int n;
@@ -79,7 +81,7 @@ typedef struct {
     i64 number;
     int coded, reset;
 } Field;
-API int codec_version(void) { return 3; }
+API int codec_version(void) { return 4; }
 API size_t workspace_size(void) { return sizeof(Workspace); }
 static int topbit(u64 num) {
 #if defined(__GNUC__) || defined(__clang__)
@@ -503,6 +505,10 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 memset(x, 0, sizeof(*x));
                 if (!u->coded)
                     continue;
+                /* reset is one plus the explicit arc order. Preserve the third-
+                   order model for absent declarations and orders above three. */
+                if ((s->mode & F_ARC) && u->reset <= 3)
+                    x->lower_order = (u8)u->reset;
             }
             int f = freq(sys, sc->band[i]) * factor;
             if (factor == 2) {
@@ -518,6 +524,18 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
             }
             i64 prior1 = bound(x->d1 + x->d2);
             i64 prior = bound(x->a + prior1);
+            /* A channel initialized with m& carries differences of order m
+               after warm-up. For m = 0, 1, 2 its integration base is 0, A or
+               A + dA. Express predictions in that coordinate, then translate
+               the decoded difference back for the shared physical model. */
+            i64 base = prior;
+            if (x->lower_order == 1)
+                base = 0;
+            else if (x->lower_order == 2)
+                base = x->a;
+            else if (x->lower_order == 3)
+                base = bound(x->a + x->d1);
+            i64 offset = prior - base;
             i64 pred = 0;
             int k = 0;
             /* Some stations write long arcs of explicit zeros instead of blanks.
@@ -576,11 +594,12 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                     }
                 }
                 if (s->mode & F_GRID) {
-                    if (!gridcode(w, s, x, u, prior, expect, k))
+                    if (!gridcode(w, s, x, u, base, expect, k))
                         return 0;
                 } else
                     pred = expect - prior;
             }
+            pred += offset;
             if ((s->mode & F_ADAPT) && k >= 1 && k <= 5 && x->step >= 3) {
                 int band = digit(sc->band[i]) ? sc->band[i] - '0' : 0;
                 if (!corrected(w, s, st, u, i, sys, k, bound(pred), peer, np, banderr[band]))
@@ -594,9 +613,10 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 if (!residual(w, s, &u->number, bound(pred), x->step == 0 ? 8 : k, x))
                     return 0;
             }
-            x->a = bound(prior + u->number);
-            x->d1 = x->step >= 1 ? bound(prior1 + u->number) : 0;
-            x->d2 = x->step >= 2 ? bound(x->d2 + u->number) : 0;
+            i64 delta = u->number - offset;
+            x->a = bound(base + u->number);
+            x->d1 = x->step >= 1 ? bound(prior1 + delta) : 0;
+            x->d2 = x->step >= 2 ? bound(x->d2 + delta) : 0;
             if (x->step < 4)
                 x->step++;
             int anchor = !(s->mode & F_ZERO) || x->a != 0;
@@ -604,7 +624,7 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 fl = f;
                 L = x;
                 if ((s->mode & F_CLOCK) && x->step >= 4) {
-                    i64 z = rnd(u->number * reference, f);
+                    i64 z = rnd(bound(delta) * reference, f);
                     if (mag(z) < 100000000) {
                         if (x->trained)
                             update(&w->phase, z - x->drift, 160);
@@ -734,14 +754,14 @@ static int copybytes(u8 **dst, u8 *end, const u8 *a, const u8 *b) {
 }
 API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *out, size_t cap,
                   u8 *sym, size_t ns, u8 *tail, size_t nt, size_t *stats) {
-    if (mode < 0 || mode > 129 ||
+    if (mode < 0 || mode > 130 ||
         (!dec &&
          (memchr(in, 0, n) || memchr(in, 1, n) || memchr(in, 2, n) || memchr(in, 3, n))))
         return 1;
     Stream s = {0};
     s.dec = dec;
-    if (mode == 128 || mode == 129)
-        mode = 127 | F_ZERO | (mode == 129 ? F_PAD : 0);
+    if (mode >= 128)
+        mode = 127 | F_ZERO | (mode >= 129 ? F_PAD : 0) | (mode == 130 ? F_ARC : 0);
     s.mode = mode;
     s.sym = sym;
     s.tail = tail;
@@ -820,7 +840,9 @@ API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *o
                         while (g < p && *g != ' ')
                             g++;
                         Field *z = fields + nf++;
-                        z->reset = (g - f >= 3 && digit(f[0]) && f[1] == '&');
+                        z->reset = (g - f >= 3 && digit(f[0]) && f[1] == '&')
+                                       ? 1 + f[0] - '0'
+                                       : 0;
                         const u8 *v = z->reset ? f + 2 : f;
                         z->a = v;
                         z->b = g;
