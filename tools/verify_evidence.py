@@ -18,6 +18,7 @@ REQUIRED = {
     "development",
     "edges",
     "history",
+    "packet",
     "replication",
     "space-ids",
     "sparse-zero",
@@ -115,6 +116,7 @@ def run_checks(directory, node, demo):
         py(trial + "_analysis", "--check")
         py("cross_audit", trial)
     py("west_influence", "--check")
+    py("copy_study", "check")
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())
@@ -130,8 +132,15 @@ def run_checks(directory, node, demo):
         for trial in trials:
             run(node, "tools/audit.cjs", trial)
         run(node, "tools/web_dataset_test.cjs", path)
+        run(
+            node,
+            "--single-threaded",
+            "--max-old-space-size=144",
+            "studies/review/audit.cjs",
+        )
         if demo:
             run(node, "--max-old-space-size=150", "tools/bundle_test.cjs", demo)
+            run(node, "--max-old-space-size=150", "tools/copy_test.cjs")
     print(
         f"OK    {len(rows)} downloads in {len(trials)} trials, "
         f"{matched} paired, {len(rows) - matched} without a verified specialist pair."

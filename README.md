@@ -4,6 +4,8 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 
 **Try it offline.** Open `RinexPress.html` in the extracted ZIP for the working compressor and field results. Run `python tools/verify_evidence.py` from this folder to recompute the comparisons. The [reproduction guide](docs/reproduce.md) explains how to rerun an earlier build and what the optional Node audit tests.
 
+**Copy a folder.** The ZIP includes a [Node command](docs/copy.md) that runs without compiling the codec. A [24-file exercise](studies/packet/) reproduced all downloads in Windows and Linux. It saved 45.56% including the index, or 35.94% charging the decoder and command once. The sample was reused, with three deliberately hard cases.
+
 ## Current evidence
 
 **Go for a limited private trial of a second copy. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
@@ -17,6 +19,8 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 | [Historical writers · v0.5](studies/writers/) | 192 reused | Development | Two more writers and mode 129 recover all 192 previous downloads. The old decisions stand. |
 
 Testing on [new dates and external sites](studies/history/plan.json) has a separate decision protocol. Each set of results describes exactly the revision tested. See the [recovery specification](docs/format.md) and [browser build](docs/offline-demo.md).
+
+The [independent review](studies/review/) found only a 1.15% aggregate European saving against a practical fixed comparison, SRNX default with Zstandard 19. Full delivery recovery used 8.77 times its measured decoding CPU. The products differ in fidelity and access. A small offsite archive can save too little to justify engineering work.
 
 ## Try a local file
 

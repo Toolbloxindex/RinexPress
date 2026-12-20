@@ -1,0 +1,26 @@
+{
+  "decoder_and_command": 5314600,
+  "files": 24,
+  "first_use_saved_fraction": 0.3593522352575118,
+  "packed": 21,
+  "packet_bytes": 30074976,
+  "prepare_s": 60.87390389991924,
+  "receivers": {
+    "linux": {
+      "direct_copy_s": 1.386396154994145,
+      "first_download_mbps": 4.370241918566953,
+      "preinstalled_mbps": 5.540279110174754,
+      "restore_s": 37.7243863530457
+    },
+    "windows": {
+      "direct_copy_s": 0.49649789999239147,
+      "first_download_mbps": 5.415575852831637,
+      "preinstalled_mbps": 6.865478462310959,
+      "restore_s": 29.820398499956354
+    }
+  },
+  "saved_fraction": 0.4555609779251388,
+  "source_bytes": 55240302,
+  "unchanged": 3,
+  "volume_pass": true
+}
