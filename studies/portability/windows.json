@@ -1,0 +1,74 @@
+[
+  {
+    "station": "ABMF00GLP",
+    "archive_sha256": "0499ae9e5d1ba3d155d3525606dca2d8cb3119aff41282e2f9fe84a702b7800a",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 4395054,
+    "archive_bytes": 2181299,
+    "saving_fraction": 0.5036923323353935,
+    "original_sha256": "c55174f4e8f14e18598cc70872a58f835e61b99e89d9d69c7cae0302a9183f18",
+    "container_check": true
+  },
+  {
+    "station": "ABPO00MDG",
+    "archive_sha256": "6ac95d8bbe27d3fd2a135f97bb20adc49ccbf890f3bdbb605437bed3e2c132be",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 4051256,
+    "archive_bytes": 1740068,
+    "saving_fraction": 0.5704867823707018,
+    "original_sha256": "0ec192d13d9f2552fafaf00588da6d959747f2c5a67e095d9c94aff846497996",
+    "container_check": true
+  },
+  {
+    "station": "ACRG00GHA",
+    "archive_sha256": "56aeee47149f99bdbf79fadeaac9fe2029077953852ade9a8a6f34dc17d15b29",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 5720553,
+    "archive_bytes": 2863442,
+    "saving_fraction": 0.49944664440658093,
+    "original_sha256": "238b11fefc775779af0b01e7ca01ac47942095546a429d5906270616d510ddfd",
+    "container_check": true
+  },
+  {
+    "station": "ADIS00ETH",
+    "archive_sha256": "e7382c8f928df8c0321975b975df675461b8d38945d8c5c755ad52c71a2ac84f",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 3210317,
+    "archive_bytes": 1476127,
+    "saving_fraction": 0.5401927597804204,
+    "original_sha256": "1806f79e271cbe99bc8cd767c34d509a735b876456928d0c83b6e7d6f53e2eea",
+    "container_check": true
+  },
+  {
+    "station": "AGGO00ARG",
+    "archive_sha256": "77ff5ca5d35a0f732bbda2b43dac6c7788b6dbf3f9f12f7bd6c05e006793f44d",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 4084398,
+    "archive_bytes": 2223544,
+    "saving_fraction": 0.4556005560672589,
+    "original_sha256": "c498235fa943c897d5f1448509a1815c305db0004c529aa076feb83380e35c6e",
+    "container_check": true
+  },
+  {
+    "station": "AIRA00JPN",
+    "archive_sha256": "b206a1e36cd0c7d5a20d345a90e62ac72a7e56bb94cfa49f4c39d82eb98f0a72",
+    "format": "RXP1",
+    "recipe": "gzip-go-1.26.12",
+    "gzip_level": null,
+    "original_bytes": 1986050,
+    "archive_bytes": 839686,
+    "saving_fraction": 0.577208025981219,
+    "original_sha256": "ed311f7b28133c0d1d8facaf06f628408b88a22259b65daec6f77750aa20c1c6",
+    "container_check": true
+  }
+]

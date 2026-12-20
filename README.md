@@ -1,8 +1,23 @@
 # RinexPress
 
-RinexPress is an experimental lossless compressor for archived satellite observations. It restores the bytes of a Compact RINEX observation file, down to missing values, spacing and quality flags. A separate experiment checks whether a deterministic gzip writer can reproduce a data center's exact download.
+RinexPress is an experimental lossless compressor for archived satellite observations. It restores the bytes of a Compact RINEX observation file, down to missing values, spacing and quality flags. The default command preserves the exact download. A matched gzip recipe can recreate it from the CRX bytes. Otherwise the archive stores the input as-is.
 
-**Development result.** Six tuning station-days from the [International GNSS Service at BKG](https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/100/) took 12,243,551 bytes in this format. The smaller of two [Succinct RINEX](https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f) configurations per file took 13,830,989 bytes combined. The original downloads took 23,447,628 bytes. Median paired savings against the specialist were 10.17%. The six examples informed development. They cannot establish performance on other receivers or dates.
+## Try a local file
+
+After building, use new destination names. The commands work offline.
+
+```sh
+python rxp.py pack station.crx.gz -o station.rxp
+python rxp.py inspect station.rxp
+python rxp.py verify station.rxp --against station.crx.gz
+python rxp.py unpack station.rxp -o restored.crx.gz
+```
+
+For the six development files build with `--gzip` and **Go 1.26.12** to enable exact delivery compression. Use `--payload-only` deliberately if the desired data product is the text inside gzip. A missing helper or unrecognized gzip stream can make the default output 88 bytes larger than the original. Check the recipe. See [format and recovery](docs/format.md) and [cross-build checks](studies/portability/README.md).
+
+## Initial development study
+
+**Development result.** The initial mode 15 prototype ran on six tuning station-days from the [International GNSS Service at BKG](https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/100/). These took 12,243,551 bytes in this format. The smaller of two [Succinct RINEX](https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f) configurations per file took 13,830,989 bytes combined. The original downloads took 23,447,628 bytes. Median paired savings against the specialist were 10.17%. The six examples informed development. They cannot establish performance on other receivers or dates.
 
 ## Reproduce the development measurement
 

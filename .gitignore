@@ -7,6 +7,7 @@ __pycache__/
 *.pdb
 *.lib
 *.exe
+_regzip
 *.o
 *.a
 *.obj

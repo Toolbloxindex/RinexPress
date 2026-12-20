@@ -1,0 +1,231 @@
+"""RXP1. Exact source archives, explicit payload-only mode, verified gzip recipes."""
+
+from __future__ import annotations
+
+import os
+import struct
+import subprocess
+import zlib
+from dataclasses import dataclass
+
+from . import core
+
+# Stored bytes are a valid result when a gzip encoder cannot be reproduced.
+STORED, CRX, GO_GZIP, ZLIB_GZIP = 0, 1, 2, 3
+NAMES = {
+    STORED: "stored",
+    CRX: "compact-rinex",
+    GO_GZIP: "gzip-go-1.26.12",
+    ZLIB_GZIP: "gzip-zlib",
+}
+MAGIC = b"RXP1"
+HEAD = struct.Struct("<4sBBHQQ32s32s")
+HELPER = core.FILE / ("_regzip.exe" if os.name == "nt" else "_regzip")
+MAX_FILE = core.MAX
+MAX_ARCHIVE = MAX_FILE + HEAD.size
+GZIP_MAGIC = b"\x1f\x8b"
+
+
+class ArchiveError(ValueError):
+    """Truncated data, invalid parameters, unsupported format, or failed check."""
+
+
+def _inflate(source: bytes) -> bytes:
+    d = zlib.decompressobj(wbits=31)
+    try:
+        raw = d.decompress(source, MAX_FILE + 1)
+    except zlib.error as e:
+        raise ArchiveError("Invalid gzip member") from e
+    if len(raw) > MAX_FILE:
+        raise ArchiveError("Inflated payload exceeds limit")
+    if not d.eof or d.unused_data or d.unconsumed_tail:
+        raise ArchiveError("Expected one complete gzip member with no trailing bytes")
+    return raw
+
+
+def _header(source: bytes) -> bytes:
+    """Preserve the exact gzip header as opaque data. Never use embedded names."""
+    if len(source) < 18 or source[:3] != b"\x1f\x8b\x08" or source[3] & 0xE0:
+        raise ArchiveError("Invalid gzip header")
+    flags = source[3]
+    n = 10
+    if flags & 4:
+        n += 2 + int.from_bytes(source[10:12], "little")
+    for flag in (8, 16):
+        if flags & flag:
+            end = source.find(b"\0", n, min(65535, len(source) - 8))
+            if end < 0:
+                raise ArchiveError("Unterminated gzip header field")
+            n = end + 1
+    if flags & 2:
+        n += 2
+    if n > 65535 or n + 8 >= len(source):
+        raise ArchiveError("Oversized or truncated header")
+    return source[:n]
+
+
+def _deflate(raw: bytes, level: int) -> bytes:
+    z = zlib.compressobj(level, zlib.DEFLATED, -15)
+    return z.compress(raw) + z.flush()
+
+
+def _go_body(raw: bytes) -> bytes:
+    if not HELPER.is_file():
+        raise ArchiveError(
+            "Go gzip helper missing. Rebuild with --gzip or extract the verified CRX payload."
+        )
+    try:
+        r = subprocess.run(
+            [str(HELPER)],
+            input=raw,
+            capture_output=True,
+            timeout=240,
+            check=True,
+        )
+    except (OSError, subprocess.SubprocessError) as e:
+        raise ArchiveError("Pinned Go gzip helper failed") from e
+    if not r.stdout.startswith(GZIP_MAGIC) or len(r.stdout) < 20:
+        raise ArchiveError("Invalid output from gzip helper")
+    return r.stdout[10:-8]
+
+
+def _gzip(header: bytes, body: bytes, raw: bytes) -> bytes:
+    return header + body + struct.pack("<II", zlib.crc32(raw), len(raw))
+
+
+def _recipe(source: bytes, raw: bytes, header: bytes):
+    """Select by structure and then prove equality on every byte before discarding anything."""
+    body = source[len(header) : -8]
+    if (
+        body.endswith(b"\0\0\xff\xff")
+        and HELPER.is_file()
+        and _gzip(header, _go_body(raw), raw) == source
+    ):
+        return GO_GZIP, 0
+    levels = [9, 6, 1] if header[8] == 2 else [1, 6, 9] if header[8] == 4 else [6, 9, 1]
+    # Avoid full passes for encoders with different first blocks.
+    for level in levels:
+        short = raw[:262144]
+        trial = _deflate(short, level)
+        if short != raw:
+            if len(trial) >= 2048 and trial[:1024] != body[:1024]:
+                continue
+            trial = _deflate(raw, level)
+        if _gzip(header, trial, raw) == source:
+            return ZLIB_GZIP, level
+    return STORED, 0
+
+
+def _frame(
+    kind: int, level: int, header: bytes, content: bytes, original: bytes
+) -> bytes:
+    body = header + content
+    head = HEAD.pack(
+        MAGIC,
+        kind,
+        level,
+        len(header),
+        len(original),
+        len(content),
+        core.digest(original),
+        b"",
+    )[:-32]
+    return head + core.digest(head + body) + body
+
+
+def encode(source: bytes, *, payload_only=False, mode=core.MODEL, stats=None) -> bytes:
+    """Encode the original byte sequence unless payload_only is explicitly true."""
+    if not isinstance(source, bytes):
+        raise TypeError("Input must be bytes")
+    if len(source) > MAX_FILE:
+        raise ArchiveError("Source exceeds the in-memory file limit")
+    original = raw = source
+    kind, level, header = CRX, 0, b""
+    if source.startswith(GZIP_MAGIC):
+        try:
+            raw = _inflate(source)
+            if payload_only:
+                original = raw
+            else:
+                header = _header(source)
+                kind, level = _recipe(source, raw, header)
+        except ArchiveError:
+            if payload_only:
+                raise
+            kind = STORED
+    if kind != STORED:
+        candidate = core.pack(raw, mode=mode, stats=stats)
+        if len(candidate) + len(header) < len(original):
+            return _frame(kind, level, header, candidate, original)
+    return _frame(STORED, 0, b"", original, original)
+
+
+@dataclass(frozen=True)
+class Record:
+    kind: int
+    level: int
+    header: bytes
+    size: int
+    digest: bytes
+    content: bytes
+
+
+def _parse(blob: bytes) -> Record:
+    if not isinstance(blob, bytes) or len(blob) < HEAD.size or len(blob) > MAX_ARCHIVE:
+        raise ArchiveError("Truncated or oversized RXP file")
+    magic, kind, level, n, size, m, sha, check = HEAD.unpack_from(blob)
+    if magic != MAGIC or kind not in NAMES:
+        raise ArchiveError("Unknown format or recipe")
+    if size > MAX_FILE or n + m > size or len(blob) != HEAD.size + n + m:
+        raise ArchiveError("Inconsistent lengths")
+    if (kind == STORED and m != size) or ((kind in (STORED, CRX)) != (n == 0)):
+        raise ArchiveError("Wrong header for recipe")
+    if level not in (1, 6, 9) if kind == ZLIB_GZIP else level != 0:
+        raise ArchiveError("Unsupported compression level")
+    if core.digest(blob[: HEAD.size - 32] + blob[HEAD.size :]) != check:
+        raise ArchiveError("Container checksum mismatch")
+    header = blob[HEAD.size : HEAD.size + n]
+    if n and _header(header + bytes(10)) != header:
+        raise ArchiveError("Inconsistent gzip header")
+    return Record(kind, level, header, size, sha, blob[HEAD.size + n :])
+
+
+def inspect(blob: bytes) -> dict:
+    """Check container bytes without decoding. The content digest is checked by decode()."""
+    r = _parse(blob)
+    return {
+        "format": MAGIC.decode("ascii"),
+        "recipe": NAMES[r.kind],
+        "gzip_level": r.level or None,
+        "original_bytes": r.size,
+        "archive_bytes": len(blob),
+        "saving_fraction": 1 - len(blob) / r.size if r.size else None,
+        "original_sha256": r.digest.hex(),
+        "container_check": True,
+    }
+
+
+def decode(blob: bytes, *, payload_only=False) -> bytes:
+    """Restore bytes, or explicitly extract just the inner CRX for analysis."""
+    r = _parse(blob)
+    if r.kind == STORED:
+        result = r.content
+    else:
+        try:
+            raw = core.unpack(r.content)
+        except (ValueError, core.zs.ZstdError) as e:
+            raise ArchiveError("Invalid CRX stream") from e
+        if r.kind == CRX:
+            result = raw
+        elif payload_only:
+            return raw
+        else:
+            body = _go_body(raw) if r.kind == GO_GZIP else _deflate(raw, r.level)
+            result = _gzip(r.header, body, raw)
+    if len(result) != r.size or core.digest(result) != r.digest:
+        raise ArchiveError(
+            "Restored bytes do not match the recorded source. Check the codec versions."
+        )
+    if payload_only and r.kind == STORED and result.startswith(GZIP_MAGIC):
+        return _inflate(result)
+    return result

@@ -24,9 +24,13 @@ typedef uint32_t u32;
 #define F_GRID 2
 #define F_ORDER 4
 #define F_FLAGS 8
+#define F_CHANNEL 16
+#define F_ADAPT 32
+#define F_SHAPE 64
 typedef struct {
     i64 a, d1, d2, drift, ema;
     int step, trained;
+    int e[3];
 } State;
 typedef struct {
     int n;
@@ -35,6 +39,10 @@ typedef struct {
 typedef struct {
     uint16_t c[NSYM + 1];
 } Cdf;
+#define INPUTS 8
+typedef struct {
+    int wt[INPUTS];
+} Linear;
 typedef struct {
     i64 mean;
     int n;
@@ -44,10 +52,12 @@ typedef struct {
     Schema schema[SYS];
     u8 epoch[MAXE];
     int seen, remain, sv, sys, clock, header;
-    int dt;
+    int dt, all_ssi, rounded_ssi;
+    int8_t channels[SAT];
+    Linear weights[SYS][NF][2];
     Avg phase, rate;
     Cdf cdf[NKIND][20];
-    int grid, round_even;
+    int grid;
     u8 lastflag[SYS][SAT][NF * 2];
 } Workspace;
 typedef struct {
@@ -67,6 +77,7 @@ typedef struct {
     i64 number;
     int coded, reset;
 } Field;
+API int codec_version(void) { return 2; }
 API size_t workspace_size(void) { return sizeof(Workspace); }
 static int topbit(u64 num) {
 #if defined(__GNUC__) || defined(__clang__)
@@ -302,6 +313,20 @@ static void header(Workspace *w, const u8 *line, size_t n) {
         }
         return;
     }
+    if (n >= 80 && !memcmp(line + 60, "GLONASS SLOT / FRQ #", 20)) {
+        for (int i = 4; i <= 53; i += 7) {
+            if (line[i] != 'R' || !digit(line[i + 1]) || !digit(line[i + 2]))
+                continue;
+            int id = (line[i + 1] - '0') * 10 + (line[i + 2] - '0');
+            if (!digit(line[i + 5]))
+                continue;
+            int k = line[i + 5] - '0';
+            if (line[i + 4] == '-')
+                k = -k;
+            if (k >= -7 && k <= 6)
+                w->channels[id] = (int8_t)k;
+        }
+    }
     if (n >= 68 && !memcmp(line + 60, "INTERVAL", 8)) {
         int v = 0;
         for (int i = 0; i < 10; i++) {
@@ -373,8 +398,8 @@ static void update(Avg *a, i64 v, i64 limit) {
     a->n++;
     a->mean += rnd(clip(v - a->mean, limit), a->n);
 }
-static i64 range_mm(i64 t, int f) {
-    i64 den = (i64)f * 1000;
+static i64 range_mm(i64 t, int f, int scale) {
+    i64 den = (i64)f * (1000 / scale);
     return (t / den) * 299792458 + rnd((t % den) * 299792458, den);
 }
 /* Candidate receiver grids for C/N0, in ticks per dB-Hz. A mismatched
@@ -423,12 +448,48 @@ static int gridcode(Workspace *w, Stream *s, State *x, Field *u, i64 prior, i64 
     }
     return 1;
 }
+/* Normalized least-mean-squares across short time and same-satellite
+   residuals. Coefficients are never transmitted. Inputs, gradients and
+   weights are bounded and evaluated as integers in both directions. */
+static int corrected(Workspace *w, Stream *s, State *st, Field *u, int i, int sys, int k, i64 p,
+                     int peer[4], int np, int sibling) {
+    State *x = st + i;
+    Linear *a = &w->weights[sys][i][k == 1 || k == 3];
+    int v[INPUTS] = {x->e[0], x->e[1], x->e[2], peer[0], peer[1], peer[2], peer[3], sibling};
+    i64 den = 64, dot = 0;
+    for (int j = 0; j < INPUTS; j++) {
+        dot += (i64)a->wt[j] * v[j];
+        den += (i64)v[j] * v[j];
+    }
+    i64 correction = rnd(dot, 16384);
+    if (!residual(w, s, &u->number, bound(p + correction), k, x))
+        return 0;
+    i64 err = u->number - p;
+    int e = (int)(mag(err) > 32767 ? 0 : err);
+    if (mag(err) <= 32767) {
+        i64 grad = rnd(1024 * 65536LL * clip(err - correction, 65535), den);
+        for (int j = 0; j < INPUTS; j++) {
+            i64 step = clip(rnd(grad * v[j], 65536), 512);
+            a->wt[j] = (int)clip((i64)a->wt[j] + step, 32768);
+        }
+    }
+    x->e[2] = x->e[1];
+    x->e[1] = x->e[0];
+    x->e[0] = e;
+    if (np < 4)
+        peer[np] = e;
+    return 1;
+}
 static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv) {
     Schema *sc = &w->schema[sys];
     State *st = w->state[sys][sv];
     int fl = 0, fd = 0;
+    int factor = (sys == 'R' - 'A' && (s->mode & F_CHANNEL)) ? 2 : 1;
+    i64 reference = REF * factor;
     State *L = NULL, *D = NULL;
     for (int pass = 0; pass < 4; pass++) {
+        int peer[4] = {0}, np = 0;
+        int banderr[10] = {0};
         for (int i = 0; i < nf; i++) {
             int kind = sc->kind[i];
             int order = kind == 'L' ? 0 : (kind == 'D' ? 1 : (kind == 'C' ? 2 : 3));
@@ -441,7 +502,18 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 if (!u->coded)
                     continue;
             }
-            int f = freq(sys, sc->band[i]);
+            int f = freq(sys, sc->band[i]) * factor;
+            if (factor == 2) {
+                int channel = w->channels[sv];
+                if (sc->band[i] == '1')
+                    f += 1125 * channel;
+                if (sc->band[i] == '2')
+                    f += 875 * channel;
+                if (sc->band[i] == '4')
+                    f = 3201990;
+                if (sc->band[i] == '6')
+                    f = 2496120;
+            }
             i64 prior1 = bound(x->d1 + x->d2);
             i64 prior = bound(x->a + prior1);
             i64 pred = 0;
@@ -450,7 +522,7 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 if (!fl) {
                     k = 1;
                     if (x->step >= 3 && (s->mode & F_CLOCK))
-                        pred = rnd((x->drift + w->phase.mean) * f, REF);
+                        pred = rnd((x->drift + w->phase.mean) * f, reference);
                 } else {
                     k = 2;
                     if (x->step == 0)
@@ -473,12 +545,13 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                         i64 expect = -rnd((L->d1 + L->d2 / 2) * f, (i64)fl * w->dt);
                         pred = expect - prior;
                         if (s->mode & F_CLOCK)
-                            pred += rnd(w->rate.mean * f, REF);
+                            pred += rnd(w->rate.mean * f, reference);
                     }
                 }
             } else if (kind == 'C' && fl) {
                 k = 5;
-                pred = x->step == 0 ? range_mm(L->a, fl) : range_mm(L->d1, fl) - prior1;
+                pred = x->step == 0 ? range_mm(L->a, fl, factor)
+                                    : range_mm(L->d1, fl, factor) - prior1;
             } else if (kind == 'S') {
                 k = 6;
                 i64 expect = x->a;
@@ -499,9 +572,19 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 } else
                     pred = expect - prior;
             }
-            if (!(kind == 'S' && (s->mode & F_GRID)))
+            if ((s->mode & F_ADAPT) && k >= 1 && k <= 5 && x->step >= 3) {
+                int band = digit(sc->band[i]) ? sc->band[i] - '0' : 0;
+                if (!corrected(w, s, st, u, i, sys, k, bound(pred), peer, np, banderr[band]))
+                    return 0;
+                if (k != 1 && k != 3)
+                    np++;
+                else
+                    peer[0] = 0;
+                banderr[band] = x->e[0];
+            } else if (!(kind == 'S' && (s->mode & F_GRID))) {
                 if (!residual(w, s, &u->number, bound(pred), x->step == 0 ? 8 : k, x))
                     return 0;
+            }
             x->a = bound(prior + u->number);
             x->d1 = x->step >= 1 ? bound(prior1 + u->number) : 0;
             x->d2 = x->step >= 2 ? bound(x->d2 + u->number) : 0;
@@ -511,7 +594,7 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 fl = f;
                 L = x;
                 if ((s->mode & F_CLOCK) && x->step >= 4) {
-                    i64 z = rnd(u->number * REF, f);
+                    i64 z = rnd(u->number * reference, f);
                     if (mag(z) < 100000000) {
                         if (x->trained)
                             update(&w->phase, z - x->drift, 160);
@@ -528,7 +611,7 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                 D = x;
                 if ((s->mode & F_CLOCK) && fl && L->step >= 3) {
                     i64 expect = -rnd((L->d1 + L->d2 / 2) * f, (i64)fl * w->dt);
-                    i64 z = rnd((x->a - expect) * REF, f);
+                    i64 z = rnd(clip(x->a - expect, LIM) * reference, f);
                     if (mag(z) < 10000000)
                         update(&w->rate, z, 60);
                 }
@@ -537,16 +620,18 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
     }
     return 1;
 }
-/* Exact zero-overhead prediction of common observation layouts. A literal
-   fallback preserves every divergence from the synthetized flag string. */
-static int predict_flags(const Schema *sc, const State *st, u8 *prev, u8 *flags) {
+/* Reversible prediction of common observation layouts. A literal
+   fallback preserves every divergence from the synthesized flag string. */
+static int predict_flags(const Schema *sc, const State *st, u8 *prev, u8 *flags, int all,
+                         int rounded) {
     int len = 0;
     for (int i = 0; i < sc->n; i++) {
         int j = sc->strength[i] - 1;
         u8 lli = (st[i].step && sc->kind[i] == 'L') ? '0' : ' ';
         u8 ssi = ' ';
-        if (sc->kind[i] != 'S' && st[i].step && j >= 0 && st[j].step) {
-            i64 v = st[j].a / 6000;
+        if ((all || sc->kind[i] == 'L') && sc->kind[i] != 'S' && st[i].step && j >= 0 &&
+            st[j].step) {
+            i64 v = (st[j].a + (rounded ? 500 : 0)) / 6000;
             ssi = (u8)('0' + (v < 1 ? 1 : v > 9 ? 9 : v));
         }
         flags[2 * i] = lli;
@@ -593,7 +678,8 @@ static int print_row(u8 **dst, u8 *end, Field *fields, int n, const u8 *flag, si
 /* Compare the actual, placeholder-substituted bytes with the mask
    implied by the previous epoch. Marker 1 uses the predicted delta,
    2 an absent delta, and 3 an explicit delta. */
-static void collapse(u8 *base, u8 **pos, const u8 *mask, int n, const u8 *expected, int len) {
+static void collapse(u8 *base, u8 **pos, const u8 *mask, int n, const u8 *expected, int len,
+                     int merge) {
     u8 *end = *pos;
     if (base >= end)
         return;
@@ -610,7 +696,7 @@ static void collapse(u8 *base, u8 **pos, const u8 *mask, int n, const u8 *expect
                     return;
             if (!mask[i])
                 return;
-            base[0] = 2;
+            base[0] = (merge && !len) ? 1 : 2;
             *pos = base + 1;
             return;
         }
@@ -638,7 +724,7 @@ static int copybytes(u8 **dst, u8 *end, const u8 *a, const u8 *b) {
 }
 API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *out, size_t cap,
                   u8 *sym, size_t ns, u8 *tail, size_t nt, size_t *stats) {
-    if (mode < 0 || mode > 15 ||
+    if (mode < 0 || mode > 127 ||
         (!dec &&
          (memchr(in, 0, n) || memchr(in, 1, n) || memchr(in, 2, n) || memchr(in, 3, n))))
         return 1;
@@ -658,6 +744,7 @@ API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *o
             s.code = (s.code << 8) | sym[s.i];
     }
     w->dt = 30;
+    w->all_ssi = !(mode & F_SHAPE);
     w->header = 1;
     w->sys = -1;
     const u8 *a = in, *end = in + n;
@@ -697,7 +784,8 @@ API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *o
                     }
                     if (!model(w, &s, fields, nobs, sys, sv))
                         return 2;
-                    int len = predict_flags(sc, st, w->lastflag[sys][sv], flag);
+                    int len = predict_flags(sc, st, w->lastflag[sys][sv], flag, w->all_ssi,
+                                            w->rounded_ssi > 0);
                     if (a[0] != 3 && p - a != 1)
                         return 10;
                     size_t count = a[0] == 1   ? (size_t)len
@@ -746,14 +834,44 @@ API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *o
                         last = u->b;
                     }
                     if (mode & F_FLAGS) {
+                        /* A nonempty reset contains an explicit prefix and hence
+                           cannot be represented by an implicit layout marker. */
+                        if ((mode & F_SHAPE) && nf == nobs && fields[nf - 1].b < p) {
+                            int explicit_reset = 0;
+                            for (int j = 0; j < nf; j++)
+                                explicit_reset |= fields[j].reset;
+                            const u8 *tail0 = fields[nf - 1].b + 1;
+                            if (explicit_reset) {
+                                for (int j = 0; j < nf && 2 * j + 1 < p - tail0; j++) {
+                                    if (!digit(tail0[2 * j + 1]))
+                                        continue;
+                                    if (sc->kind[j] != 'L')
+                                        w->all_ssi = 1;
+                                    int si = sc->strength[j] - 1;
+                                    if (si < 0 || !st[si].step)
+                                        continue;
+                                    i64 power = st[si].a;
+                                    int value = tail0[2 * j + 1] - '0';
+                                    if (power >= 11500 && power < 54000 &&
+                                        power % 6000 >= 5500) {
+                                        if (value == power / 6000 + 1)
+                                            w->rounded_ssi++;
+                                        if (value == power / 6000)
+                                            w->rounded_ssi--;
+                                        w->rounded_ssi = (int)clip(w->rounded_ssi, 100);
+                                    }
+                                }
+                            }
+                        }
                         if (nf < nobs)
                             memset(st + nf, 0, (size_t)(nobs - nf) * sizeof(State));
-                        int len = predict_flags(sc, st, w->lastflag[sys][sv], flag);
+                        int len = predict_flags(sc, st, w->lastflag[sys][sv], flag, w->all_ssi,
+                                                w->rounded_ssi > 0);
                         if (!dec) {
                             if (!copybytes(&dest, limit, last, p))
                                 return 6;
                             last = p;
-                            collapse(row, &dest, mask, nobs, flag, len);
+                            collapse(row, &dest, mask, nobs, flag, len, mode & F_SHAPE);
                         }
                     }
                 }

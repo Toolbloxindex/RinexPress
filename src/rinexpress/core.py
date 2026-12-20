@@ -7,7 +7,48 @@ import os
 import struct
 from pathlib import Path
 
-import zstandard as zs
+try:
+    import zstandard as zs
+
+    _stdlib = False
+except ImportError:
+    from compression import zstd as zs
+
+    _stdlib = True
+
+MODEL = 127
+NATIVE_VERSION = 2
+
+
+def compress_layout(data, level):
+    if _stdlib:
+        return zs.compress(
+            data,
+            options={
+                zs.CompressionParameter.compression_level: level,
+                zs.CompressionParameter.checksum_flag: 1,
+            },
+        )
+    return zs.ZstdCompressor(level=level, write_checksum=True).compress(data)
+
+
+def decompress_layout(frame, n):
+    if _stdlib:
+        if zs.get_frame_info(frame).decompressed_size != n or zs.get_frame_size(
+            frame
+        ) != len(frame):
+            raise ValueError("Wrong layout size or extra frame")
+        decoder = zs.ZstdDecompressor()
+        value = decoder.decompress(frame, max_length=n + 1)
+        if not decoder.eof or decoder.unused_data or len(value) != n:
+            raise ValueError("Invalid layout stream")
+        return value
+    if zs.frame_content_size(frame) != n:
+        raise ValueError("Wrong layout size")
+    return zs.ZstdDecompressor().decompress(
+        frame, max_output_size=n, allow_extra_data=False
+    )
+
 
 FILE = Path(__file__).resolve().parent
 FMT = struct.Struct("<4sBIIII32s16s")
@@ -19,6 +60,10 @@ def library():
     lib = C.CDLL(
         str((FILE / ("_native.dll" if os.name == "nt" else "_native.so")).resolve())
     )
+    lib.codec_version.argtypes = []
+    lib.codec_version.restype = C.c_int
+    if lib.codec_version() != NATIVE_VERSION:
+        raise RuntimeError("Rebuild native library")
     v = C.c_void_p
     n = C.c_size_t
     lib.workspace_size.restype = n
@@ -53,7 +98,7 @@ def encode_raw(raw, mode):
     return meta[:a], sym[:b], tail[:c], lines, list(stats)
 
 
-def pack(raw, mode=15, level=7, stats=None):
+def pack(raw, mode=MODEL, level=7, stats=None):
     if not isinstance(raw, bytes):
         raise TypeError("Expected bytes")
     if len(raw) > MAX:
@@ -64,7 +109,7 @@ def pack(raw, mode=15, level=7, stats=None):
         profile = [0] * 47
     else:
         a, b, c, _, profile = encode_raw(raw, mode)
-    frame = zs.ZstdCompressor(level=level, write_checksum=True).compress(a)
+    frame = compress_layout(a, level)
     if stats is not None:
         stats.update(layout=len(frame), symbols=len(b), suffix=len(c), profile=profile)
     body = frame + b + c
@@ -78,7 +123,7 @@ def unpack(packed):
     if not isinstance(packed, bytes) or len(packed) < FMT.size:
         raise ValueError("Truncated header")
     magic, mode, n, a, b, c, h, f = FMT.unpack_from(packed)
-    if magic != b"ARC1" or mode not in (*range(16), 255):
+    if magic != b"ARC1" or (mode > 127 and mode != 255):
         raise ValueError("Unknown codec")
     if n > MAX or a > n or b > n + 32 or c > 2 * n + 32:
         raise ValueError("Invalid dimensions")
@@ -87,11 +132,7 @@ def unpack(packed):
         raise ValueError("Damaged archive")
     split = len(z) - b - c
     frame = z[:split]
-    if zs.frame_content_size(frame) != a:
-        raise ValueError("Wrong payload size")
-    x = zs.ZstdDecompressor().decompress(
-        frame, max_output_size=a, allow_extra_data=False
-    )
+    x = decompress_layout(frame, a)
     if len(x) != a:
         raise ValueError("Corrupt stream")
     if mode == 255:
