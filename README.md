@@ -2,6 +2,18 @@
 
 RinexPress is an experimental lossless compressor for archived satellite observations. It restores the bytes of a Compact RINEX observation file, down to missing values, spacing and quality flags. The default command preserves the exact download. A matched gzip recipe can recreate it from the CRX bytes. Otherwise the archive stores the input as-is.
 
+## Current evidence
+
+**Proceed with the two targeted prediction changes. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
+
+| Locked study | Samples | Decision | Key observation |
+|---|---:|---|---|
+| [Transfer · v0.2](studies/transfer/) | 156 | Stop | The primary 96 delivered files saved 21.00%, below 30%. |
+| [New dates and operators · v0.3](studies/replication/) | 192 | Stop | The 144 BKG deliveries saved 28.00%, below 45%. Their CRX payloads beat the strongest tested comparison for 129 sites, with 11.75% median savings. |
+| [Two difficult patterns · v0.4](studies/edges/) | 87 selected, 192 controls | Go for the specific changes | 32/32 padded and 7/7 zero-heavy payloads improved. Most other inputs were unchanged in length. |
+
+A fourth [gzip recipe](studies/classic/) is being evaluated on European sources. Per-site outcomes matter. Results from older versions belong to the implementations tested, including every literal fallback.
+
 ## Try a local file
 
 After building, use new destination names. The commands work offline.
@@ -13,7 +25,7 @@ python rxp.py verify station.rxp --against station.crx.gz
 python rxp.py unpack station.rxp -o restored.crx.gz
 ```
 
-For the six development files build with `--gzip` and **Go 1.26.12** to enable exact delivery compression. Use `--payload-only` deliberately if the desired data product is the text inside gzip. A missing helper or unrecognized gzip stream can make the default output 88 bytes larger than the original. Check the recipe. See [format and recovery](docs/format.md) and [cross-build checks](studies/portability/README.md).
+Enable optional writers using `python tools/build.py --gzip --gzip27` with `GO` and `GO27` set to the Go 1.26.12 and 1.27.5 executables. `python tools/build_compat.py` builds the optional classic writer from pinned zlib. Use `--payload-only` deliberately if the desired data product is the text inside gzip. A missing helper or unrecognized gzip stream can make the default output 88 bytes larger than the original. Check the recipe. See [format and recovery](docs/format.md) and [cross-build checks](studies/portability/README.md).
 
 ## Initial development study
 
@@ -38,6 +50,6 @@ The [Hatanaka format](https://www.gsi.go.jp/common/000045517.pdf) already repres
 
 ## Limits
 
-This is a research prototype for trusted inputs. Keep original data. The core assumes an in-memory block of at most 256 MiB. It has no random-access index. Succinct RINEX supports indexed access and a different fidelity contract. Both programs exploit cross-frequency prediction. The result here concerns exact CRX bytes and whole-file size. Timing from the Windows development run and Linux comparator run cannot be compared directly. The independent, cost-matched test is pending.
+This is a research prototype for trusted inputs. Keep original data. The core assumes an in-memory block of at most 256 MiB. It has no random-access index. Succinct RINEX supports indexed access and a different fidelity contract. Both programs exploit cross-frequency prediction. The result here concerns exact CRX bytes and whole-file size. Timing from the Windows development run and Linux comparator run cannot be compared directly. The later transfer and replication studies report CPU and wall separately, with expensive stacked competitors given full credit for smaller output. These results concern a specific server sample and are not an operational guarantee.
 
 Raw station files and external implementations are excluded. [IGS](https://igs.org/data/) and the station operators provide the observations, with distribution by [BKG](https://igs.bkg.bund.de/access). Refer to the source records for data use and acknowledgments.
