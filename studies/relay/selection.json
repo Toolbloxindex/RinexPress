@@ -1,0 +1,5282 @@
+[
+  {
+    "id": 0,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 1,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 2,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 3,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 4,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 5,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 6,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 7,
+    "site": "BVS2",
+    "station": "BVS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/BVS200FRA_S_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 8,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 9,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 10,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 11,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 12,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 13,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 14,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 15,
+    "site": "STS2",
+    "station": "STS200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STS200FRA_S_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 16,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 17,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 18,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 19,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 20,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 21,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 22,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 23,
+    "site": "NMTR",
+    "station": "NMTR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/NMTR00FRA_S_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 24,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 25,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 26,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 27,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 28,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 29,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 30,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 31,
+    "site": "STMR",
+    "station": "STMR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/STMR00FRA_R_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 32,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 33,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 34,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 35,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 36,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 37,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 38,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 39,
+    "site": "MAKS",
+    "station": "MAKS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MAKS00FRA_R_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 40,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 41,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 42,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 43,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 44,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 45,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 46,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 47,
+    "site": "PUYA",
+    "station": "PUYA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PUYA00FRA_R_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 48,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 49,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 50,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 51,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 52,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 53,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 54,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 55,
+    "site": "IRAF",
+    "station": "IRAF00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/IRAF00FRA_R_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 56,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 57,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 58,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 59,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 60,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262931200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 61,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262931215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 62,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262931230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 63,
+    "site": "MTP2",
+    "station": "MTP200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "main",
+    "slot": "1245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/MTP200FRA_R_20262931245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 64,
+    "site": "PARD",
+    "station": "PARD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "loopback",
+    "slot": "0000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PARD00FRA_R_20262930000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 65,
+    "site": "PARD",
+    "station": "PARD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "loopback",
+    "slot": "0015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PARD00FRA_R_20262930015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 66,
+    "site": "PARD",
+    "station": "PARD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "loopback",
+    "slot": "0030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PARD00FRA_R_20262930030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 67,
+    "site": "PARD",
+    "station": "PARD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026293",
+    "role": "loopback",
+    "slot": "0045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/293/data_1/PARD00FRA_R_20262930045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 68,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 69,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 70,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 71,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 72,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 73,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 74,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 75,
+    "site": "LACA",
+    "station": "LACA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/LACA00FRA_R_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 76,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 77,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 78,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 79,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 80,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 81,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 82,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 83,
+    "site": "SET1",
+    "station": "SET100FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/SET100FRA_R_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 84,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 85,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 86,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 87,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 88,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 89,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 90,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 91,
+    "site": "GAPC",
+    "station": "GAPC00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/GAPC00FRA_S_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 92,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 93,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 94,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 95,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 96,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 97,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 98,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 99,
+    "site": "EOST",
+    "station": "EOST00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/EOST00FRA_R_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 100,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 101,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 102,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 103,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 104,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 105,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 106,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 107,
+    "site": "AICI",
+    "station": "AICI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/AICI00FRA_S_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 108,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 109,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 110,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 111,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 112,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 113,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 114,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 115,
+    "site": "ERCK",
+    "station": "ERCK00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/ERCK00FRA_R_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 116,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 117,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 118,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 119,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 120,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 121,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 122,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 123,
+    "site": "NOGT",
+    "station": "NOGT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/NOGT00FRA_S_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 124,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263000300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 125,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263000315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 126,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263000330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 127,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "0345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263000345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 128,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1500",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263001500_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 129,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1515",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263001515_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 130,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1530",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263001530_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 131,
+    "site": "CHTL",
+    "station": "CHTL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026300",
+    "role": "main",
+    "slot": "1545",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/300/data_1/CHTL00FRA_R_20263001545_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 132,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 133,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 134,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 135,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 136,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 137,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 138,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 139,
+    "site": "AGDS",
+    "station": "AGDS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGDS00FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 140,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 141,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 142,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 143,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 144,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 145,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 146,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 147,
+    "site": "BANN",
+    "station": "BANN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BANN00FRA_R_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 148,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 149,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 150,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 151,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 152,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 153,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 154,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 155,
+    "site": "BAPI",
+    "station": "BAPI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAPI00FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 156,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 157,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 158,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 159,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 160,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 161,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 162,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 163,
+    "site": "ANDE",
+    "station": "ANDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/ANDE00FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 164,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 165,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 166,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 167,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 168,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 169,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 170,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 171,
+    "site": "BAUG",
+    "station": "BAUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/BAUG00FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 172,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 173,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 174,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 175,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 176,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 177,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 178,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 179,
+    "site": "AGN2",
+    "station": "AGN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AGN200FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 180,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 181,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 182,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 183,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 184,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 185,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 186,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 187,
+    "site": "AUBU",
+    "station": "AUBU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBU00FRA_R_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 188,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 189,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 190,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 191,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 192,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1800",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263131800_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 193,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1815",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263131815_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 194,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1830",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263131830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 195,
+    "site": "LHGE",
+    "station": "LHGE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "main",
+    "slot": "1845",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/LHGE00FRA_S_20263131845_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 196,
+    "site": "AUBT",
+    "station": "AUBT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "loopback",
+    "slot": "0600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBT00FRA_S_20263130600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 197,
+    "site": "AUBT",
+    "station": "AUBT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "loopback",
+    "slot": "0615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBT00FRA_S_20263130615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 198,
+    "site": "AUBT",
+    "station": "AUBT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "loopback",
+    "slot": "0630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBT00FRA_S_20263130630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 199,
+    "site": "AUBT",
+    "station": "AUBT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026313",
+    "role": "loopback",
+    "slot": "0645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/313/data_1/AUBT00FRA_S_20263130645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 200,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 201,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 202,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 203,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 204,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 205,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 206,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 207,
+    "site": "ATH2",
+    "station": "ATH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/ATH200FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 208,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 209,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 210,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 211,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 212,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 213,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 214,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 215,
+    "site": "AMNS",
+    "station": "AMNS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/AMNS00FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 216,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 217,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 218,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 219,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 220,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 221,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 222,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 223,
+    "site": "BVOI",
+    "station": "BVOI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BVOI00FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 224,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 225,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 226,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 227,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 228,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 229,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 230,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 231,
+    "site": "TLA2",
+    "station": "TLA200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/TLA200FRA_R_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 232,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 233,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 234,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 235,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 236,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 237,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 238,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 239,
+    "site": "CHPO",
+    "station": "CHPO00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CHPO00FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 240,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 241,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 242,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 243,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 244,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 245,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 246,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 247,
+    "site": "BRTM",
+    "station": "BRTM00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/BRTM00FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 248,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 249,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 250,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 251,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 252,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 253,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 254,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 255,
+    "site": "CH2T",
+    "station": "CH2T00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/CH2T00FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 256,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263230900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 257,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263230915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 258,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263230930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 259,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "0945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263230945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 260,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263232100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 261,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263232115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 262,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263232130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 263,
+    "site": "APT2",
+    "station": "APT200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026323",
+    "role": "main",
+    "slot": "2145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/323/data_1/APT200FRA_S_20263232145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 264,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 265,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 266,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 267,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 268,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 269,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 270,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 271,
+    "site": "FRGN",
+    "station": "FRGN00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/FRGN00FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 272,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 273,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 274,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 275,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 276,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 277,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 278,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 279,
+    "site": "BAL2",
+    "station": "BAL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/BAL200FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 280,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 281,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 282,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 283,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 284,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 285,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 286,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 287,
+    "site": "AGDE",
+    "station": "AGDE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AGDE00FRA_R_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 288,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 289,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 290,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 291,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 292,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 293,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 294,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 295,
+    "site": "CCSL",
+    "station": "CCSL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CCSL00FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 296,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 297,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 298,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 299,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 300,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 301,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 302,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 303,
+    "site": "EQH2",
+    "station": "EQH200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/EQH200FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 304,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 305,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 306,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 307,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 308,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 309,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 310,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 311,
+    "site": "CLMT",
+    "station": "CLMT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CLMT00FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 312,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 313,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 314,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 315,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 316,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 317,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 318,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 319,
+    "site": "ROSD",
+    "station": "ROSD00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/ROSD00FRA_R_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 320,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 321,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 322,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 323,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 324,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1300",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263301300_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 325,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1315",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263301315_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 326,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1330",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263301330_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 327,
+    "site": "CAPT",
+    "station": "CAPT00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "main",
+    "slot": "1345",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/CAPT00FRA_S_20263301345_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 328,
+    "site": "AMIY",
+    "station": "AMIY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "loopback",
+    "slot": "0100",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AMIY00FRA_S_20263300100_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 329,
+    "site": "AMIY",
+    "station": "AMIY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "loopback",
+    "slot": "0115",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AMIY00FRA_S_20263300115_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 330,
+    "site": "AMIY",
+    "station": "AMIY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "loopback",
+    "slot": "0130",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AMIY00FRA_S_20263300130_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 331,
+    "site": "AMIY",
+    "station": "AMIY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026330",
+    "role": "loopback",
+    "slot": "0145",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/330/data_1/AMIY00FRA_S_20263300145_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 332,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 333,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 334,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 335,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 336,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 337,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 338,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 339,
+    "site": "BOVE",
+    "station": "BOVE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/BOVE00FRA_S_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 340,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 341,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 342,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 343,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 344,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 345,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 346,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 347,
+    "site": "CHOL",
+    "station": "CHOL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/CHOL00FRA_S_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 348,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 349,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 350,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 351,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 352,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 353,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 354,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 355,
+    "site": "DOMP",
+    "station": "DOMP00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOMP00FRA_S_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 356,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 357,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 358,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 359,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 360,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 361,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 362,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 363,
+    "site": "EXL2",
+    "station": "EXL200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/EXL200FRA_R_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 364,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 365,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 366,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 367,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 368,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 369,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 370,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 371,
+    "site": "DOCX",
+    "station": "DOCX00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/DOCX00FRA_S_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 372,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 373,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 374,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 375,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 376,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 377,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 378,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 379,
+    "site": "GINA",
+    "station": "GINA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/GINA00FRA_R_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 380,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 381,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 382,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 383,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 384,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 385,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 386,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 387,
+    "site": "COCR",
+    "station": "COCR00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/COCR00FRA_S_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 388,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0400",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263390400_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 389,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0415",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263390415_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 390,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0430",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263390430_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 391,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "0445",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263390445_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 392,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1600",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263391600_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 393,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1615",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263391615_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 394,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1630",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263391630_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 395,
+    "site": "JANU",
+    "station": "JANU00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026339",
+    "role": "main",
+    "slot": "1645",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/339/data_1/JANU00FRA_R_20263391645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 396,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 397,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 398,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 399,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 400,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 401,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 402,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 403,
+    "site": "WLBH",
+    "station": "WLBH00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/WLBH00FRA_R_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 404,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 405,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 406,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 407,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 408,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 409,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 410,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 411,
+    "site": "DHUI",
+    "station": "DHUI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DHUI00FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 412,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 413,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 414,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 415,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 416,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 417,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 418,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 419,
+    "site": "STAZ",
+    "station": "STAZ00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/STAZ00FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 420,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 421,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 422,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 423,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 424,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 425,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 426,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 427,
+    "site": "CRTS",
+    "station": "CRTS00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/CRTS00FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 428,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 429,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 430,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 431,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 432,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 433,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 434,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 435,
+    "site": "BUSI",
+    "station": "BUSI00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BUSI00FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 436,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 437,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 438,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 439,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 440,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 441,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 442,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 443,
+    "site": "ASNE",
+    "station": "ASNE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/ASNE00FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 444,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 445,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 446,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 447,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 448,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 449,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 450,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 451,
+    "site": "LUCE",
+    "station": "LUCE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/LUCE00FRA_R_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 452,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 453,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 454,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 455,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 456,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1900",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263461900_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 457,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1915",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263461915_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 458,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1930",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263461930_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 459,
+    "site": "BRG9",
+    "station": "BRG900FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "main",
+    "slot": "1945",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/BRG900FRA_S_20263461945_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 460,
+    "site": "DGLG",
+    "station": "DGLG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "loopback",
+    "slot": "0700",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DGLG00FRA_R_20263460700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 461,
+    "site": "DGLG",
+    "station": "DGLG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "loopback",
+    "slot": "0715",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DGLG00FRA_R_20263460715_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 462,
+    "site": "DGLG",
+    "station": "DGLG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "loopback",
+    "slot": "0730",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DGLG00FRA_R_20263460730_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 463,
+    "site": "DGLG",
+    "station": "DGLG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026346",
+    "role": "loopback",
+    "slot": "0745",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/346/data_1/DGLG00FRA_R_20263460745_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 464,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 465,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 466,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 467,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 468,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 469,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 470,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 471,
+    "site": "BAR2",
+    "station": "BAR200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BAR200FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 472,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 473,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 474,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 475,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 476,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 477,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 478,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 479,
+    "site": "NGER",
+    "station": "NGER00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/NGER00FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 480,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 481,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 482,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 483,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 484,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 485,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 486,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 487,
+    "site": "TRBL",
+    "station": "TRBL00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/TRBL00FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 488,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 489,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 490,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 491,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 492,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 493,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 494,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 495,
+    "site": "BEUG",
+    "station": "BEUG00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BEUG00FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 496,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 497,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 498,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 499,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 500,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 501,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 502,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 503,
+    "site": "BLAY",
+    "station": "BLAY00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/BLAY00FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 504,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 505,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 506,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 507,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 508,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 509,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 510,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 511,
+    "site": "CBLA",
+    "station": "CBLA00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/CBLA00FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 512,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 513,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 514,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 515,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 516,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 517,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 518,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 519,
+    "site": "EBN2",
+    "station": "EBN200FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/EBN200FRA_S_20263512245_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 520,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1000",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263511000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 521,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1015",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263511015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 522,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1030",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263511030_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 523,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "1045",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263511045_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 524,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2200",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263512200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 525,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2215",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263512215_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 526,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2230",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263512230_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 527,
+    "site": "ALPE",
+    "station": "ALPE00FRA",
+    "cohort": "IGN-1Hz",
+    "group": "2026351",
+    "role": "main",
+    "slot": "2245",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/351/data_1/ALPE00FRA_R_20263512245_15M_01S_MO.crx.gz"
+  }
+]
