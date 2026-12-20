@@ -1,0 +1,8 @@
+{
+  "roundtrips": 880,
+  "mismatches": 0,
+  "altered_or_truncated": 108,
+  "rejected": 108,
+  "unchanged_output": 0,
+  "wrong_bytes_returned": 0
+}

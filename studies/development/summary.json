@@ -1,0 +1,16 @@
+{
+  "summary_bytes": {
+    "full": 12243551,
+    "no_common": 12608207,
+    "no_grid": 13151049,
+    "first_order": 12552813,
+    "no_layout": 13058847,
+    "none": 14640308
+  },
+  "baseline_bytes": 13830989,
+  "delivered_bytes": 23447628,
+  "wins": 6,
+  "median_reduction": 0.10172836337202174,
+  "speed": 36.019931081360625,
+  "passed": true
+}

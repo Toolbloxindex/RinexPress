@@ -1,0 +1,20 @@
+{
+  "run": "arc-dev",
+  "verdict": "PROMISING",
+  "observed_metrics": "6/6 day files beat the smallest reference (SRNX default or scan). Exact CRX median 10.173% smaller with 36.0 MB/s median decode. 12,243,551 B vs 13,830,989 B reference and 23,447,628 B published. Observations restored by SRNX. Separate default Go 1.26.12 gzip check reproduced all six delivery streams, Go 1.27.5 zero. CRX timings exclude envelope regeneration.",
+  "independent_sample_count": 6,
+  "control_result": "880 byte roundtrips correct, 108 altered files rejected. Removing shared motion cost 364,656 bytes. No grid +907,498, first-order predictors +309,262, no layout +815,296, all four absent +2,396,757 bytes. These effects interact.",
+  "uncertainty_and_failure_modes": "Six tuned files from one provider on one day, four receiver vendors, no independent inference. Worst AGGO gain 6.03%. No general gzip capability demonstrated. SRNX provides random access, an advantage this prototype lacks.",
+  "evidence_paths": [
+    "plan.lock.json",
+    "scores.json",
+    "controls.json",
+    "summary.json",
+    "run.log"
+  ],
+  "replay_command": "python -m methods.arc_bench arc-dev",
+  "actual_cu": 0,
+  "elapsed_minutes": 19.3,
+  "decision_reason": "Passes the development gate vs the specialist. Distinct combination of common perturbation estimation and literal preservation. Requires a freeze and a held-site comparison with same-machine time accounting.",
+  "next_step": "Build the working archive tool and confirm on new stations and dates after freezing it. Challenge independently across providers using exact delivery bytes."
+}

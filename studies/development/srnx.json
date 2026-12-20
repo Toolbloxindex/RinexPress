@@ -1,0 +1,140 @@
+[
+  {
+    "station": "ABMF00GLP",
+    "trials": [
+      {
+        "level": "default",
+        "size": 2627988,
+        "enc_s": 0.8060352160828188,
+        "dec_s": 0.17971447191666812,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 2627984,
+        "enc_s": 2.5241366469999775,
+        "dec_s": 0.17755680298432708,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "station": "ABPO00MDG",
+    "trials": [
+      {
+        "level": "default",
+        "size": 2407998,
+        "enc_s": 0.7210838539758697,
+        "dec_s": 0.18982425099238753,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 2408000,
+        "enc_s": 2.1950962910195813,
+        "dec_s": 0.17473349208012223,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "station": "ACRG00GHA",
+    "trials": [
+      {
+        "level": "default",
+        "size": 3402775,
+        "enc_s": 1.206906836014241,
+        "dec_s": 0.35384112200699747,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 3402771,
+        "enc_s": 3.8618934239493683,
+        "dec_s": 0.3231949000619352,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "station": "ADIS00ETH",
+    "trials": [
+      {
+        "level": "default",
+        "size": 1772847,
+        "enc_s": 0.7036513240309432,
+        "dec_s": 0.16088504495564848,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 1772847,
+        "enc_s": 2.1268434199737385,
+        "dec_s": 0.11483835999388248,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "station": "AGGO00ARG",
+    "trials": [
+      {
+        "level": "default",
+        "size": 2519091,
+        "enc_s": 1.1099799469811842,
+        "dec_s": 0.17177238792646676,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 2519095,
+        "enc_s": 2.461546659935266,
+        "dec_s": 0.1999980011023581,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  },
+  {
+    "station": "AIRA00JPN",
+    "trials": [
+      {
+        "level": "default",
+        "size": 1100303,
+        "enc_s": 0.4056164240464568,
+        "dec_s": 0.1007257029414177,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      },
+      {
+        "level": "scan",
+        "size": 1100298,
+        "enc_s": 1.3223003930179402,
+        "dec_s": 0.07276379107497633,
+        "verified_data": true,
+        "verified_rnx": true,
+        "errors": []
+      }
+    ]
+  }
+]

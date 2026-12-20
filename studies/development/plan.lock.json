@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T16:17:22+00:00",
+  "sha256": "d9b01583358e90587042235726336951ff5b237ecd43392b76004bbb799fbe12",
+  "snapshot": {
+    "run": "arc-dev",
+    "created_utc": "2026-12-20T16:17:21+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can a shared-clock model and a reversible entropy model bring exact CRX below an observation-only specialist?",
+    "user_and_decision": "An analyst or research data center paying for transfers wants an archival representation with the exact published text payload. The comparison uses full on-disk bytes. No assumption of adoption.",
+    "closest_work_and_urls": "Michael Poole, https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f and https://www.gsi.go.jp/common/000045517.pdf . SRNX already includes cross-frequency prediction, Rice and run coding, and indexed observations. It wins the six-file development comparison against all generic codecs and the initial prototype.",
+    "novel_difference": "Test cross-satellite common residuals and adaptive coding of the remaining integer innovations, with full lossless CRX reconstruction. Need to measure contributions. Existing CRX pilot based only on inter-band differences does not beat SRNX.",
+    "data_version_access_and_rights": "Same six public 2025 day 100 development station-days listed in runs/crx/inputs.json from IGS at BKG. No data redistributed. Keep gzip headers outside the claim.",
+    "ground_truth_and_limitations": "Exact raw Compact RINEX bytes. SRNX receives the same input but can canonicalize formatting, and can retrieve slices. Smaller bytes do not imply superior access or interoperability.",
+    "independent_unit_and_split": "Six known development stations reused for engineering. Perform a separate untouched confirmation only after freezing a candidate.",
+    "baselines_and_budget": "Single core, offline, time the full frame. Per-file minimum of SRNX (default or scan), XZ6, gzip9, delivered, zstd9/19, Brotli9. Use existing reference measurements.",
+    "primary_metric_and_minimum_effect": "Advance to independent validation if median reduction at least 5% vs minimum, wins at least five of six, median verified decode at least 5 MB/s, no byte errors. Keep timing comparable in confirmation.",
+    "stop_condition": "End this variant if it misses the gates. Reopen only for a distinct mechanism or measured user benefit.",
+    "negative_control": "Ablate shared motion or common-clock modeling. Check malformed inputs, corruption and no-signal files. Log failure boundaries.",
+    "cost_ceiling_and_time_limit": "0 CU. Up to 120 minutes exploratory development, original six stations only. No parameter tuning on later confirmation.",
+    "command": "python -m methods.arc_bench arc-dev"
+  }
+}

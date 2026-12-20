@@ -1,0 +1,320 @@
+[
+  {
+    "station": "ABMF00GLP",
+    "raw": 10597288,
+    "published": 4395054,
+    "best": 3946220,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 4412282,
+        "encode_s": 2.0482777999714017,
+        "decode_s": 0.04691749997437,
+        "encode_MBps": 5.173755239717952,
+        "decode_MBps": 225.87068803301676,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 4354647,
+        "encode_s": 0.5321543000172824,
+        "decode_s": 0.029759699944406748,
+        "encode_MBps": 19.913938494259728,
+        "decode_MBps": 356.09525700180086,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 3963389,
+        "encode_s": 10.488364799879491,
+        "decode_s": 0.145059899892658,
+        "encode_MBps": 1.0103851460355153,
+        "decode_MBps": 73.05456578862817,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 4242714,
+        "encode_s": 20.25394929992035,
+        "decode_s": 0.24798210011795163,
+        "encode_MBps": 0.5232208219283768,
+        "decode_MBps": 42.73408441560679,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 3946220,
+        "encode_s": 18.438427800079808,
+        "decode_s": 0.32753559993579984,
+        "encode_MBps": 0.5747392410514595,
+        "decode_MBps": 32.35461428338529,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "station": "ABPO00MDG",
+    "raw": 10021738,
+    "published": 4051256,
+    "best": 3618108,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 4066263,
+        "encode_s": 2.787930400110781,
+        "decode_s": 0.05986910010688007,
+        "encode_MBps": 3.594687299080987,
+        "decode_MBps": 167.39416463766617,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 3996607,
+        "encode_s": 1.1934975998010486,
+        "decode_s": 0.062075900146737695,
+        "encode_MBps": 8.396948600207143,
+        "decode_MBps": 161.4432972588425,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 3632183,
+        "encode_s": 16.818282600026578,
+        "decode_s": 0.1338630998507142,
+        "encode_MBps": 0.5958835535314505,
+        "decode_MBps": 74.86557543622078,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 3886011,
+        "encode_s": 10.607588900020346,
+        "decode_s": 0.11371519998647273,
+        "encode_MBps": 0.9447705877799221,
+        "decode_MBps": 88.13015323538242,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 3618108,
+        "encode_s": 16.352625699946657,
+        "decode_s": 0.3237989000044763,
+        "encode_MBps": 0.6128519164988098,
+        "decode_MBps": 30.95050044907952,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "station": "ACRG00GHA",
+    "raw": 14262475,
+    "published": 5720553,
+    "best": 5093568,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 5754899,
+        "encode_s": 3.919589500175789,
+        "decode_s": 0.08530729985795915,
+        "encode_MBps": 3.638767528936473,
+        "decode_MBps": 167.18938500864195,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 5648668,
+        "encode_s": 2.073951099999249,
+        "decode_s": 0.10955020016990602,
+        "encode_MBps": 6.876958188650236,
+        "decode_MBps": 130.19122719885246,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 5126734,
+        "encode_s": 18.041803000029176,
+        "decode_s": 0.050338400062173605,
+        "encode_MBps": 0.7905238184884812,
+        "decode_MBps": 283.3319092856395,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 5500822,
+        "encode_s": 5.156159400008619,
+        "decode_s": 0.06327739986591041,
+        "encode_MBps": 2.766104360539389,
+        "decode_MBps": 225.39603444868567,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 5093568,
+        "encode_s": 16.89754969999194,
+        "decode_s": 0.3360546000767499,
+        "encode_MBps": 0.8440558100566973,
+        "decode_MBps": 42.440945598550535,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "station": "ADIS00ETH",
+    "raw": 8152158,
+    "published": 3210317,
+    "best": 2835088,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 3222895,
+        "encode_s": 1.9716133000329137,
+        "decode_s": 0.036118999822065234,
+        "encode_MBps": 4.134765169145445,
+        "decode_MBps": 225.70276143194351,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 3178856,
+        "encode_s": 0.45855079987086356,
+        "decode_s": 0.017887100111693144,
+        "encode_MBps": 17.778091330984047,
+        "decode_MBps": 455.7562684334045,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 2870726,
+        "encode_s": 7.6762515001464635,
+        "decode_s": 0.025656600017100573,
+        "encode_MBps": 1.061997252154187,
+        "decode_MBps": 317.74116580398197,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 3087045,
+        "encode_s": 3.680296399863437,
+        "decode_s": 0.04330000001937151,
+        "encode_MBps": 2.2150819157670285,
+        "decode_MBps": 188.2715472598821,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 2835088,
+        "encode_s": 8.297740900190547,
+        "decode_s": 0.17821209994144738,
+        "encode_MBps": 0.982455116164545,
+        "decode_MBps": 45.74413298916538,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "station": "AGGO00ARG",
+    "raw": 10154205,
+    "published": 4084398,
+    "best": 3672752,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 4098147,
+        "encode_s": 2.585799799999222,
+        "decode_s": 0.04893280006945133,
+        "encode_MBps": 3.926910737638333,
+        "decode_MBps": 207.51326279280823,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 4047053,
+        "encode_s": 0.7115549000445753,
+        "decode_s": 0.03956210007891059,
+        "encode_MBps": 14.27044490785446,
+        "decode_MBps": 256.6649641891208,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 3679935,
+        "encode_s": 9.664048600010574,
+        "decode_s": 0.039470599964261055,
+        "encode_MBps": 1.0507195710904111,
+        "decode_MBps": 257.2599608111911,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 3942518,
+        "encode_s": 4.374838100047782,
+        "decode_s": 0.07603400014340878,
+        "encode_MBps": 2.321047034835208,
+        "decode_MBps": 133.54821502022796,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 3672752,
+        "encode_s": 10.705463400110602,
+        "decode_s": 0.1813870999030769,
+        "encode_MBps": 0.9485068156783472,
+        "decode_MBps": 55.98085533880766,
+        "lossless": true
+      }
+    ]
+  },
+  {
+    "station": "AIRA00JPN",
+    "raw": 5216395,
+    "published": 1986050,
+    "best": 1763148,
+    "trials": [
+      {
+        "method": "gzip9",
+        "size": 1995535,
+        "encode_s": 1.4895840999670327,
+        "decode_s": 0.021733500063419342,
+        "encode_MBps": 3.501913722169462,
+        "decode_MBps": 240.0163335301871,
+        "lossless": true
+      },
+      {
+        "method": "zstd9",
+        "size": 1980995,
+        "encode_s": 0.2590311001986265,
+        "decode_s": 0.016426099929958582,
+        "encode_MBps": 20.138103092640375,
+        "decode_MBps": 317.5674701994311,
+        "lossless": true
+      },
+      {
+        "method": "zstd19",
+        "size": 1788335,
+        "encode_s": 3.521485799923539,
+        "decode_s": 0.011703900061547756,
+        "encode_MBps": 1.481305135495154,
+        "decode_MBps": 445.6971584316629,
+        "lossless": true
+      },
+      {
+        "method": "brotli9",
+        "size": 1920362,
+        "encode_s": 1.1996629000641406,
+        "decode_s": 0.02120169997215271,
+        "encode_MBps": 4.348217319816344,
+        "decode_MBps": 246.03663889459114,
+        "lossless": true
+      },
+      {
+        "method": "xz6",
+        "size": 1763148,
+        "encode_s": 4.194635699968785,
+        "decode_s": 0.0980748999863863,
+        "encode_MBps": 1.2435871367896902,
+        "decode_MBps": 53.18786968657713,
+        "lossless": true
+      }
+    ]
+  }
+]
