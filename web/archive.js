@@ -51,7 +51,7 @@ async function makeCodec(wasm, getGoWriter) {
     const mode = x[4], n = v.getUint32(5, true), a = v.getUint32(9, true);
     const b = v.getUint32(13, true), c = v.getUint32(17, true);
     requireTrue(n <= LIMIT, "The restored payload exceeds the 48 MiB browser limit. Use the CLI.");
-    requireTrue((mode <= 127 || mode === 255) && a <= n && b <= n + 32 &&
+    requireTrue((mode <= 129 || mode === 255) && a <= n && b <= n + 32 &&
       c <= 2 * n + 32 && b + c < x.length - INNER, "Invalid inner frame sizes.");
     const checksum = await digest(concatBytes(x.subarray(0, 53), x.subarray(INNER)));
     requireTrue(equalBytes(checksum.subarray(0, 16), x.subarray(53, INNER)), "Inner checksum mismatch.");
@@ -115,7 +115,7 @@ async function makeCodec(wasm, getGoWriter) {
 
   async function encode(source, { payloadOnly = false, mode = 127, stage = () => {} } = {}) {
     requireTrue(source.length <= LIMIT, "This browser demo accepts files up to 48 MiB.");
-    requireTrue(Number.isInteger(mode) && ((mode >= 0 && mode <= 127) || mode === 255), "Invalid mode.");
+    requireTrue(Number.isInteger(mode) && ((mode >= 0 && mode <= 129) || mode === 255), "Invalid mode.");
     let original = source, raw = source, header = empty, kind = 1, level = 0;
     if (isGzip(source)) {
       stage("Opening gzip");

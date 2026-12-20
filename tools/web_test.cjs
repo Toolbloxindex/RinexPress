@@ -49,7 +49,7 @@ async function check() {
     assert.deepEqual((await codec.decode(enc.bytes)).bytes,source);
     console.log("Matched reference for",enc.profile.recipe);
   }
-  for (let mode = 0; mode < 128; mode++) {
+  for (let mode = 0; mode < 130; mode++) {
     const arc = await codec.roundtrip(file, {mode});
     assert.equal(arc.profile.mode, mode);
     assert.equal(arc.profile.originalHash, sha(file));
@@ -61,7 +61,8 @@ async function check() {
   }
   await assert.rejects(() => codec.decode(archived.slice(0, -1)));
   await assert.rejects(() => codec.decode(concatBytes(archived, new Uint8Array(1))));
-  console.log("Integrated WebAssembly tests passed. Python fixture, 128 modes, gzip, literal and 12 damage cases.");
+  await assert.rejects(() => codec.roundtrip(file, {mode: 130}));
+  console.log("Integrated WebAssembly tests passed. Python fixture, 130 modes, gzip, literal and 12 damage cases.");
   if (!process.argv[2]) return;
   const inputs = JSON.parse(fs.readFileSync(path.join(root, "studies/development/inputs.json"), "utf8"));
   const linux = JSON.parse(fs.readFileSync(path.join(root,"studies/portability/linux.json"),"utf8"));
