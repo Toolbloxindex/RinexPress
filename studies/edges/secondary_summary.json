@@ -1,0 +1,83 @@
+{
+  "secondary": {
+    "BKG": {
+      "n": 144,
+      "dates": 18,
+      "old_mode": 127,
+      "new_mode": 129,
+      "before": 242912452,
+      "after": 237893228,
+      "aggregate": 0.02066268714787828,
+      "median": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 15,
+      "ties": 120,
+      "old_cpu": 119.046875,
+      "new_cpu": 120.9375,
+      "cpu_ratio": 1.0158813492584329,
+      "best": [
+        "USN9",
+        0.3749241802059563
+      ],
+      "worst": [
+        "GAMB",
+        -3.2537402879635825e-05
+      ],
+      "families": {
+        "SEPT": 67,
+        "TRIMBLE": 31,
+        "JAVAD": 21,
+        "LEICA": 20,
+        "TPS": 1,
+        "NOV": 1,
+        "CHC": 1,
+        "STONEX": 1,
+        "PANDA": 1
+      },
+      "sources": {
+        "BKG": 144
+      },
+      "decision": "PASS"
+    },
+    "GA": {
+      "n": 48,
+      "dates": 6,
+      "old_mode": 127,
+      "new_mode": 129,
+      "before": 82240200,
+      "after": 80636924,
+      "aggregate": 0.019495040138521064,
+      "median": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 6,
+      "ties": 40,
+      "old_cpu": 40.15625,
+      "new_cpu": 40.703125,
+      "cpu_ratio": 1.0136186770428015,
+      "best": [
+        "DERB",
+        0.30706200452480364
+      ],
+      "worst": [
+        "INKR",
+        -4.491666835104173e-07
+      ],
+      "families": {
+        "SEPT": 9,
+        "TRIMBLE": 19,
+        "LEICA": 17,
+        "TPS": 3
+      },
+      "sources": {
+        "GA": 48
+      },
+      "decision": "PASS"
+    }
+  }
+}
