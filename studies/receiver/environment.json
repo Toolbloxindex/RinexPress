@@ -1,0 +1,661 @@
+{
+  "abi": {
+    "interpreter": "CPython",
+    "kernel": "6.18.58.1",
+    "libc": [
+      "glibc",
+      "2.43"
+    ],
+    "machine": "x86_64",
+    "os": "Linux",
+    "python": "3.14.4",
+    "python_objects": {
+      "compression.zstd": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6",
+          "libzstd.so.1"
+        ],
+        "sha256": "f7869f631b6435fbd1c62ee3e57a6aab766b4b5b75a065637b4d355bb2aa1147",
+        "zstd_symbols": [
+          "ZSTD_CCtx_loadDictionary",
+          "ZSTD_CCtx_refCDict",
+          "ZSTD_CCtx_refPrefix",
+          "ZSTD_CCtx_reset",
+          "ZSTD_CCtx_setParameter",
+          "ZSTD_CCtx_setPledgedSrcSize",
+          "ZSTD_DCtx_loadDictionary",
+          "ZSTD_DCtx_refDDict",
+          "ZSTD_DCtx_refPrefix",
+          "ZSTD_DCtx_reset",
+          "ZSTD_DCtx_setParameter",
+          "ZSTD_DStreamOutSize",
+          "ZSTD_cParam_getBounds",
+          "ZSTD_compressBound",
+          "ZSTD_compressStream2",
+          "ZSTD_createCCtx",
+          "ZSTD_createCDict",
+          "ZSTD_createDCtx",
+          "ZSTD_createDDict",
+          "ZSTD_dParam_getBounds",
+          "ZSTD_decompressStream",
+          "ZSTD_defaultCLevel",
+          "ZSTD_findFrameCompressedSize",
+          "ZSTD_freeCCtx",
+          "ZSTD_freeCDict",
+          "ZSTD_freeDCtx",
+          "ZSTD_freeDDict",
+          "ZSTD_getDictID_fromDict",
+          "ZSTD_getDictID_fromFrame",
+          "ZSTD_getErrorName",
+          "ZSTD_getFrameContentSize",
+          "ZSTD_isError",
+          "ZSTD_maxCLevel",
+          "ZSTD_minCLevel",
+          "ZSTD_versionNumber",
+          "ZSTD_versionString"
+        ]
+      },
+      "ctypes": {
+        "max_glibc_symbol": "2.34",
+        "needs": [
+          "libc.so.6",
+          "libffi.so.8"
+        ],
+        "sha256": "140e837f2bc9344f3a98dea90e8bdf6f208370e45f3eccbac759c59e59d4d045",
+        "zstd_symbols": []
+      },
+      "hashlib": {
+        "max_glibc_symbol": "2.4",
+        "needs": [
+          "libc.so.6",
+          "libcrypto.so.3"
+        ],
+        "sha256": "f57bc22cc1b6f3b48c43778634af1a7e79c5ae0632350fa5144d050c7848112c",
+        "zstd_symbols": []
+      },
+      "python": {
+        "max_glibc_symbol": "2.38",
+        "needs": [
+          "libc.so.6",
+          "libexpat.so.1",
+          "libm.so.6",
+          "libz.so.1"
+        ],
+        "sha256": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41",
+        "zstd_symbols": []
+      },
+      "zlib": "built into Python"
+    },
+    "receiver_objects": {
+      "_classic.so": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6"
+        ],
+        "sha256": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+        "zstd_symbols": []
+      },
+      "_kp20": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+        "zstd_symbols": []
+      },
+      "_native.so": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6"
+        ],
+        "sha256": "c64e4b3a6b04aa440e240fba88a2466f6d7838368362fd8c2c25855e62dd6b4d",
+        "zstd_symbols": []
+      },
+      "_parallel": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+        "zstd_symbols": []
+      },
+      "_regzip": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+        "zstd_symbols": []
+      },
+      "_regzip27": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+        "zstd_symbols": []
+      }
+    },
+    "sys_zlib": "1.3.1",
+    "sys_zstd": "1.5.7"
+  },
+  "catalog": {
+    "0": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so"
+      ],
+      "sha256": "a9fb0a0cd7459aebf8bfa1a9fdf94c2aaf74a7b519f1ea90c99898b561cc0c55",
+      "with_command_bytes": 31698,
+      "zip_bytes": 23936
+    },
+    "1": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so"
+      ],
+      "sha256": "7346832b4ed5e683e1b63a32edd120f5176c73e8c83efbfdba97654b40775bbc",
+      "with_command_bytes": 67801,
+      "zip_bytes": 60039
+    },
+    "10": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_parallel"
+      ],
+      "sha256": "02d887edfb6d629169fca65914f16d965d1eb06380b78d65d547882d7e8b2eba",
+      "with_command_bytes": 1679000,
+      "zip_bytes": 1671238
+    },
+    "11": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_parallel"
+      ],
+      "sha256": "99cd36ba2e2f778e3be773524b80409d34e61f6f36482397791363de2ebdcc1c",
+      "with_command_bytes": 1715103,
+      "zip_bytes": 1707341
+    },
+    "12": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip27",
+        "_parallel"
+      ],
+      "sha256": "b09e9b267097985a11471aedeb47464318bbd4c3bb62b37dec77e7fdee1afa22",
+      "with_command_bytes": 1685940,
+      "zip_bytes": 1678178
+    },
+    "13": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip27",
+        "_parallel"
+      ],
+      "sha256": "2db7d3e4c3fd2420b3a4eb13550a6fce2360b5f7ba3115d9cb88a9b17d8d081b",
+      "with_command_bytes": 1722043,
+      "zip_bytes": 1714281
+    },
+    "14": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_regzip27",
+        "_parallel"
+      ],
+      "sha256": "7cd8328912ac07d9882787936565ef5dac01d9d4cc935079823f8c4beb9547f5",
+      "with_command_bytes": 2489503,
+      "zip_bytes": 2481741
+    },
+    "15": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_regzip27",
+        "_parallel"
+      ],
+      "sha256": "76e6265b0e2aeec61e424535819f650eeadd8329fc0745489e1a8922bdbd1112",
+      "with_command_bytes": 2525606,
+      "zip_bytes": 2517844
+    },
+    "16": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_kp20"
+      ],
+      "sha256": "1c2903df19c08105b2cfd176357012876c4427fa8b832ebfdc45054ef9016a14",
+      "with_command_bytes": 868555,
+      "zip_bytes": 860793
+    },
+    "17": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_kp20"
+      ],
+      "sha256": "3db377ac784939acc1d3a76f1c5c68f7ab15d172f7432b5a1e5544d52bbfae11",
+      "with_command_bytes": 904658,
+      "zip_bytes": 896896
+    },
+    "18": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_kp20"
+      ],
+      "sha256": "8d7a1f47382101145246a46eadda303e7c4907644edf7b345cbe65e4de1cdf03",
+      "with_command_bytes": 1672118,
+      "zip_bytes": 1664356
+    },
+    "19": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_kp20"
+      ],
+      "sha256": "9fece56148d709cc05bf690ab10640994ff82beabdccc8850afb9e5964644f00",
+      "with_command_bytes": 1708221,
+      "zip_bytes": 1700459
+    },
+    "2": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip"
+      ],
+      "sha256": "bcd37a441a3d78f3910c92be63c98e86dcf68797d402320e32b9d8fa8b43d2af",
+      "with_command_bytes": 835261,
+      "zip_bytes": 827499
+    },
+    "20": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip27",
+        "_kp20"
+      ],
+      "sha256": "c0e7e37fe9d1a9f2982bbdf23531b59cbfee2250a4b6e811aa31cdbc04f0a9dd",
+      "with_command_bytes": 1679058,
+      "zip_bytes": 1671296
+    },
+    "21": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip27",
+        "_kp20"
+      ],
+      "sha256": "829296c727b8af3179c50fa3cb48077ea85b8831374fec841159a74abcae3cc3",
+      "with_command_bytes": 1715161,
+      "zip_bytes": 1707399
+    },
+    "22": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_regzip27",
+        "_kp20"
+      ],
+      "sha256": "9cf1b1cfd4477f343073485118c9f7810496706afcdf896d888e826fb194b745",
+      "with_command_bytes": 2482621,
+      "zip_bytes": 2474859
+    },
+    "23": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_regzip27",
+        "_kp20"
+      ],
+      "sha256": "2c8806bb188e5385d49a58d890fab3c821aad2315b41f2a9e0e145243db8fd94",
+      "with_command_bytes": 2518724,
+      "zip_bytes": 2510962
+    },
+    "24": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "18e7a080b4c7365565b86337587b7798d29e8f2a6dd1ae218edc63f893803afd",
+      "with_command_bytes": 1712294,
+      "zip_bytes": 1704532
+    },
+    "25": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "ea4fd8e52439223557f198cc83e285cb0c2d6686e58829eb1464f8b0ad9ed09f",
+      "with_command_bytes": 1748397,
+      "zip_bytes": 1740635
+    },
+    "26": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "e0fe3b969d8bbdc8c31cc583e71e7e194fff768870d04dc53980b83df65a2b63",
+      "with_command_bytes": 2515857,
+      "zip_bytes": 2508095
+    },
+    "27": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "64b524d83f4d8b3be55bc3b102ee0f6cc7877558105faea5c70f2fbebc908236",
+      "with_command_bytes": 2551960,
+      "zip_bytes": 2544198
+    },
+    "28": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip27",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "ab33304e4ef7e57454758c4c2f887b1565ffd44744ea8df5f0222a4023ffe390",
+      "with_command_bytes": 2522797,
+      "zip_bytes": 2515035
+    },
+    "29": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip27",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "431cc241b09b0e73047b2ef846a0ff622ba9833dda6bc8cb43648f71dd3e7e55",
+      "with_command_bytes": 2558900,
+      "zip_bytes": 2551138
+    },
+    "3": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip"
+      ],
+      "sha256": "f91c469acdcf897ad24975014c674c156216afa4af54039eb21704b7184cd70f",
+      "with_command_bytes": 871364,
+      "zip_bytes": 863602
+    },
+    "30": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_regzip27",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "3f05e40714d6e9d1725f9bdc66efc74774ad591b835f36b32ecb72e5e20ade76",
+      "with_command_bytes": 3326360,
+      "zip_bytes": 3318598
+    },
+    "31": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_regzip27",
+        "_parallel",
+        "_kp20"
+      ],
+      "sha256": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+      "with_command_bytes": 3362463,
+      "zip_bytes": 3354701
+    },
+    "4": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip27"
+      ],
+      "sha256": "ea4f460b656956b36373a71c995b5b8f07e00414d3b313f949f390e30e0207ad",
+      "with_command_bytes": 842201,
+      "zip_bytes": 834439
+    },
+    "5": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip27"
+      ],
+      "sha256": "f82bb4c273e134c42519b5346f7f49754df5d6645884d16f8e2b12fffb44a9e8",
+      "with_command_bytes": 878304,
+      "zip_bytes": 870542
+    },
+    "6": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_regzip",
+        "_regzip27"
+      ],
+      "sha256": "c5ec97d76fb990c5355dd0a150b159ab89c643b4a03573b543e73cd5b7020bd8",
+      "with_command_bytes": 1645764,
+      "zip_bytes": 1638002
+    },
+    "7": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_regzip",
+        "_regzip27"
+      ],
+      "sha256": "2d43b276d0f03d1154dc2eb5a3141046e85985b6d9256cc88e6b25ee3e359feb",
+      "with_command_bytes": 1681867,
+      "zip_bytes": 1674105
+    },
+    "8": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_parallel"
+      ],
+      "sha256": "aac58741e087ac14dcb927ca24bd4501f8217c36a20e69acf59b96ffcdba7bc4",
+      "with_command_bytes": 875437,
+      "zip_bytes": 867675
+    },
+    "9": {
+      "members": [
+        "__init__.py",
+        "__main__.py",
+        "archive.py",
+        "core.py",
+        "_native.so",
+        "_classic.so",
+        "_parallel"
+      ],
+      "sha256": "61631380071ada649ed7a6328337f48f55072da0929f4bed56437e8ae166f006",
+      "with_command_bytes": 911540,
+      "zip_bytes": 903778
+    }
+  },
+  "command": "e90f89bdfdff07c8723f2fe6c514389e9a5312e76811f1848fb12cdcba61bdb1",
+  "cpu": 6,
+  "engine": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+  "methods": {
+    "full": {
+      "mask": 31,
+      "recipes": [],
+      "selection": {
+        "cpu_s": 0.007424300000003825,
+        "wall_s": 0.009729553945362568
+      },
+      "software_bytes": 3362463
+    },
+    "selected": {
+      "mask": 1,
+      "recipes": [
+        "gzip-classic-32k"
+      ],
+      "selection": {
+        "cpu_s": 0.04358020000000096,
+        "wall_s": 0.1488169179065153
+      },
+      "software_bytes": 67801
+    }
+  },
+  "packet_sha256": "414070d959d5f8b574cf6bcf7053e6c5429c5fc9933eb1ce08ed04afb46a453c",
+  "prebuild": {
+    "cpu_s": 19.104171100000002,
+    "wall_s": 19.26550675497856
+  },
+  "prepare": {
+    "cpu_s": 12.354409800000003,
+    "wall_s": 12.858443222008646
+  },
+  "receipt": {
+    "action": "prepare",
+    "files": 16,
+    "indexSHA256": "363369b96209707917771f14e068351b41adbee14c14048988061f0e0e3b964c",
+    "metadataBytes": 4636,
+    "originals": 0,
+    "packed": 16,
+    "packetBytes": 4825954,
+    "savedBytes": 5863140,
+    "seconds": 12.743212887085974,
+    "sourceBytes": 10689094
+  },
+  "wire": {
+    "direct": {
+      "bytes": 10690422,
+      "sha256": "5b68de3cf791e02a569b771bf070d12c973262facadf8d1f978e156c8d5d8081"
+    },
+    "full": {
+      "bytes": 8189459,
+      "sha256": "9d553aa67d75ad766f7f2a26be76428d7064a0d995b1538a4e75b8ee1644a17a"
+    },
+    "selected": {
+      "bytes": 4894797,
+      "sha256": "7ae22b651fa82ee08039f9313a555287c79872c896550ebe0dceaad81fe3c29e"
+    }
+  }
+}

@@ -1,0 +1,71 @@
+{
+  "artificial_crx_sha256": "e8231fbe9a5d972327eb17c11e70e71aabe5ab007129c94e1f0b08ce6c37f593",
+  "cases": {
+    "gzip-classic-32k": {
+      "archive_sha256": "f39c81e657d2740fd671161d74f6f27e4237a3256b6a4e22123fae00cd2441b2",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 1,
+      "missing_helper_rejected": true,
+      "source_sha256": "5091ec3656c623152f79aa7ffa488eb3a4be6274e37b8c8da5b52d69a2e6efa9",
+      "subset": true
+    },
+    "gzip-go-1.26.12": {
+      "archive_sha256": "5886dd0f9a76a7255dfbd8d9fd0202f5f086aa4c3f838cb2375b10c3ce2376e9",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 2,
+      "missing_helper_rejected": true,
+      "source_sha256": "37e2c5c6b6fa681877bc52be826c0e460c8b40b5c409b546acabe0808c1bb730",
+      "subset": true
+    },
+    "gzip-go-1.27.5": {
+      "archive_sha256": "8abc5f483a4071276b4a93e99284b813ff7196b15a91eb1696b805a9ac389d2a",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 4,
+      "missing_helper_rejected": true,
+      "source_sha256": "c10db37fe7b6548f9edcf7f32605e15536a2810f765c56a438f62741562ead7a",
+      "subset": true
+    },
+    "gzip-kp-1.20.4": {
+      "archive_sha256": "1ff4bb63627c4f6e488d1359dbc64127d0075af5027b1cde0885564d84992f96",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 16,
+      "missing_helper_rejected": true,
+      "source_sha256": "c10db37fe7b6548f9edcf7f32605e15536a2810f765c56a438f62741562ead7a",
+      "subset": true
+    },
+    "gzip-parallel-1m": {
+      "archive_sha256": "bb248fb6de690cc491ef7130f7964c5ebb1e3ff4d70d8e63e0b0268fa3ac6f32",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 8,
+      "missing_helper_rejected": true,
+      "source_sha256": "6ba7eaa3c0d7b85b5c9deaec73608f7661a7d3570666cdf992c3e3165f7b0568",
+      "subset": true
+    },
+    "gzip-zlib": {
+      "archive_sha256": "64d71ac754e408cfab8438b9dc3cf2505d5fc684795db79109950b20c54b0b63",
+      "crx_without_helpers": true,
+      "full": true,
+      "mask": 0,
+      "missing_helper_rejected": false,
+      "source_sha256": "5091ec3656c623152f79aa7ffa488eb3a4be6274e37b8c8da5b52d69a2e6efa9",
+      "subset": true
+    }
+  },
+  "cpu_s": 21.538203300000003,
+  "tests": [
+    "Object hash",
+    "Object hash",
+    "Object hash",
+    "Object hash",
+    "Object hash",
+    "Unexpected object",
+    "Object recipe"
+  ],
+  "trusted_zip": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+  "wall_s": 22.53644477808848
+}
