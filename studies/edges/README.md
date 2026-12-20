@@ -30,3 +30,16 @@ python tools/edge_analysis.py
 ```
 
 The selector replays the cached classifications by default. On an empty local cache, `python tools/edge_select.py --recheck` will also re-read the prefixes. Full retrieval validates the original hashes and each prefix. Study files at this revision preserve the initial run. The separate delivery comparison uses its own unchanged version 0.3 bytes and thresholds.
+
+## Secondary sample and default choice
+
+**Go for both predictor changes.** After closing the separate 192-site [replication study](../replication/), the preset secondary comparison restored every input in both modes. All 192 mode 127 compressed-file hashes from the Windows run matched the Linux originals. Neither service exceeded the preset 0.1% inflation tolerance.
+
+| Service | Files | Smaller / tied / larger | Before → after in bytes | Total saving | Worst growth | Encode + decode CPU ratio |
+|---|---:|---|---:|---:|---:|---:|
+| BKG | 144 | 15 / 120 / 9 | 242,912,452 → 237,893,228 | 2.066% | 0.0033% | 1.016 |
+| GA | 48 | 6 / 40 / 2 | 82,240,200 → 80,636,924 | 1.950% | 0.00005% | 1.014 |
+
+Most files were unchanged in length. The two settings used 339.89 CPU seconds and 345.93 wall seconds together on Windows. The [secondary table](secondary_by_site.csv) covers the whole earlier panel, independently of the prefix sample. Running `python tools/edge_analysis.py --secondary --check` reconciles the results. A descriptive join to the prior specialist comparison puts the newer payload below the previous minimum on 137/144 BKG files and 46/48 GA files. This secondary join does not replace the earlier measured contest.
+
+Separate cross-platform checks for the 87 primary files passed. Use `python tools/edge_bridge.py`, `node tools/edge_bridge.cjs` and `python tools/edge_bridge.py --restore` with the original code, data and web build to repeat physical file transfers. The native and browser implementations share the numerical C predictor.
