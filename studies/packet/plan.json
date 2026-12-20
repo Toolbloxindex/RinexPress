@@ -1,0 +1,19 @@
+{
+  "run": "rxp-packet",
+  "created_utc": "2026-12-20T20:32:22+00:00",
+  "stage": "pilot",
+  "parent_run": "",
+  "question": "Can a new workstation with plain Node and the distributed browser engine reconstruct a complete second copy, including all difficult literal downloads, in another operating system without compiling any codec or looking up local inputs?",
+  "user_and_decision": "A GNSS analyst needs to exchange a folder of delivered files with exact source names and bytes. Approve only as a private copy and restore demonstration if no file can be lost silently. Source delivery files stay intact.",
+  "closest_work_and_urls": "RinexPress RXP1 f4d7fe2 and package 3dcf720, Hatanaka https://www.gsi.go.jp/common/000045517.pdf . SRNX https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f . This is an operational engineering test.",
+  "novel_difference": "Use the bundled WebAssembly codec through a no-build Node command. Publish each record under a fixed index, fallback to exact source bytes when RXP is not smaller. Include manifest overhead. Require digest checks at both ends and compare recovered files against actual sources independently. Never modify originals.",
+  "data_version_access_and_rights": "Prior 0.3 and 0.4 public samples only. No raw records in the package or repo. Preserve actual private timings and per-file digests.",
+  "ground_truth_and_limitations": "All previously pinned source digests and lengths are required. Independent file comparison after unpack. Byte conservation includes original gzip, manifest and all exceptions. No gains attributed to comparison with competitors in this diagnostic.",
+  "independent_unit_and_split": "First three original IDs within each of seven cohorts (BKG, GA, NSGI, IGN-daily, IGN-hourly, IGN-1Hz, ERGNSS) plus previously known Spanish losses SPAB TALV SMDV. All 24 are reused. Zero independent units. Fixed 0.5.0 mode 129 writer. The three diagnostics must be retained.",
+  "baselines_and_budget": "Direct second copy of downloaded files. Include all record metadata and literal files. Charge full 3dcf720 HTML+command package as additional first-use transfer separately. Time on Windows and Linux including disk. No claim about field throughput or future size.",
+  "primary_metric_and_minimum_effect": "Every original must be recoverable on both platforms. No packet object may exceed the original payload length. Total including manifest must be at least 25% smaller, and total including HTML and command smaller than original. No minimum CPU performance for this engineering decision. Provide approximate wall-clock break-even link rate against direct copy given an already prepared set.",
+  "stop_condition": "Any byte mismatch, clobbering, ignored selected input or undetected corruption stops the feature. Mark inconclusive if a system or the entire panel cannot be tested. No external validation claim even on a full pass.",
+  "negative_control": "Mutate one archive byte, delete an object in a temporary test copy, alter an index row, test a destination collision and unavailable writer or unsupported input, exercise an uncompressible delivery. Positive check using a synthetic file and damaged input rejection. Check original directory digests after all runs.",
+  "cost_ceiling_and_time_limit": "0 CU. Local, no network. One worker, at most 2 GB scratch and 50 minutes elapsed for measurement after functional tests.",
+  "command": "node tools/copy_test.cjs && python tools/copy_study.py --help"
+}
