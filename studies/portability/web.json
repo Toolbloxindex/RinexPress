@@ -1,0 +1,56 @@
+[
+  {
+    "site": "ABMF",
+    "original_sha256": "c55174f4e8f14e18598cc70872a58f835e61b99e89d9d69c7cae0302a9183f18",
+    "payload_sha256": "45e5b0aaf456d17e504175f17be29f5a2526c5ef2f4744a0d5fa72926014e140",
+    "archive_bytes": 2181299,
+    "archive_sha256": "0499ae9e5d1ba3d155d3525606dca2d8cb3119aff41282e2f9fe84a702b7800a",
+    "verified": true,
+    "exact_reference_match": true
+  },
+  {
+    "site": "ABPO",
+    "original_sha256": "0ec192d13d9f2552fafaf00588da6d959747f2c5a67e095d9c94aff846497996",
+    "payload_sha256": "faa0c7dcf3e195d97811120d43c733ce9c329582d80bfb52d8e0bb70bcf8852b",
+    "archive_bytes": 1740068,
+    "archive_sha256": "6ac95d8bbe27d3fd2a135f97bb20adc49ccbf890f3bdbb605437bed3e2c132be",
+    "verified": true,
+    "exact_reference_match": true
+  },
+  {
+    "site": "ACRG",
+    "original_sha256": "238b11fefc775779af0b01e7ca01ac47942095546a429d5906270616d510ddfd",
+    "payload_sha256": "d28739c84751507f2590da1842f0d303a72aa81bb1385afece40d1e9699f46f8",
+    "archive_bytes": 2863442,
+    "archive_sha256": "56aeee47149f99bdbf79fadeaac9fe2029077953852ade9a8a6f34dc17d15b29",
+    "verified": true,
+    "exact_reference_match": true
+  },
+  {
+    "site": "ADIS",
+    "original_sha256": "1806f79e271cbe99bc8cd767c34d509a735b876456928d0c83b6e7d6f53e2eea",
+    "payload_sha256": "8c76bebf622f1ec20c4bf47ef419faa1b92fc8ebc011a250fba8d3a982471243",
+    "archive_bytes": 1476127,
+    "archive_sha256": "e7382c8f928df8c0321975b975df675461b8d38945d8c5c755ad52c71a2ac84f",
+    "verified": true,
+    "exact_reference_match": true
+  },
+  {
+    "site": "AGGO",
+    "original_sha256": "c498235fa943c897d5f1448509a1815c305db0004c529aa076feb83380e35c6e",
+    "payload_sha256": "15c63d8bff890937e1c0db233ad405f96597635961115448168e366e0aaf12c7",
+    "archive_bytes": 2223544,
+    "archive_sha256": "77ff5ca5d35a0f732bbda2b43dac6c7788b6dbf3f9f12f7bd6c05e006793f44d",
+    "verified": true,
+    "exact_reference_match": true
+  },
+  {
+    "site": "AIRA",
+    "original_sha256": "ed311f7b28133c0d1d8facaf06f628408b88a22259b65daec6f77750aa20c1c6",
+    "payload_sha256": "d751518661c6232bf9746185098e43ee54861fa5657722f1489a87a95d9a0361",
+    "archive_bytes": 839686,
+    "archive_sha256": "b206a1e36cd0c7d5a20d345a90e62ac72a7e56bb94cfa49f4c39d82eb98f0a72",
+    "verified": true,
+    "exact_reference_match": true
+  }
+]
