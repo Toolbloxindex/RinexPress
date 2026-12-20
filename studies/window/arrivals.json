@@ -1,0 +1,8706 @@
+[
+  {
+    "id": 0,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.02060606060604,
+      "required_kbps": 16.443098591549298,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.29380234242421,
+      "required_kbps": 7.491094740093036,
+      "in_time": true
+    }
+  },
+  {
+    "id": 1,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 317.5510303030303,
+      "required_kbps": 17.519690140845068,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 155.53055201818182,
+      "required_kbps": 7.967106777716671,
+      "in_time": true
+    }
+  },
+  {
+    "id": 2,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 304.0557575757576,
+      "required_kbps": 16.735633802816903,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.0795473787879,
+      "required_kbps": 7.5896467779839405,
+      "in_time": true
+    }
+  },
+  {
+    "id": 3,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.8860606060606,
+      "required_kbps": 16.377183098591548,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.06598744545454,
+      "required_kbps": 7.428871281591093,
+      "in_time": true
+    }
+  },
+  {
+    "id": 4,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 272.6230303030303,
+      "required_kbps": 14.909436619718308,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.82994371515153,
+      "required_kbps": 6.769447663709536,
+      "in_time": true
+    }
+  },
+  {
+    "id": 5,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.80436363636363,
+      "required_kbps": 14.803774647887323,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.06574876666667,
+      "required_kbps": 6.61209972720339,
+      "in_time": true
+    }
+  },
+  {
+    "id": 6,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 279.6707878787879,
+      "required_kbps": 15.318901408450705,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.08540714545455,
+      "required_kbps": 6.84557605311521,
+      "in_time": true
+    }
+  },
+  {
+    "id": 7,
+    "site": "BVS2",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.30884848484845,
+      "required_kbps": 16.053154929577463,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.93757555454545,
+      "required_kbps": 7.239408307835373,
+      "in_time": true
+    }
+  },
+  {
+    "id": 8,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.99927272727274,
+      "required_kbps": 14.815098591549297,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.17762286363634,
+      "required_kbps": 6.612515660081264,
+      "in_time": true
+    }
+  },
+  {
+    "id": 9,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.5810909090909,
+      "required_kbps": 15.546084507042252,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.92453253030305,
+      "required_kbps": 6.9464550632370345,
+      "in_time": true
+    }
+  },
+  {
+    "id": 10,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.2489696969697,
+      "required_kbps": 16.107774647887325,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.88931753636365,
+      "required_kbps": 7.239411377314894,
+      "in_time": true
+    }
+  },
+  {
+    "id": 11,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.0242424242424,
+      "required_kbps": 15.339436619718308,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.02301572727274,
+      "required_kbps": 6.881442725660355,
+      "in_time": true
+    }
+  },
+  {
+    "id": 12,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 261.20339393939395,
+      "required_kbps": 14.245971830985916,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 126.86269744545456,
+      "required_kbps": 6.313664538864603,
+      "in_time": true
+    }
+  },
+  {
+    "id": 13,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 273.1602424242424,
+      "required_kbps": 14.940647887323944,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.45760372121208,
+      "required_kbps": 6.6945656047211415,
+      "in_time": true
+    }
+  },
+  {
+    "id": 14,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 278.9367272727273,
+      "required_kbps": 15.276253521126762,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.78932969696967,
+      "required_kbps": 6.77755346286913,
+      "in_time": true
+    }
+  },
+  {
+    "id": 15,
+    "site": "STS2",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.0964848484848,
+      "required_kbps": 15.459830985915492,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.22013658181817,
+      "required_kbps": 6.853430031384967,
+      "in_time": true
+    }
+  },
+  {
+    "id": 16,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 261.4084848484848,
+      "required_kbps": 14.257887323943661,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.95900840909087,
+      "required_kbps": 6.436256709370686,
+      "in_time": true
+    }
+  },
+  {
+    "id": 17,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.81333333333333,
+      "required_kbps": 15.44338028169014,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.90339944848486,
+      "required_kbps": 6.958275470517026,
+      "in_time": true
+    }
+  },
+  {
+    "id": 18,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.9459393939394,
+      "required_kbps": 16.554957746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 147.20424456969693,
+      "required_kbps": 7.499225662708486,
+      "in_time": true
+    }
+  },
+  {
+    "id": 19,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 290.24775757575753,
+      "required_kbps": 15.933408450704224,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.3572547242424,
+      "required_kbps": 7.219982406876365,
+      "in_time": true
+    }
+  },
+  {
+    "id": 20,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 272.84945454545453,
+      "required_kbps": 14.922591549295774,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.6948581636363,
+      "required_kbps": 6.654617249585774,
+      "in_time": true
+    }
+  },
+  {
+    "id": 21,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.52460606060606,
+      "required_kbps": 14.787521126760563,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 131.55532188787882,
+      "required_kbps": 6.584580787455619,
+      "in_time": true
+    }
+  },
+  {
+    "id": 22,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 273.8317575757576,
+      "required_kbps": 14.979661971830987,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.88142376363638,
+      "required_kbps": 6.721005284220902,
+      "in_time": true
+    }
+  },
+  {
+    "id": 23,
+    "site": "NMTR",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.1090909090909,
+      "required_kbps": 16.27394366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.24768518484848,
+      "required_kbps": 7.323743056094062,
+      "in_time": true
+    }
+  },
+  {
+    "id": 24,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 387.8870303030303,
+      "required_kbps": 21.60611267605634,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 201.1022851212121,
+      "required_kbps": 10.651942507541358,
+      "in_time": true
+    }
+  },
+  {
+    "id": 25,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 379.82351515151515,
+      "required_kbps": 21.1376338028169,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 195.2547706030303,
+      "required_kbps": 10.308590988374888,
+      "in_time": true
+    }
+  },
+  {
+    "id": 26,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 366.8184242424242,
+      "required_kbps": 20.382056338028168,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.3823125636364,
+      "required_kbps": 9.96365371984703,
+      "in_time": true
+    }
+  },
+  {
+    "id": 27,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 377.09236363636364,
+      "required_kbps": 20.978957746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 193.019834,
+      "required_kbps": 10.177480087032054,
+      "in_time": true
+    }
+  },
+  {
+    "id": 28,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 364.67636363636365,
+      "required_kbps": 20.257605633802818,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.11463699999993,
+      "required_kbps": 9.949339201756777,
+      "in_time": true
+    }
+  },
+  {
+    "id": 29,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 362.2341818181818,
+      "required_kbps": 20.115718309859155,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 185.32908878787885,
+      "required_kbps": 9.725253747286041,
+      "in_time": true
+    }
+  },
+  {
+    "id": 30,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 371.6635151515152,
+      "required_kbps": 20.66354929577465,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.80517773636367,
+      "required_kbps": 9.989057109216608,
+      "in_time": true
+    }
+  },
+  {
+    "id": 31,
+    "site": "STMR",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 354.3064242424242,
+      "required_kbps": 19.65512676056338,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 182.41522027575763,
+      "required_kbps": 9.55642792585706,
+      "in_time": true
+    }
+  },
+  {
+    "id": 32,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 259.43903030303034,
+      "required_kbps": 14.143464788732395,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.40803308787883,
+      "required_kbps": 6.638549792192322,
+      "in_time": true
+    }
+  },
+  {
+    "id": 33,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 268.5221818181818,
+      "required_kbps": 14.67118309859155,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.58479272424245,
+      "required_kbps": 6.8756559954079615,
+      "in_time": true
+    }
+  },
+  {
+    "id": 34,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.73260606060603,
+      "required_kbps": 15.380591549295774,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.02595532121217,
+      "required_kbps": 7.190790514983968,
+      "in_time": true
+    }
+  },
+  {
+    "id": 35,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 267.4846060606061,
+      "required_kbps": 14.610901408450705,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.04694713939398,
+      "required_kbps": 6.906059240871542,
+      "in_time": true
+    }
+  },
+  {
+    "id": 36,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 255.0007272727273,
+      "required_kbps": 13.885605633802818,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.47790193636365,
+      "required_kbps": 6.708298834588099,
+      "in_time": true
+    }
+  },
+  {
+    "id": 37,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.4412121212121,
+      "required_kbps": 14.782676056338028,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.70932327272726,
+      "required_kbps": 7.179459991999698,
+      "in_time": true
+    }
+  },
+  {
+    "id": 38,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.28048484848483,
+      "required_kbps": 15.412422535211267,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.30154109090918,
+      "required_kbps": 7.463082053479168,
+      "in_time": true
+    }
+  },
+  {
+    "id": 39,
+    "site": "MAKS",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 273.86860606060606,
+      "required_kbps": 14.981802816901409,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.50055580909103,
+      "required_kbps": 7.174792335009065,
+      "in_time": true
+    }
+  },
+  {
+    "id": 40,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 261.76969696969695,
+      "required_kbps": 14.278873239436619,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.53432766363642,
+      "required_kbps": 6.819243552476359,
+      "in_time": true
+    }
+  },
+  {
+    "id": 41,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 271.76193939393943,
+      "required_kbps": 14.859408450704226,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.68268783939396,
+      "required_kbps": 7.12373723045064,
+      "in_time": true
+    }
+  },
+  {
+    "id": 42,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.94303030303035,
+      "required_kbps": 16.322394366197184,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 152.94526046666667,
+      "required_kbps": 7.837040428557273,
+      "in_time": true
+    }
+  },
+  {
+    "id": 43,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.830303030303,
+      "required_kbps": 17.30352112676056,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 161.40426447878787,
+      "required_kbps": 8.332124806112896,
+      "in_time": true
+    }
+  },
+  {
+    "id": 44,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 255.30084848484847,
+      "required_kbps": 13.903042253521127,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.39848699090908,
+      "required_kbps": 6.750000541452245,
+      "in_time": true
+    }
+  },
+  {
+    "id": 45,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 269.57575757575756,
+      "required_kbps": 14.732394366197184,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.87535765757576,
+      "required_kbps": 7.160935097541093,
+      "in_time": true
+    }
+  },
+  {
+    "id": 46,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.72363636363633,
+      "required_kbps": 15.08957746478873,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.85035011515157,
+      "required_kbps": 7.371623493014311,
+      "in_time": true
+    }
+  },
+  {
+    "id": 47,
+    "site": "PUYA",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 279.18836363636365,
+      "required_kbps": 15.290873239436621,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.8474875848485,
+      "required_kbps": 7.427332786903458,
+      "in_time": true
+    }
+  },
+  {
+    "id": 48,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 364.0596363636364,
+      "required_kbps": 20.221774647887326,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 176.39641222121207,
+      "required_kbps": 9.19149351276586,
+      "in_time": true
+    }
+  },
+  {
+    "id": 49,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 363.0739393939394,
+      "required_kbps": 20.164507042253522,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 175.4471770787879,
+      "required_kbps": 9.142612120176414,
+      "in_time": true
+    }
+  },
+  {
+    "id": 50,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 342.8780606060606,
+      "required_kbps": 18.991154929577466,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 165.723478739394,
+      "required_kbps": 8.572097754679994,
+      "in_time": true
+    }
+  },
+  {
+    "id": 51,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 355.70181818181817,
+      "required_kbps": 19.736197183098593,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 170.860866030303,
+      "required_kbps": 8.87458575689351,
+      "in_time": true
+    }
+  },
+  {
+    "id": 52,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 363.11612121212124,
+      "required_kbps": 20.166957746478875,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 178.03679591818184,
+      "required_kbps": 9.290362435644017,
+      "in_time": true
+    }
+  },
+  {
+    "id": 53,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 377.7968484848485,
+      "required_kbps": 21.019887323943664,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 186.54184808181816,
+      "required_kbps": 9.799714720871403,
+      "in_time": true
+    }
+  },
+  {
+    "id": 54,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 372.7481212121212,
+      "required_kbps": 20.72656338028169,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 185.0066082909091,
+      "required_kbps": 9.70584915020903,
+      "in_time": true
+    }
+  },
+  {
+    "id": 55,
+    "site": "IRAF",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 350.1347878787879,
+      "required_kbps": 19.41276056338028,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 171.38118019999982,
+      "required_kbps": 8.893587533555094,
+      "in_time": true
+    }
+  },
+  {
+    "id": 56,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "0000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 375.3905454545455,
+      "required_kbps": 20.880084507042255,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 194.14633083636357,
+      "required_kbps": 10.240061876369912,
+      "in_time": true
+    }
+  },
+  {
+    "id": 57,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "0015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 365.1054545454545,
+      "required_kbps": 20.282535211267604,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 186.50673708484848,
+      "required_kbps": 9.780762367950514,
+      "in_time": true
+    }
+  },
+  {
+    "id": 58,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "0030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 367.1093333333333,
+      "required_kbps": 20.398957746478874,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 188.05939549999997,
+      "required_kbps": 9.87939647252431,
+      "in_time": true
+    }
+  },
+  {
+    "id": 59,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "0045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 360.54739393939394,
+      "required_kbps": 20.017718309859156,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 186.30078506969699,
+      "required_kbps": 9.739528355041777,
+      "in_time": true
+    }
+  },
+  {
+    "id": 60,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "1200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 359.4235151515152,
+      "required_kbps": 19.95242253521127,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 184.64093474848477,
+      "required_kbps": 9.682956407806454,
+      "in_time": true
+    }
+  },
+  {
+    "id": 61,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "1215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 351.12242424242424,
+      "required_kbps": 19.470140845070425,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 180.38307215454563,
+      "required_kbps": 9.431339778116808,
+      "in_time": true
+    }
+  },
+  {
+    "id": 62,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "1230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 341.51418181818184,
+      "required_kbps": 18.911915492957746,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 175.00655030000004,
+      "required_kbps": 9.117901257726315,
+      "in_time": true
+    }
+  },
+  {
+    "id": 63,
+    "site": "MTP2",
+    "group": "2026293",
+    "slot": "1245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 339.5694545454545,
+      "required_kbps": 18.798929577464786,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 173.95610349090916,
+      "required_kbps": 9.060052448796025,
+      "in_time": true
+    }
+  },
+  {
+    "id": 68,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 349.5393939393939,
+      "required_kbps": 19.378169014084506,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 181.4506297696969,
+      "required_kbps": 9.499230018044438,
+      "in_time": true
+    }
+  },
+  {
+    "id": 69,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 345.6378181818182,
+      "required_kbps": 19.15149295774648,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 176.14014076666663,
+      "required_kbps": 9.186868567370015,
+      "in_time": true
+    }
+  },
+  {
+    "id": 70,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 340.31466666666665,
+      "required_kbps": 18.842225352112678,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 174.3469697090909,
+      "required_kbps": 9.0781142372991,
+      "in_time": true
+    }
+  },
+  {
+    "id": 71,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 334.2453333333333,
+      "required_kbps": 18.489605633802817,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 170.20684069393945,
+      "required_kbps": 8.839740629455846,
+      "in_time": true
+    }
+  },
+  {
+    "id": 72,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 331.20775757575757,
+      "required_kbps": 18.31312676056338,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 174.67112086060607,
+      "required_kbps": 9.105608511586349,
+      "in_time": true
+    }
+  },
+  {
+    "id": 73,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 351.52096969696964,
+      "required_kbps": 19.493295774647887,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 184.33095555151525,
+      "required_kbps": 9.674929500884907,
+      "in_time": true
+    }
+  },
+  {
+    "id": 74,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 368.3500606060606,
+      "required_kbps": 20.471042253521126,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 193.15046139393928,
+      "required_kbps": 10.183374592349685,
+      "in_time": true
+    }
+  },
+  {
+    "id": 75,
+    "site": "LACA",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 361.64654545454545,
+      "required_kbps": 20.08157746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 190.880679060606,
+      "required_kbps": 10.053082734911124,
+      "in_time": true
+    }
+  },
+  {
+    "id": 76,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 584.9672727272726,
+      "required_kbps": 33.05619718309859,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 251.2170075878789,
+      "required_kbps": 13.596280527991881,
+      "in_time": true
+    }
+  },
+  {
+    "id": 77,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 580.0732121212121,
+      "required_kbps": 32.77185915492958,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 249.8162120363637,
+      "required_kbps": 13.504182234062627,
+      "in_time": true
+    }
+  },
+  {
+    "id": 78,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 576.6201212121213,
+      "required_kbps": 32.57123943661972,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 246.98353408787872,
+      "required_kbps": 13.341116701033759,
+      "in_time": true
+    }
+  },
+  {
+    "id": 79,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 559.0642424242424,
+      "required_kbps": 31.5512676056338,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 239.11406754848494,
+      "required_kbps": 12.881351710642283,
+      "in_time": true
+    }
+  },
+  {
+    "id": 80,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 601.2213333333333,
+      "required_kbps": 34.000535211267604,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 263.2197944484848,
+      "required_kbps": 14.309284964513969,
+      "in_time": true
+    }
+  },
+  {
+    "id": 81,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 620.5158787878788,
+      "required_kbps": 35.12152112676056,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 272.5401752212121,
+      "required_kbps": 14.862160345818829,
+      "in_time": true
+    }
+  },
+  {
+    "id": 82,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 635.3173333333334,
+      "required_kbps": 35.981464788732396,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 279.71125419090913,
+      "required_kbps": 15.289137535922293,
+      "in_time": true
+    }
+  },
+  {
+    "id": 83,
+    "site": "SET1",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 648.0203636363636,
+      "required_kbps": 36.719492957746475,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 285.398896730303,
+      "required_kbps": 15.628923980721998,
+      "in_time": true
+    }
+  },
+  {
+    "id": 84,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 290.66472727272725,
+      "required_kbps": 15.9576338028169,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.55382470909086,
+      "required_kbps": 7.048756809436883,
+      "in_time": true
+    }
+  },
+  {
+    "id": 85,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.7667878787879,
+      "required_kbps": 15.44067605633803,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.76262954545462,
+      "required_kbps": 6.836595085436848,
+      "in_time": true
+    }
+  },
+  {
+    "id": 86,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.2792727272727,
+      "required_kbps": 15.121859154929577,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.85008127272727,
+      "required_kbps": 6.658763009781032,
+      "in_time": true
+    }
+  },
+  {
+    "id": 87,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 258.9202424242425,
+      "required_kbps": 14.113323943661973,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 124.85172968181817,
+      "required_kbps": 6.190033221486733,
+      "in_time": true
+    }
+  },
+  {
+    "id": 88,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.77987878787883,
+      "required_kbps": 16.254816901408454,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.4301514818181,
+      "required_kbps": 7.328549530532936,
+      "in_time": true
+    }
+  },
+  {
+    "id": 89,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 304.1469090909091,
+      "required_kbps": 16.74092957746479,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.22264901818187,
+      "required_kbps": 7.55020916109542,
+      "in_time": true
+    }
+  },
+  {
+    "id": 90,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 330.8169696969697,
+      "required_kbps": 18.290422535211267,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 161.01577851515148,
+      "required_kbps": 8.30621135072145,
+      "in_time": true
+    }
+  },
+  {
+    "id": 91,
+    "site": "GAPC",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 324.79563636363633,
+      "required_kbps": 17.940591549295775,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.71080002424253,
+      "required_kbps": 8.111069307212189,
+      "in_time": true
+    }
+  },
+  {
+    "id": 92,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 363.3338181818182,
+      "required_kbps": 20.179605633802815,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.9754534151516,
+      "required_kbps": 9.647266335353544,
+      "in_time": true
+    }
+  },
+  {
+    "id": 93,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 366.9837575757576,
+      "required_kbps": 20.391661971830985,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 187.04422909696967,
+      "required_kbps": 9.826439516961333,
+      "in_time": true
+    }
+  },
+  {
+    "id": 94,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 368.7917575757576,
+      "required_kbps": 20.496704225352115,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 190.39698029393975,
+      "required_kbps": 10.023601492514619,
+      "in_time": true
+    }
+  },
+  {
+    "id": 95,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 396.62690909090907,
+      "required_kbps": 22.11388732394366,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 203.68401580000003,
+      "required_kbps": 10.802341034392843,
+      "in_time": true
+    }
+  },
+  {
+    "id": 96,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 376.3961212121212,
+      "required_kbps": 20.938507042253523,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 195.8624749303031,
+      "required_kbps": 10.338321824106096,
+      "in_time": true
+    }
+  },
+  {
+    "id": 97,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 371.9117575757576,
+      "required_kbps": 20.677971830985914,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 193.84128137575766,
+      "required_kbps": 10.2311091353541,
+      "in_time": true
+    }
+  },
+  {
+    "id": 98,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 369.21987878787877,
+      "required_kbps": 20.52157746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 191.57737447878807,
+      "required_kbps": 10.093911527843044,
+      "in_time": true
+    }
+  },
+  {
+    "id": 99,
+    "site": "EOST",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 389.17915151515155,
+      "required_kbps": 21.68118309859155,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 201.44492412727294,
+      "required_kbps": 10.675030550146335,
+      "in_time": true
+    }
+  },
+  {
+    "id": 100,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.6397575757575,
+      "required_kbps": 15.08470422535211,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.44529169696995,
+      "required_kbps": 6.747569342082577,
+      "in_time": true
+    }
+  },
+  {
+    "id": 101,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.4938181818182,
+      "required_kbps": 15.076225352112676,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.66855723939364,
+      "required_kbps": 6.762499881550409,
+      "in_time": true
+    }
+  },
+  {
+    "id": 102,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 257.81042424242423,
+      "required_kbps": 14.048845070422535,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 125.00664917878781,
+      "required_kbps": 6.203488786894505,
+      "in_time": true
+    }
+  },
+  {
+    "id": 103,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 267.96169696969696,
+      "required_kbps": 14.63861971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 129.5609693515153,
+      "required_kbps": 6.473121784754629,
+      "in_time": true
+    }
+  },
+  {
+    "id": 104,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.2659393939394,
+      "required_kbps": 16.341154929577463,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.18242238484862,
+      "required_kbps": 7.379636452864151,
+      "in_time": true
+    }
+  },
+  {
+    "id": 105,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.5648484848485,
+      "required_kbps": 16.068028169014084,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.98978149696944,
+      "required_kbps": 7.253001413409808,
+      "in_time": true
+    }
+  },
+  {
+    "id": 106,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.9250909090909,
+      "required_kbps": 17.018535211267608,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.05145087878788,
+      "required_kbps": 7.709468171462184,
+      "in_time": true
+    }
+  },
+  {
+    "id": 107,
+    "site": "AICI",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.8901818181818,
+      "required_kbps": 17.016507042253522,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.81247015757555,
+      "required_kbps": 7.759813766299788,
+      "in_time": true
+    }
+  },
+  {
+    "id": 108,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 325.77648484848487,
+      "required_kbps": 17.997577464788733,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 165.1953142787878,
+      "required_kbps": 8.546479649813655,
+      "in_time": true
+    }
+  },
+  {
+    "id": 109,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 329.92533333333336,
+      "required_kbps": 18.23861971830986,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 166.83647074545456,
+      "required_kbps": 8.645597678061787,
+      "in_time": true
+    }
+  },
+  {
+    "id": 110,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 326.05187878787876,
+      "required_kbps": 18.01357746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 165.8306201363639,
+      "required_kbps": 8.581762063444613,
+      "in_time": true
+    }
+  },
+  {
+    "id": 111,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 330.39272727272726,
+      "required_kbps": 18.265774647887323,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 167.83068376969683,
+      "required_kbps": 8.692350519166432,
+      "in_time": true
+    }
+  },
+  {
+    "id": 112,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 341.3629090909091,
+      "required_kbps": 18.90312676056338,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 176.62338919696947,
+      "required_kbps": 9.216731899919965,
+      "in_time": true
+    }
+  },
+  {
+    "id": 113,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 335.5224242424242,
+      "required_kbps": 18.563802816901408,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 172.25489269999983,
+      "required_kbps": 8.963148904060647,
+      "in_time": true
+    }
+  },
+  {
+    "id": 114,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 348.21333333333337,
+      "required_kbps": 19.30112676056338,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 180.2845045999999,
+      "required_kbps": 9.43411967711939,
+      "in_time": true
+    }
+  },
+  {
+    "id": 115,
+    "site": "ERCK",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 346.0295757575758,
+      "required_kbps": 19.17425352112676,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 179.65428996666685,
+      "required_kbps": 9.391249345998215,
+      "in_time": true
+    }
+  },
+  {
+    "id": 116,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.758303030303,
+      "required_kbps": 15.846873239436619,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.9598240818187,
+      "required_kbps": 7.138354115501741,
+      "in_time": true
+    }
+  },
+  {
+    "id": 117,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 284.38206060606063,
+      "required_kbps": 15.592619718309859,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.9089243212122,
+      "required_kbps": 6.9592542812125195,
+      "in_time": true
+    }
+  },
+  {
+    "id": 118,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 264.33696969696973,
+      "required_kbps": 14.428028169014086,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.45970762727302,
+      "required_kbps": 6.4044841181825936,
+      "in_time": true
+    }
+  },
+  {
+    "id": 119,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 264.7330909090909,
+      "required_kbps": 14.451042253521125,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.49730653939372,
+      "required_kbps": 6.406931697521733,
+      "in_time": true
+    }
+  },
+  {
+    "id": 120,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.41575757575754,
+      "required_kbps": 16.001267605633803,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.51772710908995,
+      "required_kbps": 7.22268928006524,
+      "in_time": true
+    }
+  },
+  {
+    "id": 121,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.585696969697,
+      "required_kbps": 17.347408450704226,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.3209851151515,
+      "required_kbps": 7.911729527044277,
+      "in_time": true
+    }
+  },
+  {
+    "id": 122,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 333.7391515151515,
+      "required_kbps": 18.46019718309859,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 162.89841526363622,
+      "required_kbps": 8.415059772589387,
+      "in_time": true
+    }
+  },
+  {
+    "id": 123,
+    "site": "NOGT",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 328.6846060606061,
+      "required_kbps": 18.166535211267608,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 159.26955249090912,
+      "required_kbps": 8.204507315642463,
+      "in_time": true
+    }
+  },
+  {
+    "id": 124,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "0300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 257.6184242424242,
+      "required_kbps": 14.03769014084507,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 259.7662917575758,
+      "required_kbps": 14.149161912518519,
+      "in_time": true
+    }
+  },
+  {
+    "id": 125,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "0315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 232.85624242424242,
+      "required_kbps": 12.599042253521127,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 116.55200764545435,
+      "required_kbps": 5.724516978029445,
+      "in_time": true
+    }
+  },
+  {
+    "id": 126,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "0330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 232.21527272727275,
+      "required_kbps": 12.561802816901409,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 116.46868326969701,
+      "required_kbps": 5.721294333200217,
+      "in_time": true
+    }
+  },
+  {
+    "id": 127,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "0345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 258.67927272727275,
+      "required_kbps": 14.099323943661972,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 130.26350033636368,
+      "required_kbps": 6.523213384737191,
+      "in_time": true
+    }
+  },
+  {
+    "id": 128,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "1500",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 271.1650909090909,
+      "required_kbps": 14.824732394366197,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.77554720000006,
+      "required_kbps": 7.072224115945312,
+      "in_time": true
+    }
+  },
+  {
+    "id": 129,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "1515",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 250.75781818181818,
+      "required_kbps": 13.639098591549295,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.3053801757577,
+      "required_kbps": 6.411910677029973,
+      "in_time": true
+    }
+  },
+  {
+    "id": 130,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "1530",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 265.113696969697,
+      "required_kbps": 14.473154929577465,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.2167379151516,
+      "required_kbps": 6.863437248273585,
+      "in_time": true
+    }
+  },
+  {
+    "id": 131,
+    "site": "CHTL",
+    "group": "2026300",
+    "slot": "1545",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.3340606060606,
+      "required_kbps": 14.311661971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.78996335454556,
+      "required_kbps": 6.790228989427043,
+      "in_time": true
+    }
+  },
+  {
+    "id": 132,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.9292121212121,
+      "required_kbps": 16.147295774647887,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.51848386666654,
+      "required_kbps": 7.289694602984411,
+      "in_time": true
+    }
+  },
+  {
+    "id": 133,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.2104242424242,
+      "required_kbps": 15.117859154929576,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.27781881515153,
+      "required_kbps": 6.804699183030832,
+      "in_time": true
+    }
+  },
+  {
+    "id": 134,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.46472727272726,
+      "required_kbps": 16.12030985915493,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.47091146060635,
+      "required_kbps": 7.337697139209773,
+      "in_time": true
+    }
+  },
+  {
+    "id": 135,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.705696969697,
+      "required_kbps": 16.83149295774648,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.74880115757574,
+      "required_kbps": 7.706371874265647,
+      "in_time": true
+    }
+  },
+  {
+    "id": 136,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 269.0012121212121,
+      "required_kbps": 14.699014084507043,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 131.51342484242394,
+      "required_kbps": 6.58524286965489,
+      "in_time": true
+    }
+  },
+  {
+    "id": 137,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 277.6654545454545,
+      "required_kbps": 15.202394366197181,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.78733198484875,
+      "required_kbps": 6.774864882118728,
+      "in_time": true
+    }
+  },
+  {
+    "id": 138,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.6031515151515,
+      "required_kbps": 14.792084507042254,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.39267972727245,
+      "required_kbps": 6.623654789305921,
+      "in_time": true
+    }
+  },
+  {
+    "id": 139,
+    "site": "AGDS",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 244.99975757575757,
+      "required_kbps": 13.30456338028169,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 119.83061914848471,
+      "required_kbps": 5.909271863765365,
+      "in_time": true
+    }
+  },
+  {
+    "id": 140,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 326.2627878787879,
+      "required_kbps": 18.025830985915494,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 167.25310347878715,
+      "required_kbps": 8.619824576788353,
+      "in_time": true
+    }
+  },
+  {
+    "id": 141,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 323.13551515151516,
+      "required_kbps": 17.844140845070424,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 164.8375913575756,
+      "required_kbps": 8.498263916060004,
+      "in_time": true
+    }
+  },
+  {
+    "id": 142,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 340.37430303030305,
+      "required_kbps": 18.845690140845072,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 171.93336518484853,
+      "required_kbps": 8.937428844337777,
+      "in_time": true
+    }
+  },
+  {
+    "id": 143,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 360.28072727272723,
+      "required_kbps": 20.002225352112674,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.89230982424252,
+      "required_kbps": 9.639610995480004,
+      "in_time": true
+    }
+  },
+  {
+    "id": 144,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.75442424242425,
+      "required_kbps": 17.241014084507043,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 160.3367338212122,
+      "required_kbps": 8.262561297209428,
+      "in_time": true
+    }
+  },
+  {
+    "id": 145,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.0196363636363,
+      "required_kbps": 16.326845070422532,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 152.1251228121212,
+      "required_kbps": 7.7963579734038655,
+      "in_time": true
+    }
+  },
+  {
+    "id": 146,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.112,
+      "required_kbps": 16.50650704225352,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.43392056666687,
+      "required_kbps": 7.865067027084854,
+      "in_time": true
+    }
+  },
+  {
+    "id": 147,
+    "site": "BANN",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.3207272727273,
+      "required_kbps": 16.69292957746479,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 155.18440421212097,
+      "required_kbps": 7.970479958755716,
+      "in_time": true
+    }
+  },
+  {
+    "id": 148,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.08193939393936,
+      "required_kbps": 15.110394366197182,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.44230186666647,
+      "required_kbps": 6.868395580206755,
+      "in_time": true
+    }
+  },
+  {
+    "id": 149,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.7054545454546,
+      "required_kbps": 16.192394366197185,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.4719783121215,
+      "required_kbps": 7.396880107199902,
+      "in_time": true
+    }
+  },
+  {
+    "id": 150,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.270303030303,
+      "required_kbps": 16.457605633802817,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.3161235999998,
+      "required_kbps": 7.501396348003984,
+      "in_time": true
+    }
+  },
+  {
+    "id": 151,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 306.24630303030307,
+      "required_kbps": 16.862901408450707,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.5868730969699,
+      "required_kbps": 7.75066724053917,
+      "in_time": true
+    }
+  },
+  {
+    "id": 152,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.8404848484849,
+      "required_kbps": 16.025943661971834,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.0780646424244,
+      "required_kbps": 7.2574476698144466,
+      "in_time": true
+    }
+  },
+  {
+    "id": 153,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 287.7265454545455,
+      "required_kbps": 15.78692957746479,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.96461862121208,
+      "required_kbps": 7.134847626190001,
+      "in_time": true
+    }
+  },
+  {
+    "id": 154,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.0751515151515,
+      "required_kbps": 15.458591549295774,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.03452751515186,
+      "required_kbps": 6.9433402494481715,
+      "in_time": true
+    }
+  },
+  {
+    "id": 155,
+    "site": "BAPI",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.4838787878788,
+      "required_kbps": 14.320366197183098,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.637042381818,
+      "required_kbps": 6.408485239332546,
+      "in_time": true
+    }
+  },
+  {
+    "id": 156,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.42472727272724,
+      "required_kbps": 15.362704225352113,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.51061430000004,
+      "required_kbps": 6.978811708380795,
+      "in_time": true
+    }
+  },
+  {
+    "id": 157,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.5313939393939,
+      "required_kbps": 16.64707042253521,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.84784745757582,
+      "required_kbps": 7.593765179537906,
+      "in_time": true
+    }
+  },
+  {
+    "id": 158,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.71175757575753,
+      "required_kbps": 17.238535211267603,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.11170413030317,
+      "required_kbps": 7.892885446958583,
+      "in_time": true
+    }
+  },
+  {
+    "id": 159,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 321.74448484848483,
+      "required_kbps": 17.76332394366197,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.23196092121208,
+      "required_kbps": 8.079944419567434,
+      "in_time": true
+    }
+  },
+  {
+    "id": 160,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 289.2193939393939,
+      "required_kbps": 15.873661971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.23059232424222,
+      "required_kbps": 7.206646299740601,
+      "in_time": true
+    }
+  },
+  {
+    "id": 161,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.4082424242424,
+      "required_kbps": 15.36174647887324,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.9504833787876,
+      "required_kbps": 6.903799144622327,
+      "in_time": true
+    }
+  },
+  {
+    "id": 162,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 252.6889696969697,
+      "required_kbps": 13.751295774647888,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 124.09319558787854,
+      "required_kbps": 6.152049645685277,
+      "in_time": true
+    }
+  },
+  {
+    "id": 163,
+    "site": "ANDE",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 247.8947878787879,
+      "required_kbps": 13.472760563380282,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 122.31682758484862,
+      "required_kbps": 6.050582652130048,
+      "in_time": true
+    }
+  },
+  {
+    "id": 164,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.875393939394,
+      "required_kbps": 15.098394366197185,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.88962411818179,
+      "required_kbps": 6.838890345193572,
+      "in_time": true
+    }
+  },
+  {
+    "id": 165,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.5612121212121,
+      "required_kbps": 16.24211267605634,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.96671536363618,
+      "required_kbps": 7.428640828568863,
+      "in_time": true
+    }
+  },
+  {
+    "id": 166,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.1815757575758,
+      "required_kbps": 16.452450704225352,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.71874204848507,
+      "required_kbps": 7.529158258058144,
+      "in_time": true
+    }
+  },
+  {
+    "id": 167,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.52630303030304,
+      "required_kbps": 17.169661971830987,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.35680936060646,
+      "required_kbps": 7.916712894918617,
+      "in_time": true
+    }
+  },
+  {
+    "id": 168,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.64315151515154,
+      "required_kbps": 16.13067605633803,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.8840069878787,
+      "required_kbps": 7.303193768635003,
+      "in_time": true
+    }
+  },
+  {
+    "id": 169,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.6130909090909,
+      "required_kbps": 15.54794366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.87041513939369,
+      "required_kbps": 7.012351496361265,
+      "in_time": true
+    }
+  },
+  {
+    "id": 170,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.6812121212121,
+      "required_kbps": 15.145211267605633,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.5770315606058,
+      "required_kbps": 6.822525872100866,
+      "in_time": true
+    }
+  },
+  {
+    "id": 171,
+    "site": "BAUG",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 255.04436363636364,
+      "required_kbps": 13.888140845070422,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 124.34161769696956,
+      "required_kbps": 6.167424802470059,
+      "in_time": true
+    }
+  },
+  {
+    "id": 172,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 287.1738181818182,
+      "required_kbps": 15.754816901408452,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.06740642121198,
+      "required_kbps": 7.164645205990365,
+      "in_time": true
+    }
+  },
+  {
+    "id": 173,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.9827878787879,
+      "required_kbps": 15.395126760563382,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.37647062424247,
+      "required_kbps": 6.984991700830288,
+      "in_time": true
+    }
+  },
+  {
+    "id": 174,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.86739393939393,
+      "required_kbps": 16.318,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.90657303939383,
+      "required_kbps": 7.493115628594019,
+      "in_time": true
+    }
+  },
+  {
+    "id": 175,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.9369696969697,
+      "required_kbps": 16.84492957746479,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.23440727575755,
+      "required_kbps": 7.729112997136853,
+      "in_time": true
+    }
+  },
+  {
+    "id": 176,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 271.27709090909093,
+      "required_kbps": 14.831239436619718,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.26154300303062,
+      "required_kbps": 6.674954546669136,
+      "in_time": true
+    }
+  },
+  {
+    "id": 177,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 269.4555151515151,
+      "required_kbps": 14.725408450704224,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 131.54417277878778,
+      "required_kbps": 6.579325537190679,
+      "in_time": true
+    }
+  },
+  {
+    "id": 178,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 272.1900606060606,
+      "required_kbps": 14.884281690140847,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.0317767333332,
+      "required_kbps": 6.616188432551194,
+      "in_time": true
+    }
+  },
+  {
+    "id": 179,
+    "site": "AGN2",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 245.37260606060607,
+      "required_kbps": 13.326225352112676,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 119.02416420909104,
+      "required_kbps": 5.8625891190337,
+      "in_time": true
+    }
+  },
+  {
+    "id": 180,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 307.9864242424242,
+      "required_kbps": 16.964,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.05579961818165,
+      "required_kbps": 8.075852079125266,
+      "in_time": true
+    }
+  },
+  {
+    "id": 181,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.6550303030303,
+      "required_kbps": 17.583830985915494,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 162.47255332424243,
+      "required_kbps": 8.380383743134574,
+      "in_time": true
+    }
+  },
+  {
+    "id": 182,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.8441212121212,
+      "required_kbps": 16.20045070422535,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 151.84652266969707,
+      "required_kbps": 7.750627781691076,
+      "in_time": true
+    }
+  },
+  {
+    "id": 183,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.072,
+      "required_kbps": 15.516507042253522,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.93862233333368,
+      "required_kbps": 7.350256320827671,
+      "in_time": true
+    }
+  },
+  {
+    "id": 184,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 260.8785454545455,
+      "required_kbps": 14.227098591549296,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.7308800848481,
+      "required_kbps": 6.832077358959181,
+      "in_time": true
+    }
+  },
+  {
+    "id": 185,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 273.9204848484849,
+      "required_kbps": 14.98481690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.03265772727275,
+      "required_kbps": 7.264342375742392,
+      "in_time": true
+    }
+  },
+  {
+    "id": 186,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 259.3008484848485,
+      "required_kbps": 14.135436619718309,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.86647814242406,
+      "required_kbps": 6.896650487104193,
+      "in_time": true
+    }
+  },
+  {
+    "id": 187,
+    "site": "AUBU",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 239.5277575757576,
+      "required_kbps": 12.986647887323944,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 124.28619045454563,
+      "required_kbps": 6.175537746011984,
+      "in_time": true
+    }
+  },
+  {
+    "id": 188,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "0600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 278.9027878787879,
+      "required_kbps": 15.274281690140844,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.65122878484823,
+      "required_kbps": 6.996618312452943,
+      "in_time": true
+    }
+  },
+  {
+    "id": 189,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "0615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.71369696969697,
+      "required_kbps": 16.076676056338027,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.07853959393958,
+      "required_kbps": 7.373678740135317,
+      "in_time": true
+    }
+  },
+  {
+    "id": 190,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "0630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.20339393939395,
+      "required_kbps": 16.453718309859156,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 149.32962788484852,
+      "required_kbps": 7.597912835746539,
+      "in_time": true
+    }
+  },
+  {
+    "id": 191,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "0645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.1258181818182,
+      "required_kbps": 16.79780281690141,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.94453910606086,
+      "required_kbps": 7.70926422356235,
+      "in_time": true
+    }
+  },
+  {
+    "id": 192,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "1800",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.5556363636363,
+      "required_kbps": 15.835098591549295,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.03678018181824,
+      "required_kbps": 7.234267190069325,
+      "in_time": true
+    }
+  },
+  {
+    "id": 193,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "1815",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 285.2349090909091,
+      "required_kbps": 15.642169014084507,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.58349313030317,
+      "required_kbps": 7.113818391932876,
+      "in_time": true
+    }
+  },
+  {
+    "id": 194,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "1830",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.4688484848485,
+      "required_kbps": 14.784281690140844,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.63139615151516,
+      "required_kbps": 6.698380380529931,
+      "in_time": true
+    }
+  },
+  {
+    "id": 195,
+    "site": "LHGE",
+    "group": "2026313",
+    "slot": "1845",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 258.72630303030303,
+      "required_kbps": 14.102056338028168,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 128.4160428757579,
+      "required_kbps": 6.407535391664942,
+      "in_time": true
+    }
+  },
+  {
+    "id": 200,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.5512727272727,
+      "required_kbps": 16.532028169014083,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.99906778181787,
+      "required_kbps": 7.5889609555279245,
+      "in_time": true
+    }
+  },
+  {
+    "id": 201,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.5435151515151,
+      "required_kbps": 15.834394366197182,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.05172940303066,
+      "required_kbps": 7.194836508341327,
+      "in_time": true
+    }
+  },
+  {
+    "id": 202,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.7551515151515,
+      "required_kbps": 16.25338028169014,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.5555507060602,
+      "required_kbps": 7.507754741478519,
+      "in_time": true
+    }
+  },
+  {
+    "id": 203,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.3670303030303,
+      "required_kbps": 16.172732394366196,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.88662598181793,
+      "required_kbps": 7.359364088908246,
+      "in_time": true
+    }
+  },
+  {
+    "id": 204,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 324.3156363636363,
+      "required_kbps": 17.912704225352112,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 159.51814920909075,
+      "required_kbps": 8.198329165562699,
+      "in_time": true
+    }
+  },
+  {
+    "id": 205,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.89236363636365,
+      "required_kbps": 17.19092957746479,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.7109678696981,
+      "required_kbps": 7.868382657691667,
+      "in_time": true
+    }
+  },
+  {
+    "id": 206,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 306.4610909090909,
+      "required_kbps": 16.87538028169014,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.0489070393939,
+      "required_kbps": 7.776546099583707,
+      "in_time": true
+    }
+  },
+  {
+    "id": 207,
+    "site": "ATH2",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.3667878787879,
+      "required_kbps": 17.392788732394365,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.43853789090883,
+      "required_kbps": 8.03082325900778,
+      "in_time": true
+    }
+  },
+  {
+    "id": 208,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.5735757575758,
+      "required_kbps": 16.068535211267605,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.3639353090914,
+      "required_kbps": 7.328102790318087,
+      "in_time": true
+    }
+  },
+  {
+    "id": 209,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.62109090909087,
+      "required_kbps": 15.490309859154928,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.657950733333,
+      "required_kbps": 7.05597328606377,
+      "in_time": true
+    }
+  },
+  {
+    "id": 210,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.32533333333333,
+      "required_kbps": 16.054112676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.44389985454552,
+      "required_kbps": 7.333387852818204,
+      "in_time": true
+    }
+  },
+  {
+    "id": 211,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 285.9626666666667,
+      "required_kbps": 15.684450704225352,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.69177306666649,
+      "required_kbps": 7.109742027301941,
+      "in_time": true
+    }
+  },
+  {
+    "id": 212,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 310.0349090909091,
+      "required_kbps": 17.08301408450704,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.4233108848487,
+      "required_kbps": 7.792493378231549,
+      "in_time": true
+    }
+  },
+  {
+    "id": 213,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.41575757575754,
+      "required_kbps": 16.466056338028167,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.52266100606107,
+      "required_kbps": 7.518686418226674,
+      "in_time": true
+    }
+  },
+  {
+    "id": 214,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.42303030303026,
+      "required_kbps": 16.582676056338027,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.4158290818182,
+      "required_kbps": 7.625211929715787,
+      "in_time": true
+    }
+  },
+  {
+    "id": 215,
+    "site": "AMNS",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.82521212121213,
+      "required_kbps": 16.664140845070424,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.49303740909082,
+      "required_kbps": 7.626531429482062,
+      "in_time": true
+    }
+  },
+  {
+    "id": 216,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.74012121212127,
+      "required_kbps": 16.02011267605634,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.79377464848497,
+      "required_kbps": 7.283888504631966,
+      "in_time": true
+    }
+  },
+  {
+    "id": 217,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.9687272727273,
+      "required_kbps": 15.510507042253522,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.74955087272707,
+      "required_kbps": 7.0524582615323315,
+      "in_time": true
+    }
+  },
+  {
+    "id": 218,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.6332121212121,
+      "required_kbps": 16.304394366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.86034152424259,
+      "required_kbps": 7.407544559795174,
+      "in_time": true
+    }
+  },
+  {
+    "id": 219,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 284.04460606060604,
+      "required_kbps": 15.573014084507042,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.4615119606057,
+      "required_kbps": 7.048037398365293,
+      "in_time": true
+    }
+  },
+  {
+    "id": 220,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.39127272727274,
+      "required_kbps": 16.987521126760562,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.67011652424256,
+      "required_kbps": 7.685915850497577,
+      "in_time": true
+    }
+  },
+  {
+    "id": 221,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.5229090909091,
+      "required_kbps": 16.472281690140843,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.81173425757532,
+      "required_kbps": 7.474440938042798,
+      "in_time": true
+    }
+  },
+  {
+    "id": 222,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.26351515151515,
+      "required_kbps": 16.689605633802817,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.66062182121263,
+      "required_kbps": 7.574792796482294,
+      "in_time": true
+    }
+  },
+  {
+    "id": 223,
+    "site": "BVOI",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.85066666666665,
+      "required_kbps": 16.723718309859155,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.8259076575754,
+      "required_kbps": 7.5906252029792345,
+      "in_time": true
+    }
+  },
+  {
+    "id": 224,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 99.3730909090909,
+      "required_kbps": 4.843859154929577,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 56.375618960606964,
+      "required_kbps": 2.265017508538675,
+      "in_time": true
+    }
+  },
+  {
+    "id": 225,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 102.23757575757577,
+      "required_kbps": 5.010281690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 58.3000966818187,
+      "required_kbps": 2.378501690495103,
+      "in_time": true
+    }
+  },
+  {
+    "id": 226,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 103.81915151515152,
+      "required_kbps": 5.102169014084508,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 59.02580226666647,
+      "required_kbps": 2.4160712670662114,
+      "in_time": true
+    }
+  },
+  {
+    "id": 227,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 104.84848484848484,
+      "required_kbps": 5.161971830985915,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 59.79425461818149,
+      "required_kbps": 2.471273467042006,
+      "in_time": true
+    }
+  },
+  {
+    "id": 228,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 123.81236363636364,
+      "required_kbps": 6.263746478873239,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 68.71719254545445,
+      "required_kbps": 2.9784401960424494,
+      "in_time": true
+    }
+  },
+  {
+    "id": 229,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 119.2470303030303,
+      "required_kbps": 5.998507042253522,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 66.97668416666673,
+      "required_kbps": 2.8715522017147324,
+      "in_time": true
+    }
+  },
+  {
+    "id": 230,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 118.07466666666666,
+      "required_kbps": 5.930394366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 66.39883781212066,
+      "required_kbps": 2.844112175879823,
+      "in_time": true
+    }
+  },
+  {
+    "id": 231,
+    "site": "TLA2",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 123.8370909090909,
+      "required_kbps": 6.265183098591549,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 68.890244227273,
+      "required_kbps": 2.986678838932963,
+      "in_time": true
+    }
+  },
+  {
+    "id": 232,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.63563636363637,
+      "required_kbps": 16.188338028169014,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.5181112424246,
+      "required_kbps": 7.3328391607755,
+      "in_time": true
+    }
+  },
+  {
+    "id": 233,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.9001212121212,
+      "required_kbps": 16.029408450704224,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.9853113000005,
+      "required_kbps": 7.254965576509336,
+      "in_time": true
+    }
+  },
+  {
+    "id": 234,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.19175757575755,
+      "required_kbps": 16.569239436619718,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 147.91911838787854,
+      "required_kbps": 7.532093950923327,
+      "in_time": true
+    }
+  },
+  {
+    "id": 235,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 286.6603636363636,
+      "required_kbps": 15.724985915492956,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.36016913030278,
+      "required_kbps": 7.091514864112634,
+      "in_time": true
+    }
+  },
+  {
+    "id": 236,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 316.77672727272727,
+      "required_kbps": 17.474704225352113,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 155.57784458787873,
+      "required_kbps": 7.955537050165414,
+      "in_time": true
+    }
+  },
+  {
+    "id": 237,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 307.1272727272727,
+      "required_kbps": 16.914084507042254,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.6237642969699,
+      "required_kbps": 7.689454398062765,
+      "in_time": true
+    }
+  },
+  {
+    "id": 238,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 298.3258181818182,
+      "required_kbps": 16.402732394366197,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.16651303939403,
+      "required_kbps": 7.485656397490884,
+      "in_time": true
+    }
+  },
+  {
+    "id": 239,
+    "site": "CHPO",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 310.0911515151515,
+      "required_kbps": 17.086281690140844,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.25186135454555,
+      "required_kbps": 7.825907038958092,
+      "in_time": true
+    }
+  },
+  {
+    "id": 240,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.47830303030304,
+      "required_kbps": 16.237295774647887,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.90701689090906,
+      "required_kbps": 7.354055728260212,
+      "in_time": true
+    }
+  },
+  {
+    "id": 241,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 279.0128484848485,
+      "required_kbps": 15.280676056338029,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.57359668484855,
+      "required_kbps": 6.929512286671142,
+      "in_time": true
+    }
+  },
+  {
+    "id": 242,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 264.88048484848485,
+      "required_kbps": 14.459605633802818,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 131.32829349697,
+      "required_kbps": 6.56214492757528,
+      "in_time": true
+    }
+  },
+  {
+    "id": 243,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 263.0739393939394,
+      "required_kbps": 14.354647887323942,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 129.7799035363636,
+      "required_kbps": 6.4783520042755285,
+      "in_time": true
+    }
+  },
+  {
+    "id": 244,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.2412121212121,
+      "required_kbps": 17.269295774647887,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.044469675757,
+      "required_kbps": 7.837747321629668,
+      "in_time": true
+    }
+  },
+  {
+    "id": 245,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.44533333333334,
+      "required_kbps": 16.23538028169014,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.30519338484874,
+      "required_kbps": 7.437924577050745,
+      "in_time": true
+    }
+  },
+  {
+    "id": 246,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.7493333333333,
+      "required_kbps": 16.36923943661972,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 148.396278084849,
+      "required_kbps": 7.558819051677164,
+      "in_time": true
+    }
+  },
+  {
+    "id": 247,
+    "site": "BRTM",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 298.17018181818185,
+      "required_kbps": 16.39369014084507,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 147.70992980909088,
+      "required_kbps": 7.528812678228021,
+      "in_time": true
+    }
+  },
+  {
+    "id": 248,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 321.15878787878785,
+      "required_kbps": 17.729295774647888,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.35739144848526,
+      "required_kbps": 7.676073758589352,
+      "in_time": true
+    }
+  },
+  {
+    "id": 249,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.1961212121212,
+      "required_kbps": 17.150478873239436,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 143.96865346666624,
+      "required_kbps": 7.312449248355447,
+      "in_time": true
+    }
+  },
+  {
+    "id": 250,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.8870303030303,
+      "required_kbps": 17.19061971830986,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 145.98141433030273,
+      "required_kbps": 7.420561227553216,
+      "in_time": true
+    }
+  },
+  {
+    "id": 251,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 298.7990303030303,
+      "required_kbps": 16.430225352112675,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.7513269030303,
+      "required_kbps": 7.004889502263413,
+      "in_time": true
+    }
+  },
+  {
+    "id": 252,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 331.3260606060606,
+      "required_kbps": 18.32,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.58242706969682,
+      "required_kbps": 7.858342767223438,
+      "in_time": true
+    }
+  },
+  {
+    "id": 253,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 321.17769696969697,
+      "required_kbps": 17.73039436619718,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.8025112848489,
+      "required_kbps": 7.64839173421594,
+      "in_time": true
+    }
+  },
+  {
+    "id": 254,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 325.5272727272727,
+      "required_kbps": 17.983098591549297,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.3316939363634,
+      "required_kbps": 7.780450304304551,
+      "in_time": true
+    }
+  },
+  {
+    "id": 255,
+    "site": "CH2T",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 325.4133333333333,
+      "required_kbps": 17.976478873239436,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.44548931515155,
+      "required_kbps": 7.738562277354423,
+      "in_time": true
+    }
+  },
+  {
+    "id": 256,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "0900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.9789090909091,
+      "required_kbps": 15.511098591549295,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.53700224848467,
+      "required_kbps": 6.929551244394109,
+      "in_time": true
+    }
+  },
+  {
+    "id": 257,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "0915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.01890909090906,
+      "required_kbps": 15.803915492957746,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.09723898484904,
+      "required_kbps": 7.0842746435172375,
+      "in_time": true
+    }
+  },
+  {
+    "id": 258,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "0930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 258.92557575757576,
+      "required_kbps": 14.113633802816901,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 127.42192119090863,
+      "required_kbps": 6.345487951260431,
+      "in_time": true
+    }
+  },
+  {
+    "id": 259,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "0945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.1425454545455,
+      "required_kbps": 14.765323943661972,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.76074124848523,
+      "required_kbps": 6.647916742330465,
+      "in_time": true
+    }
+  },
+  {
+    "id": 260,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "2100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 316.4533333333333,
+      "required_kbps": 17.455915492957747,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.68305225151542,
+      "required_kbps": 7.8628356168999085,
+      "in_time": true
+    }
+  },
+  {
+    "id": 261,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "2115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.1772121212121,
+      "required_kbps": 16.336,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.38104646363638,
+      "required_kbps": 7.379359379503293,
+      "in_time": true
+    }
+  },
+  {
+    "id": 262,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "2130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 289.37357575757574,
+      "required_kbps": 15.882619718309858,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.95222801818193,
+      "required_kbps": 7.188929826147942,
+      "in_time": true
+    }
+  },
+  {
+    "id": 263,
+    "site": "APT2",
+    "group": "2026323",
+    "slot": "2145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.6407272727273,
+      "required_kbps": 17.17630985915493,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.94899179393903,
+      "required_kbps": 7.823491962849242,
+      "in_time": true
+    }
+  },
+  {
+    "id": 264,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 290.77818181818185,
+      "required_kbps": 15.964225352112676,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.54781459696989,
+      "required_kbps": 7.2241236500620305,
+      "in_time": true
+    }
+  },
+  {
+    "id": 265,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.0419393939394,
+      "required_kbps": 15.514760563380282,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.90349657575752,
+      "required_kbps": 7.0176589911208715,
+      "in_time": true
+    }
+  },
+  {
+    "id": 266,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.7270303030303,
+      "required_kbps": 15.55456338028169,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.24845617272717,
+      "required_kbps": 7.029044528330147,
+      "in_time": true
+    }
+  },
+  {
+    "id": 267,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 272.47515151515154,
+      "required_kbps": 14.900845070422536,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.3372973545459,
+      "required_kbps": 6.742655759589311,
+      "in_time": true
+    }
+  },
+  {
+    "id": 268,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.5825454545455,
+      "required_kbps": 15.429971830985917,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.38646339393955,
+      "required_kbps": 7.0246978094936265,
+      "in_time": true
+    }
+  },
+  {
+    "id": 269,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.0647272727273,
+      "required_kbps": 16.794253521126763,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.97330757878737,
+      "required_kbps": 7.648059984612086,
+      "in_time": true
+    }
+  },
+  {
+    "id": 270,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.21963636363637,
+      "required_kbps": 17.326140845070423,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.29389632424187,
+      "required_kbps": 8.005950941560481,
+      "in_time": true
+    }
+  },
+  {
+    "id": 271,
+    "site": "FRGN",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 325.232,
+      "required_kbps": 17.96594366197183,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 159.99785664545408,
+      "required_kbps": 8.237704452197363,
+      "in_time": true
+    }
+  },
+  {
+    "id": 272,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.5517575757576,
+      "required_kbps": 16.299661971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.09036486969694,
+      "required_kbps": 7.253253108830792,
+      "in_time": true
+    }
+  },
+  {
+    "id": 273,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.1180606060606,
+      "required_kbps": 15.983971830985917,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.4078315393943,
+      "required_kbps": 7.1282684597460095,
+      "in_time": true
+    }
+  },
+  {
+    "id": 274,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.61963636363635,
+      "required_kbps": 15.374028169014085,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.1150237060604,
+      "required_kbps": 6.847285623690951,
+      "in_time": true
+    }
+  },
+  {
+    "id": 275,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 277.57575757575756,
+      "required_kbps": 15.19718309859155,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.60562069090918,
+      "required_kbps": 6.760964159899565,
+      "in_time": true
+    }
+  },
+  {
+    "id": 276,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 287.58787878787876,
+      "required_kbps": 15.778873239436619,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.6581843484845,
+      "required_kbps": 7.1074738466411835,
+      "in_time": true
+    }
+  },
+  {
+    "id": 277,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 306.91539393939394,
+      "required_kbps": 16.901774647887326,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.61129628181757,
+      "required_kbps": 7.631046647640518,
+      "in_time": true
+    }
+  },
+  {
+    "id": 278,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 328.3621818181818,
+      "required_kbps": 18.147802816901407,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 159.78809213030289,
+      "required_kbps": 8.2150903783723,
+      "in_time": true
+    }
+  },
+  {
+    "id": 279,
+    "site": "BAL2",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 326.41939393939396,
+      "required_kbps": 18.03492957746479,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.95335622424258,
+      "required_kbps": 8.11618629206,
+      "in_time": true
+    }
+  },
+  {
+    "id": 280,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 375.7910303030303,
+      "required_kbps": 20.903352112676057,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 192.9402219969697,
+      "required_kbps": 10.174238296313101,
+      "in_time": true
+    }
+  },
+  {
+    "id": 281,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 366.9357575757576,
+      "required_kbps": 20.388873239436617,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 186.97280227272654,
+      "required_kbps": 9.809166998003523,
+      "in_time": true
+    }
+  },
+  {
+    "id": 282,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 356.64048484848485,
+      "required_kbps": 19.7907323943662,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 180.55041883636343,
+      "required_kbps": 9.449271006746075,
+      "in_time": true
+    }
+  },
+  {
+    "id": 283,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 346.47854545454544,
+      "required_kbps": 19.200338028169014,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 175.72313529697007,
+      "required_kbps": 9.16201884167361,
+      "in_time": true
+    }
+  },
+  {
+    "id": 284,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 355.5190303030303,
+      "required_kbps": 19.725577464788735,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 182.70347423333297,
+      "required_kbps": 9.575366015617753,
+      "in_time": true
+    }
+  },
+  {
+    "id": 285,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 362.6453333333333,
+      "required_kbps": 20.139605633802816,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 185.7107505333334,
+      "required_kbps": 9.753305126019724,
+      "in_time": true
+    }
+  },
+  {
+    "id": 286,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 389.83563636363635,
+      "required_kbps": 21.71932394366197,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 200.56512835151517,
+      "required_kbps": 10.62252688989489,
+      "in_time": true
+    }
+  },
+  {
+    "id": 287,
+    "site": "AGDE",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 391.1500606060606,
+      "required_kbps": 21.795690140845068,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 199.95765613030332,
+      "required_kbps": 10.585396549858736,
+      "in_time": true
+    }
+  },
+  {
+    "id": 288,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.04290909090906,
+      "required_kbps": 15.51481690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.55369986666645,
+      "required_kbps": 6.99166633515486,
+      "in_time": true
+    }
+  },
+  {
+    "id": 289,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 285.1229090909091,
+      "required_kbps": 15.635661971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.59459272727202,
+      "required_kbps": 7.051205981906719,
+      "in_time": true
+    }
+  },
+  {
+    "id": 290,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.06521212121214,
+      "required_kbps": 15.516112676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.16910652121163,
+      "required_kbps": 6.971163297380497,
+      "in_time": true
+    }
+  },
+  {
+    "id": 291,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.01478787878784,
+      "required_kbps": 15.048394366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 134.559422587879,
+      "required_kbps": 6.758214911932247,
+      "in_time": true
+    }
+  },
+  {
+    "id": 292,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 283.69454545454545,
+      "required_kbps": 15.552676056338028,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.61921902727278,
+      "required_kbps": 7.1110050202755914,
+      "in_time": true
+    }
+  },
+  {
+    "id": 293,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.71563636363635,
+      "required_kbps": 16.541577464788734,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.97530947575729,
+      "required_kbps": 7.599582087847759,
+      "in_time": true
+    }
+  },
+  {
+    "id": 294,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.25527272727277,
+      "required_kbps": 17.27011267605634,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.00367143030314,
+      "required_kbps": 7.88293861341985,
+      "in_time": true
+    }
+  },
+  {
+    "id": 295,
+    "site": "CCSL",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 326.53818181818184,
+      "required_kbps": 18.041830985915492,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 160.45177430909067,
+      "required_kbps": 8.27125364549364,
+      "in_time": true
+    }
+  },
+  {
+    "id": 296,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 284.0387878787879,
+      "required_kbps": 15.572676056338029,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.83974244848457,
+      "required_kbps": 7.007149785420525,
+      "in_time": true
+    }
+  },
+  {
+    "id": 297,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.1389090909091,
+      "required_kbps": 16.217577464788732,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.3176672272732,
+      "required_kbps": 7.321981722732413,
+      "in_time": true
+    }
+  },
+  {
+    "id": 298,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 279.38957575757576,
+      "required_kbps": 15.30256338028169,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 137.59026537575733,
+      "required_kbps": 6.932757536484642,
+      "in_time": true
+    }
+  },
+  {
+    "id": 299,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.094303030303,
+      "required_kbps": 16.67977464788732,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 147.92827150303037,
+      "required_kbps": 7.5408943405911915,
+      "in_time": true
+    }
+  },
+  {
+    "id": 300,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 285.4972121212121,
+      "required_kbps": 15.657408450704224,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.12921147272715,
+      "required_kbps": 7.199806796958279,
+      "in_time": true
+    }
+  },
+  {
+    "id": 301,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.2361212121212,
+      "required_kbps": 16.629915492957746,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.57831149696952,
+      "required_kbps": 7.634555808140385,
+      "in_time": true
+    }
+  },
+  {
+    "id": 302,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.958303030303,
+      "required_kbps": 17.310957746478874,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.81940730000005,
+      "required_kbps": 7.874098179751124,
+      "in_time": true
+    }
+  },
+  {
+    "id": 303,
+    "site": "EQH2",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 328.902303030303,
+      "required_kbps": 18.179183098591547,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 160.88757963333313,
+      "required_kbps": 8.290979858191426,
+      "in_time": true
+    }
+  },
+  {
+    "id": 304,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.7607272727273,
+      "required_kbps": 14.336450704225353,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 127.09392798484849,
+      "required_kbps": 6.327709904882061,
+      "in_time": true
+    }
+  },
+  {
+    "id": 305,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.43975757575754,
+      "required_kbps": 14.317802816901407,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 127.52515690302955,
+      "required_kbps": 6.34884322859448,
+      "in_time": true
+    }
+  },
+  {
+    "id": 306,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 261.12969696969697,
+      "required_kbps": 14.24169014084507,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 127.4082075878787,
+      "required_kbps": 6.347529722166746,
+      "in_time": true
+    }
+  },
+  {
+    "id": 307,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 247.136,
+      "required_kbps": 13.428676056338029,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 120.27221115757632,
+      "required_kbps": 5.935963392839587,
+      "in_time": true
+    }
+  },
+  {
+    "id": 308,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 259.72072727272723,
+      "required_kbps": 14.159830985915493,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 126.59102322121251,
+      "required_kbps": 6.300278801225347,
+      "in_time": true
+    }
+  },
+  {
+    "id": 309,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.3549090909091,
+      "required_kbps": 14.777661971830986,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 132.50037424242473,
+      "required_kbps": 6.647433844170657,
+      "in_time": true
+    }
+  },
+  {
+    "id": 310,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.5478787878788,
+      "required_kbps": 15.137464788732395,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.38086725757566,
+      "required_kbps": 6.806731869095519,
+      "in_time": true
+    }
+  },
+  {
+    "id": 311,
+    "site": "CLMT",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 298.07418181818184,
+      "required_kbps": 16.388112676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 145.44040375454574,
+      "required_kbps": 7.397684837808149,
+      "in_time": true
+    }
+  },
+  {
+    "id": 312,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 330.3209696969697,
+      "required_kbps": 18.26160563380282,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 165.13647625757608,
+      "required_kbps": 8.539866536039415,
+      "in_time": true
+    }
+  },
+  {
+    "id": 313,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 316.26812121212123,
+      "required_kbps": 17.445154929577466,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 158.43377055454545,
+      "required_kbps": 8.150451408424496,
+      "in_time": true
+    }
+  },
+  {
+    "id": 314,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.85503030303033,
+      "required_kbps": 16.142985915492957,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 148.08012916969727,
+      "required_kbps": 7.550953080340741,
+      "in_time": true
+    }
+  },
+  {
+    "id": 315,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 278.34327272727273,
+      "required_kbps": 15.241774647887324,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.9002665424244,
+      "required_kbps": 7.07437642053093,
+      "in_time": true
+    }
+  },
+  {
+    "id": 316,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.0225454545455,
+      "required_kbps": 15.397436619718311,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.6963376303029,
+      "required_kbps": 7.301008897962273,
+      "in_time": true
+    }
+  },
+  {
+    "id": 317,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.9231515151515,
+      "required_kbps": 16.088845070422536,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 149.94804643333302,
+      "required_kbps": 7.664509294768986,
+      "in_time": true
+    }
+  },
+  {
+    "id": 318,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.30690909090913,
+      "required_kbps": 17.331211267605635,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 161.892268430303,
+      "required_kbps": 8.35691465487937,
+      "in_time": true
+    }
+  },
+  {
+    "id": 319,
+    "site": "ROSD",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 334.5701818181818,
+      "required_kbps": 18.508478873239437,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 171.9235287545447,
+      "required_kbps": 8.948186790663332,
+      "in_time": true
+    }
+  },
+  {
+    "id": 320,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "0100",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 284.0538181818182,
+      "required_kbps": 15.573549295774647,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.76121617575728,
+      "required_kbps": 7.007600549773647,
+      "in_time": true
+    }
+  },
+  {
+    "id": 321,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "0115",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 277.4802424242424,
+      "required_kbps": 15.1916338028169,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.0314675515153,
+      "required_kbps": 6.848600435240512,
+      "in_time": true
+    }
+  },
+  {
+    "id": 322,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "0130",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 278.4518787878788,
+      "required_kbps": 15.248084507042254,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.77129671818136,
+      "required_kbps": 6.882501333026471,
+      "in_time": true
+    }
+  },
+  {
+    "id": 323,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "0145",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 274.65212121212124,
+      "required_kbps": 15.027323943661973,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.4420888121213,
+      "required_kbps": 6.700450656126399,
+      "in_time": true
+    }
+  },
+  {
+    "id": 324,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "1300",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 274.9207272727273,
+      "required_kbps": 15.042929577464788,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 135.44937458181826,
+      "required_kbps": 6.811448131009612,
+      "in_time": true
+    }
+  },
+  {
+    "id": 325,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "1315",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 289.55490909090906,
+      "required_kbps": 15.893154929577465,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.82251637575735,
+      "required_kbps": 7.227729495388381,
+      "in_time": true
+    }
+  },
+  {
+    "id": 326,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "1330",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.2172121212121,
+      "required_kbps": 16.512619718309857,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 147.89979160606032,
+      "required_kbps": 7.5354878764145505,
+      "in_time": true
+    }
+  },
+  {
+    "id": 327,
+    "site": "CAPT",
+    "group": "2026330",
+    "slot": "1345",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.392,
+      "required_kbps": 17.27805633802817,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.71671959696957,
+      "required_kbps": 7.932919302877937,
+      "in_time": true
+    }
+  },
+  {
+    "id": 332,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 320.073696969697,
+      "required_kbps": 17.666253521126762,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.69207978484866,
+      "required_kbps": 8.105146045727755,
+      "in_time": true
+    }
+  },
+  {
+    "id": 333,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.488,
+      "required_kbps": 16.818845070422533,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.18020313333383,
+      "required_kbps": 7.672377902091543,
+      "in_time": true
+    }
+  },
+  {
+    "id": 334,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.77866666666665,
+      "required_kbps": 17.010028169014085,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.8151091696975,
+      "required_kbps": 7.758765880139785,
+      "in_time": true
+    }
+  },
+  {
+    "id": 335,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.5231515151515,
+      "required_kbps": 17.576169014084506,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 155.27412268484906,
+      "required_kbps": 7.970862763316442,
+      "in_time": true
+    }
+  },
+  {
+    "id": 336,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 285.5078787878788,
+      "required_kbps": 15.658028169014084,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.77022320606096,
+      "required_kbps": 7.118821529387928,
+      "in_time": true
+    }
+  },
+  {
+    "id": 337,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.28072727272723,
+      "required_kbps": 16.167718309859154,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.38364486969698,
+      "required_kbps": 7.330603651359338,
+      "in_time": true
+    }
+  },
+  {
+    "id": 338,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.97357575757576,
+      "required_kbps": 17.25374647887324,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.20533815151495,
+      "required_kbps": 7.833572872162072,
+      "in_time": true
+    }
+  },
+  {
+    "id": 339,
+    "site": "BOVE",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 244.71951515151514,
+      "required_kbps": 13.288281690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 120.89395105757609,
+      "required_kbps": 5.967790385013591,
+      "in_time": true
+    }
+  },
+  {
+    "id": 340,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.19272727272727,
+      "required_kbps": 17.26647887323944,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.98378991212138,
+      "required_kbps": 7.944756825210113,
+      "in_time": true
+    }
+  },
+  {
+    "id": 341,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 304.5808484848485,
+      "required_kbps": 16.76614084507042,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.95169978787897,
+      "required_kbps": 7.649908598690113,
+      "in_time": true
+    }
+  },
+  {
+    "id": 342,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.0225454545455,
+      "required_kbps": 16.559408450704225,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.39025069697,
+      "required_kbps": 7.559554844783344,
+      "in_time": true
+    }
+  },
+  {
+    "id": 343,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.6870303030303,
+      "required_kbps": 17.004704225352114,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.67729118181848,
+      "required_kbps": 7.817011060593149,
+      "in_time": true
+    }
+  },
+  {
+    "id": 344,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 277.29793939393943,
+      "required_kbps": 15.181042253521127,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.9069321030301,
+      "required_kbps": 6.900270124546854,
+      "in_time": true
+    }
+  },
+  {
+    "id": 345,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 290.21139393939393,
+      "required_kbps": 15.931295774647888,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.1451636848489,
+      "required_kbps": 7.145716165114482,
+      "in_time": true
+    }
+  },
+  {
+    "id": 346,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.10448484848484,
+      "required_kbps": 16.447971830985917,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.6822737030301,
+      "required_kbps": 7.461743652711584,
+      "in_time": true
+    }
+  },
+  {
+    "id": 347,
+    "site": "CHOL",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.5374545454546,
+      "required_kbps": 16.35692957746479,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.78791095454562,
+      "required_kbps": 7.356533015387208,
+      "in_time": true
+    }
+  },
+  {
+    "id": 348,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.09527272727274,
+      "required_kbps": 17.377014084507042,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.29158332121162,
+      "required_kbps": 8.030186602294854,
+      "in_time": true
+    }
+  },
+  {
+    "id": 349,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.7553939393939,
+      "required_kbps": 16.54388732394366,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.84474581212152,
+      "required_kbps": 7.593125902328585,
+      "in_time": true
+    }
+  },
+  {
+    "id": 350,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.4860606060606,
+      "required_kbps": 16.818732394366197,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.18494371818144,
+      "required_kbps": 7.721801943504258,
+      "in_time": true
+    }
+  },
+  {
+    "id": 351,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.9146666666666,
+      "required_kbps": 17.192225352112676,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.78670020303034,
+      "required_kbps": 7.873147344106468,
+      "in_time": true
+    }
+  },
+  {
+    "id": 352,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.8397575757576,
+      "required_kbps": 15.38681690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.031616069697,
+      "required_kbps": 7.018767829870713,
+      "in_time": true
+    }
+  },
+  {
+    "id": 353,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.4727272727273,
+      "required_kbps": 15.830281690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.97488214545456,
+      "required_kbps": 7.192943462378413,
+      "in_time": true
+    }
+  },
+  {
+    "id": 354,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.92533333333336,
+      "required_kbps": 16.84425352112676,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.7136078939391,
+      "required_kbps": 7.640304218970264,
+      "in_time": true
+    }
+  },
+  {
+    "id": 355,
+    "site": "DOMP",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.7512727272727,
+      "required_kbps": 16.369352112676054,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.21802059696932,
+      "required_kbps": 7.442730451916921,
+      "in_time": true
+    }
+  },
+  {
+    "id": 356,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 145.40121212121213,
+      "required_kbps": 7.518028169014084,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 81.9938691787873,
+      "required_kbps": 3.7492469393524273,
+      "in_time": true
+    }
+  },
+  {
+    "id": 357,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 138.87903030303028,
+      "required_kbps": 7.1390985915492955,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 78.27080036666632,
+      "required_kbps": 3.5373250504554985,
+      "in_time": true
+    }
+  },
+  {
+    "id": 358,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 143.51078787878788,
+      "required_kbps": 7.408197183098591,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 80.33558280000044,
+      "required_kbps": 3.6495010687122607,
+      "in_time": true
+    }
+  },
+  {
+    "id": 359,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 143.9389090909091,
+      "required_kbps": 7.433070422535212,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 80.36589059696989,
+      "required_kbps": 3.651395354650855,
+      "in_time": true
+    }
+  },
+  {
+    "id": 360,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 147.89866666666666,
+      "required_kbps": 7.66312676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 84.41842095151523,
+      "required_kbps": 3.8874854493646787,
+      "in_time": true
+    }
+  },
+  {
+    "id": 361,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 139.5030303030303,
+      "required_kbps": 7.175352112676056,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 79.59109033030302,
+      "required_kbps": 3.6132031858588993,
+      "in_time": true
+    }
+  },
+  {
+    "id": 362,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 134.84460606060605,
+      "required_kbps": 6.904704225352113,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 76.15897736969714,
+      "required_kbps": 3.4160362397188715,
+      "in_time": true
+    }
+  },
+  {
+    "id": 363,
+    "site": "EXL2",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 141.20921212121215,
+      "required_kbps": 7.274478873239437,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 79.31717080606066,
+      "required_kbps": 3.585182908323101,
+      "in_time": true
+    }
+  },
+  {
+    "id": 364,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.9667878787879,
+      "required_kbps": 17.60194366197183,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.11528069393952,
+      "required_kbps": 8.068645117993082,
+      "in_time": true
+    }
+  },
+  {
+    "id": 365,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.1432727272727,
+      "required_kbps": 17.147408450704223,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.59576531818223,
+      "required_kbps": 7.813381712655881,
+      "in_time": true
+    }
+  },
+  {
+    "id": 366,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 307.74157575757573,
+      "required_kbps": 16.949774647887324,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.73608890000054,
+      "required_kbps": 7.7015743236280425,
+      "in_time": true
+    }
+  },
+  {
+    "id": 367,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.420606060606,
+      "required_kbps": 17.279718309859152,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.10355047575734,
+      "required_kbps": 7.896637567926427,
+      "in_time": true
+    }
+  },
+  {
+    "id": 368,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.74957575757577,
+      "required_kbps": 14.800591549295776,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 133.60203133636315,
+      "required_kbps": 6.706239509151837,
+      "in_time": true
+    }
+  },
+  {
+    "id": 369,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 278.85963636363635,
+      "required_kbps": 15.271774647887325,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.68998898181817,
+      "required_kbps": 6.888588710678394,
+      "in_time": true
+    }
+  },
+  {
+    "id": 370,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 284.8397575757576,
+      "required_kbps": 15.619211267605634,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.106349045454,
+      "required_kbps": 7.06823367129635,
+      "in_time": true
+    }
+  },
+  {
+    "id": 371,
+    "site": "DOCX",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 233.7401212121212,
+      "required_kbps": 12.650394366197183,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 115.94649540605975,
+      "required_kbps": 5.685643729498928,
+      "in_time": true
+    }
+  },
+  {
+    "id": 372,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 214.13672727272726,
+      "required_kbps": 11.511464788732393,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 103.04778478787881,
+      "required_kbps": 4.941939705857322,
+      "in_time": true
+    }
+  },
+  {
+    "id": 373,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 206.90763636363636,
+      "required_kbps": 11.091464788732395,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 101.07358190606,
+      "required_kbps": 4.79946707766575,
+      "in_time": true
+    }
+  },
+  {
+    "id": 374,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 208.7238787878788,
+      "required_kbps": 11.196985915492958,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 102.6312238787875,
+      "required_kbps": 4.916318591410933,
+      "in_time": true
+    }
+  },
+  {
+    "id": 375,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 207.40412121212123,
+      "required_kbps": 11.12030985915493,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 101.94811724242403,
+      "required_kbps": 4.855962704686505,
+      "in_time": true
+    }
+  },
+  {
+    "id": 376,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 205.37745454545455,
+      "required_kbps": 11.002563380281691,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 101.05008723030338,
+      "required_kbps": 4.820058066946583,
+      "in_time": true
+    }
+  },
+  {
+    "id": 377,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 195.0390303030303,
+      "required_kbps": 10.401915492957746,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 96.58929251211978,
+      "required_kbps": 4.561683111018943,
+      "in_time": true
+    }
+  },
+  {
+    "id": 378,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 198.42569696969696,
+      "required_kbps": 10.598676056338027,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 96.95776872121166,
+      "required_kbps": 4.588589042198175,
+      "in_time": true
+    }
+  },
+  {
+    "id": 379,
+    "site": "GINA",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 198.11781818181817,
+      "required_kbps": 10.580788732394366,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 199.9990189969691,
+      "required_kbps": 10.662498587201403,
+      "in_time": true
+    }
+  },
+  {
+    "id": 380,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.7464242424242,
+      "required_kbps": 17.29864788732394,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.85730094242436,
+      "required_kbps": 8.048176975619093,
+      "in_time": true
+    }
+  },
+  {
+    "id": 381,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.3427878787879,
+      "required_kbps": 16.98470422535211,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.96019046060556,
+      "required_kbps": 7.889298041793748,
+      "in_time": true
+    }
+  },
+  {
+    "id": 382,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.52169696969696,
+      "required_kbps": 16.64650704225352,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.13634304848537,
+      "required_kbps": 7.721662372299146,
+      "in_time": true
+    }
+  },
+  {
+    "id": 383,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.0167272727273,
+      "required_kbps": 17.37245070422535,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.89414583030288,
+      "required_kbps": 8.11776698752727,
+      "in_time": true
+    }
+  },
+  {
+    "id": 384,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.5110303030303,
+      "required_kbps": 15.135323943661971,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.93861277878693,
+      "required_kbps": 7.072261511169743,
+      "in_time": true
+    }
+  },
+  {
+    "id": 385,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.9161212121212,
+      "required_kbps": 16.611323943661972,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.31867580000073,
+      "required_kbps": 7.732200718441081,
+      "in_time": true
+    }
+  },
+  {
+    "id": 386,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 310.43296969696974,
+      "required_kbps": 17.106140845070424,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 155.8820791848482,
+      "required_kbps": 8.000864392553668,
+      "in_time": true
+    }
+  },
+  {
+    "id": 387,
+    "site": "COCR",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.32315151515155,
+      "required_kbps": 16.34447887323944,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 299.75686933030323,
+      "required_kbps": 16.48577958603143,
+      "in_time": true
+    }
+  },
+  {
+    "id": 388,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "0400",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 358.2278787878788,
+      "required_kbps": 19.882957746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 176.67929272727199,
+      "required_kbps": 9.199512715234814,
+      "in_time": true
+    }
+  },
+  {
+    "id": 389,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "0415",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 348.79660606060605,
+      "required_kbps": 19.335014084507044,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 170.59586220302964,
+      "required_kbps": 8.858547596541907,
+      "in_time": true
+    }
+  },
+  {
+    "id": 390,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "0430",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 374.8809696969697,
+      "required_kbps": 20.850478873239435,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.385890927274,
+      "required_kbps": 9.5773985276049,
+      "in_time": true
+    }
+  },
+  {
+    "id": 391,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "0445",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 380.00096969696966,
+      "required_kbps": 21.14794366197183,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.2690521303032,
+      "required_kbps": 9.603508976549065,
+      "in_time": true
+    }
+  },
+  {
+    "id": 392,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "1600",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 389.7958787878788,
+      "required_kbps": 21.717014084507042,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.46230262121202,
+      "required_kbps": 9.955574098121055,
+      "in_time": true
+    }
+  },
+  {
+    "id": 393,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "1615",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 406.91636363636366,
+      "required_kbps": 22.71169014084507,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 196.6500943363642,
+      "required_kbps": 10.377776839299138,
+      "in_time": true
+    }
+  },
+  {
+    "id": 394,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "1630",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 393.4307878787879,
+      "required_kbps": 21.928197183098593,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.31636589394026,
+      "required_kbps": 9.944173688822671,
+      "in_time": true
+    }
+  },
+  {
+    "id": 395,
+    "site": "JANU",
+    "group": "2026339",
+    "slot": "1645",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 391.830303030303,
+      "required_kbps": 21.835211267605633,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 189.34946680909073,
+      "required_kbps": 9.94637071346793,
+      "in_time": true
+    }
+  },
+  {
+    "id": 396,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 241.79636363636362,
+      "required_kbps": 13.118450704225351,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 124.10631631515228,
+      "required_kbps": 6.143152867844044,
+      "in_time": true
+    }
+  },
+  {
+    "id": 397,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 239.48896969696972,
+      "required_kbps": 12.984394366197185,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 122.73236569393973,
+      "required_kbps": 6.0868060166950535,
+      "in_time": true
+    }
+  },
+  {
+    "id": 398,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 249.830303030303,
+      "required_kbps": 13.585211267605633,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 129.1044472030298,
+      "required_kbps": 6.433919908831375,
+      "in_time": true
+    }
+  },
+  {
+    "id": 399,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.37963636363634,
+      "required_kbps": 14.31430985915493,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 136.01725805454583,
+      "required_kbps": 6.847118034321245,
+      "in_time": true
+    }
+  },
+  {
+    "id": 400,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.90084848484844,
+      "required_kbps": 16.20374647887324,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 152.9737093030298,
+      "required_kbps": 7.8290548789692505,
+      "in_time": true
+    }
+  },
+  {
+    "id": 401,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.75442424242425,
+      "required_kbps": 16.543830985915495,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.0452604121202,
+      "required_kbps": 8.011097346187702,
+      "in_time": true
+    }
+  },
+  {
+    "id": 402,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 298.192,
+      "required_kbps": 16.394957746478873,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 154.3957667787874,
+      "required_kbps": 7.924008555764873,
+      "in_time": true
+    }
+  },
+  {
+    "id": 403,
+    "site": "WLBH",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 276.9241212121212,
+      "required_kbps": 15.15932394366197,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.6230681212121,
+      "required_kbps": 7.240095274426338,
+      "in_time": true
+    }
+  },
+  {
+    "id": 404,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.78618181818183,
+      "required_kbps": 16.138985915492956,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.96754424242278,
+      "required_kbps": 7.2487757559692225,
+      "in_time": true
+    }
+  },
+  {
+    "id": 405,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.65090909090907,
+      "required_kbps": 17.293098591549295,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.4981916424238,
+      "required_kbps": 7.857234391204761,
+      "in_time": true
+    }
+  },
+  {
+    "id": 406,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.8545454545455,
+      "required_kbps": 17.421126760563382,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.79619945151583,
+      "required_kbps": 7.931698117663355,
+      "in_time": true
+    }
+  },
+  {
+    "id": 407,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.1842424242424,
+      "required_kbps": 17.556478873239435,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 157.00580538787833,
+      "required_kbps": 8.063133043568234,
+      "in_time": true
+    }
+  },
+  {
+    "id": 408,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 309.9350303030303,
+      "required_kbps": 17.077211267605634,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.46184087878692,
+      "required_kbps": 7.739880012344235,
+      "in_time": true
+    }
+  },
+  {
+    "id": 409,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.05333333333334,
+      "required_kbps": 16.619295774647888,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.03228824242393,
+      "required_kbps": 7.541756783781252,
+      "in_time": true
+    }
+  },
+  {
+    "id": 410,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 309.4448484848485,
+      "required_kbps": 17.048732394366198,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 312.01462979999934,
+      "required_kbps": 17.203060022297375,
+      "in_time": false
+    }
+  },
+  {
+    "id": 411,
+    "site": "DHUI",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.4780606060606,
+      "required_kbps": 15.830591549295775,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.6098840181817,
+      "required_kbps": 7.111401835729446,
+      "in_time": true
+    }
+  },
+  {
+    "id": 412,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 290.121696969697,
+      "required_kbps": 15.926084507042253,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.06162256666767,
+      "required_kbps": 7.252540631463231,
+      "in_time": true
+    }
+  },
+  {
+    "id": 413,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.956606060606,
+      "required_kbps": 16.67177464788732,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.14641343030405,
+      "required_kbps": 7.609267048845887,
+      "in_time": true
+    }
+  },
+  {
+    "id": 414,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 294.7883636363636,
+      "required_kbps": 16.197211267605635,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.84684936666628,
+      "required_kbps": 7.354819540908247,
+      "in_time": true
+    }
+  },
+  {
+    "id": 415,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 293.5253333333333,
+      "required_kbps": 16.123830985915493,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 144.0633835090909,
+      "required_kbps": 7.3165752026594335,
+      "in_time": true
+    }
+  },
+  {
+    "id": 416,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 302.9595151515152,
+      "required_kbps": 16.67194366197183,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.25739969090867,
+      "required_kbps": 7.610652296216658,
+      "in_time": true
+    }
+  },
+  {
+    "id": 417,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.1311515151515,
+      "required_kbps": 16.565718309859154,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.3941877454543,
+      "required_kbps": 7.569379765620064,
+      "in_time": true
+    }
+  },
+  {
+    "id": 418,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 307.93745454545456,
+      "required_kbps": 16.961154929577464,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.67812095757608,
+      "required_kbps": 7.7545891502358755,
+      "in_time": true
+    }
+  },
+  {
+    "id": 419,
+    "site": "STAZ",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.02642424242424,
+      "required_kbps": 15.397661971830985,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.76564289393974,
+      "required_kbps": 7.007514173524763,
+      "in_time": true
+    }
+  },
+  {
+    "id": 420,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.0033939393939,
+      "required_kbps": 16.035408450704224,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.32390717575709,
+      "required_kbps": 7.260300964090743,
+      "in_time": true
+    }
+  },
+  {
+    "id": 421,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.0722424242424,
+      "required_kbps": 16.50419718309859,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 146.67777873333296,
+      "required_kbps": 7.465958623792882,
+      "in_time": true
+    }
+  },
+  {
+    "id": 422,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.928,
+      "required_kbps": 16.08912676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.74094791818226,
+      "required_kbps": 7.294416513444449,
+      "in_time": true
+    }
+  },
+  {
+    "id": 423,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 288.19248484848487,
+      "required_kbps": 15.814000000000002,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.41515679696857,
+      "required_kbps": 7.16101925087868,
+      "in_time": true
+    }
+  },
+  {
+    "id": 424,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.10448484848484,
+      "required_kbps": 16.680366197183098,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 148.68082803030353,
+      "required_kbps": 7.575757494523038,
+      "in_time": true
+    }
+  },
+  {
+    "id": 425,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 304.31903030303033,
+      "required_kbps": 16.750929577464788,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.4522871515155,
+      "required_kbps": 7.626005227404717,
+      "in_time": true
+    }
+  },
+  {
+    "id": 426,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.37018181818183,
+      "required_kbps": 16.812,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.57574165757535,
+      "required_kbps": 7.690546596139912,
+      "in_time": true
+    }
+  },
+  {
+    "id": 427,
+    "site": "CRTS",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.6712727272727,
+      "required_kbps": 15.43512676056338,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 138.11550213636392,
+      "required_kbps": 6.97184091147429,
+      "in_time": true
+    }
+  },
+  {
+    "id": 428,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 287.21454545454543,
+      "required_kbps": 15.757183098591549,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 141.54910270605887,
+      "required_kbps": 7.160612214397388,
+      "in_time": true
+    }
+  },
+  {
+    "id": 429,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 309.7493333333333,
+      "required_kbps": 17.066422535211267,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.94327291212124,
+      "required_kbps": 7.811718061414402,
+      "in_time": true
+    }
+  },
+  {
+    "id": 430,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.6368484848485,
+      "required_kbps": 17.292281690140843,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.49860368484855,
+      "required_kbps": 7.91705120911311,
+      "in_time": true
+    }
+  },
+  {
+    "id": 431,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 308.5163636363637,
+      "required_kbps": 16.99478873239437,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.83093833939364,
+      "required_kbps": 7.820732135515179,
+      "in_time": true
+    }
+  },
+  {
+    "id": 432,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.40727272727275,
+      "required_kbps": 17.337042253521126,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.38204426363652,
+      "required_kbps": 8.02122207143286,
+      "in_time": true
+    }
+  },
+  {
+    "id": 433,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 316.8402424242424,
+      "required_kbps": 17.478394366197183,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.97783330605992,
+      "required_kbps": 8.062633780599144,
+      "in_time": true
+    }
+  },
+  {
+    "id": 434,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.8564848484848,
+      "required_kbps": 17.305042253521126,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 156.75297461212176,
+      "required_kbps": 8.042078292907618,
+      "in_time": true
+    }
+  },
+  {
+    "id": 435,
+    "site": "BUSI",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.80290909090905,
+      "required_kbps": 16.081859154929575,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.6339141515135,
+      "required_kbps": 7.462536436905016,
+      "in_time": true
+    }
+  },
+  {
+    "id": 436,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 292.88000000000005,
+      "required_kbps": 16.086338028169017,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 142.74926111212233,
+      "required_kbps": 7.2349891702999605,
+      "in_time": true
+    }
+  },
+  {
+    "id": 437,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.43151515151516,
+      "required_kbps": 17.22225352112676,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.44198735454438,
+      "required_kbps": 7.794312005644055,
+      "in_time": true
+    }
+  },
+  {
+    "id": 438,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.3418181818182,
+      "required_kbps": 17.33323943661972,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 153.11044638484657,
+      "required_kbps": 7.841485174010948,
+      "in_time": true
+    }
+  },
+  {
+    "id": 439,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.97648484848486,
+      "required_kbps": 17.370112676056337,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 154.0522438515138,
+      "required_kbps": 7.891983553126312,
+      "in_time": true
+    }
+  },
+  {
+    "id": 440,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.19127272727275,
+      "required_kbps": 17.15019718309859,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.54482400909083,
+      "required_kbps": 7.746880163082588,
+      "in_time": true
+    }
+  },
+  {
+    "id": 441,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.6518787878788,
+      "required_kbps": 16.71216901408451,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 147.8427985727276,
+      "required_kbps": 7.533783337352608,
+      "in_time": true
+    }
+  },
+  {
+    "id": 442,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.79466666666667,
+      "required_kbps": 17.243352112676057,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 152.65310981212102,
+      "required_kbps": 7.805103127592664,
+      "in_time": true
+    }
+  },
+  {
+    "id": 443,
+    "site": "ASNE",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 287.81624242424243,
+      "required_kbps": 15.792140845070422,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 140.1795514060613,
+      "required_kbps": 7.0845147802547865,
+      "in_time": true
+    }
+  },
+  {
+    "id": 444,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 397.0913939393939,
+      "required_kbps": 22.14087323943662,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 191.25634424848445,
+      "required_kbps": 10.062650990181348,
+      "in_time": true
+    }
+  },
+  {
+    "id": 445,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 389.5258181818182,
+      "required_kbps": 21.701323943661972,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 185.06025412424336,
+      "required_kbps": 9.692239620213988,
+      "in_time": true
+    }
+  },
+  {
+    "id": 446,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 391.26933333333335,
+      "required_kbps": 21.80261971830986,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 188.02863128181843,
+      "required_kbps": 9.87350535542917,
+      "in_time": true
+    }
+  },
+  {
+    "id": 447,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 398.5435151515151,
+      "required_kbps": 22.225239436619717,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 192.9203834727261,
+      "required_kbps": 10.148584029236163,
+      "in_time": true
+    }
+  },
+  {
+    "id": 448,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 392.3762424242424,
+      "required_kbps": 21.866929577464788,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.17843663636347,
+      "required_kbps": 9.58370960541805,
+      "in_time": true
+    }
+  },
+  {
+    "id": 449,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 393.2887272727273,
+      "required_kbps": 21.919943661971832,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 183.58928439999997,
+      "required_kbps": 9.609239679235165,
+      "in_time": true
+    }
+  },
+  {
+    "id": 450,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 413.61939393939394,
+      "required_kbps": 23.101126760563382,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 195.17183954242472,
+      "required_kbps": 10.286378313280377,
+      "in_time": true
+    }
+  },
+  {
+    "id": 451,
+    "site": "LUCE",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 409.1311515151515,
+      "required_kbps": 22.840366197183098,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 193.580674878787,
+      "required_kbps": 10.194498761182842,
+      "in_time": true
+    }
+  },
+  {
+    "id": 452,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "0700",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 289.58739393939396,
+      "required_kbps": 15.895042253521126,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 143.42308842121238,
+      "required_kbps": 7.266093018179236,
+      "in_time": true
+    }
+  },
+  {
+    "id": 453,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "0715",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.270303030303,
+      "required_kbps": 16.457605633802817,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 149.16031060909052,
+      "required_kbps": 7.559273567380456,
+      "in_time": true
+    }
+  },
+  {
+    "id": 454,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "0730",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 306.01163636363634,
+      "required_kbps": 16.849267605633802,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 150.8129690060611,
+      "required_kbps": 7.70161698256786,
+      "in_time": true
+    }
+  },
+  {
+    "id": 455,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "0745",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 307.0138181818182,
+      "required_kbps": 16.90749295774648,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.2890320454544,
+      "required_kbps": 7.731427190142697,
+      "in_time": true
+    }
+  },
+  {
+    "id": 456,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "1900",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 301.1893333333333,
+      "required_kbps": 16.569098591549295,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 149.01103209999994,
+      "required_kbps": 7.5901200718237485,
+      "in_time": true
+    }
+  },
+  {
+    "id": 457,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "1915",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 296.83393939393943,
+      "required_kbps": 16.31605633802817,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 146.74333925151524,
+      "required_kbps": 7.471647074266945,
+      "in_time": true
+    }
+  },
+  {
+    "id": 458,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "1930",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 306.3849696969697,
+      "required_kbps": 16.870957746478872,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 151.02796567878735,
+      "required_kbps": 7.712340672663845,
+      "in_time": true
+    }
+  },
+  {
+    "id": 459,
+    "site": "BRG9",
+    "group": "2026346",
+    "slot": "1945",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.12872727272725,
+      "required_kbps": 15.403605633802815,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 139.6954555939391,
+      "required_kbps": 7.041675641828437,
+      "in_time": true
+    }
+  },
+  {
+    "id": 464,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 299.5990303030303,
+      "required_kbps": 16.476704225352112,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 301.878284918182,
+      "required_kbps": 16.609798456990802,
+      "in_time": false
+    }
+  },
+  {
+    "id": 465,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 311.8002424242424,
+      "required_kbps": 17.185577464788732,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 314.1409422393941,
+      "required_kbps": 17.326813703421898,
+      "in_time": false
+    }
+  },
+  {
+    "id": 466,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 333.5946666666667,
+      "required_kbps": 18.45180281690141,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 336.07108118181753,
+      "required_kbps": 18.610072552759735,
+      "in_time": false
+    }
+  },
+  {
+    "id": 467,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 321.8404848484849,
+      "required_kbps": 17.768901408450706,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 324.2367396636351,
+      "required_kbps": 17.9173888803417,
+      "in_time": false
+    }
+  },
+  {
+    "id": 468,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.8758787878788,
+      "required_kbps": 17.306169014084507,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 316.195235003031,
+      "required_kbps": 17.446855543091708,
+      "in_time": false
+    }
+  },
+  {
+    "id": 469,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 280.7175757575758,
+      "required_kbps": 15.379718309859156,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 282.8419226727277,
+      "required_kbps": 15.497544493813008,
+      "in_time": true
+    }
+  },
+  {
+    "id": 470,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.05769696969696,
+      "required_kbps": 14.760394366197184,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 272.5064098848492,
+      "required_kbps": 14.891848234376884,
+      "in_time": true
+    }
+  },
+  {
+    "id": 471,
+    "site": "BAR2",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 265.4322424242424,
+      "required_kbps": 14.491661971830984,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 267.4531627393933,
+      "required_kbps": 14.59915695522021,
+      "in_time": true
+    }
+  },
+  {
+    "id": 472,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 310.5129696969697,
+      "required_kbps": 17.110788732394365,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 312.7658558121202,
+      "required_kbps": 17.24618090469797,
+      "in_time": false
+    }
+  },
+  {
+    "id": 473,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 324.0130909090909,
+      "required_kbps": 17.895126760563382,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 326.42662242424194,
+      "required_kbps": 18.045550063833236,
+      "in_time": false
+    }
+  },
+  {
+    "id": 474,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 333.45454545454544,
+      "required_kbps": 18.443661971830984,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 335.7957632696967,
+      "required_kbps": 18.5929639214789,
+      "in_time": false
+    }
+  },
+  {
+    "id": 475,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 323.14666666666665,
+      "required_kbps": 17.844788732394367,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 325.4363779818177,
+      "required_kbps": 17.986983415813317,
+      "in_time": false
+    }
+  },
+  {
+    "id": 476,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.7883636363636,
+      "required_kbps": 17.59157746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 321.06881675151453,
+      "required_kbps": 17.73162006475117,
+      "in_time": false
+    }
+  },
+  {
+    "id": 477,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 289.5728484848485,
+      "required_kbps": 15.894197183098592,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 291.80110899999994,
+      "required_kbps": 16.020805941914578,
+      "in_time": true
+    }
+  },
+  {
+    "id": 478,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 281.1694545454546,
+      "required_kbps": 15.405971830985916,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 283.3338001606059,
+      "required_kbps": 15.526144359892404,
+      "in_time": true
+    }
+  },
+  {
+    "id": 479,
+    "site": "NGER",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.540606060606,
+      "required_kbps": 14.323661971830987,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 264.6491848757572,
+      "required_kbps": 14.434754570038782,
+      "in_time": true
+    }
+  },
+  {
+    "id": 480,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 303.7042424242424,
+      "required_kbps": 16.715211267605632,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 306.0282631393939,
+      "required_kbps": 16.852448649787277,
+      "in_time": false
+    }
+  },
+  {
+    "id": 481,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 320.42424242424244,
+      "required_kbps": 17.68661971830986,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 322.7790395393943,
+      "required_kbps": 17.831945398600052,
+      "in_time": false
+    }
+  },
+  {
+    "id": 482,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 336.16533333333336,
+      "required_kbps": 18.601154929577465,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 338.53821954848473,
+      "required_kbps": 18.753567136645227,
+      "in_time": false
+    }
+  },
+  {
+    "id": 483,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 319.3095757575758,
+      "required_kbps": 17.621859154929577,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 321.8206971727275,
+      "required_kbps": 17.77661602721666,
+      "in_time": false
+    }
+  },
+  {
+    "id": 484,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.65624242424246,
+      "required_kbps": 17.40960563380282,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 317.90198373939336,
+      "required_kbps": 17.54636778977843,
+      "in_time": false
+    }
+  },
+  {
+    "id": 485,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 291.4012121212121,
+      "required_kbps": 16.000422535211268,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 293.5683468363645,
+      "required_kbps": 16.124175658754634,
+      "in_time": true
+    }
+  },
+  {
+    "id": 486,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 275.958303030303,
+      "required_kbps": 15.103211267605634,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 278.08531684545414,
+      "required_kbps": 15.219629138482295,
+      "in_time": true
+    }
+  },
+  {
+    "id": 487,
+    "site": "TRBL",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 266.0373333333333,
+      "required_kbps": 14.52681690140845,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 268.0544681484839,
+      "required_kbps": 14.634300180542306,
+      "in_time": true
+    }
+  },
+  {
+    "id": 488,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 305.01478787878784,
+      "required_kbps": 16.791352112676055,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 307.31726489393947,
+      "required_kbps": 16.927778817065114,
+      "in_time": false
+    }
+  },
+  {
+    "id": 489,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 323.67854545454543,
+      "required_kbps": 17.87569014084507,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 325.9368358696971,
+      "required_kbps": 18.016070874172357,
+      "in_time": false
+    }
+  },
+  {
+    "id": 490,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 336.1381818181818,
+      "required_kbps": 18.59957746478873,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 338.5547122333331,
+      "required_kbps": 18.754880340220954,
+      "in_time": false
+    }
+  },
+  {
+    "id": 491,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 330.64193939393937,
+      "required_kbps": 18.28025352112676,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 332.99117260909065,
+      "required_kbps": 18.429035421709447,
+      "in_time": false
+    }
+  },
+  {
+    "id": 492,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 318.1638787878788,
+      "required_kbps": 17.555295774647885,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 320.4726297030302,
+      "required_kbps": 17.69688874544296,
+      "in_time": false
+    }
+  },
+  {
+    "id": 493,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.58787878787876,
+      "required_kbps": 16.243661971830985,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 297.7981293030302,
+      "required_kbps": 16.371317224799448,
+      "in_time": true
+    }
+  },
+  {
+    "id": 494,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 282.7127272727273,
+      "required_kbps": 15.495633802816903,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 284.9406884878789,
+      "required_kbps": 15.619841336484214,
+      "in_time": true
+    }
+  },
+  {
+    "id": 495,
+    "site": "BEUG",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 274.6787878787879,
+      "required_kbps": 15.028873239436619,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 276.73221489393956,
+      "required_kbps": 15.140927944484508,
+      "in_time": true
+    }
+  },
+  {
+    "id": 496,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.408,
+      "required_kbps": 16.349408450704225,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 299.61647451515046,
+      "required_kbps": 16.47758596208085,
+      "in_time": true
+    }
+  },
+  {
+    "id": 497,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 324.1061818181818,
+      "required_kbps": 17.900535211267606,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 326.3896925333335,
+      "required_kbps": 18.04267927317895,
+      "in_time": false
+    }
+  },
+  {
+    "id": 498,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 337.1995151515152,
+      "required_kbps": 18.66123943661972,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 339.6137064666669,
+      "required_kbps": 18.816796628829454,
+      "in_time": false
+    }
+  },
+  {
+    "id": 499,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 327.98545454545456,
+      "required_kbps": 18.12591549295775,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 330.31601336060646,
+      "required_kbps": 18.272498192433698,
+      "in_time": false
+    }
+  },
+  {
+    "id": 500,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 312.4116363636364,
+      "required_kbps": 17.221098591549296,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 314.71084207878675,
+      "required_kbps": 17.360009002666057,
+      "in_time": false
+    }
+  },
+  {
+    "id": 501,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.6113939393939,
+      "required_kbps": 16.535521126760564,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 302.77971515454584,
+      "required_kbps": 16.662429313259015,
+      "in_time": false
+    }
+  },
+  {
+    "id": 502,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 264.5498181818182,
+      "required_kbps": 14.440394366197184,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 266.7137631969707,
+      "required_kbps": 14.55498891330608,
+      "in_time": true
+    }
+  },
+  {
+    "id": 503,
+    "site": "BLAY",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 264.0048484848485,
+      "required_kbps": 14.408732394366197,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 266.24783079999895,
+      "required_kbps": 14.527210948776787,
+      "in_time": true
+    }
+  },
+  {
+    "id": 504,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 300.8518787878788,
+      "required_kbps": 16.549492957746477,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 303.15992570302967,
+      "required_kbps": 16.68473787350223,
+      "in_time": false
+    }
+  },
+  {
+    "id": 505,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 314.48,
+      "required_kbps": 17.341267605633803,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 316.70060381515157,
+      "required_kbps": 17.47606042959253,
+      "in_time": false
+    }
+  },
+  {
+    "id": 506,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 334.82521212121213,
+      "required_kbps": 18.523295774647888,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 337.2503491363628,
+      "required_kbps": 18.67866085752356,
+      "in_time": false
+    }
+  },
+  {
+    "id": 507,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 322.0368484848485,
+      "required_kbps": 17.78030985915493,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 324.32609410000055,
+      "required_kbps": 17.922075062771558,
+      "in_time": false
+    }
+  },
+  {
+    "id": 508,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 313.47975757575756,
+      "required_kbps": 17.283154929577467,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 315.8762325909101,
+      "required_kbps": 17.42845875356264,
+      "in_time": false
+    }
+  },
+  {
+    "id": 509,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 277.65236363636365,
+      "required_kbps": 15.201633802816902,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 279.83734525151584,
+      "required_kbps": 15.321749990560386,
+      "in_time": true
+    }
+  },
+  {
+    "id": 510,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 270.04848484848486,
+      "required_kbps": 14.759859154929577,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 272.1590240636371,
+      "required_kbps": 14.873478879462706,
+      "in_time": true
+    }
+  },
+  {
+    "id": 511,
+    "site": "CBLA",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 269.17624242424245,
+      "required_kbps": 14.70918309859155,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 271.29782503939384,
+      "required_kbps": 14.823100476027072,
+      "in_time": true
+    }
+  },
+  {
+    "id": 512,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 295.1684848484848,
+      "required_kbps": 16.219295774647886,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 297.34535606363585,
+      "required_kbps": 16.34487437591356,
+      "in_time": true
+    }
+  },
+  {
+    "id": 513,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 322.16193939393935,
+      "required_kbps": 17.787577464788733,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 324.48145340909036,
+      "required_kbps": 17.93131067996638,
+      "in_time": false
+    }
+  },
+  {
+    "id": 514,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 338.3830303030303,
+      "required_kbps": 18.73,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 340.810560418182,
+      "required_kbps": 18.886907152418367,
+      "in_time": false
+    }
+  },
+  {
+    "id": 515,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 328.4358787878788,
+      "required_kbps": 18.152084507042254,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 330.7431585030313,
+      "required_kbps": 18.297323994858676,
+      "in_time": false
+    }
+  },
+  {
+    "id": 516,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 310.93042424242424,
+      "required_kbps": 17.135042253521128,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 313.27068145757517,
+      "required_kbps": 17.275928780986685,
+      "in_time": false
+    }
+  },
+  {
+    "id": 517,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 304.7238787878788,
+      "required_kbps": 16.774450704225355,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 306.97539950302985,
+      "required_kbps": 16.90771921700507,
+      "in_time": false
+    }
+  },
+  {
+    "id": 518,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 263.07539393939396,
+      "required_kbps": 14.354732394366197,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 265.2317410545446,
+      "required_kbps": 14.468444736502473,
+      "in_time": true
+    }
+  },
+  {
+    "id": 519,
+    "site": "EBN2",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 262.6404848484849,
+      "required_kbps": 14.329464788732395,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 264.7261680636362,
+      "required_kbps": 14.439419082183731,
+      "in_time": true
+    }
+  },
+  {
+    "id": 520,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "1000",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 297.68387878787877,
+      "required_kbps": 16.36543661971831,
+      "in_time": true
+    },
+    "delivery": {
+      "seconds": 299.8529451030313,
+      "required_kbps": 16.49140700121167,
+      "in_time": true
+    }
+  },
+  {
+    "id": 521,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "1015",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 315.814303030303,
+      "required_kbps": 17.418788732394365,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 317.9730732454555,
+      "required_kbps": 17.550199405442964,
+      "in_time": false
+    }
+  },
+  {
+    "id": 522,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "1030",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 327.2538181818182,
+      "required_kbps": 18.083408450704226,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 329.6479768969695,
+      "required_kbps": 18.23383058811454,
+      "in_time": false
+    }
+  },
+  {
+    "id": 523,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "1045",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 338.646303030303,
+      "required_kbps": 18.745295774647886,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 340.9648861454552,
+      "required_kbps": 18.895008362544324,
+      "in_time": false
+    }
+  },
+  {
+    "id": 524,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "2200",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 334.28266666666667,
+      "required_kbps": 18.491774647887322,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 336.5750651818181,
+      "required_kbps": 18.638159497267974,
+      "in_time": false
+    }
+  },
+  {
+    "id": 525,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "2215",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 324.1052121212121,
+      "required_kbps": 17.900478873239436,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 326.4149566363631,
+      "required_kbps": 18.044299685609978,
+      "in_time": false
+    }
+  },
+  {
+    "id": 526,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "2230",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 321.97672727272726,
+      "required_kbps": 17.776816901408452,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 324.25789128788,
+      "required_kbps": 17.91804740335301,
+      "in_time": false
+    }
+  },
+  {
+    "id": 527,
+    "site": "ALPE",
+    "group": "2026351",
+    "slot": "2245",
+    "age_s": 1.0,
+    "direct": {
+      "seconds": 325.14133333333336,
+      "required_kbps": 17.96067605633803,
+      "in_time": false
+    },
+    "delivery": {
+      "seconds": 327.4028238484848,
+      "required_kbps": 18.101779580779503,
+      "in_time": false
+    }
+  }
+]
