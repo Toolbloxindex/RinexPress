@@ -1,0 +1,1154 @@
+[
+  {
+    "id": 0,
+    "cohort": "NSGI",
+    "group": "2024116",
+    "site": "BONK",
+    "station": "BONK00BES",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/116/BONK00BES_R_20241160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 1,
+    "cohort": "NSGI",
+    "group": "2024116",
+    "site": "DELZ",
+    "station": "DELZ00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/116/DELZ00NLD_R_20241160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 2,
+    "cohort": "NSGI",
+    "group": "2024116",
+    "site": "SDYK",
+    "station": "SDYK00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/116/SDYK00NLD_R_20241160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 3,
+    "cohort": "NSGI",
+    "group": "2024116",
+    "site": "SASG",
+    "station": "SASG00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/116/SASG00NLD_R_20241160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 4,
+    "cohort": "NSGI",
+    "group": "2024326",
+    "site": "ARNH",
+    "station": "ARNH00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/326/ARNH00NLD_R_20243260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 5,
+    "cohort": "NSGI",
+    "group": "2024326",
+    "site": "VLIE",
+    "station": "VLIE00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/326/VLIE00NLD_R_20243260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 6,
+    "cohort": "NSGI",
+    "group": "2024326",
+    "site": "ZWO2",
+    "station": "ZWO200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/326/ZWO200NLD_R_20243260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 7,
+    "cohort": "NSGI",
+    "group": "2024326",
+    "site": "LELY",
+    "station": "LELY00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2024/326/LELY00NLD_R_20243260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 8,
+    "cohort": "NSGI",
+    "group": "2025110",
+    "site": "EBRG",
+    "station": "EBRG00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/110/EBRG00NLD_R_20251100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 9,
+    "cohort": "NSGI",
+    "group": "2025110",
+    "site": "DHEL",
+    "station": "DHEL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/110/DHEL00NLD_R_20251100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 10,
+    "cohort": "NSGI",
+    "group": "2025110",
+    "site": "JOUR",
+    "station": "JOUR00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/110/JOUR00NLD_R_20251100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 11,
+    "cohort": "NSGI",
+    "group": "2025110",
+    "site": "BORS",
+    "station": "BORS00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/110/BORS00NLD_R_20251100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 12,
+    "cohort": "NSGI",
+    "group": "2025282",
+    "site": "EPL1",
+    "station": "EPL100NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/282/EPL100NLD_R_20252820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 13,
+    "cohort": "NSGI",
+    "group": "2025282",
+    "site": "ADR2",
+    "station": "ADR200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/282/ADR200NLD_R_20252820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 14,
+    "cohort": "NSGI",
+    "group": "2025282",
+    "site": "AMEL",
+    "station": "AMEL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/282/AMEL00NLD_R_20252820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 15,
+    "cohort": "NSGI",
+    "group": "2025282",
+    "site": "GRZC",
+    "station": "GRZC00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/282/GRZC00NLD_R_20252820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 16,
+    "cohort": "NSGI",
+    "group": "2026109",
+    "site": "KERK",
+    "station": "KERK00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/109/KERK00NLD_R_20261090000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 17,
+    "cohort": "NSGI",
+    "group": "2026109",
+    "site": "DZYL",
+    "station": "DZYL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/109/DZYL00NLD_R_20261090000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 18,
+    "cohort": "NSGI",
+    "group": "2026109",
+    "site": "BON2",
+    "station": "BON200BES",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/109/BON200BES_R_20261090000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 19,
+    "cohort": "NSGI",
+    "group": "2026109",
+    "site": "WSRA",
+    "station": "WSRA00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/109/WSRA00NLD_R_20261090000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 20,
+    "cohort": "NSGI",
+    "group": "2026291",
+    "site": "RDAM",
+    "station": "RDAM00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/291/RDAM00NLD_R_20262910000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 21,
+    "cohort": "NSGI",
+    "group": "2026291",
+    "site": "STAV",
+    "station": "STAV00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/291/STAV00NLD_R_20262910000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 22,
+    "cohort": "NSGI",
+    "group": "2026291",
+    "site": "HKNO",
+    "station": "HKNO00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/291/HKNO00NLD_R_20262910000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 23,
+    "cohort": "NSGI",
+    "group": "2026291",
+    "site": "WARM",
+    "station": "WARM00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/291/WARM00NLD_R_20262910000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 24,
+    "cohort": "IGN-1Hz",
+    "group": "2026244",
+    "site": "CORZ",
+    "station": "CORZ00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/244/data_1/CORZ00FRA_S_20262440015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 25,
+    "cohort": "IGN-1Hz",
+    "group": "2026244",
+    "site": "RUPT",
+    "station": "RUPT00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/244/data_1/RUPT00FRA_S_20262440015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 26,
+    "cohort": "IGN-1Hz",
+    "group": "2026244",
+    "site": "ARNA",
+    "station": "ARNA00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/244/data_1/ARNA00FRA_S_20262440015_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 27,
+    "cohort": "IGN-1Hz",
+    "group": "2026276",
+    "site": "PNTV",
+    "station": "PNTV00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/276/data_1/PNTV00FRA_S_20262760645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 28,
+    "cohort": "IGN-1Hz",
+    "group": "2026276",
+    "site": "DBMH",
+    "station": "DBMH00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/276/data_1/DBMH00FRA_S_20262760645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 29,
+    "cohort": "IGN-1Hz",
+    "group": "2026276",
+    "site": "AIGL",
+    "station": "AIGL00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/276/data_1/AIGL00FRA_R_20262760645_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 30,
+    "cohort": "IGN-1Hz",
+    "group": "2026305",
+    "site": "BRE2",
+    "station": "BRE200FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/305/data_1/BRE200FRA_S_20263051200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 31,
+    "cohort": "IGN-1Hz",
+    "group": "2026305",
+    "site": "PALI",
+    "station": "PALI00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/305/data_1/PALI00FRA_R_20263051200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 32,
+    "cohort": "IGN-1Hz",
+    "group": "2026305",
+    "site": "ARSE",
+    "station": "ARSE00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/305/data_1/ARSE00FRA_S_20263051200_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 33,
+    "cohort": "IGN-1Hz",
+    "group": "2026335",
+    "site": "MELH",
+    "station": "MELH00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/335/data_1/MELH00FRA_R_20263351830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 34,
+    "cohort": "IGN-1Hz",
+    "group": "2026335",
+    "site": "ALGY",
+    "station": "ALGY00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/335/data_1/ALGY00FRA_S_20263351830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 35,
+    "cohort": "IGN-1Hz",
+    "group": "2026335",
+    "site": "CABN",
+    "station": "CABN00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/335/data_1/CABN00FRA_S_20263351830_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 36,
+    "cohort": "IGN-hourly",
+    "group": "2026225",
+    "site": "PPTG",
+    "station": "PPTG00GLP",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/225/data_30/PPTG00GLP_R_20262250100_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 37,
+    "cohort": "IGN-hourly",
+    "group": "2026225",
+    "site": "SMTG",
+    "station": "SMTG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/225/data_30/SMTG00FRA_R_20262250100_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 38,
+    "cohort": "IGN-hourly",
+    "group": "2026225",
+    "site": "CHTG",
+    "station": "CHTG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/225/data_30/CHTG00FRA_R_20262250100_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 39,
+    "cohort": "IGN-hourly",
+    "group": "2026256",
+    "site": "LHVE",
+    "station": "LHVE00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/256/data_30/LHVE00FRA_S_20262560700_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 40,
+    "cohort": "IGN-hourly",
+    "group": "2026256",
+    "site": "ROMY",
+    "station": "ROMY00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/256/data_30/ROMY00FRA_S_20262560700_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 41,
+    "cohort": "IGN-hourly",
+    "group": "2026256",
+    "site": "FRAN",
+    "station": "FRAN00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/256/data_30/FRAN00FRA_R_20262560700_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 42,
+    "cohort": "IGN-hourly",
+    "group": "2026288",
+    "site": "MAGR",
+    "station": "MAGR00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/288/data_30/MAGR00FRA_S_20262881300_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 43,
+    "cohort": "IGN-hourly",
+    "group": "2026288",
+    "site": "ROTG",
+    "station": "ROTG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/288/data_30/ROTG00FRA_R_20262881300_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 44,
+    "cohort": "IGN-hourly",
+    "group": "2026288",
+    "site": "STJ9",
+    "station": "STJ900FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/288/data_30/STJ900FRA_R_20262881300_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 45,
+    "cohort": "IGN-hourly",
+    "group": "2026321",
+    "site": "THNV",
+    "station": "THNV00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/321/data_30/THNV00FRA_S_20263211900_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 46,
+    "cohort": "IGN-hourly",
+    "group": "2026321",
+    "site": "CSTO",
+    "station": "CSTO00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/321/data_30/CSTO00FRA_S_20263211900_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 47,
+    "cohort": "IGN-hourly",
+    "group": "2026321",
+    "site": "ETOI",
+    "station": "ETOI00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/321/data_30/ETOI00FRA_R_20263211900_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 48,
+    "cohort": "IGN-daily",
+    "group": "2026182",
+    "site": "EXSG",
+    "station": "EXSG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/182/data_30/EXSG00FRA_R_20261820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 49,
+    "cohort": "IGN-daily",
+    "group": "2026182",
+    "site": "BXME",
+    "station": "BXME00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/182/data_30/BXME00FRA_R_20261820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 50,
+    "cohort": "IGN-daily",
+    "group": "2026182",
+    "site": "FFT2",
+    "station": "FFT200MTQ",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/182/data_30/FFT200MTQ_R_20261820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 51,
+    "cohort": "IGN-daily",
+    "group": "2026182",
+    "site": "IROY",
+    "station": "IROY00GUF",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/182/data_30/IROY00GUF_R_20261820000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 52,
+    "cohort": "IGN-daily",
+    "group": "2026205",
+    "site": "MELR",
+    "station": "MELR00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/205/data_30/MELR00FRA_R_20262050000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 53,
+    "cohort": "IGN-daily",
+    "group": "2026205",
+    "site": "CRTE",
+    "station": "CRTE00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/205/data_30/CRTE00FRA_R_20262050000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 54,
+    "cohort": "IGN-daily",
+    "group": "2026205",
+    "site": "DUNQ",
+    "station": "DUNQ00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/205/data_30/DUNQ00FRA_R_20262050000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 55,
+    "cohort": "IGN-daily",
+    "group": "2026205",
+    "site": "GRIG",
+    "station": "GRIG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/205/data_30/GRIG00FRA_R_20262050000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 56,
+    "cohort": "IGN-daily",
+    "group": "2026233",
+    "site": "TLTG",
+    "station": "TLTG00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/233/data_30/TLTG00FRA_R_20262330000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 57,
+    "cohort": "IGN-daily",
+    "group": "2026233",
+    "site": "LAHE",
+    "station": "LAHE00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/233/data_30/LAHE00FRA_R_20262330000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 58,
+    "cohort": "IGN-daily",
+    "group": "2026233",
+    "site": "MIQU",
+    "station": "MIQU00SPM",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/233/data_30/MIQU00SPM_R_20262330000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 59,
+    "cohort": "IGN-daily",
+    "group": "2026233",
+    "site": "NOYL",
+    "station": "NOYL00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/233/data_30/NOYL00FRA_S_20262330000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 60,
+    "cohort": "IGN-daily",
+    "group": "2026263",
+    "site": "MENS",
+    "station": "MENS00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/263/data_30/MENS00FRA_S_20262630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 61,
+    "cohort": "IGN-daily",
+    "group": "2026263",
+    "site": "VLG3",
+    "station": "VLG300FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/263/data_30/VLG300FRA_S_20262630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 62,
+    "cohort": "IGN-daily",
+    "group": "2026263",
+    "site": "DRUL",
+    "station": "DRUL00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/263/data_30/DRUL00FRA_S_20262630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 63,
+    "cohort": "IGN-daily",
+    "group": "2026263",
+    "site": "PLGN",
+    "station": "PLGN00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/263/data_30/PLGN00FRA_S_20262630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 64,
+    "cohort": "IGN-daily",
+    "group": "2026296",
+    "site": "SPIO",
+    "station": "SPIO00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/296/data_30/SPIO00FRA_S_20262960000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 65,
+    "cohort": "IGN-daily",
+    "group": "2026296",
+    "site": "ARUF",
+    "station": "ARUF00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/296/data_30/ARUF00FRA_R_20262960000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 66,
+    "cohort": "IGN-daily",
+    "group": "2026296",
+    "site": "CNNE",
+    "station": "CNNE00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/296/data_30/CNNE00FRA_R_20262960000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 67,
+    "cohort": "IGN-daily",
+    "group": "2026296",
+    "site": "SEOL",
+    "station": "SEOL00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/296/data_30/SEOL00FRA_R_20262960000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 68,
+    "cohort": "IGN-daily",
+    "group": "2026340",
+    "site": "CULA",
+    "station": "CULA00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/340/data_30/CULA00FRA_S_20263400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 69,
+    "cohort": "IGN-daily",
+    "group": "2026340",
+    "site": "AUT2",
+    "station": "AUT200FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/340/data_30/AUT200FRA_S_20263400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 70,
+    "cohort": "IGN-daily",
+    "group": "2026340",
+    "site": "CONN",
+    "station": "CONN00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/340/data_30/CONN00FRA_S_20263400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 71,
+    "cohort": "IGN-daily",
+    "group": "2026340",
+    "site": "AUNI",
+    "station": "AUNI00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data_v3/2026/340/data_30/AUNI00FRA_S_20263400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 72,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "HUE1",
+    "station": "HUE100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/HUE100ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 73,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "LUGO",
+    "station": "LUGO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/LUGO00ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 74,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "TAR2",
+    "station": "TAR200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/TAR200ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 75,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "CARV",
+    "station": "CARV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/CARV00ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 76,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "SPAB",
+    "station": "SPAB00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/SPAB00ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 77,
+    "cohort": "ERGNSS",
+    "group": "2023304",
+    "site": "CBON",
+    "station": "CBON00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2023/20231031/CBON00ESP_R_20233040000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 78,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "MOLI",
+    "station": "MOLI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/MOLI00ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 79,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "YEB1",
+    "station": "YEB100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/YEB100ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 80,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "ALC1",
+    "station": "ALC100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/ALC100ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 81,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "CABR",
+    "station": "CABR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/CABR00ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 82,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "TALV",
+    "station": "TALV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/TALV00ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 83,
+    "cohort": "ERGNSS",
+    "group": "2024048",
+    "site": "TN02",
+    "station": "TN0200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240217/TN0200ESP_R_20240480000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 84,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "RODI",
+    "station": "RODI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/RODI00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 85,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "BEJR",
+    "station": "BEJR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/BEJR00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 86,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "ONOR",
+    "station": "ONOR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/ONOR00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 87,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "FUDE",
+    "station": "FUDE00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/FUDE00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 88,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "MASP",
+    "station": "MASP00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/MASP00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 89,
+    "cohort": "ERGNSS",
+    "group": "2024164",
+    "site": "BUIT",
+    "station": "BUIT00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240612/BUIT00ESP_R_20241640000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 90,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "VDGO",
+    "station": "VDGO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/VDGO00ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 91,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "TN01",
+    "station": "TN0100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/TN0100ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 92,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "VEG1",
+    "station": "VEG100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/VEG100ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 93,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "ISPS",
+    "station": "ISPS00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/ISPS00ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 94,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "ALM1",
+    "station": "ALM100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/ALM100ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 95,
+    "cohort": "ERGNSS",
+    "group": "2024288",
+    "site": "TRAU",
+    "station": "TRAU00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241014/TRAU00ESP_R_20242880000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 96,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "LALA",
+    "station": "LALA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/LALA00ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 97,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "ALOR",
+    "station": "ALOR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/ALOR00ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 98,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "VBLO",
+    "station": "VBLO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/VBLO00ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 99,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "ALMZ",
+    "station": "ALMZ00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/ALMZ00ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 100,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "TARR",
+    "station": "TARR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/TARR00ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 101,
+    "cohort": "ERGNSS",
+    "group": "2025013",
+    "site": "YEB2",
+    "station": "YEB200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250113/YEB200ESP_R_20250130000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 102,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "SJO1",
+    "station": "SJO100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/SJO100ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 103,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "UTI1",
+    "station": "UTI100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/UTI100ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 104,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "SINE",
+    "station": "SINE00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/SINE00ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 105,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "ORTG",
+    "station": "ORTG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/ORTG00ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 106,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "LZ02",
+    "station": "LZ0200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/LZ0200ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 107,
+    "cohort": "ERGNSS",
+    "group": "2025126",
+    "site": "ALI1",
+    "station": "ALI100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250506/ALI100ESP_R_20251260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 108,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "FRAG",
+    "station": "FRAG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/FRAG00ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 109,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "EH01",
+    "station": "EH0100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/EH0100ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 110,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "GRA1",
+    "station": "GRA100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/GRA100ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 111,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "CLTR",
+    "station": "CLTR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/CLTR00ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 112,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "EBRO",
+    "station": "EBRO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/EBRO00ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 113,
+    "cohort": "ERGNSS",
+    "group": "2025226",
+    "site": "LNGS",
+    "station": "LNGS00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250814/LNGS00ESP_R_20252260000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 114,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "MOTA",
+    "station": "MOTA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/MOTA00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 115,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "ARAJ",
+    "station": "ARAJ00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/ARAJ00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 116,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "TALR",
+    "station": "TALR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/TALR00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 117,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "ACNS",
+    "station": "ACNS00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/ACNS00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 118,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "TRRG",
+    "station": "TRRG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/TRRG00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 119,
+    "cohort": "ERGNSS",
+    "group": "2025340",
+    "site": "GUDI",
+    "station": "GUDI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20251206/GUDI00ESP_R_20253400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 120,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "FORM",
+    "station": "FORM00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/FORM00ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 121,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "ZFRA",
+    "station": "ZFRA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/ZFRA00ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 122,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "CSOS",
+    "station": "CSOS00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/CSOS00ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 123,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "SNTG",
+    "station": "SNTG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/SNTG00ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 124,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "XIX1",
+    "station": "XIX100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/XIX100ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 125,
+    "cohort": "ERGNSS",
+    "group": "2026053",
+    "site": "CUEN",
+    "station": "CUEN00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260222/CUEN00ESP_R_20260530000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 126,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "XIXO",
+    "station": "XIXO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/XIXO00ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 127,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "EIVI",
+    "station": "EIVI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/EIVI00ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 128,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "TUD1",
+    "station": "TUD100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/TUD100ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 129,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "PNAV",
+    "station": "PNAV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/PNAV00ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 130,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "GIRO",
+    "station": "GIRO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/GIRO00ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 131,
+    "cohort": "ERGNSS",
+    "group": "2026163",
+    "site": "GOM1",
+    "station": "GOM100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260612/GOM100ESP_R_20261630000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 132,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "MLLL",
+    "station": "MLLL00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/MLLL00ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 133,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "ICOL",
+    "station": "ICOL00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/ICOL00ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 134,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "SEV1",
+    "station": "SEV100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/SEV100ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 135,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "BLGU",
+    "station": "BLGU00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/BLGU00ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 136,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "PENI",
+    "station": "PENI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/PENI00ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 137,
+    "cohort": "ERGNSS",
+    "group": "2026250",
+    "site": "TN03",
+    "station": "TN0300ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260907/TN0300ESP_R_20262500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 138,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "MOFR",
+    "station": "MOFR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/MOFR00ESP_R_20263380000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 139,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "HOND",
+    "station": "HOND00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/HOND00ESP_R_20263380000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 140,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "SMDV",
+    "station": "SMDV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/SMDV00ESP_R_20263380000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 141,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "CAZA",
+    "station": "CAZA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/CAZA00ESP_R_20263380000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 142,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "AND2",
+    "station": "AND200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/AND200ESP_R_20263380000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 143,
+    "cohort": "ERGNSS",
+    "group": "2026338",
+    "site": "LNG1",
+    "station": "LNG100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261204/LNG100ESP_R_20263380000_01D_30S_MO.crx.gz"
+  }
+]
