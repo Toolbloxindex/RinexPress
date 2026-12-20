@@ -23,6 +23,7 @@ HOSTS = (
     "https://gnss-data.kadaster.nl/data/daily/",
     "https://rgpdata.ign.fr/pub/data/",
 )
+COUNT = 156
 LIMIT = 1400000000
 BLOCK = 8_500_000
 
@@ -36,7 +37,7 @@ def load_list():
     if sha(manifest) != SELECTION_SHA:
         raise ValueError("Selection differs from preregistration")
     rows = json.loads(manifest)
-    if len(rows) != 156:
+    if len(rows) != COUNT:
         raise ValueError("Missing selected entries")
     return rows
 
@@ -175,8 +176,8 @@ def run(args):
     )
 
 
-if __name__ == "__main__":
-    p = argparse.ArgumentParser(description=__doc__)
+def cli(description=__doc__):
+    p = argparse.ArgumentParser(description=description)
     p.add_argument("--offline", action="store_true")
     p.add_argument(
         "--accept-missing",
@@ -185,3 +186,7 @@ if __name__ == "__main__":
     )
     p.set_defaults(development=False)
     run(p.parse_args())
+
+
+if __name__ == "__main__":
+    cli()
