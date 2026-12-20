@@ -1,0 +1,212 @@
+{
+  "study": "replication",
+  "plan": "9c8519645d89322cbad6d4759ac73e2b1906d7d00f9e31933f12f178dbb8fc35",
+  "receipts": "538e46b2816ab472f6fe11f4760da4a11d82d1637486bad60135004c4ae63e01",
+  "groups": {
+    "BKG": {
+      "all": {
+        "acquired": 144,
+        "paired": 144,
+        "matched": 76,
+        "delivery_bytes": 392433998,
+        "original_bytes": 545041700,
+        "gross": 0.2799927088147568,
+        "payload_bytes_paired": 242912452,
+        "best_bytes_paired": 272280349,
+        "wins": 129,
+        "exact_wins": 68,
+        "median": 0.11749803243886092,
+        "median_exact": -0.37930714441743063,
+        "median_direct": 0.15373531135386176,
+        "median_generic": 0.48102942378452745,
+        "encode": 23.217435670674803,
+        "decode": 24.99529438415515,
+        "time_ratio": 0.2968666971049985,
+        "exact_volume": -0.4412865248677935
+      },
+      "no_retry": {
+        "acquired": 144,
+        "paired": 144,
+        "matched": 76,
+        "delivery_bytes": 392433998,
+        "original_bytes": 545041700,
+        "gross": 0.2799927088147568,
+        "payload_bytes_paired": 242912452,
+        "best_bytes_paired": 272280349,
+        "wins": 129,
+        "exact_wins": 68,
+        "median": 0.11749803243886092,
+        "median_exact": -0.37930714441743063,
+        "median_direct": 0.15373531135386176,
+        "median_generic": 0.48102942378452745,
+        "encode": 23.217435670674803,
+        "decode": 24.99529438415515,
+        "time_ratio": 0.2968666971049985,
+        "exact_volume": -0.4412865248677935
+      },
+      "no_conversion": {
+        "acquired": 135,
+        "paired": 135,
+        "matched": 68,
+        "delivery_bytes": 375933236,
+        "original_bytes": 520479373,
+        "gross": 0.27771732079764855,
+        "payload_bytes_paired": 227104521,
+        "best_bytes_paired": 260534429,
+        "wins": 129,
+        "exact_wins": 68,
+        "median": 0.12586056631652498,
+        "median_exact": 0.009634079310387733,
+        "median_direct": 0.15976764703175395,
+        "median_generic": 0.4836953058493473,
+        "encode": 23.1306773567262,
+        "decode": 24.81411596273394,
+        "time_ratio": 0.2809254356858036,
+        "exact_volume": -0.44293112216658326
+      },
+      "losses": [
+        "STJO",
+        "HKSL",
+        "DRAO",
+        "ALAC",
+        "DAEJ",
+        "YELL",
+        "USN9",
+        "ANMG",
+        "JCTW",
+        "CAS1",
+        "SHLG",
+        "JDPR",
+        "PBR4",
+        "BRST",
+        "BHPL"
+      ],
+      "unpaired": [],
+      "leave_one_day_out": {
+        "median": [
+          0.1087450899569603,
+          0.12326970302247159
+        ],
+        "median_exact": [
+          -0.5785257014670526,
+          -0.10986557477313541
+        ],
+        "gross": [
+          0.2585276136148744,
+          0.30127823596692327
+        ]
+      },
+      "leave_one_family_out": {
+        "median": [
+          0.09491590379915249,
+          0.12775247573167503
+        ],
+        "median_exact": [
+          -0.8303513540603624,
+          0.03703995171199703
+        ],
+        "gross": [
+          0.2526439683147931,
+          0.3701388502930335
+        ]
+      }
+    },
+    "GA": {
+      "all": {
+        "acquired": 48,
+        "paired": 48,
+        "matched": 48,
+        "delivery_bytes": 82240680,
+        "original_bytes": 179423773,
+        "gross": 0.5416400033010118,
+        "payload_bytes_paired": 82240200,
+        "best_bytes_paired": 92853598,
+        "wins": 44,
+        "exact_wins": 44,
+        "median": 0.12296084602242469,
+        "median_exact": 0.122958128868499,
+        "median_direct": 0.15939324088397633,
+        "median_generic": 0.4895530224033558,
+        "encode": 23.804358737974,
+        "decode": 25.86984696058345,
+        "time_ratio": 0.5816309755327511,
+        "exact_volume": 0.11429732642131973
+      },
+      "no_retry": {
+        "acquired": 48,
+        "paired": 48,
+        "matched": 48,
+        "delivery_bytes": 82240680,
+        "original_bytes": 179423773,
+        "gross": 0.5416400033010118,
+        "payload_bytes_paired": 82240200,
+        "best_bytes_paired": 92853598,
+        "wins": 44,
+        "exact_wins": 44,
+        "median": 0.12296084602242469,
+        "median_exact": 0.122958128868499,
+        "median_direct": 0.15939324088397633,
+        "median_generic": 0.4895530224033558,
+        "encode": 23.804358737974,
+        "decode": 25.86984696058345,
+        "time_ratio": 0.5816309755327511,
+        "exact_volume": 0.11429732642131973
+      },
+      "no_conversion": {
+        "acquired": 45,
+        "paired": 45,
+        "matched": 45,
+        "delivery_bytes": 76593511,
+        "original_bytes": 170828336,
+        "gross": 0.5516346245976429,
+        "payload_bytes_paired": 76593061,
+        "best_bytes_paired": 88917069,
+        "wins": 44,
+        "exact_wins": 44,
+        "median": 0.12460878681350751,
+        "median_exact": 0.12460452000302091,
+        "median_direct": 0.1889470660292476,
+        "median_generic": 0.49721202016731225,
+        "encode": 23.73117590071358,
+        "decode": 25.86517861239547,
+        "time_ratio": 0.5797295116680496,
+        "exact_volume": 0.13859608890167086
+      },
+      "losses": [
+        "DERB",
+        "TKBG",
+        "HKCL",
+        "HKKS"
+      ],
+      "unpaired": [],
+      "leave_one_day_out": {
+        "median": [
+          0.11634634267493277,
+          0.12387006735855377
+        ],
+        "median_exact": [
+          0.11634388975266496,
+          0.12386653458078911
+        ],
+        "gross": [
+          0.5370949405673656,
+          0.5470608850926468
+        ]
+      },
+      "leave_one_family_out": {
+        "median": [
+          0.09228865379015816,
+          0.1298298975539346
+        ],
+        "median_exact": [
+          0.0922643890129089,
+          0.12982598903974452
+        ],
+        "gross": [
+          0.5284038746524172,
+          0.5520010646303946
+        ]
+      }
+    }
+  }
+}
