@@ -16,14 +16,15 @@ for (const name of [path.join(bin, "wasm_exec.js"), ...["runtime.js","archive.js
 }
 async function check(){
   const study = process.argv[2] || "replication";
-  assert(["replication","west"].includes(study));
+  assert(["replication","west","history"].includes(study));
   const folder = path.join(root,"build","exchange-"+study);
   const reference = JSON.parse(fs.readFileSync(path.join(folder,"generate.json"),"utf8"));
   const inputs = JSON.parse(fs.readFileSync(path.join(root,"studies",study,"inputs.json"),"utf8"));
-  const ids = study==="replication" ? Array.from({length:192},(_,i)=>i).filter(i=>[0,5].includes(i%8)) : [0,24,36,48,72,143];
+  const firstPerDate=inputs.filter((record,i)=>!i || record.group!==inputs[i-1].group).map(x=>x.id);
+  const ids = study==="history" ? firstPerDate : study==="replication" ? Array.from({length:192},(_,i)=>i).filter(i=>[0,5].includes(i%8)) : [0,24,36,48,72,143];
   assert.deepEqual(reference.records.map(x=>x.id),ids);
   const engine = read(path.join(bin,"engine.wasm"));
-  const codec = await makeCodec(engine,kind => startGo(read(path.join(bin,kind===4?"deflate27.wasm":"deflate.wasm")),kind));
+  const codec = await makeCodec(engine,kind => startGo(read(path.join(bin,({2:"deflate.wasm",4:"deflate27.wasm",6:"parallel.wasm",7:"kp20.wasm"})[kind])),kind));
   const a = performance.now(), c=process.cpuUsage();
   const cases=[];
   for(const rec of reference.records){

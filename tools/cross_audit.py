@@ -66,11 +66,20 @@ def verify(path, targets, n):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("study", choices=("replication", "west"))
+    p.add_argument("study", choices=("replication", "west", "history"))
     study = p.parse_args().study
     ids, total = (
         ([i for i in range(192) if i % 8 in {0, 5}], 192)
         if study == "replication"
         else ([0, 24, 36, 48, 72, 143], 144)
     )
+    if study == "history":
+        ids = [
+            i
+            for i in range(292)
+            if (i < 160 and i % 4 == 0)
+            or (160 <= i < 232 and (i - 160) % 6 == 0)
+            or (i >= 232 and (i - 232) % 5 == 0)
+        ]
+        total = 292
     verify(ROOT / "studies" / study, ids, total)

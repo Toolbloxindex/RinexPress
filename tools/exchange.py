@@ -22,6 +22,8 @@ def check(ok):
 def subset(study):
     if study == "replication":
         return [q for q in range(192) if q % 8 in (0, 5)]
+    if study == "history":
+        return [*range(0, 160, 4), *range(160, 232, 6), *range(232, 292, 5)]
     if study == "west":
         return [0, 24, 36, 48, 72, 143]
     raise ValueError(study)
@@ -94,6 +96,8 @@ def main(args):
 
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
-    p.add_argument("--study", choices=("replication", "west"), default="replication")
+    p.add_argument(
+        "--study", choices=("replication", "west", "history"), default="replication"
+    )
     p.add_argument("--restore", action="store_true")
     main(p.parse_args())
