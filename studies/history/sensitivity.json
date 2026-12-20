@@ -1,0 +1,3592 @@
+{
+  "west": {
+    "all": {
+      "sites": 144,
+      "paired": 144,
+      "download_bytes": 322407057,
+      "all_archive_bytes": 149371897,
+      "keep_smaller_bytes": 149371457,
+      "keep_original": 5,
+      "saved_vs_download": 0.5366991703286446,
+      "stored": 5,
+      "text_larger_than_original": [
+        "SPAB",
+        "TALV",
+        "SMDV"
+      ],
+      "CPU_s": 3322.9499790000004,
+      "worker_wall_s": 3336.387671569246,
+      "median_cpu_to_wall": 0.9978893111780158,
+      "paired_sums": {
+        "published_bytes": 322407057,
+        "best_bytes": 151072926,
+        "fixed_bytes": 151117042,
+        "delivery_bytes": 149371897,
+        "adaptive_bytes": 149371457,
+        "rxp_bytes": 152876544,
+        "convert_cpu_s": 10.120999099999949,
+        "fixed_with_conversion_encode_cpu_s": 101.77988950000254,
+        "fixed_encode_cpu_s": 91.65889040000259,
+        "fixed_decode_cpu_s": 14.149603500002623,
+        "rxp_encode_cpu_s": 34.58120129999927,
+        "rxp_decode_cpu_s": 35.45180549999922,
+        "delivery_encode_cpu_s": 147.16934389999997,
+        "delivery_decode_cpu_s": 124.09711780000066
+      },
+      "equals_minimum": 43,
+      "rxp_vs_fixed": {
+        "wins": 122,
+        "ties": 0,
+        "median": 0.066724411868934,
+        "aggregate": -0.01164330625264621,
+        "vs_minimum": -0.011938724215879687,
+        "median_encode_cpu_ratio": 0.38765196941012176,
+        "median_decode_cpu_ratio": 2.5659325932964157
+      },
+      "delivery_vs_fixed": {
+        "wins": 120,
+        "ties": 0,
+        "median": 0.06582140569130088,
+        "aggregate": 0.011548300422661794,
+        "vs_minimum": 0.011259654823922587,
+        "median_encode_cpu_ratio": 1.6887217822027671,
+        "median_decode_cpu_ratio": 9.51933037914079
+      },
+      "adaptive_vs_fixed": {
+        "wins": 120,
+        "ties": 0,
+        "median": 0.06582140569130088,
+        "aggregate": 0.011551212073089678,
+        "vs_minimum": 0.011262567324604542
+      }
+    },
+    "NSGI": {
+      "sites": 24,
+      "paired": 24,
+      "download_bytes": 95825987,
+      "all_archive_bytes": 44515295,
+      "keep_smaller_bytes": 44515207,
+      "keep_original": 1,
+      "saved_vs_download": 0.5354578815869645,
+      "stored": 1,
+      "text_larger_than_original": [],
+      "CPU_s": 1065.7180498,
+      "worker_wall_s": 1068.76586025476,
+      "median_cpu_to_wall": 0.9989806167585455,
+      "paired_sums": {
+        "published_bytes": 95825987,
+        "best_bytes": 45850345,
+        "fixed_bytes": 45862979,
+        "delivery_bytes": 44515295,
+        "adaptive_bytes": 44515207,
+        "rxp_bytes": 42788027,
+        "convert_cpu_s": 0,
+        "fixed_with_conversion_encode_cpu_s": 29.414279100000122,
+        "fixed_encode_cpu_s": 29.414279100000122,
+        "fixed_decode_cpu_s": 4.540788500000185,
+        "rxp_encode_cpu_s": 10.843047100000012,
+        "rxp_decode_cpu_s": 11.035101400000066,
+        "delivery_encode_cpu_s": 42.05065059999995,
+        "delivery_decode_cpu_s": 36.844083800000135
+      },
+      "equals_minimum": 6,
+      "rxp_vs_fixed": {
+        "wins": 23,
+        "ties": 0,
+        "median": 0.05423116841633318,
+        "aggregate": 0.06704649516988419,
+        "vs_minimum": 0.06678942110468307,
+        "median_encode_cpu_ratio": 0.3775700484961464,
+        "median_decode_cpu_ratio": 2.396926376072299
+      },
+      "delivery_vs_fixed": {
+        "wins": 22,
+        "ties": 0,
+        "median": 0.04966580613498424,
+        "aggregate": 0.02938500789492981,
+        "vs_minimum": 0.029117556258300783,
+        "median_encode_cpu_ratio": 1.4376737671680124,
+        "median_decode_cpu_ratio": 8.309089383827384
+      },
+      "adaptive_vs_fixed": {
+        "wins": 22,
+        "ties": 0,
+        "median": 0.04966580613498424,
+        "aggregate": 0.02938692665384863,
+        "vs_minimum": 0.029119475545931008
+      }
+    },
+    "ERGNSS": {
+      "sites": 72,
+      "paired": 72,
+      "download_bytes": 161534555,
+      "all_archive_bytes": 75831414,
+      "keep_smaller_bytes": 75831150,
+      "keep_original": 3,
+      "saved_vs_download": 0.5305577187494032,
+      "stored": 3,
+      "text_larger_than_original": [
+        "SPAB",
+        "TALV",
+        "SMDV"
+      ],
+      "CPU_s": 1639.9746668000003,
+      "worker_wall_s": 1647.1679148722906,
+      "median_cpu_to_wall": 0.9981626567135733,
+      "paired_sums": {
+        "published_bytes": 161534555,
+        "best_bytes": 73569423,
+        "fixed_bytes": 73586705,
+        "delivery_bytes": 75831414,
+        "adaptive_bytes": 75831150,
+        "rxp_bytes": 81109397,
+        "convert_cpu_s": 9.291954100000225,
+        "fixed_with_conversion_encode_cpu_s": 55.511165100002245,
+        "fixed_encode_cpu_s": 46.21921100000202,
+        "fixed_decode_cpu_s": 6.874262300002556,
+        "rxp_encode_cpu_s": 16.79855429999884,
+        "rxp_decode_cpu_s": 17.18034769999906,
+        "delivery_encode_cpu_s": 73.16828690000011,
+        "delivery_decode_cpu_s": 61.11773180000034
+      },
+      "equals_minimum": 24,
+      "rxp_vs_fixed": {
+        "wins": 52,
+        "ties": 0,
+        "median": 0.06515141448852557,
+        "aggregate": -0.10222895562452483,
+        "vs_minimum": -0.10248787733458233,
+        "median_encode_cpu_ratio": 0.37336118243845384,
+        "median_decode_cpu_ratio": 2.5659325932964157
+      },
+      "delivery_vs_fixed": {
+        "wins": 52,
+        "ties": 0,
+        "median": 0.06511510831183887,
+        "aggregate": -0.03050427383587837,
+        "vs_minimum": -0.03074634688925044,
+        "median_encode_cpu_ratio": 1.626410255612524,
+        "median_decode_cpu_ratio": 9.654529391314881
+      },
+      "adaptive_vs_fixed": {
+        "wins": 52,
+        "ties": 0,
+        "median": 0.06511510831183887,
+        "aggregate": -0.030500686231296807,
+        "vs_minimum": -0.030742758441914108
+      }
+    },
+    "IGN": {
+      "sites": 48,
+      "paired": 48,
+      "download_bytes": 65046515,
+      "all_archive_bytes": 29025188,
+      "keep_smaller_bytes": 29025100,
+      "keep_original": 1,
+      "saved_vs_download": 0.553779322381837,
+      "stored": 1,
+      "text_larger_than_original": [],
+      "CPU_s": 617.2572624000003,
+      "worker_wall_s": 620.4538964421954,
+      "median_cpu_to_wall": 0.9946549693738749,
+      "paired_sums": {
+        "published_bytes": 65046515,
+        "best_bytes": 31653158,
+        "fixed_bytes": 31667358,
+        "delivery_bytes": 29025188,
+        "adaptive_bytes": 29025100,
+        "rxp_bytes": 28979120,
+        "convert_cpu_s": 0.8290449999997236,
+        "fixed_with_conversion_encode_cpu_s": 16.85444530000018,
+        "fixed_encode_cpu_s": 16.025400300000456,
+        "fixed_decode_cpu_s": 2.734552699999881,
+        "rxp_encode_cpu_s": 6.939599900000417,
+        "rxp_decode_cpu_s": 7.236356400000091,
+        "delivery_encode_cpu_s": 31.950406399999906,
+        "delivery_decode_cpu_s": 26.135302200000183
+      },
+      "equals_minimum": 13,
+      "rxp_vs_fixed": {
+        "wins": 47,
+        "ties": 0,
+        "median": 0.0704686741355153,
+        "aggregate": 0.08488987303582446,
+        "vs_minimum": 0.0844793432617371,
+        "median_encode_cpu_ratio": 0.44770495919897935,
+        "median_decode_cpu_ratio": 2.617292336134072
+      },
+      "delivery_vs_fixed": {
+        "wins": 46,
+        "ties": 0,
+        "median": 0.06868101253967415,
+        "aggregate": 0.08343512584788412,
+        "vs_minimum": 0.08302394345613161,
+        "median_encode_cpu_ratio": 2.46092172083611,
+        "median_decode_cpu_ratio": 9.6070935126541
+      },
+      "adaptive_vs_fixed": {
+        "wins": 46,
+        "ties": 0,
+        "median": 0.06868101253967415,
+        "aggregate": 0.08343790473458505,
+        "vs_minimum": 0.08302672358947566
+      }
+    }
+  },
+  "history": {
+    "BKG": {
+      "all": {
+        "sites": 160,
+        "paired": 159,
+        "download_bytes": 581634148,
+        "all_archive_bytes": 268502668,
+        "keep_smaller_bytes": 268502052,
+        "keep_original": 7,
+        "saved_vs_download": 0.5383660795651909,
+        "stored": 7,
+        "text_larger_than_original": [],
+        "CPU_s": 7147.1654797,
+        "worker_wall_s": 7198.775339676649,
+        "median_cpu_to_wall": 0.997828492578344,
+        "paired_sums": {
+          "published_bytes": 579056011,
+          "best_bytes": 293458009,
+          "fixed_bytes": 293608590,
+          "delivery_bytes": 267443193,
+          "adaptive_bytes": 267442577,
+          "rxp_bytes": 257675745,
+          "convert_cpu_s": 7.485720099999355,
+          "fixed_with_conversion_encode_cpu_s": 203.74900259999782,
+          "fixed_encode_cpu_s": 196.26328249999847,
+          "fixed_decode_cpu_s": 29.882730299999043,
+          "rxp_encode_cpu_s": 65.54927629999982,
+          "rxp_decode_cpu_s": 65.94111909999809,
+          "delivery_encode_cpu_s": 201.8261938999989,
+          "delivery_decode_cpu_s": 180.70229690000048
+        },
+        "equals_minimum": 38,
+        "rxp_vs_fixed": {
+          "wins": 146,
+          "ties": 0,
+          "median": 0.10370482874873521,
+          "aggregate": 0.12238349361645039,
+          "vs_minimum": 0.12193316557259135,
+          "median_encode_cpu_ratio": 0.35682897649017375,
+          "median_decode_cpu_ratio": 2.3462061157055176
+        },
+        "delivery_vs_fixed": {
+          "wins": 140,
+          "ties": 0,
+          "median": 0.09615983208335262,
+          "aggregate": 0.08911659226318958,
+          "vs_minimum": 0.08864919409986183,
+          "median_encode_cpu_ratio": 1.1898930705449504,
+          "median_decode_cpu_ratio": 6.9893180999514275
+        },
+        "adaptive_vs_fixed": {
+          "wins": 140,
+          "ties": 0,
+          "median": 0.09615983208335262,
+          "aggregate": 0.08911869029444949,
+          "vs_minimum": 0.0886512932076766
+        }
+      },
+      "paired_aggregate": {
+        "dates": 40,
+        "draws": 10000,
+        "seed": 20261221,
+        "ci95": {
+          "delivery_vs_minimum": [
+            0.04137351228844747,
+            0.12305248569959976
+          ],
+          "text_vs_minimum": [
+            0.10548732976859927,
+            0.13756742778749387
+          ],
+          "delivery_vs_fixed": [
+            0.041850075506624396,
+            0.12344188452919708
+          ],
+          "text_vs_fixed": [
+            0.10592556111695699,
+            0.13804572980257906
+          ]
+        }
+      },
+      "raw_standard_only": {
+        "sites": 147,
+        "paired": 147,
+        "download_bytes": 546782426,
+        "all_archive_bytes": 252813644,
+        "keep_smaller_bytes": 252813028,
+        "keep_original": 7,
+        "saved_vs_download": 0.5376350519356304,
+        "stored": 7,
+        "text_larger_than_original": [],
+        "CPU_s": 6744.3992983,
+        "worker_wall_s": 6794.753104951349,
+        "median_cpu_to_wall": 0.9978065371665997,
+        "paired_sums": {
+          "published_bytes": 546782426,
+          "best_bytes": 278124636,
+          "fixed_bytes": 278274309,
+          "delivery_bytes": 252813644,
+          "adaptive_bytes": 252813028,
+          "rxp_bytes": 243046316,
+          "convert_cpu_s": 0,
+          "fixed_with_conversion_encode_cpu_s": 187.78999789999918,
+          "fixed_encode_cpu_s": 187.78999789999918,
+          "fixed_decode_cpu_s": 28.546659099999193,
+          "rxp_encode_cpu_s": 61.92661269999998,
+          "rxp_decode_cpu_s": 62.424187099998235,
+          "delivery_encode_cpu_s": 191.79406749999947,
+          "delivery_decode_cpu_s": 171.23289890000063
+        },
+        "equals_minimum": 35,
+        "rxp_vs_fixed": {
+          "wins": 135,
+          "ties": 0,
+          "median": 0.11944023834154968,
+          "aggregate": 0.12659448558724118,
+          "vs_minimum": 0.12612446169637415,
+          "median_encode_cpu_ratio": 0.3527026703738056,
+          "median_decode_cpu_ratio": 2.328937804329466
+        },
+        "delivery_vs_fixed": {
+          "wins": 129,
+          "ties": 0,
+          "median": 0.11163808838393964,
+          "aggregate": 0.09149484582854539,
+          "vs_minimum": 0.09100593303787731,
+          "median_encode_cpu_ratio": 1.1893070539286725,
+          "median_decode_cpu_ratio": 6.961683395172418
+        },
+        "adaptive_vs_fixed": {
+          "wins": 129,
+          "ties": 0,
+          "median": 0.11163808838393964,
+          "aggregate": 0.09149705947163092,
+          "vs_minimum": 0.09100814787223667
+        }
+      },
+      "omit_one": {
+        "site": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "YEL2",
+              "gain": 0.08687483409840933
+            },
+            "high": {
+              "omitted": "TONG",
+              "gain": 0.0953430994034946
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "YEL2",
+              "gain": 0.12056236708709446
+            },
+            "high": {
+              "omitted": "CIBG",
+              "gain": 0.12300874614397363
+            }
+          }
+        },
+        "group": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2026255",
+              "gain": 0.08471467410739908
+            },
+            "high": {
+              "omitted": "2020331",
+              "gain": 0.09621471375463814
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2026255",
+              "gain": 0.11921309309892672
+            },
+            "high": {
+              "omitted": "2021255",
+              "gain": 0.12349315331954003
+            }
+          }
+        },
+        "family": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "SEPT",
+              "gain": 0.025892756370899255
+            },
+            "high": {
+              "omitted": "TRIMBLE",
+              "gain": 0.10609127479820273
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "SEPT",
+              "gain": 0.07832841506371888
+            },
+            "high": {
+              "omitted": "TRIMBLE",
+              "gain": 0.13967473184259624
+            }
+          }
+        },
+        "year": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2026",
+              "gain": 0.07865761937976957
+            },
+            "high": {
+              "omitted": "2019",
+              "gain": 0.1054975232434267
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2026",
+              "gain": 0.1174907850207994
+            },
+            "high": {
+              "omitted": "2023",
+              "gain": 0.12448659916362347
+            }
+          }
+        }
+      },
+      "receiver": {
+        "CHC P5E": {
+          "sites": 2,
+          "paired": 2,
+          "download_bytes": 5429438,
+          "all_archive_bytes": 2565681,
+          "keep_smaller_bytes": 2565681,
+          "keep_original": 0,
+          "saved_vs_download": 0.5274499865363598,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 97.6809403999996,
+          "worker_wall_s": 98.7105314420769,
+          "median_cpu_to_wall": 0.9897456103331064,
+          "paired_sums": {
+            "published_bytes": 5429438,
+            "best_bytes": 2737510,
+            "fixed_bytes": 2737750,
+            "delivery_bytes": 2565681,
+            "adaptive_bytes": 2565681,
+            "rxp_bytes": 2565661,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 3.2086953999992147,
+            "fixed_encode_cpu_s": 3.2086953999992147,
+            "fixed_decode_cpu_s": 0.37109339999960866,
+            "rxp_encode_cpu_s": 0.6715260000000853,
+            "rxp_decode_cpu_s": 0.6730548000000454,
+            "delivery_encode_cpu_s": 2.418849499999851,
+            "delivery_decode_cpu_s": 2.311145999999553
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.06280553926042255,
+            "aggregate": 0.06285782120354305,
+            "vs_minimum": 0.06277566109347546,
+            "median_encode_cpu_ratio": 0.260393231561912,
+            "median_decode_cpu_ratio": 2.387589800505657
+          },
+          "delivery_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.06279823122344563,
+            "aggregate": 0.06285051593461784,
+            "vs_minimum": 0.06276835518409066,
+            "median_encode_cpu_ratio": 0.9090919111205376,
+            "median_decode_cpu_ratio": 7.980828999787508
+          },
+          "adaptive_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.06279823122344563,
+            "aggregate": 0.06285051593461784,
+            "vs_minimum": 0.06276835518409066
+          }
+        },
+        "JAVAD TRE_3": {
+          "sites": 6,
+          "paired": 6,
+          "download_bytes": 36933944,
+          "all_archive_bytes": 15871173,
+          "keep_smaller_bytes": 15871173,
+          "keep_original": 0,
+          "saved_vs_download": 0.5702822043592204,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 466.03189370000024,
+          "worker_wall_s": 471.28114156390075,
+          "median_cpu_to_wall": 0.9940464415048933,
+          "paired_sums": {
+            "published_bytes": 36933944,
+            "best_bytes": 18747261,
+            "fixed_bytes": 18749478,
+            "delivery_bytes": 15871173,
+            "adaptive_bytes": 15871173,
+            "rxp_bytes": 15871113,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 12.683850900000039,
+            "fixed_encode_cpu_s": 12.683850900000039,
+            "fixed_decode_cpu_s": 1.789892799999791,
+            "rxp_encode_cpu_s": 4.097395699999879,
+            "rxp_decode_cpu_s": 3.883836699999847,
+            "delivery_encode_cpu_s": 10.263462399999867,
+            "delivery_decode_cpu_s": 9.601610100000016
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.15102977885929159,
+            "aggregate": 0.1535170739153378,
+            "vs_minimum": 0.15341697115114575,
+            "median_encode_cpu_ratio": 0.315022275856927,
+            "median_decode_cpu_ratio": 2.103290279110364
+          },
+          "delivery_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.15102666548269883,
+            "aggregate": 0.15351387382624732,
+            "vs_minimum": 0.15341377068362147,
+            "median_encode_cpu_ratio": 0.7968829055692046,
+            "median_decode_cpu_ratio": 5.181546572403713
+          },
+          "adaptive_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.15102666548269883,
+            "aggregate": 0.15351387382624732,
+            "vs_minimum": 0.15341377068362147
+          }
+        },
+        "JAVAD TRE_3 DELTA": {
+          "sites": 13,
+          "paired": 13,
+          "download_bytes": 50333254,
+          "all_archive_bytes": 22384490,
+          "keep_smaller_bytes": 22384402,
+          "keep_original": 1,
+          "saved_vs_download": 0.5552760805013719,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 652.3803273999999,
+          "worker_wall_s": 655.702826486784,
+          "median_cpu_to_wall": 0.9986322493109812,
+          "paired_sums": {
+            "published_bytes": 50333254,
+            "best_bytes": 23406573,
+            "fixed_bytes": 23427820,
+            "delivery_bytes": 22384490,
+            "adaptive_bytes": 22384402,
+            "rxp_bytes": 20661680,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 15.759020599999404,
+            "fixed_encode_cpu_s": 15.759020599999404,
+            "fixed_decode_cpu_s": 2.769328600000456,
+            "rxp_encode_cpu_s": 5.783593999999867,
+            "rxp_decode_cpu_s": 5.7261324000001075,
+            "delivery_encode_cpu_s": 20.785526300000058,
+            "delivery_decode_cpu_s": 18.465267799999776
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 13,
+            "ties": 0,
+            "median": 0.12400582784199744,
+            "aggregate": 0.11807073812245442,
+            "vs_minimum": 0.11727017876559717,
+            "median_encode_cpu_ratio": 0.368914480268364,
+            "median_decode_cpu_ratio": 2.2628617903977357
+          },
+          "delivery_vs_fixed": {
+            "wins": 12,
+            "ties": 0,
+            "median": 0.12399843210342201,
+            "aggregate": 0.04453380638915614,
+            "vs_minimum": 0.04366649487731502,
+            "median_encode_cpu_ratio": 1.3278867108192887,
+            "median_decode_cpu_ratio": 7.010125829810856
+          },
+          "adaptive_vs_fixed": {
+            "wins": 12,
+            "ties": 0,
+            "median": 0.12399843210342201,
+            "aggregate": 0.04453756260719094,
+            "vs_minimum": 0.043670254505005925
+          }
+        },
+        "JAVAD TRE_G3T DELTA": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 2060274,
+          "all_archive_bytes": 846524,
+          "keep_smaller_bytes": 846524,
+          "keep_original": 0,
+          "saved_vs_download": 0.5891206703574379,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 17.468064500000025,
+          "worker_wall_s": 17.485184340039268,
+          "median_cpu_to_wall": 0.9990208945066688,
+          "paired_sums": {
+            "published_bytes": 2060274,
+            "best_bytes": 1001036,
+            "fixed_bytes": 1006015,
+            "delivery_bytes": 846524,
+            "adaptive_bytes": 846524,
+            "rxp_bytes": 846514,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.5140360000000044,
+            "fixed_encode_cpu_s": 0.5140360000000044,
+            "fixed_decode_cpu_s": 0.07737160000002063,
+            "rxp_encode_cpu_s": 0.20904989999999657,
+            "rxp_decode_cpu_s": 0.20789790000000608,
+            "delivery_encode_cpu_s": 0.7613072000000045,
+            "delivery_decode_cpu_s": 0.651911900000016
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.15854733776335342,
+            "aggregate": 0.15854733776335342,
+            "vs_minimum": 0.15436208088420397,
+            "median_encode_cpu_ratio": 0.4066833840431308,
+            "median_decode_cpu_ratio": 2.6870053094410693
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.1585373975537144,
+            "aggregate": 0.1585373975537144,
+            "vs_minimum": 0.15435209123348212,
+            "median_encode_cpu_ratio": 1.4810386821156456,
+            "median_decode_cpu_ratio": 8.425725976971423
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.1585373975537144,
+            "aggregate": 0.1585373975537144,
+            "vs_minimum": 0.15435209123348212
+          }
+        },
+        "JAVAD TRE_G3TH DELTA": {
+          "sites": 4,
+          "paired": 4,
+          "download_bytes": 8739597,
+          "all_archive_bytes": 4064940,
+          "keep_smaller_bytes": 4064940,
+          "keep_original": 0,
+          "saved_vs_download": 0.5348824436641644,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 87.72085899999996,
+          "worker_wall_s": 88.36842480208725,
+          "median_cpu_to_wall": 0.9948273466260038,
+          "paired_sums": {
+            "published_bytes": 8739597,
+            "best_bytes": 4290742,
+            "fixed_bytes": 4293766,
+            "delivery_bytes": 4064940,
+            "adaptive_bytes": 4064940,
+            "rxp_bytes": 4064900,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 2.4824272999994434,
+            "fixed_encode_cpu_s": 2.4824272999994434,
+            "fixed_decode_cpu_s": 0.3832002999997428,
+            "rxp_encode_cpu_s": 0.960425299999855,
+            "rxp_decode_cpu_s": 0.9933235999998118,
+            "delivery_encode_cpu_s": 3.707587500000031,
+            "delivery_decode_cpu_s": 3.405535400000119
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.03733923409736772,
+            "aggregate": 0.05330192656050656,
+            "vs_minimum": 0.052634719123172635,
+            "median_encode_cpu_ratio": 0.4130668755592839,
+            "median_decode_cpu_ratio": 2.597844003059615
+          },
+          "delivery_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.037328961968829955,
+            "aggregate": 0.053292610729136144,
+            "vs_minimum": 0.052625396726253874,
+            "median_encode_cpu_ratio": 1.5599934027925606,
+            "median_decode_cpu_ratio": 8.977192281004434
+          },
+          "adaptive_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.037328961968829955,
+            "aggregate": 0.053292610729136144,
+            "vs_minimum": 0.052625396726253874
+          }
+        },
+        "JAVAD TR_G3TH": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 2341348,
+          "all_archive_bytes": 948858,
+          "keep_smaller_bytes": 948858,
+          "keep_original": 0,
+          "saved_vs_download": 0.5947385864894924,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 20.989871700000094,
+          "worker_wall_s": 21.017737905029207,
+          "median_cpu_to_wall": 0.998674157744519,
+          "paired_sums": {
+            "published_bytes": 2341348,
+            "best_bytes": 1157564,
+            "fixed_bytes": 1162110,
+            "delivery_bytes": 948858,
+            "adaptive_bytes": 948858,
+            "rxp_bytes": 948848,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.683316399999967,
+            "fixed_encode_cpu_s": 0.683316399999967,
+            "fixed_decode_cpu_s": 0.1169860999998491,
+            "rxp_encode_cpu_s": 0.21260060000008707,
+            "rxp_decode_cpu_s": 0.23484480000001895,
+            "delivery_encode_cpu_s": 0.8776365999999598,
+            "delivery_decode_cpu_s": 0.8064299000000119
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.18351274836289164,
+            "aggregate": 0.18351274836289164,
+            "vs_minimum": 0.1803062292884022,
+            "median_encode_cpu_ratio": 0.31113053923496836,
+            "median_decode_cpu_ratio": 2.0074590058162625
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.18350414332550274,
+            "aggregate": 0.18350414332550274,
+            "vs_minimum": 0.1802975904572015,
+            "median_encode_cpu_ratio": 1.2843780714175779,
+            "median_decode_cpu_ratio": 6.893382205245342
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.18350414332550274,
+            "aggregate": 0.18350414332550274,
+            "vs_minimum": 0.1802975904572015
+          }
+        },
+        "LEICA GR10": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 2288891,
+          "all_archive_bytes": 926533,
+          "keep_smaller_bytes": 926533,
+          "keep_original": 0,
+          "saved_vs_download": 0.5952044024813764,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 25.8084773999999,
+          "worker_wall_s": 25.854854744044133,
+          "median_cpu_to_wall": 0.9982062423284388,
+          "paired_sums": {
+            "published_bytes": 2288891,
+            "best_bytes": 1121605,
+            "fixed_bytes": 1121605,
+            "delivery_bytes": 926533,
+            "adaptive_bytes": 926533,
+            "rxp_bytes": 926523,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.5745790999999372,
+            "fixed_encode_cpu_s": 0.5745790999999372,
+            "fixed_decode_cpu_s": 0.08140400000002046,
+            "rxp_encode_cpu_s": 0.20218620000014198,
+            "rxp_decode_cpu_s": 0.2344238000000587,
+            "delivery_encode_cpu_s": 0.3879392000003463,
+            "delivery_decode_cpu_s": 0.3330404999999246
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.17393110765376402,
+            "aggregate": 0.17393110765376402,
+            "vs_minimum": 0.17393110765376402,
+            "median_encode_cpu_ratio": 0.3518857542854658,
+            "median_decode_cpu_ratio": 2.8797577514618418
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.1739221918589878,
+            "aggregate": 0.1739221918589878,
+            "vs_minimum": 0.1739221918589878,
+            "median_encode_cpu_ratio": 0.6751710948072924,
+            "median_decode_cpu_ratio": 4.091205591860853
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.1739221918589878,
+            "aggregate": 0.1739221918589878,
+            "vs_minimum": 0.1739221918589878
+          }
+        },
+        "LEICA GR25": {
+          "sites": 6,
+          "paired": 6,
+          "download_bytes": 10633944,
+          "all_archive_bytes": 5452022,
+          "keep_smaller_bytes": 5451934,
+          "keep_original": 1,
+          "saved_vs_download": 0.48730837777592206,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 95.0483005,
+          "worker_wall_s": 95.16926240327302,
+          "median_cpu_to_wall": 0.9987283370036368,
+          "paired_sums": {
+            "published_bytes": 10633944,
+            "best_bytes": 5210131,
+            "fixed_bytes": 5210324,
+            "delivery_bytes": 5452022,
+            "adaptive_bytes": 5451934,
+            "rxp_bytes": 4521867,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 2.8816586999999907,
+            "fixed_encode_cpu_s": 2.8816586999999907,
+            "fixed_decode_cpu_s": 0.42824920000005673,
+            "rxp_encode_cpu_s": 1.1108180999999817,
+            "rxp_decode_cpu_s": 1.1467122000000352,
+            "delivery_encode_cpu_s": 4.412302599999972,
+            "delivery_decode_cpu_s": 3.4745785000000176
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.11484999380884212,
+            "aggregate": 0.13213324161798767,
+            "vs_minimum": 0.13210109304353385,
+            "median_encode_cpu_ratio": 0.37710056700110983,
+            "median_decode_cpu_ratio": 2.6680783228996168
+          },
+          "delivery_vs_fixed": {
+            "wins": 5,
+            "ties": 0,
+            "median": 0.1148333301428175,
+            "aggregate": -0.046388286025974584,
+            "vs_minimum": -0.04642704761166274,
+            "median_encode_cpu_ratio": 1.5328874130783112,
+            "median_decode_cpu_ratio": 9.469692036881444
+          },
+          "adaptive_vs_fixed": {
+            "wins": 5,
+            "ties": 0,
+            "median": 0.1148333301428175,
+            "aggregate": -0.04637139648129368,
+            "vs_minimum": -0.046410157441338806
+          }
+        },
+        "LEICA GR30": {
+          "sites": 4,
+          "paired": 4,
+          "download_bytes": 8651001,
+          "all_archive_bytes": 6225547,
+          "keep_smaller_bytes": 6225371,
+          "keep_original": 2,
+          "saved_vs_download": 0.28038720605858214,
+          "stored": 2,
+          "text_larger_than_original": [],
+          "CPU_s": 82.05502929999992,
+          "worker_wall_s": 82.5283345108619,
+          "median_cpu_to_wall": 0.9943070881745737,
+          "paired_sums": {
+            "published_bytes": 8651001,
+            "best_bytes": 4220028,
+            "fixed_bytes": 4220077,
+            "delivery_bytes": 6225547,
+            "adaptive_bytes": 6225371,
+            "rxp_bytes": 3700692,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 2.602430400000074,
+            "fixed_encode_cpu_s": 2.602430400000074,
+            "fixed_decode_cpu_s": 0.3827744999997549,
+            "rxp_encode_cpu_s": 1.0136296999999814,
+            "rxp_decode_cpu_s": 0.97626249999999,
+            "delivery_encode_cpu_s": 3.5512457000000097,
+            "delivery_decode_cpu_s": 1.811424200000019
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 4,
+            "ties": 0,
+            "median": 0.11733252990279706,
+            "aggregate": 0.12307476854095316,
+            "vs_minimum": 0.12306458630132312,
+            "median_encode_cpu_ratio": 0.3806940081369433,
+            "median_decode_cpu_ratio": 2.474762442012126
+          },
+          "delivery_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": -0.4429368791581979,
+            "aggregate": -0.47522118672242236,
+            "vs_minimum": -0.4752383159543017,
+            "median_encode_cpu_ratio": 1.3901555022512755,
+            "median_decode_cpu_ratio": 4.390813531245183
+          },
+          "adaptive_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": -0.4428984502037275,
+            "aggregate": -0.47517948132226023,
+            "vs_minimum": -0.4751966100698858
+          }
+        },
+        "LEICA GR50": {
+          "sites": 10,
+          "paired": 10,
+          "download_bytes": 30639983,
+          "all_archive_bytes": 13891885,
+          "keep_smaller_bytes": 13891885,
+          "keep_original": 0,
+          "saved_vs_download": 0.5466092458341116,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 338.44623,
+          "worker_wall_s": 340.06434473907575,
+          "median_cpu_to_wall": 0.9986357649002269,
+          "paired_sums": {
+            "published_bytes": 30639983,
+            "best_bytes": 14395812,
+            "fixed_bytes": 14397251,
+            "delivery_bytes": 13891885,
+            "adaptive_bytes": 13891885,
+            "rxp_bytes": 13891785,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 9.576446999998979,
+            "fixed_encode_cpu_s": 9.576446999998979,
+            "fixed_decode_cpu_s": 1.5174493000003793,
+            "rxp_encode_cpu_s": 3.3722859999996047,
+            "rxp_decode_cpu_s": 3.4543697999996823,
+            "delivery_encode_cpu_s": 10.967366699999957,
+            "delivery_decode_cpu_s": 10.271311400000599
+          },
+          "equals_minimum": 4,
+          "rxp_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.04348435410425696,
+            "aggregate": 0.03510850786723104,
+            "vs_minimum": 0.035012057673440025,
+            "median_encode_cpu_ratio": 0.3494535613385601,
+            "median_decode_cpu_ratio": 2.5035363654597207
+          },
+          "delivery_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.043479058376141036,
+            "aggregate": 0.035101562096819736,
+            "vs_minimum": 0.03500511120873209,
+            "median_encode_cpu_ratio": 1.3752785275107322,
+            "median_decode_cpu_ratio": 8.734799835927715
+          },
+          "adaptive_vs_fixed": {
+            "wins": 6,
+            "ties": 0,
+            "median": 0.043479058376141036,
+            "aggregate": 0.035101562096819736,
+            "vs_minimum": 0.03500511120873209
+          }
+        },
+        "LEICA GRX1200GGPRO": {
+          "sites": 2,
+          "paired": 2,
+          "download_bytes": 1478209,
+          "all_archive_bytes": 618265,
+          "keep_smaller_bytes": 618265,
+          "keep_original": 0,
+          "saved_vs_download": 0.5817472360133107,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 11.219724299999598,
+          "worker_wall_s": 11.26842269510962,
+          "median_cpu_to_wall": 0.9951211071355879,
+          "paired_sums": {
+            "published_bytes": 1478209,
+            "best_bytes": 647716,
+            "fixed_bytes": 647840,
+            "delivery_bytes": 618265,
+            "adaptive_bytes": 618265,
+            "rxp_bytes": 618245,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.33981409999978496,
+            "fixed_encode_cpu_s": 0.33981409999978496,
+            "fixed_decode_cpu_s": 0.05464449999954013,
+            "rxp_encode_cpu_s": 0.1742754000001696,
+            "rxp_decode_cpu_s": 0.17765169999938735,
+            "delivery_encode_cpu_s": 0.2707292999998572,
+            "delivery_decode_cpu_s": 0.27900410000029296
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.03908190318503301,
+            "aggregate": 0.0456825759446777,
+            "vs_minimum": 0.04549987957685158,
+            "median_encode_cpu_ratio": 0.5122013538329525,
+            "median_decode_cpu_ratio": 3.1328303725919175
+          },
+          "delivery_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.039049101570202104,
+            "aggregate": 0.04565170412447518,
+            "vs_minimum": 0.04546900184648828,
+            "median_encode_cpu_ratio": 0.7882619084558555,
+            "median_decode_cpu_ratio": 5.040232535033782
+          },
+          "adaptive_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.039049101570202104,
+            "aggregate": 0.04565170412447518,
+            "vs_minimum": 0.04546900184648828
+          }
+        },
+        "NOV OEM6": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 1615967,
+          "all_archive_bytes": 913596,
+          "keep_smaller_bytes": 913596,
+          "keep_original": 0,
+          "saved_vs_download": 0.4346443955848108,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 14.475213300000007,
+          "worker_wall_s": 14.489752106019296,
+          "median_cpu_to_wall": 0.9989966145788478,
+          "paired_sums": {
+            "published_bytes": 1615967,
+            "best_bytes": 924820,
+            "fixed_bytes": 924922,
+            "delivery_bytes": 913596,
+            "adaptive_bytes": 913596,
+            "rxp_bytes": 913586,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.42583419999999705,
+            "fixed_encode_cpu_s": 0.42583419999999705,
+            "fixed_decode_cpu_s": 0.07394319999997379,
+            "rxp_encode_cpu_s": 0.14027479999998604,
+            "rxp_decode_cpu_s": 0.1690734999999961,
+            "delivery_encode_cpu_s": 0.6853595999999982,
+            "delivery_decode_cpu_s": 0.6478774999999928
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.01225616862827352,
+            "aggregate": 0.01225616862827352,
+            "vs_minimum": 0.01214722864989944,
+            "median_encode_cpu_ratio": 0.3294117757568251,
+            "median_decode_cpu_ratio": 2.2865320949060366
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.012245356905771514,
+            "aggregate": 0.012245356905771514,
+            "vs_minimum": 0.012136415734953828,
+            "median_encode_cpu_ratio": 1.60945175375769,
+            "median_decode_cpu_ratio": 8.761826645319955
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.012245356905771514,
+            "aggregate": 0.012245356905771514,
+            "vs_minimum": 0.012136415734953828
+          }
+        },
+        "SEPT ASTERX4": {
+          "sites": 3,
+          "paired": 3,
+          "download_bytes": 12736238,
+          "all_archive_bytes": 5000342,
+          "keep_smaller_bytes": 5000342,
+          "keep_original": 0,
+          "saved_vs_download": 0.6073925440149596,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 143.58810570000009,
+          "worker_wall_s": 143.78378032403998,
+          "median_cpu_to_wall": 0.9989161209698633,
+          "paired_sums": {
+            "published_bytes": 12736238,
+            "best_bytes": 6141264,
+            "fixed_bytes": 6154303,
+            "delivery_bytes": 5000342,
+            "adaptive_bytes": 5000342,
+            "rxp_bytes": 5000312,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 3.863614400000614,
+            "fixed_encode_cpu_s": 3.863614400000614,
+            "fixed_decode_cpu_s": 0.5717518999994127,
+            "rxp_encode_cpu_s": 1.386301999999489,
+            "rxp_decode_cpu_s": 1.3606030000001113,
+            "delivery_encode_cpu_s": 4.0938823999997,
+            "delivery_decode_cpu_s": 3.9020551999999213
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.17062720779523038,
+            "aggregate": 0.18750961725478904,
+            "vs_minimum": 0.18578455510136024,
+            "median_encode_cpu_ratio": 0.3613979092587425,
+            "median_decode_cpu_ratio": 2.4070255601597768
+          },
+          "delivery_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.1706220358005472,
+            "aggregate": 0.18750474261667,
+            "vs_minimum": 0.1857796701135141,
+            "median_encode_cpu_ratio": 1.2555602985803915,
+            "median_decode_cpu_ratio": 7.582850352520635
+          },
+          "adaptive_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.1706220358005472,
+            "aggregate": 0.18750474261667,
+            "vs_minimum": 0.1857796701135141
+          }
+        },
+        "SEPT POLARX4": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 2239601,
+          "all_archive_bytes": 1032387,
+          "keep_smaller_bytes": 1032387,
+          "keep_original": 0,
+          "saved_vs_download": 0.5390308362962867,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 24.690083299999998,
+          "worker_wall_s": 25.07278884400148,
+          "median_cpu_to_wall": 0.9847362195572814,
+          "paired_sums": {
+            "published_bytes": 2239601,
+            "best_bytes": 1098631,
+            "fixed_bytes": 1098631,
+            "delivery_bytes": 1032387,
+            "adaptive_bytes": 1032387,
+            "rxp_bytes": 1032377,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.7096760000000017,
+            "fixed_encode_cpu_s": 0.7096760000000017,
+            "fixed_decode_cpu_s": 0.10087760000000401,
+            "rxp_encode_cpu_s": 0.2959743000000046,
+            "rxp_decode_cpu_s": 0.2918122000000025,
+            "delivery_encode_cpu_s": 1.0907021999999955,
+            "delivery_decode_cpu_s": 0.9975074000000035
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.06030596260254808,
+            "aggregate": 0.06030596260254808,
+            "vs_minimum": 0.06030596260254808,
+            "median_encode_cpu_ratio": 0.41705552956561,
+            "median_decode_cpu_ratio": 2.8927353545285666
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.060296860365309186,
+            "aggregate": 0.060296860365309186,
+            "vs_minimum": 0.060296860365309186,
+            "median_encode_cpu_ratio": 1.5369016283487011,
+            "median_decode_cpu_ratio": 9.88829432896861
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.060296860365309186,
+            "aggregate": 0.060296860365309186,
+            "vs_minimum": 0.060296860365309186
+          }
+        },
+        "SEPT POLARX4TR": {
+          "sites": 2,
+          "paired": 2,
+          "download_bytes": 4015532,
+          "all_archive_bytes": 1899574,
+          "keep_smaller_bytes": 1899574,
+          "keep_original": 0,
+          "saved_vs_download": 0.5269433788598871,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 40.128827000000186,
+          "worker_wall_s": 40.49646910186857,
+          "median_cpu_to_wall": 0.991208126237078,
+          "paired_sums": {
+            "published_bytes": 4015532,
+            "best_bytes": 2020392,
+            "fixed_bytes": 2020392,
+            "delivery_bytes": 1899574,
+            "adaptive_bytes": 1899574,
+            "rxp_bytes": 1899554,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 1.2544301999999163,
+            "fixed_encode_cpu_s": 1.2544301999999163,
+            "fixed_decode_cpu_s": 0.20756399999989128,
+            "rxp_encode_cpu_s": 0.45088020000008555,
+            "rxp_decode_cpu_s": 0.49488610000005906,
+            "delivery_encode_cpu_s": 1.5026362000000972,
+            "delivery_decode_cpu_s": 1.3159358000000623
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.051958604599362065,
+            "aggregate": 0.05980918554419142,
+            "vs_minimum": 0.05980918554419142,
+            "median_encode_cpu_ratio": 0.35608675151102986,
+            "median_decode_cpu_ratio": 2.411747489728243
+          },
+          "delivery_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.051947953077493426,
+            "aggregate": 0.05979928647509988,
+            "vs_minimum": 0.05979928647509988,
+            "median_encode_cpu_ratio": 1.0790708285583024,
+            "median_decode_cpu_ratio": 5.777624864206814
+          },
+          "adaptive_vs_fixed": {
+            "wins": 2,
+            "ties": 0,
+            "median": 0.051947953077493426,
+            "aggregate": 0.05979928647509988,
+            "vs_minimum": 0.05979928647509988
+          }
+        },
+        "SEPT POLARX5": {
+          "sites": 48,
+          "paired": 48,
+          "download_bytes": 230597519,
+          "all_archive_bytes": 105577415,
+          "keep_smaller_bytes": 105577327,
+          "keep_original": 1,
+          "saved_vs_download": 0.5421575762920502,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 2960.334985099999,
+          "worker_wall_s": 2977.80473404855,
+          "median_cpu_to_wall": 0.998041242399319,
+          "paired_sums": {
+            "published_bytes": 230597519,
+            "best_bytes": 122894749,
+            "fixed_bytes": 122972470,
+            "delivery_bytes": 105577415,
+            "adaptive_bytes": 105577327,
+            "rxp_bytes": 103524463,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 85.28112870000115,
+            "fixed_encode_cpu_s": 85.28112870000115,
+            "fixed_decode_cpu_s": 12.635902899998221,
+            "rxp_encode_cpu_s": 26.194085400000017,
+            "rxp_decode_cpu_s": 26.484173099999172,
+            "delivery_encode_cpu_s": 76.49520029999928,
+            "delivery_decode_cpu_s": 69.6963937000001
+          },
+          "equals_minimum": 9,
+          "rxp_vs_fixed": {
+            "wins": 47,
+            "ties": 0,
+            "median": 0.14159956662014056,
+            "aggregate": 0.15814927519956296,
+            "vs_minimum": 0.15761687262976548,
+            "median_encode_cpu_ratio": 0.32070257564892946,
+            "median_decode_cpu_ratio": 2.197337470837106
+          },
+          "delivery_vs_fixed": {
+            "wins": 46,
+            "ties": 0,
+            "median": 0.14159561279962266,
+            "aggregate": 0.14145487197256426,
+            "vs_minimum": 0.14091191154147684,
+            "median_encode_cpu_ratio": 0.9758783144316463,
+            "median_decode_cpu_ratio": 6.115160399933985
+          },
+          "adaptive_vs_fixed": {
+            "wins": 46,
+            "ties": 0,
+            "median": 0.14159561279962266,
+            "aggregate": 0.14145558757988677,
+            "vs_minimum": 0.14091262760136317
+          }
+        },
+        "SEPT POLARX5S": {
+          "sites": 3,
+          "paired": 3,
+          "download_bytes": 11904641,
+          "all_archive_bytes": 5752953,
+          "keep_smaller_bytes": 5752953,
+          "keep_original": 0,
+          "saved_vs_download": 0.516747040082939,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 121.88245769999958,
+          "worker_wall_s": 122.45377820194699,
+          "median_cpu_to_wall": 0.9982454043159292,
+          "paired_sums": {
+            "published_bytes": 11904641,
+            "best_bytes": 6123055,
+            "fixed_bytes": 6123380,
+            "delivery_bytes": 5752953,
+            "adaptive_bytes": 5752953,
+            "rxp_bytes": 5752923,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 3.907198100000187,
+            "fixed_encode_cpu_s": 3.907198100000187,
+            "fixed_decode_cpu_s": 0.5369039999995948,
+            "rxp_encode_cpu_s": 1.224171199999546,
+            "rxp_decode_cpu_s": 1.3236499000004187,
+            "delivery_encode_cpu_s": 2.3180722999991303,
+            "delivery_decode_cpu_s": 2.286412299999938
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.07082555235623904,
+            "aggregate": 0.06049877681933834,
+            "vs_minimum": 0.06044890989873519,
+            "median_encode_cpu_ratio": 0.3228872652482068,
+            "median_decode_cpu_ratio": 2.1874391189574554
+          },
+          "delivery_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.07082148829856193,
+            "aggregate": 0.06049387756435171,
+            "vs_minimum": 0.06044401038370552,
+            "median_encode_cpu_ratio": 0.6319871909555451,
+            "median_decode_cpu_ratio": 3.783808929870863
+          },
+          "adaptive_vs_fixed": {
+            "wins": 3,
+            "ties": 0,
+            "median": 0.07082148829856193,
+            "aggregate": 0.06049387756435171,
+            "vs_minimum": 0.06044401038370552
+          }
+        },
+        "SEPT POLARX5TR": {
+          "sites": 12,
+          "paired": 12,
+          "download_bytes": 45922873,
+          "all_archive_bytes": 20545326,
+          "keep_smaller_bytes": 20545326,
+          "keep_original": 0,
+          "saved_vs_download": 0.5526123550675934,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 559.0037678000003,
+          "worker_wall_s": 564.606755367713,
+          "median_cpu_to_wall": 0.9968695989497118,
+          "paired_sums": {
+            "published_bytes": 45922873,
+            "best_bytes": 25042128,
+            "fixed_bytes": 25043763,
+            "delivery_bytes": 20545326,
+            "adaptive_bytes": 20545326,
+            "rxp_bytes": 20545206,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 16.138049599999192,
+            "fixed_encode_cpu_s": 16.138049599999192,
+            "fixed_decode_cpu_s": 2.441373299999725,
+            "rxp_encode_cpu_s": 5.2271406000002685,
+            "rxp_decode_cpu_s": 5.295117399999526,
+            "delivery_encode_cpu_s": 15.492355900001314,
+            "delivery_decode_cpu_s": 14.181305200000168
+          },
+          "equals_minimum": 4,
+          "rxp_vs_fixed": {
+            "wins": 12,
+            "ties": 0,
+            "median": 0.18750703324807833,
+            "aggregate": 0.17962783787723913,
+            "vs_minimum": 0.17957427579637003,
+            "median_encode_cpu_ratio": 0.33379625939240354,
+            "median_decode_cpu_ratio": 2.19392026282378
+          },
+          "delivery_vs_fixed": {
+            "wins": 12,
+            "ties": 0,
+            "median": 0.1875022680771259,
+            "aggregate": 0.1796230462650521,
+            "vs_minimum": 0.17956948387133873,
+            "median_encode_cpu_ratio": 1.0651231786216897,
+            "median_decode_cpu_ratio": 6.378806029574464
+          },
+          "adaptive_vs_fixed": {
+            "wins": 12,
+            "ties": 0,
+            "median": 0.1875022680771259,
+            "aggregate": 0.1796230462650521,
+            "vs_minimum": 0.17956948387133873
+          }
+        },
+        "SEPT POLARXS": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 1988500,
+          "all_archive_bytes": 1988588,
+          "keep_smaller_bytes": 1988500,
+          "keep_original": 1,
+          "saved_vs_download": 0.0,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 17.354086799999976,
+          "worker_wall_s": 17.456351695000194,
+          "median_cpu_to_wall": 0.9941416799577023,
+          "paired_sums": {
+            "published_bytes": 1988500,
+            "best_bytes": 1151368,
+            "fixed_bytes": 1151386,
+            "delivery_bytes": 1988588,
+            "adaptive_bytes": 1988500,
+            "rxp_bytes": 1037790,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.6844249000000104,
+            "fixed_encode_cpu_s": 0.6844249000000104,
+            "fixed_decode_cpu_s": 0.10399319999999079,
+            "rxp_encode_cpu_s": 0.20820369999999855,
+            "rxp_decode_cpu_s": 0.23286050000000103,
+            "delivery_encode_cpu_s": 0.7073118999999934,
+            "delivery_decode_cpu_s": 0.014771400000000767
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.09866022341768964,
+            "aggregate": 0.09866022341768964,
+            "vs_minimum": 0.09864613225311109,
+            "median_encode_cpu_ratio": 0.3042024040913698,
+            "median_decode_cpu_ratio": 2.2391896777868325
+          },
+          "delivery_vs_fixed": {
+            "wins": 0,
+            "ties": 0,
+            "median": -0.7271253949587714,
+            "aggregate": -0.7271253949587714,
+            "vs_minimum": -0.7271523961061972,
+            "median_encode_cpu_ratio": 1.033439753579951,
+            "median_decode_cpu_ratio": 0.14204197966792131
+          },
+          "adaptive_vs_fixed": {
+            "wins": 0,
+            "ties": 0,
+            "median": -0.727048965333954,
+            "aggregate": -0.727048965333954,
+            "vs_minimum": -0.7270759652865113
+          }
+        },
+        "TPS NET-G3A": {
+          "sites": 2,
+          "paired": 2,
+          "download_bytes": 2695575,
+          "all_archive_bytes": 1280673,
+          "keep_smaller_bytes": 1280673,
+          "keep_original": 0,
+          "saved_vs_download": 0.5248980273225564,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 29.873441499999785,
+          "worker_wall_s": 30.222446619998664,
+          "median_cpu_to_wall": 0.9886664106616441,
+          "paired_sums": {
+            "published_bytes": 2695575,
+            "best_bytes": 1301854,
+            "fixed_bytes": 1301893,
+            "delivery_bytes": 1280673,
+            "adaptive_bytes": 1280673,
+            "rxp_bytes": 1280653,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 1.02009669999984,
+            "fixed_encode_cpu_s": 1.02009669999984,
+            "fixed_decode_cpu_s": 0.12449169999979404,
+            "rxp_encode_cpu_s": 0.27928819999988264,
+            "rxp_decode_cpu_s": 0.34805070000015803,
+            "delivery_encode_cpu_s": 1.3827449999998862,
+            "delivery_decode_cpu_s": 1.1602150000001075
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.015569445986390476,
+            "aggregate": 0.016314704818291517,
+            "vs_minimum": 0.0162852362860966,
+            "median_encode_cpu_ratio": 0.2934340255362019,
+            "median_decode_cpu_ratio": 2.8137277243940497
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.015554059855597636,
+            "aggregate": 0.016299342572699906,
+            "vs_minimum": 0.01626987358029395,
+            "median_encode_cpu_ratio": 1.4204529626805185,
+            "median_decode_cpu_ratio": 9.354421894297637
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.015554059855597636,
+            "aggregate": 0.016299342572699906,
+            "vs_minimum": 0.01626987358029395
+          }
+        },
+        "TRIMBLE ALLOY": {
+          "sites": 18,
+          "paired": 18,
+          "download_bytes": 63819143,
+          "all_archive_bytes": 28348355,
+          "keep_smaller_bytes": 28348355,
+          "keep_original": 0,
+          "saved_vs_download": 0.5558016973057754,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 862.2880774000013,
+          "worker_wall_s": 872.9566422222415,
+          "median_cpu_to_wall": 0.9977491451645516,
+          "paired_sums": {
+            "published_bytes": 63819143,
+            "best_bytes": 29714298,
+            "fixed_bytes": 29726310,
+            "delivery_bytes": 28348355,
+            "adaptive_bytes": 28348355,
+            "rxp_bytes": 28348175,
+            "convert_cpu_s": 4.537634499999513,
+            "fixed_with_conversion_encode_cpu_s": 24.29366309999932,
+            "fixed_encode_cpu_s": 19.75602859999981,
+            "fixed_decode_cpu_s": 3.2145343000011053,
+            "rxp_encode_cpu_s": 7.708583700000645,
+            "rxp_decode_cpu_s": 7.540846499999589,
+            "delivery_encode_cpu_s": 23.185245399999758,
+            "delivery_decode_cpu_s": 21.27324419999991
+          },
+          "equals_minimum": 3,
+          "rxp_vs_fixed": {
+            "wins": 16,
+            "ties": 0,
+            "median": 0.04160844844373471,
+            "aggregate": 0.04636078275440174,
+            "vs_minimum": 0.045975274260223145,
+            "median_encode_cpu_ratio": 0.38680507836490596,
+            "median_decode_cpu_ratio": 2.3429668756267357
+          },
+          "delivery_vs_fixed": {
+            "wins": 16,
+            "ties": 0,
+            "median": 0.04160151692318812,
+            "aggregate": 0.04635472751242922,
+            "vs_minimum": 0.04596921657042007,
+            "median_encode_cpu_ratio": 1.1456658051198525,
+            "median_decode_cpu_ratio": 7.493336690046118
+          },
+          "adaptive_vs_fixed": {
+            "wins": 16,
+            "ties": 0,
+            "median": 0.04160151692318812,
+            "aggregate": 0.04635472751242922,
+            "vs_minimum": 0.04596921657042007
+          }
+        },
+        "TRIMBLE NETR9": {
+          "sites": 19,
+          "paired": 18,
+          "download_bytes": 44568676,
+          "all_archive_bytes": 22367541,
+          "keep_smaller_bytes": 22367453,
+          "keep_original": 1,
+          "saved_vs_download": 0.49813512521664316,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 478.6967159000008,
+          "worker_wall_s": 481.98077551298775,
+          "median_cpu_to_wall": 0.9972528100653401,
+          "paired_sums": {
+            "published_bytes": 41990539,
+            "best_bytes": 20109472,
+            "fixed_bytes": 20117104,
+            "delivery_bytes": 21308066,
+            "adaptive_bytes": 21307978,
+            "rxp_bytes": 19722878,
+            "convert_cpu_s": 2.9480855999998425,
+            "fixed_with_conversion_encode_cpu_s": 14.864610800000747,
+            "fixed_encode_cpu_s": 11.916525200000905,
+            "fixed_decode_cpu_s": 1.89899990000211,
+            "rxp_encode_cpu_s": 4.626585300000244,
+            "rxp_decode_cpu_s": 4.69153600000007,
+            "delivery_encode_cpu_s": 16.46872969999984,
+            "delivery_decode_cpu_s": 13.815319399999922
+          },
+          "equals_minimum": 4,
+          "rxp_vs_fixed": {
+            "wins": 14,
+            "ties": 0,
+            "median": 0.024450525544967638,
+            "aggregate": 0.019596558232238596,
+            "vs_minimum": 0.019224472924997734,
+            "median_encode_cpu_ratio": 0.41055641092876943,
+            "median_decode_cpu_ratio": 2.4754129537780116
+          },
+          "delivery_vs_fixed": {
+            "wins": 14,
+            "ties": 0,
+            "median": 0.024432867957624553,
+            "aggregate": -0.05920146359038558,
+            "vs_minimum": -0.0596034545312776,
+            "median_encode_cpu_ratio": 1.6300653733077923,
+            "median_decode_cpu_ratio": 9.229852930130072
+          },
+          "adaptive_vs_fixed": {
+            "wins": 14,
+            "ties": 0,
+            "median": 0.024432867957624553,
+            "aggregate": -0.05919708920329685,
+            "vs_minimum": -0.05959907848400992
+          }
+        }
+      },
+      "dissent": [
+        {
+          "site": "ANKR",
+          "group": "2019101",
+          "receiver": "LEICA GR30",
+          "recipe": "stored",
+          "published_bytes": 2025823,
+          "delivery_bytes": 2025911,
+          "rxp_bytes": 800779,
+          "best_bytes": 881274,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -1.2988434924892827,
+          "gain": 0.09133935643171136
+        },
+        {
+          "site": "TOW2",
+          "group": "2019182",
+          "receiver": "SEPT POLARXS",
+          "recipe": "stored",
+          "published_bytes": 1988500,
+          "delivery_bytes": 1988588,
+          "rxp_bytes": 1037790,
+          "best_bytes": 1151368,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.7271523961061972,
+          "gain": 0.09864613225311109
+        },
+        {
+          "site": "MAT1",
+          "group": "2019182",
+          "receiver": "LEICA GR30",
+          "recipe": "stored",
+          "published_bytes": 2269281,
+          "delivery_bytes": 2269369,
+          "rxp_bytes": 969666,
+          "best_bytes": 1144970,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.9820335903997485,
+          "gain": 0.15310794169279546
+        },
+        {
+          "site": "OWMG",
+          "group": "2019264",
+          "receiver": "TRIMBLE NETR9",
+          "recipe": "stored",
+          "published_bytes": 3173247,
+          "delivery_bytes": 3173335,
+          "rxp_bytes": 1588317,
+          "best_bytes": 1551584,
+          "best_method": "scan_xz6",
+          "paired": true,
+          "exact_vs_best": -1.0452228174562255,
+          "gain": -0.023674515849609175
+        },
+        {
+          "site": "MARS",
+          "group": "2020004",
+          "receiver": "LEICA GR25",
+          "recipe": "stored",
+          "published_bytes": 1728861,
+          "delivery_bytes": 1728949,
+          "rxp_bytes": 798844,
+          "best_bytes": 893394,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.9352592473197716,
+          "gain": 0.10583236511550335
+        },
+        {
+          "site": "NRMD",
+          "group": "2020004",
+          "receiver": "TRIMBLE NETR9",
+          "recipe": "gzip-go-1.26.12",
+          "published_bytes": 2578137,
+          "delivery_bytes": 1059475,
+          "rxp_bytes": 1059465,
+          "best_bytes": null,
+          "best_method": null,
+          "paired": false,
+          "exact_vs_best": null,
+          "gain": null
+        },
+        {
+          "site": "KERG",
+          "group": "2020170",
+          "receiver": "TRIMBLE NETR9",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2968482,
+          "delivery_bytes": 1497014,
+          "rxp_bytes": 1497004,
+          "best_bytes": 1431460,
+          "best_method": "scan_xz6",
+          "paired": true,
+          "exact_vs_best": -0.04579520210135107,
+          "gain": -0.045788216226789434
+        },
+        {
+          "site": "TONG",
+          "group": "2020331",
+          "receiver": "SEPT POLARX5",
+          "recipe": "stored",
+          "published_bytes": 4154082,
+          "delivery_bytes": 4154170,
+          "rxp_bytes": 2101688,
+          "best_bytes": 2420575,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.716191400803528,
+          "gain": 0.1317401856996788
+        },
+        {
+          "site": "ANMG",
+          "group": "2020331",
+          "receiver": "TRIMBLE NETR9",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2498519,
+          "delivery_bytes": 1292981,
+          "rxp_bytes": 1292971,
+          "best_bytes": 1249572,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.034739094666013645,
+          "gain": -0.03473109192587542
+        },
+        {
+          "site": "NRC1",
+          "group": "2021007",
+          "receiver": "JAVAD TRE_G3TH DELTA",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2067459,
+          "delivery_bytes": 1067173,
+          "rxp_bytes": 1067163,
+          "best_bytes": 1012854,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.05362964454896757,
+          "gain": -0.053619771457682944
+        },
+        {
+          "site": "JFNG",
+          "group": "2021255",
+          "receiver": "TRIMBLE ALLOY",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 4122243,
+          "delivery_bytes": 1894763,
+          "rxp_bytes": 1894753,
+          "best_bytes": 1877004,
+          "best_method": "scan_xz6",
+          "paired": true,
+          "exact_vs_best": -0.00946135437111482,
+          "gain": -0.009456026731962212
+        },
+        {
+          "site": "GRAS",
+          "group": "2021334",
+          "receiver": "TRIMBLE NETR9",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2610295,
+          "delivery_bytes": 1337620,
+          "rxp_bytes": 1337610,
+          "best_bytes": 1280248,
+          "best_method": "srnx_xz6",
+          "paired": true,
+          "exact_vs_best": -0.044813192443963985,
+          "gain": -0.04480538145734264
+        },
+        {
+          "site": "HLFX",
+          "group": "2022010",
+          "receiver": "TPS NET-G3A",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 1302569,
+          "delivery_bytes": 627401,
+          "rxp_bytes": 627391,
+          "best_bytes": 625271,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.0034065229316568336,
+          "gain": -0.003390529866249994
+        },
+        {
+          "site": "RGDG",
+          "group": "2022095",
+          "receiver": "TRIMBLE ALLOY",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 4065882,
+          "delivery_bytes": 1939991,
+          "rxp_bytes": 1939981,
+          "best_bytes": 1904160,
+          "best_method": "scan_xz6",
+          "paired": true,
+          "exact_vs_best": -0.018817221241912443,
+          "gain": -0.018811969582388035
+        },
+        {
+          "site": "LPAL",
+          "group": "2022176",
+          "receiver": "LEICA GR50",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2100115,
+          "delivery_bytes": 973969,
+          "rxp_bytes": 973959,
+          "best_bytes": 870746,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.11854547709665046,
+          "gain": -0.11853399269132445
+        },
+        {
+          "site": "MALL",
+          "group": "2022258",
+          "receiver": "LEICA GR50",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2320899,
+          "delivery_bytes": 1073929,
+          "rxp_bytes": 1073919,
+          "best_bytes": 958112,
+          "best_method": "srnx_xz6",
+          "paired": true,
+          "exact_vs_best": -0.12088043986506797,
+          "gain": -0.12087000267192144
+        },
+        {
+          "site": "YEBE",
+          "group": "2022258",
+          "receiver": "LEICA GR50",
+          "recipe": "gzip-classic-32k",
+          "published_bytes": 2077992,
+          "delivery_bytes": 1069990,
+          "rxp_bytes": 1069980,
+          "best_bytes": 887096,
+          "best_method": "srnx_xz6",
+          "paired": true,
+          "exact_vs_best": -0.20617159811339472,
+          "gain": -0.20616032537628395
+        },
+        {
+          "site": "GODS",
+          "group": "2023098",
+          "receiver": "JAVAD TRE_3 DELTA",
+          "recipe": "stored",
+          "published_bytes": 3007269,
+          "delivery_bytes": 3007357,
+          "rxp_bytes": 1284667,
+          "best_bytes": 1368749,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -1.1971574043159119,
+          "gain": 0.061429816569729
+        },
+        {
+          "site": "HKSL",
+          "group": "2023261",
+          "receiver": "LEICA GR50",
+          "recipe": "gzip-parallel-1m",
+          "published_bytes": 3228469,
+          "delivery_bytes": 1489556,
+          "rxp_bytes": 1489546,
+          "best_bytes": 1483607,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.004009822008119401,
+          "gain": -0.004003081678638615
+        },
+        {
+          "site": "STJO",
+          "group": "2025004",
+          "receiver": "SEPT POLARX5",
+          "recipe": "gzip-go-1.26.12",
+          "published_bytes": 2579287,
+          "delivery_bytes": 1410107,
+          "rxp_bytes": 1410097,
+          "best_bytes": 1395254,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.010645373530554293,
+          "gain": -0.010638206376760074
+        }
+      ]
+    },
+    "GA": {
+      "all": {
+        "sites": 72,
+        "paired": 72,
+        "download_bytes": 279291394,
+        "all_archive_bytes": 125271313,
+        "keep_smaller_bytes": 125271313,
+        "keep_original": 0,
+        "saved_vs_download": 0.5514673359394668,
+        "stored": 0,
+        "text_larger_than_original": [],
+        "CPU_s": 3659.856128800003,
+        "worker_wall_s": 3673.71113703656,
+        "median_cpu_to_wall": 0.997984918142772,
+        "paired_sums": {
+          "published_bytes": 279291394,
+          "best_bytes": 144805809,
+          "fixed_bytes": 144869679,
+          "delivery_bytes": 125271313,
+          "adaptive_bytes": 125271313,
+          "rxp_bytes": 125270593,
+          "convert_cpu_s": 5.511821799999325,
+          "fixed_with_conversion_encode_cpu_s": 105.32545379999829,
+          "fixed_encode_cpu_s": 99.81363199999896,
+          "fixed_decode_cpu_s": 15.408759799999643,
+          "rxp_encode_cpu_s": 32.37244679999594,
+          "rxp_decode_cpu_s": 32.423015500001384,
+          "delivery_encode_cpu_s": 100.71885699999257,
+          "delivery_decode_cpu_s": 97.49682700000176
+        },
+        "equals_minimum": 22,
+        "rxp_vs_fixed": {
+          "wins": 70,
+          "ties": 0,
+          "median": 0.1300261289531498,
+          "aggregate": 0.13528770226653156,
+          "vs_minimum": 0.13490630061671074,
+          "median_encode_cpu_ratio": 0.3644473948743947,
+          "median_decode_cpu_ratio": 2.162551687125145
+        },
+        "delivery_vs_fixed": {
+          "wins": 70,
+          "ties": 0,
+          "median": 0.130023607164093,
+          "aggregate": 0.13528273228243987,
+          "vs_minimum": 0.13490132844049094,
+          "median_encode_cpu_ratio": 1.1140774990965792,
+          "median_decode_cpu_ratio": 6.5724544213015745
+        },
+        "adaptive_vs_fixed": {
+          "wins": 70,
+          "ties": 0,
+          "median": 0.130023607164093,
+          "aggregate": 0.13528273228243987,
+          "vs_minimum": 0.13490132844049094
+        }
+      },
+      "paired_aggregate": {
+        "dates": 12,
+        "draws": 10000,
+        "seed": 20261221,
+        "ci95": {
+          "delivery_vs_minimum": [
+            0.11446206661669636,
+            0.1577943795455533
+          ],
+          "text_vs_minimum": [
+            0.11446668938058611,
+            0.15779929007154245
+          ],
+          "delivery_vs_fixed": [
+            0.11488149952388108,
+            0.1581116221183939
+          ],
+          "text_vs_fixed": [
+            0.11488600491002536,
+            0.1581168217984868
+          ]
+        }
+      },
+      "raw_standard_only": {
+        "sites": 67,
+        "paired": 67,
+        "download_bytes": 260127597,
+        "all_archive_bytes": 117028957,
+        "keep_smaller_bytes": 117028957,
+        "keep_original": 0,
+        "saved_vs_download": 0.5501094141887606,
+        "stored": 0,
+        "text_larger_than_original": [],
+        "CPU_s": 3395.275029200002,
+        "worker_wall_s": 3407.432556605665,
+        "median_cpu_to_wall": 0.9980488271704632,
+        "paired_sums": {
+          "published_bytes": 260127597,
+          "best_bytes": 136263751,
+          "fixed_bytes": 136326554,
+          "delivery_bytes": 117028957,
+          "adaptive_bytes": 117028957,
+          "rxp_bytes": 117028287,
+          "convert_cpu_s": 0,
+          "fixed_with_conversion_encode_cpu_s": 93.59966969999869,
+          "fixed_encode_cpu_s": 93.59966969999869,
+          "fixed_decode_cpu_s": 14.389473300000645,
+          "rxp_encode_cpu_s": 30.146905799996603,
+          "rxp_decode_cpu_s": 30.223859800000355,
+          "delivery_encode_cpu_s": 93.56542299999364,
+          "delivery_decode_cpu_s": 90.7042788000008
+        },
+        "equals_minimum": 21,
+        "rxp_vs_fixed": {
+          "wins": 66,
+          "ties": 0,
+          "median": 0.1312054903637654,
+          "aggregate": 0.14155911987623482,
+          "vs_minimum": 0.1411634705403053,
+          "median_encode_cpu_ratio": 0.3569105346996839,
+          "median_decode_cpu_ratio": 2.166352338570751
+        },
+        "delivery_vs_fixed": {
+          "wins": 66,
+          "ties": 0,
+          "median": 0.13120282451746848,
+          "aggregate": 0.1415542052064193,
+          "vs_minimum": 0.1411585536053532,
+          "median_encode_cpu_ratio": 1.1051992790497371,
+          "median_decode_cpu_ratio": 6.55715055863444
+        },
+        "adaptive_vs_fixed": {
+          "wins": 66,
+          "ties": 0,
+          "median": 0.13120282451746848,
+          "aggregate": 0.1415542052064193,
+          "vs_minimum": 0.1411585536053532
+        }
+      },
+      "omit_one": {
+        "site": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "WLMD",
+              "gain": 0.13359005087335982
+            },
+            "high": {
+              "omitted": "MOOG",
+              "gain": 0.13689096529573935
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "WLMD",
+              "gain": 0.13359501304383387
+            },
+            "high": {
+              "omitted": "MOOG",
+              "gain": 0.13689593074620496
+            }
+          }
+        },
+        "group": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2026117",
+              "gain": 0.13107396554918815
+            },
+            "high": {
+              "omitted": "2025030",
+              "gain": 0.14004936190341022
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2026117",
+              "gain": 0.13107880459121268
+            },
+            "high": {
+              "omitted": "2025030",
+              "gain": 0.14005435725077395
+            }
+          }
+        },
+        "family": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "SEPT",
+              "gain": 0.1329008348528205
+            },
+            "high": {
+              "omitted": "TRIMBLE",
+              "gain": 0.14314737009627265
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "SEPT",
+              "gain": 0.13290689231620903
+            },
+            "high": {
+              "omitted": "TRIMBLE",
+              "gain": 0.14315174541823683
+            }
+          }
+        },
+        "year": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2024",
+              "gain": 0.13165668677307765
+            },
+            "high": {
+              "omitted": "2025",
+              "gain": 0.1408949947896095
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2024",
+              "gain": 0.131661391280423
+            },
+            "high": {
+              "omitted": "2025",
+              "gain": 0.14090054933017565
+            }
+          }
+        }
+      },
+      "receiver": {
+        "LEICA GR30": {
+          "sites": 9,
+          "paired": 9,
+          "download_bytes": 24827104,
+          "all_archive_bytes": 10245502,
+          "keep_smaller_bytes": 10245502,
+          "keep_original": 0,
+          "saved_vs_download": 0.5873259321747716,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 281.7903455000014,
+          "worker_wall_s": 282.72445246903226,
+          "median_cpu_to_wall": 0.9980121933981382,
+          "paired_sums": {
+            "published_bytes": 24827104,
+            "best_bytes": 12118441,
+            "fixed_bytes": 12119490,
+            "delivery_bytes": 10245502,
+            "adaptive_bytes": 10245502,
+            "rxp_bytes": 10245412,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 7.632526099998358,
+            "fixed_encode_cpu_s": 7.632526099998358,
+            "fixed_decode_cpu_s": 1.3108478000017385,
+            "rxp_encode_cpu_s": 2.858823500001108,
+            "rxp_decode_cpu_s": 2.8520519999983662,
+            "delivery_encode_cpu_s": 8.87209840000014,
+            "delivery_decode_cpu_s": 8.459774800000105
+          },
+          "equals_minimum": 4,
+          "rxp_vs_fixed": {
+            "wins": 9,
+            "ties": 0,
+            "median": 0.2419009232498472,
+            "aggregate": 0.15463340454095015,
+            "vs_minimum": 0.15456022767285,
+            "median_encode_cpu_ratio": 0.37537195778046084,
+            "median_decode_cpu_ratio": 2.2813459949327544
+          },
+          "delivery_vs_fixed": {
+            "wins": 9,
+            "ties": 0,
+            "median": 0.24189126683475268,
+            "aggregate": 0.15462597848589338,
+            "vs_minimum": 0.1545528009749769,
+            "median_encode_cpu_ratio": 1.1407221390898283,
+            "median_decode_cpu_ratio": 6.644041345242268
+          },
+          "adaptive_vs_fixed": {
+            "wins": 9,
+            "ties": 0,
+            "median": 0.24189126683475268,
+            "aggregate": 0.15462597848589338,
+            "vs_minimum": 0.1545528009749769
+          }
+        },
+        "LEICA GR50": {
+          "sites": 2,
+          "paired": 2,
+          "download_bytes": 5328641,
+          "all_archive_bytes": 2324501,
+          "keep_smaller_bytes": 2324501,
+          "keep_original": 0,
+          "saved_vs_download": 0.5637722638849193,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 62.95929909999904,
+          "worker_wall_s": 63.06339782488067,
+          "median_cpu_to_wall": 0.9983345290290381,
+          "paired_sums": {
+            "published_bytes": 5328641,
+            "best_bytes": 2620545,
+            "fixed_bytes": 2620545,
+            "delivery_bytes": 2324501,
+            "adaptive_bytes": 2324501,
+            "rxp_bytes": 2324481,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 1.6946265999995376,
+            "fixed_encode_cpu_s": 1.6946265999995376,
+            "fixed_decode_cpu_s": 0.2846111999997447,
+            "rxp_encode_cpu_s": 0.6314798999983395,
+            "rxp_decode_cpu_s": 0.6151048000001538,
+            "delivery_encode_cpu_s": 1.9544934000005014,
+            "delivery_decode_cpu_s": 1.912870799999837
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.11797616169978434,
+            "aggregate": 0.11297802556338471,
+            "vs_minimum": 0.11297802556338471,
+            "median_encode_cpu_ratio": 0.3720328233189687,
+            "median_decode_cpu_ratio": 2.1786368634458615
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.11796851788102256,
+            "aggregate": 0.11297039356317103,
+            "vs_minimum": 0.11297039356317103,
+            "median_encode_cpu_ratio": 1.14870629033707,
+            "median_decode_cpu_ratio": 6.7620381384919925
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.11796851788102256,
+            "aggregate": 0.11297039356317103,
+            "vs_minimum": 0.11297039356317103
+          }
+        },
+        "LEICA GRX1200+GNSS": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 915499,
+          "all_archive_bytes": 363137,
+          "keep_smaller_bytes": 363137,
+          "keep_original": 0,
+          "saved_vs_download": 0.6033452794596171,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 7.452955400000064,
+          "worker_wall_s": 7.478309061960317,
+          "median_cpu_to_wall": 0.9966097065860492,
+          "paired_sums": {
+            "published_bytes": 915499,
+            "best_bytes": 441792,
+            "fixed_bytes": 441802,
+            "delivery_bytes": 363137,
+            "adaptive_bytes": 363137,
+            "rxp_bytes": 363127,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.2122616999999991,
+            "fixed_encode_cpu_s": 0.2122616999999991,
+            "fixed_decode_cpu_s": 0.0368189000005259,
+            "rxp_encode_cpu_s": 0.09974449999981516,
+            "rxp_decode_cpu_s": 0.10783630000014455,
+            "delivery_encode_cpu_s": 0.3225142000001142,
+            "delivery_decode_cpu_s": 0.30790109999998094
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.17807750983472234,
+            "aggregate": 0.17807750983472234,
+            "vs_minimum": 0.17805890554831233,
+            "median_encode_cpu_ratio": 0.46991284814837336,
+            "median_decode_cpu_ratio": 2.9288300301911323
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.17805487526086347,
+            "aggregate": 0.17805487526086347,
+            "vs_minimum": 0.17803627046211792,
+            "median_encode_cpu_ratio": 1.5194177753222347,
+            "median_decode_cpu_ratio": 8.362582803820404
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.17805487526086347,
+            "aggregate": 0.17805487526086347,
+            "vs_minimum": 0.17803627046211792
+          }
+        },
+        "SEPT POLARX5": {
+          "sites": 17,
+          "paired": 17,
+          "download_bytes": 98297010,
+          "all_archive_bytes": 46541239,
+          "keep_smaller_bytes": 46541239,
+          "keep_original": 0,
+          "saved_vs_download": 0.5265243673230753,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 1351.3145920000002,
+          "worker_wall_s": 1355.9107153319055,
+          "median_cpu_to_wall": 0.9979324286668081,
+          "paired_sums": {
+            "published_bytes": 98297010,
+            "best_bytes": 54008727,
+            "fixed_bytes": 54009140,
+            "delivery_bytes": 46541239,
+            "adaptive_bytes": 46541239,
+            "rxp_bytes": 46541069,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 39.24895760000118,
+            "fixed_encode_cpu_s": 39.24895760000118,
+            "fixed_decode_cpu_s": 5.772737999999208,
+            "rxp_encode_cpu_s": 10.922274100000323,
+            "rxp_decode_cpu_s": 11.255106399998567,
+            "delivery_encode_cpu_s": 33.715461099997356,
+            "delivery_decode_cpu_s": 33.39314110000123
+          },
+          "equals_minimum": 8,
+          "rxp_vs_fixed": {
+            "wins": 17,
+            "ties": 0,
+            "median": 0.13071823125824572,
+            "aggregate": 0.13827420692127296,
+            "vs_minimum": 0.13826761737968754,
+            "median_encode_cpu_ratio": 0.29392529580155613,
+            "median_decode_cpu_ratio": 1.936592293609711
+          },
+          "delivery_vs_fixed": {
+            "wins": 17,
+            "ties": 0,
+            "median": 0.13071577854231659,
+            "aggregate": 0.13827105930588784,
+            "vs_minimum": 0.1382644697402329,
+            "median_encode_cpu_ratio": 0.9315833845967666,
+            "median_decode_cpu_ratio": 5.9525385686110175
+          },
+          "adaptive_vs_fixed": {
+            "wins": 17,
+            "ties": 0,
+            "median": 0.13071577854231659,
+            "aggregate": 0.13827105930588784,
+            "vs_minimum": 0.1382644697402329
+          }
+        },
+        "TPS NET-G5": {
+          "sites": 5,
+          "paired": 5,
+          "download_bytes": 16085803,
+          "all_archive_bytes": 7110411,
+          "keep_smaller_bytes": 7110411,
+          "keep_original": 0,
+          "saved_vs_download": 0.5579697824224256,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 197.7655966999996,
+          "worker_wall_s": 199.55322701390833,
+          "median_cpu_to_wall": 0.9926798284392849,
+          "paired_sums": {
+            "published_bytes": 16085803,
+            "best_bytes": 8519062,
+            "fixed_bytes": 8541133,
+            "delivery_bytes": 7110411,
+            "adaptive_bytes": 7110411,
+            "rxp_bytes": 7110361,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 6.046778600001744,
+            "fixed_encode_cpu_s": 6.046778600001744,
+            "fixed_decode_cpu_s": 0.8219160000007832,
+            "rxp_encode_cpu_s": 1.7837935999991714,
+            "rxp_decode_cpu_s": 1.8273345000006884,
+            "delivery_encode_cpu_s": 5.886140099998556,
+            "delivery_decode_cpu_s": 5.558654600000409
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 5,
+            "ties": 0,
+            "median": 0.176219413258922,
+            "aggregate": 0.1675154806745194,
+            "vs_minimum": 0.16535869794115832,
+            "median_encode_cpu_ratio": 0.31809840293428815,
+            "median_decode_cpu_ratio": 2.2509319919859103
+          },
+          "delivery_vs_fixed": {
+            "wins": 5,
+            "ties": 0,
+            "median": 0.17621024628898138,
+            "aggregate": 0.1675096266502348,
+            "vs_minimum": 0.16535282875039528,
+            "median_encode_cpu_ratio": 1.0128492656103305,
+            "median_decode_cpu_ratio": 7.199155857031389
+          },
+          "adaptive_vs_fixed": {
+            "wins": 5,
+            "ties": 0,
+            "median": 0.17621024628898138,
+            "aggregate": 0.1675096266502348,
+            "vs_minimum": 0.16535282875039528
+          }
+        },
+        "TRIMBLE ALLOY": {
+          "sites": 36,
+          "paired": 36,
+          "download_bytes": 130756778,
+          "all_archive_bytes": 57312191,
+          "keep_smaller_bytes": 57312191,
+          "keep_original": 0,
+          "saved_vs_download": 0.5616885650088441,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 1722.5922430000019,
+          "worker_wall_s": 1728.885687418864,
+          "median_cpu_to_wall": 0.9981770257385613,
+          "paired_sums": {
+            "published_bytes": 130756778,
+            "best_bytes": 65650137,
+            "fixed_bytes": 65690414,
+            "delivery_bytes": 57312191,
+            "adaptive_bytes": 57312191,
+            "rxp_bytes": 57311831,
+            "convert_cpu_s": 4.69070260000035,
+            "fixed_with_conversion_encode_cpu_s": 48.319249899997885,
+            "fixed_encode_cpu_s": 43.628547299997535,
+            "fixed_decode_cpu_s": 6.997805099998459,
+            "rxp_encode_cpu_s": 15.705910199996651,
+            "rxp_decode_cpu_s": 15.393490700002985,
+            "delivery_encode_cpu_s": 48.77300969999624,
+            "delivery_decode_cpu_s": 46.76576109999996
+          },
+          "equals_minimum": 8,
+          "rxp_vs_fixed": {
+            "wins": 35,
+            "ties": 0,
+            "median": 0.07451265437759903,
+            "aggregate": 0.12754650929738393,
+            "vs_minimum": 0.1270112505629653,
+            "median_encode_cpu_ratio": 0.3700822160283352,
+            "median_decode_cpu_ratio": 2.2054661642257747
+          },
+          "delivery_vs_fixed": {
+            "wins": 35,
+            "ties": 0,
+            "median": 0.07450708373605416,
+            "aggregate": 0.12754102904572956,
+            "vs_minimum": 0.12700576694912305,
+            "median_encode_cpu_ratio": 1.1821441240369626,
+            "median_decode_cpu_ratio": 6.633488055385148
+          },
+          "adaptive_vs_fixed": {
+            "wins": 35,
+            "ties": 0,
+            "median": 0.07450708373605416,
+            "aggregate": 0.12754102904572956,
+            "vs_minimum": 0.12700576694912305
+          }
+        },
+        "TRIMBLE NETR5": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 416766,
+          "all_archive_bytes": 209965,
+          "keep_smaller_bytes": 209965,
+          "keep_original": 0,
+          "saved_vs_download": 0.49620410494138195,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 3.062340600000425,
+          "worker_wall_s": 3.083398016053252,
+          "median_cpu_to_wall": 0.9931707110327002,
+          "paired_sums": {
+            "published_bytes": 416766,
+            "best_bytes": 217545,
+            "fixed_bytes": 217569,
+            "delivery_bytes": 209965,
+            "adaptive_bytes": 209965,
+            "rxp_bytes": 209955,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 0.1022121000014522,
+            "fixed_encode_cpu_s": 0.1022121000014522,
+            "fixed_decode_cpu_s": 0.02361089999885735,
+            "rxp_encode_cpu_s": 0.05850090000058117,
+            "rxp_decode_cpu_s": 0.050403799999912735,
+            "delivery_encode_cpu_s": 0.18082909999975527,
+            "delivery_decode_cpu_s": 0.15372079999997368
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.03499579443762668,
+            "aggregate": 0.03499579443762668,
+            "vs_minimum": 0.03488933324139833,
+            "median_encode_cpu_ratio": 0.5723480879440889,
+            "median_decode_cpu_ratio": 2.134768263909975
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.034949832007317216,
+            "aggregate": 0.034949832007317216,
+            "vs_minimum": 0.034843365740421524,
+            "median_encode_cpu_ratio": 1.7691555109149122,
+            "median_decode_cpu_ratio": 6.510586212614217
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.034949832007317216,
+            "aggregate": 0.034949832007317216,
+            "vs_minimum": 0.034843365740421524
+          }
+        },
+        "TRIMBLE R750": {
+          "sites": 1,
+          "paired": 1,
+          "download_bytes": 2663793,
+          "all_archive_bytes": 1164367,
+          "keep_smaller_bytes": 1164367,
+          "keep_original": 0,
+          "saved_vs_download": 0.5628913357757153,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 32.9187565000002,
+          "worker_wall_s": 33.01194989995565,
+          "median_cpu_to_wall": 0.9971769798440298,
+          "paired_sums": {
+            "published_bytes": 2663793,
+            "best_bytes": 1229560,
+            "fixed_bytes": 1229586,
+            "delivery_bytes": 1164367,
+            "adaptive_bytes": 1164367,
+            "rxp_bytes": 1164357,
+            "convert_cpu_s": 0.8211191999989751,
+            "fixed_with_conversion_encode_cpu_s": 2.0688411999981327,
+            "fixed_encode_cpu_s": 1.2477219999991576,
+            "fixed_decode_cpu_s": 0.16041190000032657,
+            "rxp_encode_cpu_s": 0.31192009999995207,
+            "rxp_decode_cpu_s": 0.3216870000005656,
+            "delivery_encode_cpu_s": 1.014310999999907,
+            "delivery_decode_cpu_s": 0.9450027000002592
+          },
+          "equals_minimum": 0,
+          "rxp_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.053049563023651866,
+            "aggregate": 0.053049563023651866,
+            "vs_minimum": 0.053029539022089206,
+            "median_encode_cpu_ratio": 0.24999166481008003,
+            "median_decode_cpu_ratio": 2.005381146909367
+          },
+          "delivery_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.0530414302049633,
+            "aggregate": 0.0530414302049633,
+            "vs_minimum": 0.053021406031425876,
+            "median_encode_cpu_ratio": 0.812930284150309,
+            "median_decode_cpu_ratio": 5.891100971924996
+          },
+          "adaptive_vs_fixed": {
+            "wins": 1,
+            "ties": 0,
+            "median": 0.0530414302049633,
+            "aggregate": 0.0530414302049633,
+            "vs_minimum": 0.053021406031425876
+          }
+        }
+      },
+      "dissent": [
+        {
+          "site": "MOOG",
+          "group": "2025030",
+          "receiver": "TRIMBLE ALLOY",
+          "recipe": "gzip-zlib",
+          "published_bytes": 4048173,
+          "delivery_bytes": 1857049,
+          "rxp_bytes": 1857039,
+          "best_bytes": 1817775,
+          "best_method": "scan_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.021605534238285817,
+          "gain": -0.021600033007385402
+        },
+        {
+          "site": "HKSS",
+          "group": "2025114",
+          "receiver": "LEICA GR50",
+          "recipe": "gzip-zlib",
+          "published_bytes": 2901063,
+          "delivery_bytes": 1374243,
+          "rxp_bytes": 1374233,
+          "best_bytes": 1361794,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -0.00914161760148745,
+          "gain": -0.009134274346927656
+        }
+      ]
+    },
+    "RBMC": {
+      "all": {
+        "sites": 60,
+        "paired": 60,
+        "download_bytes": 266449064,
+        "all_archive_bytes": 129973440,
+        "keep_smaller_bytes": 129973352,
+        "keep_original": 1,
+        "saved_vs_download": 0.5122018818576146,
+        "stored": 1,
+        "text_larger_than_original": [],
+        "CPU_s": 3441.750990900002,
+        "worker_wall_s": 3456.2882179493317,
+        "median_cpu_to_wall": 0.997957272021879,
+        "paired_sums": {
+          "published_bytes": 266449064,
+          "best_bytes": 132831301,
+          "fixed_bytes": 132857961,
+          "delivery_bytes": 129973440,
+          "adaptive_bytes": 129973352,
+          "rxp_bytes": 127165356,
+          "convert_cpu_s": 0,
+          "fixed_with_conversion_encode_cpu_s": 92.55684069999643,
+          "fixed_encode_cpu_s": 92.55684069999643,
+          "fixed_decode_cpu_s": 13.005237100001068,
+          "rxp_encode_cpu_s": 31.262360000002445,
+          "rxp_decode_cpu_s": 31.65889039999638,
+          "delivery_encode_cpu_s": 123.7550110000002,
+          "delivery_decode_cpu_s": 112.40995860000112
+        },
+        "equals_minimum": 25,
+        "rxp_vs_fixed": {
+          "wins": 60,
+          "ties": 0,
+          "median": 0.045218875257522884,
+          "aggregate": 0.042847300659687226,
+          "vs_minimum": 0.04265519465174854,
+          "median_encode_cpu_ratio": 0.34923608981236665,
+          "median_decode_cpu_ratio": 2.4738762422425298
+        },
+        "delivery_vs_fixed": {
+          "wins": 59,
+          "ties": 0,
+          "median": 0.04519772537625301,
+          "aggregate": 0.0217113146874202,
+          "vs_minimum": 0.021514966566502272,
+          "median_encode_cpu_ratio": 1.401644806856567,
+          "median_decode_cpu_ratio": 8.873841536683607
+        },
+        "adaptive_vs_fixed": {
+          "wins": 59,
+          "ties": 0,
+          "median": 0.04519772537625301,
+          "aggregate": 0.021711977048932733,
+          "vs_minimum": 0.02151562906095454
+        }
+      },
+      "paired_aggregate": {
+        "dates": 12,
+        "draws": 10000,
+        "seed": 20261221,
+        "ci95": {
+          "delivery_vs_minimum": [
+            -0.04530960531227914,
+            0.04760147666890236
+          ],
+          "text_vs_minimum": [
+            0.037005945372700876,
+            0.04844134588917425
+          ],
+          "delivery_vs_fixed": [
+            -0.045120870532105846,
+            0.04783598298277318
+          ],
+          "text_vs_fixed": [
+            0.03715508011790585,
+            0.048684757037135123
+          ]
+        }
+      },
+      "raw_standard_only": {
+        "sites": 60,
+        "paired": 60,
+        "download_bytes": 266449064,
+        "all_archive_bytes": 129973440,
+        "keep_smaller_bytes": 129973352,
+        "keep_original": 1,
+        "saved_vs_download": 0.5122018818576146,
+        "stored": 1,
+        "text_larger_than_original": [],
+        "CPU_s": 3441.750990900002,
+        "worker_wall_s": 3456.2882179493317,
+        "median_cpu_to_wall": 0.997957272021879,
+        "paired_sums": {
+          "published_bytes": 266449064,
+          "best_bytes": 132831301,
+          "fixed_bytes": 132857961,
+          "delivery_bytes": 129973440,
+          "adaptive_bytes": 129973352,
+          "rxp_bytes": 127165356,
+          "convert_cpu_s": 0,
+          "fixed_with_conversion_encode_cpu_s": 92.55684069999643,
+          "fixed_encode_cpu_s": 92.55684069999643,
+          "fixed_decode_cpu_s": 13.005237100001068,
+          "rxp_encode_cpu_s": 31.262360000002445,
+          "rxp_decode_cpu_s": 31.65889039999638,
+          "delivery_encode_cpu_s": 123.7550110000002,
+          "delivery_decode_cpu_s": 112.40995860000112
+        },
+        "equals_minimum": 25,
+        "rxp_vs_fixed": {
+          "wins": 60,
+          "ties": 0,
+          "median": 0.045218875257522884,
+          "aggregate": 0.042847300659687226,
+          "vs_minimum": 0.04265519465174854,
+          "median_encode_cpu_ratio": 0.34923608981236665,
+          "median_decode_cpu_ratio": 2.4738762422425298
+        },
+        "delivery_vs_fixed": {
+          "wins": 59,
+          "ties": 0,
+          "median": 0.04519772537625301,
+          "aggregate": 0.0217113146874202,
+          "vs_minimum": 0.021514966566502272,
+          "median_encode_cpu_ratio": 1.401644806856567,
+          "median_decode_cpu_ratio": 8.873841536683607
+        },
+        "adaptive_vs_fixed": {
+          "wins": 59,
+          "ties": 0,
+          "median": 0.04519772537625301,
+          "aggregate": 0.021711977048932733,
+          "vs_minimum": 0.02151562906095454
+        }
+      },
+      "omit_one": {
+        "site": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "BAIC",
+              "gain": 0.020137590215198644
+            },
+            "high": {
+              "omitted": "ITAI",
+              "gain": 0.042793865002974225
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "BAIC",
+              "gain": 0.041679794423036806
+            },
+            "high": {
+              "omitted": "MTSR",
+              "gain": 0.0434137358886066
+            }
+          }
+        },
+        "group": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2026157",
+              "gain": 0.01826631897785474
+            },
+            "high": {
+              "omitted": "2025307",
+              "gain": 0.042771665352204884
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2026157",
+              "gain": 0.041630551477513385
+            },
+            "high": {
+              "omitted": "2026066",
+              "gain": 0.04357998795936833
+            }
+          }
+        },
+        "family": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "LEICA",
+              "gain": 0.015309868870714758
+            },
+            "high": {
+              "omitted": "TRIMBLE",
+              "gain": 0.04023911301205348
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "LEICA",
+              "gain": 0.03947400944212374
+            },
+            "high": {
+              "omitted": "SEPT",
+              "gain": 0.04730399290282766
+            }
+          }
+        },
+        "year": {
+          "delivery_bytes": {
+            "low": {
+              "omitted": "2026",
+              "gain": 0.010594833990623933
+            },
+            "high": {
+              "omitted": "2025",
+              "gain": 0.04169181244407617
+            }
+          },
+          "rxp_bytes": {
+            "low": {
+              "omitted": "2025",
+              "gain": 0.041714245211042035
+            },
+            "high": {
+              "omitted": "2024",
+              "gain": 0.04340597757360952
+            }
+          }
+        }
+      },
+      "receiver": {
+        "LEICA GR50": {
+          "sites": 8,
+          "paired": 8,
+          "download_bytes": 36527911,
+          "all_archive_bytes": 15559828,
+          "keep_smaller_bytes": 15559828,
+          "keep_original": 0,
+          "saved_vs_download": 0.5740290760125867,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 435.5206227000017,
+          "worker_wall_s": 436.764736656216,
+          "median_cpu_to_wall": 0.998347935825963,
+          "paired_sums": {
+            "published_bytes": 36527911,
+            "best_bytes": 16638797,
+            "fixed_bytes": 16663085,
+            "delivery_bytes": 15559828,
+            "adaptive_bytes": 15559828,
+            "rxp_bytes": 15559436,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 11.808977699995921,
+            "fixed_encode_cpu_s": 11.808977699995921,
+            "fixed_decode_cpu_s": 1.6139941000046747,
+            "rxp_encode_cpu_s": 4.077937000000929,
+            "rxp_decode_cpu_s": 3.9349264000011317,
+            "delivery_encode_cpu_s": 14.777693799999724,
+            "delivery_decode_cpu_s": 13.69257319999815
+          },
+          "equals_minimum": 1,
+          "rxp_vs_fixed": {
+            "wins": 8,
+            "ties": 0,
+            "median": 0.06801565010874172,
+            "aggregate": 0.06623317350898708,
+            "vs_minimum": 0.06487013454157774,
+            "median_encode_cpu_ratio": 0.36589078993351076,
+            "median_decode_cpu_ratio": 2.5122527463403377
+          },
+          "delivery_vs_fixed": {
+            "wins": 8,
+            "ties": 0,
+            "median": 0.0679921650700287,
+            "aggregate": 0.06620964845345265,
+            "vs_minimum": 0.06484657514602768,
+            "median_encode_cpu_ratio": 1.3352487169015357,
+            "median_decode_cpu_ratio": 8.612794710463934
+          },
+          "adaptive_vs_fixed": {
+            "wins": 8,
+            "ties": 0,
+            "median": 0.0679921650700287,
+            "aggregate": 0.06620964845345265,
+            "vs_minimum": 0.06484657514602768
+          }
+        },
+        "SEPT POLARX5S": {
+          "sites": 10,
+          "paired": 10,
+          "download_bytes": 53822314,
+          "all_archive_bytes": 28741865,
+          "keep_smaller_bytes": 28741865,
+          "keep_original": 0,
+          "saved_vs_download": 0.4659860778189507,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 712.6528804,
+          "worker_wall_s": 715.6585347719956,
+          "median_cpu_to_wall": 0.9970372461224226,
+          "paired_sums": {
+            "published_bytes": 53822314,
+            "best_bytes": 29520297,
+            "fixed_bytes": 29521120,
+            "delivery_bytes": 28741865,
+            "adaptive_bytes": 28741865,
+            "rxp_bytes": 28741375,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 21.044309899995824,
+            "fixed_encode_cpu_s": 21.044309899995824,
+            "fixed_decode_cpu_s": 2.8658743999949365,
+            "rxp_encode_cpu_s": 6.871094600000106,
+            "rxp_decode_cpu_s": 6.9887186999985715,
+            "delivery_encode_cpu_s": 25.290200800001912,
+            "delivery_decode_cpu_s": 23.86318989999927
+          },
+          "equals_minimum": 2,
+          "rxp_vs_fixed": {
+            "wins": 10,
+            "ties": 0,
+            "median": 0.027597501793130773,
+            "aggregate": 0.02641312389231845,
+            "vs_minimum": 0.026385981143753397,
+            "median_encode_cpu_ratio": 0.32798606870371105,
+            "median_decode_cpu_ratio": 2.4272564553076466
+          },
+          "delivery_vs_fixed": {
+            "wins": 10,
+            "ties": 0,
+            "median": 0.027581156208937502,
+            "aggregate": 0.026396525606074566,
+            "vs_minimum": 0.026369382394763847,
+            "median_encode_cpu_ratio": 1.2007335711882117,
+            "median_decode_cpu_ratio": 8.33194573081293
+          },
+          "adaptive_vs_fixed": {
+            "wins": 10,
+            "ties": 0,
+            "median": 0.027581156208937502,
+            "aggregate": 0.026396525606074566,
+            "vs_minimum": 0.026369382394763847
+          }
+        },
+        "TRIMBLE ALLOY": {
+          "sites": 15,
+          "paired": 15,
+          "download_bytes": 71429131,
+          "all_archive_bytes": 36100592,
+          "keep_smaller_bytes": 36100504,
+          "keep_original": 1,
+          "saved_vs_download": 0.4945969033278593,
+          "stored": 1,
+          "text_larger_than_original": [],
+          "CPU_s": 931.661213800001,
+          "worker_wall_s": 936.9859396899119,
+          "median_cpu_to_wall": 0.9983741227517379,
+          "paired_sums": {
+            "published_bytes": 71429131,
+            "best_bytes": 34597554,
+            "fixed_bytes": 34598330,
+            "delivery_bytes": 36100592,
+            "adaptive_bytes": 36100504,
+            "rxp_bytes": 33294713,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 24.844289199998457,
+            "fixed_encode_cpu_s": 24.844289199998457,
+            "fixed_decode_cpu_s": 3.651635400001396,
+            "rxp_encode_cpu_s": 8.391188099999454,
+            "rxp_decode_cpu_s": 8.621821399997316,
+            "delivery_encode_cpu_s": 34.81461159999799,
+            "delivery_decode_cpu_s": 29.726299600003586
+          },
+          "equals_minimum": 7,
+          "rxp_vs_fixed": {
+            "wins": 15,
+            "ties": 0,
+            "median": 0.037879772659086985,
+            "aggregate": 0.037678610499408495,
+            "vs_minimum": 0.03765702627416956,
+            "median_encode_cpu_ratio": 0.35443005305122516,
+            "median_decode_cpu_ratio": 2.426321228527415
+          },
+          "delivery_vs_fixed": {
+            "wins": 14,
+            "ties": 0,
+            "median": 0.037855553803670096,
+            "aggregate": -0.043420072587318524,
+            "vs_minimum": -0.04344347580178645,
+            "median_encode_cpu_ratio": 1.5153932535107333,
+            "median_decode_cpu_ratio": 9.07370388812944
+          },
+          "adaptive_vs_fixed": {
+            "wins": 14,
+            "ties": 0,
+            "median": 0.037855553803670096,
+            "aggregate": -0.04341752911195425,
+            "vs_minimum": -0.043440932269373726
+          }
+        },
+        "TRIMBLE NETR9": {
+          "sites": 27,
+          "paired": 27,
+          "download_bytes": 104669708,
+          "all_archive_bytes": 49571155,
+          "keep_smaller_bytes": 49571155,
+          "keep_original": 0,
+          "saved_vs_download": 0.5264040002863102,
+          "stored": 0,
+          "text_larger_than_original": [],
+          "CPU_s": 1361.9162739999992,
+          "worker_wall_s": 1366.8790068312082,
+          "median_cpu_to_wall": 0.9978021269961211,
+          "paired_sums": {
+            "published_bytes": 104669708,
+            "best_bytes": 52074653,
+            "fixed_bytes": 52075426,
+            "delivery_bytes": 49571155,
+            "adaptive_bytes": 49571155,
+            "rxp_bytes": 49569832,
+            "convert_cpu_s": 0,
+            "fixed_with_conversion_encode_cpu_s": 34.859263900006226,
+            "fixed_encode_cpu_s": 34.859263900006226,
+            "fixed_decode_cpu_s": 4.873733200000061,
+            "rxp_encode_cpu_s": 11.922140300001956,
+            "rxp_decode_cpu_s": 12.113423899999361,
+            "delivery_encode_cpu_s": 48.87250480000057,
+            "delivery_decode_cpu_s": 45.12789590000011
+          },
+          "equals_minimum": 15,
+          "rxp_vs_fixed": {
+            "wins": 27,
+            "ties": 0,
+            "median": 0.049163495833140225,
+            "aggregate": 0.04811470961370532,
+            "vs_minimum": 0.04810057975806387,
+            "median_encode_cpu_ratio": 0.3501891454798914,
+            "median_decode_cpu_ratio": 2.4895003329873155
+          },
+          "delivery_vs_fixed": {
+            "wins": 27,
+            "ties": 0,
+            "median": 0.0491385400024141,
+            "aggregate": 0.0480893041566285,
+            "vs_minimum": 0.04807517392386657,
+            "median_encode_cpu_ratio": 1.4849363415936614,
+            "median_decode_cpu_ratio": 9.212499548257059
+          },
+          "adaptive_vs_fixed": {
+            "wins": 27,
+            "ties": 0,
+            "median": 0.0491385400024141,
+            "aggregate": 0.0480893041566285,
+            "vs_minimum": 0.04807517392386657
+          }
+        }
+      },
+      "dissent": [
+        {
+          "site": "ITAI",
+          "group": "2025307",
+          "receiver": "TRIMBLE ALLOY",
+          "recipe": "stored",
+          "published_bytes": 5277120,
+          "delivery_bytes": 5277208,
+          "rxp_bytes": 2472015,
+          "best_bytes": 2560268,
+          "best_method": "srnx_zstd19",
+          "paired": true,
+          "exact_vs_best": -1.0611935937956496,
+          "gain": 0.03447021952389359
+        }
+      ]
+    }
+  },
+  "timing": {
+    "possible_overlap_utc": [
+      "2026-12-20T20:09:42+00:00",
+      "2026-12-20T20:19:00+00:00"
+    ],
+    "affected": [
+      "NYA2",
+      "ZIM3",
+      "KOUR",
+      "KIRU",
+      "GLSV",
+      "TONG",
+      "NOT1",
+      "ANMG",
+      "NRC1",
+      "GOP7",
+      "MAR7",
+      "BREW",
+      "ROAG",
+      "QAQ1",
+      "NANO",
+      "CYNE",
+      "FRDN",
+      "MKEA",
+      "WARN",
+      "MAL2",
+      "FFMJ",
+      "TID1",
+      "YAR2"
+    ],
+    "overlapping": {
+      "sites": 23,
+      "paired": 23,
+      "download_bytes": 79604550,
+      "all_archive_bytes": 37912535,
+      "keep_smaller_bytes": 37912447,
+      "keep_original": 1,
+      "saved_vs_download": 0.5237402007799805,
+      "stored": 1,
+      "text_larger_than_original": [],
+      "CPU_s": 1258.5776343,
+      "worker_wall_s": 1277.5844692951068,
+      "median_cpu_to_wall": 0.9917319464863994,
+      "paired_sums": {
+        "published_bytes": 79604550,
+        "best_bytes": 39961389,
+        "fixed_bytes": 39984363,
+        "delivery_bytes": 37912535,
+        "adaptive_bytes": 37912447,
+        "rxp_bytes": 35859833,
+        "convert_cpu_s": 1.0762432999999874,
+        "fixed_with_conversion_encode_cpu_s": 32.38338879999884,
+        "fixed_encode_cpu_s": 31.307145499998853,
+        "fixed_decode_cpu_s": 4.921093599999665,
+        "rxp_encode_cpu_s": 10.269623099999706,
+        "rxp_decode_cpu_s": 10.22261839999976,
+        "delivery_encode_cpu_s": 37.53707220000001,
+        "delivery_decode_cpu_s": 32.91180560000015
+      },
+      "equals_minimum": 3,
+      "rxp_vs_fixed": {
+        "wins": 21,
+        "ties": 0,
+        "median": 0.07428503438302754,
+        "aggregate": 0.10315357531142862,
+        "vs_minimum": 0.10263797387022758,
+        "median_encode_cpu_ratio": 0.35682897649017375,
+        "median_decode_cpu_ratio": 2.2034134552466513
+      },
+      "delivery_vs_fixed": {
+        "wins": 20,
+        "ties": 0,
+        "median": 0.07327433552339271,
+        "aggregate": 0.05181595615265898,
+        "vs_minimum": 0.05127084046052553,
+        "median_encode_cpu_ratio": 1.285822977097184,
+        "median_decode_cpu_ratio": 7.314570356435148
+      },
+      "adaptive_vs_fixed": {
+        "wins": 20,
+        "ties": 0,
+        "median": 0.07327433552339271,
+        "aggregate": 0.051818157013030317,
+        "vs_minimum": 0.05127304258618238
+      }
+    },
+    "other": {
+      "sites": 269,
+      "paired": 268,
+      "download_bytes": 1047770056,
+      "all_archive_bytes": 485834886,
+      "keep_smaller_bytes": 485834270,
+      "keep_original": 7,
+      "saved_vs_download": 0.5363159433523647,
+      "stored": 7,
+      "text_larger_than_original": [],
+      "CPU_s": 12990.194965100005,
+      "worker_wall_s": 13051.190225367434,
+      "median_cpu_to_wall": 0.9979564007664639,
+      "paired_sums": {
+        "published_bytes": 1045191919,
+        "best_bytes": 531133730,
+        "fixed_bytes": 531351867,
+        "delivery_bytes": 484775411,
+        "adaptive_bytes": 484774795,
+        "rxp_bytes": 474251861,
+        "convert_cpu_s": 11.921298599998693,
+        "fixed_with_conversion_encode_cpu_s": 369.2479082999937,
+        "fixed_encode_cpu_s": 357.326609699995,
+        "fixed_decode_cpu_s": 53.37563360000009,
+        "rxp_encode_cpu_s": 118.9144599999985,
+        "rxp_decode_cpu_s": 119.8004065999961,
+        "delivery_encode_cpu_s": 388.76298969999164,
+        "delivery_decode_cpu_s": 357.6972769000032
+      },
+      "equals_minimum": 82,
+      "rxp_vs_fixed": {
+        "wins": 255,
+        "ties": 0,
+        "median": 0.07590230141487186,
+        "aggregate": 0.10746175848103307,
+        "vs_minimum": 0.10709519239156587,
+        "median_encode_cpu_ratio": 0.3538065887754651,
+        "median_decode_cpu_ratio": 2.3500472857417964
+      },
+      "delivery_vs_fixed": {
+        "wins": 249,
+        "ties": 0,
+        "median": 0.07358633668778927,
+        "aggregate": 0.0876565208342441,
+        "vs_minimum": 0.08728182071961425,
+        "median_encode_cpu_ratio": 1.192752744344444,
+        "median_decode_cpu_ratio": 7.228011348963342
+      },
+      "adaptive_vs_fixed": {
+        "wins": 249,
+        "ties": 0,
+        "median": 0.07358633668778927,
+        "aggregate": 0.08765768014135913,
+        "vs_minimum": 0.08728298050285754
+      }
+    },
+    "exclude_window_by_service": {
+      "BKG": {
+        "sites": 137,
+        "paired": 136,
+        "raw_pairs": 127,
+        "matched": 131,
+        "recipes": {
+          "gzip-classic-32k": 56,
+          "gzip-go-1.27.5": 23,
+          "stored": 6,
+          "gzip-go-1.26.12": 27,
+          "gzip-parallel-1m": 21,
+          "gzip-kp-1.20.4": 4
+        },
+        "published": 502029598,
+        "delivery": 230590133,
+        "crx": 1242704087,
+        "payload": 222875377,
+        "aggregate_delivery_gain": 0.5406841869112267,
+        "median_delivery_gain": 0.5598790799251688,
+        "generic_all": 0.4780892489325434,
+        "cpu_s": 5888.5878454,
+        "worker_s": 5921.1908703815425,
+        "median_exact_vs_best": 0.10635838777692833,
+        "median_gain": 0.10949929786258839,
+        "median_direct_gain": 0.14712821759196543,
+        "median_generic_gain": 0.47742033781597687,
+        "median_cpu_ratio": 0.6232941918697223,
+        "median_rxp_encode_MBps": 22.652080383179225,
+        "median_rxp_decode_MBps": 22.46577298567837,
+        "median_delivery_encode_MBps": 6.495813733602219,
+        "median_delivery_decode_MBps": 7.184977626142909,
+        "median_rxp_encode_cpu_s": 0.36003410000000713,
+        "median_rxp_decode_cpu_s": 0.3673700000000082,
+        "median_delivery_encode_cpu_s": 1.135172050000051,
+        "median_delivery_decode_cpu_s": 1.0238335500002904,
+        "median_srnx_encode_cpu_s": 0.6539708999999627,
+        "median_srnx_decode_cpu_s": 0.15016379999988771,
+        "median_scan_encode_cpu_s": 2.121698199999969,
+        "median_scan_decode_cpu_s": 0.14876805000017157,
+        "exact_wins": 120,
+        "payload_wins": 125,
+        "aggregate_exact_vs_best": 0.09454154457759634,
+        "aggregate_payload_vs_best": 0.12497487343223748,
+        "paired_sums": {
+          "published_bytes": 499451461,
+          "delivery_bytes": 229530658,
+          "rxp_bytes": 221815912,
+          "generic_bytes": 424388276,
+          "direct_bytes": 266401514,
+          "best_bytes": 253496620
+        },
+        "worst": "ANKR",
+        "worst_exact_gain": -1.2988434924892827,
+        "worst_payload_gain": -0.20616032537628395,
+        "best_choices": {
+          "scan_xz6": 26,
+          "scan_zstd19": 60,
+          "srnx_zstd19": 35,
+          "srnx_xz6": 12,
+          "scan_brotli9": 2,
+          "srnx_brotli9": 1
+        }
+      },
+      "GA": {
+        "sites": 72,
+        "paired": 72,
+        "raw_pairs": 67,
+        "matched": 72,
+        "recipes": {
+          "gzip-zlib": 72
+        },
+        "published": 279291394,
+        "delivery": 125271313,
+        "crx": 709459057,
+        "payload": 125270593,
+        "aggregate_delivery_gain": 0.5514673359394668,
+        "median_delivery_gain": 0.5696487594091164,
+        "generic_all": 0.5010045750138142,
+        "cpu_s": 3659.856128800003,
+        "worker_s": 3673.71113703656,
+        "median_exact_vs_best": 0.13001802331095708,
+        "median_gain": 0.13002054511648195,
+        "median_direct_gain": 0.1849967967776243,
+        "median_generic_gain": 0.5010045750138142,
+        "median_cpu_ratio": 0.5824743809663679,
+        "median_rxp_encode_MBps": 22.094864337556793,
+        "median_rxp_decode_MBps": 22.169017405551443,
+        "median_delivery_encode_MBps": 7.047448291416504,
+        "median_delivery_decode_MBps": 7.341717067655745,
+        "median_rxp_encode_cpu_s": 0.4223368500001925,
+        "median_rxp_decode_cpu_s": 0.4210861000001387,
+        "median_delivery_encode_cpu_s": 1.3347524499999963,
+        "median_delivery_decode_cpu_s": 1.2785328999998455,
+        "median_srnx_encode_cpu_s": 0.6758424000001924,
+        "median_srnx_decode_cpu_s": 0.18065954999997302,
+        "median_scan_encode_cpu_s": 2.18499010000005,
+        "median_scan_decode_cpu_s": 0.1744119999996201,
+        "exact_wins": 70,
+        "payload_wins": 70,
+        "aggregate_exact_vs_best": 0.13490132844049094,
+        "aggregate_payload_vs_best": 0.13490630061671074,
+        "paired_sums": {
+          "published_bytes": 279291394,
+          "delivery_bytes": 125271313,
+          "rxp_bytes": 125270593,
+          "generic_bytes": 242006632,
+          "direct_bytes": 151597807,
+          "best_bytes": 144805809
+        },
+        "worst": "MOOG",
+        "worst_exact_gain": -0.021605534238285817,
+        "worst_payload_gain": -0.021600033007385402,
+        "best_choices": {
+          "srnx_xz6": 10,
+          "srnx_zstd19": 22,
+          "scan_zstd19": 33,
+          "srnx_brotli9": 1,
+          "scan_xz6": 6
+        }
+      },
+      "RBMC": {
+        "sites": 60,
+        "paired": 60,
+        "raw_pairs": 60,
+        "matched": 59,
+        "recipes": {
+          "gzip-classic-32k": 59,
+          "stored": 1
+        },
+        "published": 266449064,
+        "delivery": 129973440,
+        "crx": 690342659,
+        "payload": 127165356,
+        "aggregate_delivery_gain": 0.5122015515881114,
+        "median_delivery_gain": 0.5272893113333277,
+        "generic_all": 0.4455740062274528,
+        "cpu_s": 3441.750990900002,
+        "worker_s": 3456.2882179493317,
+        "median_exact_vs_best": 0.04517888972235716,
+        "median_gain": 0.045200040027621555,
+        "median_direct_gain": 0.06547529688594901,
+        "median_generic_gain": 0.4455740062274528,
+        "median_cpu_ratio": 0.6446774367244854,
+        "median_rxp_encode_MBps": 22.526555124307727,
+        "median_rxp_decode_MBps": 22.27372728683018,
+        "median_delivery_encode_MBps": 5.583344943993604,
+        "median_delivery_decode_MBps": 6.070749815729144,
+        "median_rxp_encode_cpu_s": 0.4810678000003463,
+        "median_rxp_decode_cpu_s": 0.49331714999971155,
+        "median_delivery_encode_cpu_s": 1.9295975499999258,
+        "median_delivery_decode_cpu_s": 1.78449664999971,
+        "median_srnx_encode_cpu_s": 0.8729091499999413,
+        "median_srnx_decode_cpu_s": 0.19704064999950788,
+        "median_scan_encode_cpu_s": 3.155894249999619,
+        "median_scan_decode_cpu_s": 0.19208230000049298,
+        "exact_wins": 59,
+        "payload_wins": 60,
+        "aggregate_exact_vs_best": 0.021514966566502272,
+        "aggregate_payload_vs_best": 0.04265519465174854,
+        "paired_sums": {
+          "published_bytes": 266449064,
+          "delivery_bytes": 129973440,
+          "rxp_bytes": 127165356,
+          "generic_bytes": 226114932,
+          "direct_bytes": 137317473,
+          "best_bytes": 132831301
+        },
+        "worst": "ITAI",
+        "worst_exact_gain": -1.0611935937956496,
+        "worst_payload_gain": 0.007751091568112738,
+        "best_choices": {
+          "srnx_zstd19": 25,
+          "scan_zstd19": 32,
+          "scan_xz6": 3
+        }
+      }
+    },
+    "by_processor": {
+      "0": {
+        "sites": 146,
+        "paired": 145,
+        "download_bytes": 562042343,
+        "all_archive_bytes": 264768651,
+        "keep_smaller_bytes": 264768123,
+        "keep_original": 6,
+        "saved_vs_download": 0.5289178363559701,
+        "stored": 6,
+        "text_larger_than_original": [],
+        "CPU_s": 7090.949576900001,
+        "worker_wall_s": 7156.252611283446,
+        "median_cpu_to_wall": 0.9937815071296485,
+        "paired_sums": {
+          "published_bytes": 559464206,
+          "best_bytes": 283394705,
+          "fixed_bytes": 283502268,
+          "delivery_bytes": 263709176,
+          "adaptive_bytes": 263708648,
+          "rxp_bytes": 254487719,
+          "convert_cpu_s": 5.245981999999572,
+          "fixed_with_conversion_encode_cpu_s": 197.7526767999969,
+          "fixed_encode_cpu_s": 192.50669479999732,
+          "fixed_decode_cpu_s": 28.95777619999584,
+          "rxp_encode_cpu_s": 64.10669200000272,
+          "rxp_decode_cpu_s": 64.99998109999632,
+          "delivery_encode_cpu_s": 208.82150589999583,
+          "delivery_decode_cpu_s": 189.62848340000318
+        },
+        "equals_minimum": 45,
+        "rxp_vs_fixed": {
+          "wins": 137,
+          "ties": 0,
+          "median": 0.07082555235623904,
+          "aggregate": 0.10234326943726602,
+          "vs_minimum": 0.10200256211561892,
+          "median_encode_cpu_ratio": 0.35329402767950396,
+          "median_decode_cpu_ratio": 2.3520594017625718
+        },
+        "delivery_vs_fixed": {
+          "wins": 132,
+          "ties": 0,
+          "median": 0.06548473826168959,
+          "aggregate": 0.0698163444674806,
+          "vs_minimum": 0.06946329148951459,
+          "median_encode_cpu_ratio": 1.1866566913326169,
+          "median_decode_cpu_ratio": 7.178715310940843
+        },
+        "adaptive_vs_fixed": {
+          "wins": 132,
+          "ties": 0,
+          "median": 0.06548473826168959,
+          "aggregate": 0.06981820688644368,
+          "vs_minimum": 0.06946515461536235
+        }
+      },
+      "2": {
+        "sites": 146,
+        "paired": 146,
+        "download_bytes": 565332263,
+        "all_archive_bytes": 258978770,
+        "keep_smaller_bytes": 258978594,
+        "keep_original": 2,
+        "saved_vs_download": 0.5419002046235596,
+        "stored": 2,
+        "text_larger_than_original": [],
+        "CPU_s": 7157.823022500003,
+        "worker_wall_s": 7172.522083379095,
+        "median_cpu_to_wall": 0.9987115092598664,
+        "paired_sums": {
+          "published_bytes": 565332263,
+          "best_bytes": 287700414,
+          "fixed_bytes": 287833962,
+          "delivery_bytes": 258978770,
+          "adaptive_bytes": 258978594,
+          "rxp_bytes": 255623975,
+          "convert_cpu_s": 7.751559899999108,
+          "fixed_with_conversion_encode_cpu_s": 203.87862029999565,
+          "fixed_encode_cpu_s": 196.12706039999654,
+          "fixed_decode_cpu_s": 29.338951000003913,
+          "rxp_encode_cpu_s": 65.07739109999548,
+          "rxp_decode_cpu_s": 65.02304389999954,
+          "delivery_encode_cpu_s": 217.47855599999585,
+          "delivery_decode_cpu_s": 200.98059910000018
+        },
+        "equals_minimum": 40,
+        "rxp_vs_fixed": {
+          "wins": 139,
+          "ties": 0,
+          "median": 0.08733748925203115,
+          "aggregate": 0.11190474805749295,
+          "vs_minimum": 0.111492502058061,
+          "median_encode_cpu_ratio": 0.354678910535723,
+          "median_decode_cpu_ratio": 2.3127505776890107
+        },
+        "delivery_vs_fixed": {
+          "wins": 137,
+          "ties": 0,
+          "median": 0.08224137628573086,
+          "aggregate": 0.10024943477656748,
+          "vs_minimum": 0.09983177848329408,
+          "median_encode_cpu_ratio": 1.2283670652882426,
+          "median_decode_cpu_ratio": 7.382737933097877
+        },
+        "adaptive_vs_fixed": {
+          "wins": 137,
+          "ties": 0,
+          "median": 0.08224137628573086,
+          "aggregate": 0.1002500462402001,
+          "vs_minimum": 0.09983239023076275
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,157 @@
+{
+  "post_hoc": true,
+  "site": "NRMD",
+  "headers": 292,
+  "repeated_labels": {
+    "NRMD": {
+      "J": {
+        "C1C": 2,
+        "L1C": 2,
+        "S1C": 2
+      }
+    }
+  },
+  "expanded": {
+    "source_rinex_sha256": "139c3e236edf87be7eac5924b588a2db47de4bdbb481c46b993e4b35c8e33dba",
+    "self": {
+      "status": 0,
+      "error_lines": 0,
+      "lines": 0,
+      "features": {},
+      "signals": {}
+    },
+    "vs_coded": {
+      "status": 1,
+      "error_lines": 0,
+      "lines": 46036,
+      "features": {
+        "observation_groups": 11509,
+        "changed_number": 34527,
+        "changed_ssi": 11509,
+        "changed_lli": 34
+      },
+      "signals": {
+        "C1C": 11509,
+        "L1C": 11509,
+        "S1C": 11509
+      }
+    },
+    "vs_decoded": {
+      "status": 1,
+      "error_lines": 0,
+      "lines": 46036,
+      "features": {
+        "observation_groups": 11509,
+        "changed_number": 34527,
+        "changed_ssi": 11509,
+        "changed_lli": 34
+      },
+      "signals": {
+        "C1C": 11509,
+        "L1C": 11509,
+        "S1C": 11509
+      }
+    },
+    "ordered_slots": {
+      "source_names": [
+        "C1C",
+        "C1C",
+        "L1C",
+        "L1C",
+        "S1C",
+        "S1C"
+      ],
+      "decoded_names": [
+        "C1C",
+        "C1C",
+        "L1C",
+        "L1C",
+        "S1C",
+        "S1C"
+      ],
+      "source_satellite_epochs": 11516,
+      "restored_satellite_epochs": 11516,
+      "common_satellite_epochs": 11516,
+      "different_per_position": [
+        0,
+        11509,
+        0,
+        11509,
+        0,
+        11509
+      ],
+      "nonempty_per_position": [
+        11509,
+        0,
+        11509,
+        0,
+        11509,
+        0
+      ]
+    }
+  },
+  "artificial_unique": {
+    "source_rinex_sha256": "dc0ef4e2f1a908cadbf565f16e918ee020c4151b2c5a8c16ab42b72109810582",
+    "self": {
+      "status": 0,
+      "error_lines": 0,
+      "lines": 0,
+      "features": {},
+      "signals": {}
+    },
+    "vs_coded": {
+      "status": 0,
+      "error_lines": 0,
+      "lines": 0,
+      "features": {},
+      "signals": {}
+    },
+    "vs_decoded": {
+      "status": 0,
+      "error_lines": 0,
+      "lines": 0,
+      "features": {},
+      "signals": {}
+    },
+    "ordered_slots": {
+      "source_names": [
+        "C1C",
+        "C1S",
+        "L1C",
+        "L1S",
+        "S1C",
+        "S1S"
+      ],
+      "decoded_names": [
+        "C1C",
+        "C1S",
+        "L1C",
+        "L1S",
+        "S1C",
+        "S1S"
+      ],
+      "source_satellite_epochs": 11516,
+      "restored_satellite_epochs": 11516,
+      "common_satellite_epochs": 11516,
+      "different_per_position": [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "nonempty_per_position": [
+        11509,
+        0,
+        11509,
+        0,
+        11509,
+        0
+      ]
+    }
+  },
+  "cpu_s": 10.237024199999999,
+  "wall_s": 11.630226453999057,
+  "timestamp_comparison": "numeric"
+}
