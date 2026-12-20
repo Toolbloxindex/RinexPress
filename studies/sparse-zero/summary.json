@@ -1,0 +1,52 @@
+{
+  "n": 96,
+  "targets": {
+    "GOP6": [
+      2897560,
+      2190183,
+      2397868,
+      0.24412850812407683
+    ],
+    "LICC": [
+      1994978,
+      1124466,
+      1187291,
+      0.43635167906613503
+    ]
+  },
+  "other_saved": 6976,
+  "other_larger": [
+    "ASCG",
+    "FAA1",
+    "ISHI",
+    "CCJ2",
+    "RGDG",
+    "HKWS",
+    "CIBG",
+    "NIUM",
+    "CYNE",
+    "REUN",
+    "NCKU",
+    "TSKB",
+    "TLSE"
+  ],
+  "other_improved": [
+    "GOP7",
+    "PTBB",
+    "CEDU",
+    "PARK",
+    "STR2",
+    "GVDG"
+  ],
+  "other_worst": [
+    "TSKB",
+    -3.955441946468241e-05
+  ],
+  "other_median_gain": 0.0,
+  "previously_identical": 96,
+  "median_cpu_ratio": 1.0,
+  "total_cpu_s": 173.015625,
+  "wall_s": 191.85900000017136,
+  "codec_src_sha256": "8df764b2618bd9129dd41477af863d45922c2f446510b94ba6e73246245f1247",
+  "pass": true
+}

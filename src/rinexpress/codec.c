@@ -27,6 +27,7 @@ typedef uint32_t u32;
 #define F_CHANNEL 16
 #define F_ADAPT 32
 #define F_SHAPE 64
+#define F_ZERO 128
 typedef struct {
     i64 a, d1, d2, drift, ema;
     int step, trained;
@@ -77,7 +78,7 @@ typedef struct {
     i64 number;
     int coded, reset;
 } Field;
-API int codec_version(void) { return 2; }
+API int codec_version(void) { return 3; }
 API size_t workspace_size(void) { return sizeof(Workspace); }
 static int topbit(u64 num) {
 #if defined(__GNUC__) || defined(__clang__)
@@ -518,7 +519,14 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
             i64 prior = bound(x->a + prior1);
             i64 pred = 0;
             int k = 0;
-            if (kind == 'L' && f) {
+            /* Some stations write long arcs of explicit zeros instead of blanks.
+               Only use already decoded values to predict the next difference.
+               A surprise still passes through the usual residual stream. */
+            if ((s->mode & F_ZERO) && x->step && !x->a && !prior &&
+                (kind == 'C' || kind == 'L' || kind == 'D')) {
+                k = 9;
+                pred = 0;
+            } else if (kind == 'L' && f) {
                 if (!fl) {
                     k = 1;
                     if (x->step >= 3 && (s->mode & F_CLOCK))
@@ -590,7 +598,8 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
             x->d2 = x->step >= 2 ? bound(x->d2 + u->number) : 0;
             if (x->step < 4)
                 x->step++;
-            if (kind == 'L' && f && !fl) {
+            int anchor = !(s->mode & F_ZERO) || x->a != 0;
+            if (kind == 'L' && f && !fl && anchor) {
                 fl = f;
                 L = x;
                 if ((s->mode & F_CLOCK) && x->step >= 4) {
@@ -606,7 +615,7 @@ static int model(Workspace *w, Stream *s, Field *fields, int nf, int sys, int sv
                     }
                 }
             }
-            if (kind == 'D' && f && !fd) {
+            if (kind == 'D' && f && !fd && anchor) {
                 fd = f;
                 D = x;
                 if ((s->mode & F_CLOCK) && fl && L->step >= 3) {
@@ -724,12 +733,14 @@ static int copybytes(u8 **dst, u8 *end, const u8 *a, const u8 *b) {
 }
 API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *out, size_t cap,
                   u8 *sym, size_t ns, u8 *tail, size_t nt, size_t *stats) {
-    if (mode < 0 || mode > 127 ||
+    if (mode < 0 || mode > 128 ||
         (!dec &&
          (memchr(in, 0, n) || memchr(in, 1, n) || memchr(in, 2, n) || memchr(in, 3, n))))
         return 1;
     Stream s = {0};
     s.dec = dec;
+    if (mode == 128)
+        mode = 127 | F_ZERO;
     s.mode = mode;
     s.sym = sym;
     s.tail = tail;

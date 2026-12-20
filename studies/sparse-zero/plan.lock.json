@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T18:25:28+00:00",
+  "sha256": "3106b5f932f11658a232649e2539b57906c7131852ba997a668f2b56437886e0",
+  "snapshot": {
+    "run": "sparse-zero",
+    "created_utc": "2026-12-20T18:25:28+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Do explicitly zero-valued fields distort the running inter-signal predictor, and can a zero-persistence predictor repair the two worst previous losses without a second encoder pass?",
+    "user_and_decision": "Cold archive operator deciding whether the risk of large negative outliers can be reduced at fixed compute. Internal ablation only. Standalone v0.3 replication stays sealed.",
+    "closest_work_and_urls": "https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f handles sparse arcs after parsing. https://files.igs.org/pub/data/format/rinex305.pdf and Hatanaka https://www.gsi.go.jp/common/000045517.pdf . Numeric zero and a missing field are separate text events.",
+    "novel_difference": "Preserve zero text exactly, assign a separate residual context to previously stationary zeros and skip physically implausible zero anchors in cross-signal phase or Doppler prediction. Single-pass, no preselection by receiver. Compare the same native code with and without that path. No new claim on network transfer.",
+    "data_version_access_and_rights": "Reuse only v0.2 daily observations from the BKG portion of the completed study. No access to outcomes from the new 192-site replication. Two named failures LICC and GOP6 were examined. Other original BKG stations remain available for stress testing only. No raw file distribution.",
+    "ground_truth_and_limitations": "Every compressed text must decode byte-for-byte, including numeric zero and blank fields. Check payload digest against the input manifest. Record both sizes and measured timings on the same host. Use the best verified original competitors for descriptive context.",
+    "independent_unit_and_split": "Development only. Measure the two worst losses LICC and GOP6 and all remaining 94 original BKG stations separately. Distinct station IDs, 12 dates. Include identifier lists of harms. Synthetic switched zeros check the mechanism.",
+    "baselines_and_budget": "Compare mode 127 with a fixed new mode 128 mapping to 127 plus a zero-aware predictor. Same binary and Zstandard version on Windows. One local CPU, alternating order by input ID, all frame costs included. No second-pass choice of output. Cross-check unchanged mode against earlier receipts, reporting toolchain effects separately.",
+    "primary_metric_and_minimum_effect": "Require >=15% fewer bytes than v0.2 mode 127 on each of LICC and GOP6, at most 1% worst expansion on remaining sites, aggregate no worse on remaining sites, verified all files. Compare sizes on artificial stationary zero tracks and on a matched no-zero control.",
+    "stop_condition": "Any incorrect restoration stops this mode. If targets or controls fail, stop the specified predictor and log the cause. Successful development work requires separate fresh validation.",
+    "negative_control": "Matched artificial trajectories with one frequency forced to zero and with all observed. Test both code paths and time individual files, exclude no observations because of poor compression.",
+    "cost_ceiling_and_time_limit": "0 CU. No data downloads. Up to 30 minutes on a local CPU.",
+    "command": "python tools/zero_dev.py --cache ../RinexPress/cache/transfer --study ../RinexPress/studies/transfer --out ../Research-Scout/runs/sparse-zero"
+  }
+}

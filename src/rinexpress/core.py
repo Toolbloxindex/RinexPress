@@ -17,7 +17,7 @@ except ImportError:
     _stdlib = True
 
 MODEL = 127
-NATIVE_VERSION = 2
+NATIVE_VERSION = 3
 
 
 def compress_layout(data, level):
@@ -123,7 +123,7 @@ def unpack(packed):
     if not isinstance(packed, bytes) or len(packed) < FMT.size:
         raise ValueError("Truncated header")
     magic, mode, n, a, b, c, h, f = FMT.unpack_from(packed)
-    if magic != b"ARC1" or (mode > 127 and mode != 255):
+    if magic != b"ARC1" or (mode > 128 and mode != 255):
         raise ValueError("Unknown codec")
     if n > MAX or a > n or b > n + 32 or c > 2 * n + 32:
         raise ValueError("Invalid dimensions")

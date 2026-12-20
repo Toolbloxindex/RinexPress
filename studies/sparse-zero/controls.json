@@ -1,0 +1,40 @@
+{
+  "complete": {
+    "bytes127": 8384,
+    "archive_sha256_127": "d150e41b1c9449e1246d50db470baec43019f170b1b38227108314dbd43e5e84",
+    "encode_cpu_127": 0.0,
+    "decode_cpu_127": 0.0,
+    "zero_calls_127": 0,
+    "suffix_127": 5180,
+    "symbols_127": 2621,
+    "layout_127": 426,
+    "bytes128": 8384,
+    "archive_sha256_128": "c7c3e9186b10b73934986899b212c74df3ee68279201d587203c55f56ccf9f73",
+    "encode_cpu_128": 0.0,
+    "decode_cpu_128": 0.015625,
+    "zero_calls_128": 0,
+    "suffix_128": 5180,
+    "symbols_128": 2621,
+    "layout_128": 426,
+    "gain": 0.0
+  },
+  "artificial_zeros": {
+    "bytes128": 4819,
+    "archive_sha256_128": "c2b610db7ac2cd34ddbc433f65f6badef393379b0ead03ee2d784ee3b2412de9",
+    "encode_cpu_128": 0.0,
+    "decode_cpu_128": 0.015625,
+    "zero_calls_128": 2868,
+    "suffix_128": 2835,
+    "symbols_128": 1426,
+    "layout_128": 401,
+    "bytes127": 9154,
+    "archive_sha256_127": "6204fcb5c1fb825cc51d7e60f5b2f78e698fa7b1b187566bdf16299551e5bfd6",
+    "encode_cpu_127": 0.0,
+    "decode_cpu_127": 0.0,
+    "zero_calls_127": 0,
+    "suffix_127": 7630,
+    "symbols_127": 966,
+    "layout_127": 401,
+    "gain": 0.4735634695215206
+  }
+}
