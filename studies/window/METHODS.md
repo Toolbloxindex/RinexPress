@@ -2,6 +2,8 @@
 
 The [IGS station guidelines, section 5.1.1](https://files.igs.org/pub/resource/guidelines/Guidelines_for_Continuously_Operating_Reference_Stations_in_the_IGS_v1.0.pdf#page=29) encourage delivering high-rate files within five minutes of their last observation. This gives an operational target for a hypothetical backup transfer. [EPN station guidance, section 3.4](https://epncb.oma.be/_documentation/guidelines/guidelines_station_operationalcentre.pdf#page=18) describes 15-minute 1 Hz observation files generated directly from a receiver or from streams. That distinction appears in the source field of the filename.
 
+[IGS version 1.1, section 5.1.1](https://files.igs.org/pub/resource/guidelines/Guidelines_for_Continuously_Operating_Reference_Stations_in_the_IGS.pdf#page=29) retains this target and also discusses navigation files where applicable. The [online guidance](https://igs.git-pages.gfz-potsdam.de/igs-cors-guidelines/en/data/recording/) treats real-time streaming separately. This pilot charges observation files alone. A route carrying both products would need the additional navigation bytes and their availability times. A successful calculation here could justify testing such a route.
+
 Consider a station whose terrestrial link goes down for a short period. A trusted computer already receives complete gzip files and already has compatible sending software. A second trusted computer at the other end of the bottleneck can recover the original bytes and forward ordinary files. The same gateway is available for direct forwarding. The terminal, power, airtime, CPU, setup and distribution agreements would need separate verification. Neither transfer path assumes an archive accepts a custom format.
 
 ## Choice of speeds
