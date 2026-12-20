@@ -5,12 +5,13 @@ import json
 import re
 import sys
 from pathlib import Path
-from urllib.request import urlopen
+
+from public_https import open_public as urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "studies" / "transfer"
 SALT = "RinexPress independent 20261220 v1"
-EXCLUDE = set("ABMF ABPO ACRG ADIS AGGO AIRA".split())
+EXCLUDE = {"ABMF", "ABPO", "ACRG", "ADIS", "AGGO", "AIRA"}
 
 
 def groups():
@@ -83,14 +84,14 @@ def manifest(sources):
                 continue
             used.add(f[:4])
             picked.append(
-                dict(
-                    id=len(picked),
-                    cohort=cohort,
-                    group=group,
-                    site=f[:4],
-                    station=f[:9],
-                    url=base + f,
-                )
+                {
+                    "id": len(picked),
+                    "cohort": cohort,
+                    "group": group,
+                    "site": f[:4],
+                    "station": f[:9],
+                    "url": base + f,
+                }
             )
             remaining -= 1
             if remaining == 0:
@@ -132,14 +133,14 @@ def main(where=None):
                     )
                 )
             )
-            sources[key] = dict(url=base, filenames=names)
+            sources[key] = {"url": base, "filenames": names}
     rows = manifest(sources)
-    assert len(set(q["site"] for q in rows)) == len(rows) == 156
+    assert len({q["site"] for q in rows}) == len(rows) == 156
     write(listing, sources)
     write(OUT / "selection.json", rows)
-    for cohort in sorted(set(q["cohort"] for q in rows)):
+    for cohort in sorted({q["cohort"] for q in rows}):
         s = [q for q in rows if q["cohort"] == cohort]
-        print(cohort, len(s), len(set(q["station"][-3:] for q in s)), "location codes")
+        print(cohort, len(s), len({q["station"][-3:] for q in s}), "location codes")
 
 
 if __name__ == "__main__":

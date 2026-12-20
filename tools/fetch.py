@@ -10,7 +10,8 @@ import re
 import time
 from pathlib import Path
 from urllib.error import HTTPError, URLError
-from urllib.request import urlopen
+
+from public_https import open_public as urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "studies" / "transfer"
@@ -70,14 +71,14 @@ def parse(src):
         ),
         "UNKNOWN",
     )
-    return dict(
-        published_bytes=len(src),
-        crx_bytes=len(z),
-        source_sha256=sha(src),
-        crx_sha256=sha(z),
-        receiver=model,
-        rinex=version,
-    )
+    return {
+        "published_bytes": len(src),
+        "crx_bytes": len(z),
+        "source_sha256": sha(src),
+        "crx_sha256": sha(z),
+        "receiver": model,
+        "rinex": version,
+    }
 
 
 def write(p, x):
@@ -147,7 +148,7 @@ def run(args):
             report.append(entry)
             if "problem" in entry:
                 print(entry["site"], entry["problem"], flush=True)
-            write(receipt, dict(downloaded_bytes=total, processed=i + 1))
+            write(receipt, {"downloaded_bytes": total, "processed": i + 1})
             if (i + 1) % 10 == 0 or i + 1 == len(rows):
                 print(
                     f"{i + 1:3d} of {len(rows)}, {total / 1e6:.2f} MB fetched, {time.perf_counter() - t:.1f} s",

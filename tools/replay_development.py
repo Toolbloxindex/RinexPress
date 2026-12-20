@@ -9,7 +9,8 @@ import statistics
 import subprocess
 import sys
 from pathlib import Path
-from urllib.request import urlopen
+
+from public_https import open_public as urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "src"))
