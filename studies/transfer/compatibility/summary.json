@@ -1,0 +1,95 @@
+{
+  "amended": [
+    {
+      "site": "GOP7",
+      "technique": "normalization",
+      "rxp": 1297558,
+      "best": 1002974,
+      "gain": -0.2937105049582541
+    },
+    {
+      "site": "JPRE",
+      "technique": "normalization",
+      "rxp": 1143388,
+      "best": 836232,
+      "gain": -0.36730955045968106
+    },
+    {
+      "site": "LCK4",
+      "technique": "normalization",
+      "rxp": 2298436,
+      "best": 1738700,
+      "gain": -0.32192787714959453
+    },
+    {
+      "site": "MSSA",
+      "technique": "normalization",
+      "rxp": 1501472,
+      "best": 999676,
+      "gain": -0.5019586345976096
+    },
+    {
+      "site": "DRDN",
+      "technique": "normalization",
+      "rxp": 1674598,
+      "best": 1204138,
+      "gain": -0.3907027267638759
+    },
+    {
+      "site": "GOPE",
+      "technique": "normalization",
+      "rxp": 486463,
+      "best": 362799,
+      "gain": -0.34086091747772185
+    },
+    {
+      "site": "DUBI",
+      "technique": "loader",
+      "rxp": 1445426,
+      "best": 1294875,
+      "gain": -0.1162668211217299
+    },
+    {
+      "site": "SIN1",
+      "technique": "loader",
+      "rxp": 509376,
+      "best": 537236,
+      "gain": 0.05185802887371658
+    },
+    {
+      "site": "UCAL",
+      "technique": "loader",
+      "rxp": 372153,
+      "best": 389428,
+      "gain": 0.04435993302998244
+    },
+    {
+      "site": "CUUT",
+      "technique": "loader",
+      "rxp": 410846,
+      "best": 422332,
+      "gain": 0.027196613091122625
+    }
+  ],
+  "control": [
+    "M0SE",
+    "SUTH",
+    "LICC"
+  ],
+  "BKG-daily": {
+    "all": 96,
+    "wins": 86,
+    "median_gain": 0.11802409315751375,
+    "total_payload": 171332404,
+    "total_comparison": 192649987,
+    "gross_gain": 0.1106544741163154
+  },
+  "BKG-1Hz": {
+    "all": 28,
+    "wins": 24,
+    "median_gain": 0.11659499127477063,
+    "total_payload": 14061465,
+    "total_comparison": 15826199,
+    "gross_gain": 0.11150712814871089
+  }
+}

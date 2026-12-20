@@ -1,0 +1,61 @@
+{
+  "sites": 24,
+  "paired": 23,
+  "total_worker_s": 230.98322063102387,
+  "rxp_encode": {
+    "median_cpu_s": 0.41507559999999444,
+    "median_wall_s": 0.41778358398005366,
+    "median_wall_MBps_crx": 22.536494339913872,
+    "median_repeated_cpu_ratio": 0.9324974896371316,
+    "median_repeated_wall_ratio": 0.9562445580745977
+  },
+  "rxp_decode": {
+    "median_cpu_s": 0.45739089999997873,
+    "median_wall_s": 0.46868887497112155,
+    "median_wall_MBps_crx": 23.722837152933106,
+    "median_repeated_cpu_ratio": 0.9875276090557692,
+    "median_repeated_wall_ratio": 0.9878946599964162
+  },
+  "delivery_encode": {
+    "median_cpu_s": 0.16845539999999914,
+    "median_wall_s": 0.44814545393455774,
+    "median_wall_MBps_crx": 22.95261261648784,
+    "median_repeated_cpu_ratio": 0.9031747533832215,
+    "median_repeated_wall_ratio": 0.9133740115782883
+  },
+  "delivery_decode": {
+    "median_cpu_s": 0.045106800000013436,
+    "median_wall_s": 0.08090020692907274,
+    "median_wall_MBps_crx": 127.14564511581648,
+    "median_repeated_cpu_ratio": 0.9259557248812347,
+    "median_repeated_wall_ratio": 0.9570051588030984
+  },
+  "srnx_encode": {
+    "median_cpu_s": 0.7720851000000053,
+    "median_wall_s": 0.7815827679587528,
+    "median_wall_MBps_crx": 12.713170218912632,
+    "median_repeated_cpu_ratio": 0.9466197879911854,
+    "median_repeated_wall_ratio": 0.9676867315874935
+  },
+  "srnx_decode": {
+    "median_cpu_s": 0.21102369999999837,
+    "median_wall_s": 0.2110166730126366,
+    "median_wall_MBps_crx": 48.63108753275053,
+    "median_repeated_cpu_ratio": 0.976947010673981,
+    "median_repeated_wall_ratio": 0.980546091215416
+  },
+  "scan_encode": {
+    "median_cpu_s": 2.4805800000000033,
+    "median_wall_s": 2.528319275006652,
+    "median_wall_MBps_crx": 3.9339353147325014,
+    "median_repeated_cpu_ratio": 0.9536063141410662,
+    "median_repeated_wall_ratio": 0.9548700924066239
+  },
+  "scan_decode": {
+    "median_cpu_s": 0.15723529999999641,
+    "median_wall_s": 0.15722938696853817,
+    "median_wall_MBps_crx": 53.57826734321103,
+    "median_repeated_cpu_ratio": 0.8802953488771884,
+    "median_repeated_wall_ratio": 0.893740550087973
+  }
+}
