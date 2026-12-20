@@ -1,0 +1,21 @@
+# DEFLATE challenger preregistration
+
+Frozen before opening any selected file or any new compression result. Historical measurements and failure identities are known. This is a challenge on existing failures, not an unseen-site generalization study.
+
+## Sample
+
+Use the archived 8dea0c2 receipts only. Panel SHA-256 `824a88f1971ff7be7424140aaf52d65324c1a7aa31fefa93060e4ecb63db40fc`. Selector panel.cjs takes all 68 literal BKG v0.3 failures as primary, all five West v0.4 literals, 12 transfer v0.2 literals split by strata, and six successes per writer (24). Within strata, use ascending hash of a fixed prefix and the public manifest digest. Maintain all 109 denominators. Verify every cache and expanded text digest against input manifest. No replacements. Report any missing or changed files. Fewer than 64 readable primary records or 20 controls makes a positive verdict inconclusive.
+
+## Challenger
+
+Use upstream C++ Preflate 0.3.5 at commit 609eefaa96ac6c51d7b1a3fb29e0ed94d0f3623e, default single metablock, one thread. Use the released test machine with a single low-priority worker, bounded memory, no network retrieval of observations. C++ is the original implementation accessible with the installed compiler. This does not benchmark the Rust implementation.
+
+Split raw DEFLATE into CRX text and correction, then recombine to the identical .crx.gz. Preserve entire gzip header and 8-byte footer. Charge an 88-byte tagged envelope with sizes and two SHA-256 digests, independently of correction length. Time both directions in process, excluding initial disk I/O, external verification and logging. Include framing and integrity checks. Require independent input digest, CRX equality, compressed-stream checks and bytewise restoration for each challenger. A smaller output with any fidelity failure does not count. A restoration error stops the deployment recommendation. Source errors and split failures remain in denominators and use original plus 88 when reporting fallback volume. Report direct and fallback-capped volumes and failures separately. Resumption of identical code for incomplete work is allowed and logged. Report any substantive implementation repair.
+
+Primary backend Zstandard 19 on full CRX. Additional complete round trips using Zstandard 9 for speed and the frozen RinexPress text core for a hybrid, mode 127 for transfer and replication and 129 for West. Use the internal ARC1 object with exactly one outer envelope. Compare measured text sizes against the corresponding historical receipts. Report a conservative hypothetical best of historical generic whole-CRX sizes plus measured correction and wrapper, for context only. Method timings include any split shared conceptually by pipelines and charge it once to each standalone pipeline. Historical exact delivery bytes and CPU are the reference, with a different measurement session and I/O path. Use the earlier archived data for decisions in those cohorts and avoid claims about later versions.
+
+## Decision
+
+Primary support for a generic rescue requires 100% measured restore accuracy, at least 35 of 68 literal BKG failures at least 5% smaller than downloaded gzip using the primary candidate, and aggregate capped volume reduction of at least 5% on that primary group. Apply the same rescue gates separately to the hybrid. Report gains on the original 144-file BKG volume by retaining earlier successes and applying the capped challenger only to those 68 failures. Check whether the prior 45% gross gate would be reached arithmetically without changing the historical verdict.
+
+Replacing specialized writer code requires in addition that a fixed candidate on the 24 matched controls use at most 2% more bytes and at most double the earlier combined encode and restore CPU, with no writer stratum more than 5% larger in aggregate. Exceeding these costs may still warrant an optional rescue for long-lived archives, not wholesale replacement. Quantify CPU per avoided decimal TB, size of corrections and practical exceptions. Report secondary and control results independently. For a time limit, finish all fast hybrid and Zstd9 cases first, then Zstd19 in primary, secondary and control order. Stop after 85 minutes of measurement time. Flag partial primary results rather than selecting favorable subsets.

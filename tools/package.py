@@ -13,6 +13,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "build" / "web"
 REF = "refs/heads/main"
+STUDY_REFS = {
+    "refs/heads/evidence-high-rate": "adae69628e411377386fa851026b6b908b9b7b90",
+    "refs/heads/evidence-natural": "ef7c0d5156e6c712068f67a6ed01b1bcb13b29e6",
+}
 
 
 def git(*args):
@@ -54,7 +58,14 @@ def collect():
         files["build/web/" + name] = (WEB / name).read_bytes()
     files["RinexPress.html"] = (WEB / "RinexPress.html").read_bytes()
     files["REVISION"] = commit + b"\n"
-    files["History.bundle"] = git("-c", "pack.threads=1", "bundle", "create", "-", REF)
+    for name, revision in STUDY_REFS.items():
+        if git("rev-parse", name).decode("ascii").strip() != revision:
+            raise RuntimeError(
+                f"Pin study branch {name} at {revision} before packaging"
+            )
+    files["History.bundle"] = git(
+        "-c", "pack.threads=1", "bundle", "create", "-", REF, *STUDY_REFS
+    )
     if git("rev-parse", REF).strip() != commit:
         raise RuntimeError("Branch moved during export")
     files["MANIFEST.sha256"] = "".join(

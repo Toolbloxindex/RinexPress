@@ -1,0 +1,5 @@
+2b23243163515fccb2bb9401a1865c662186fa0367d821bdef95c4c4fde3c0de  engine/_native.so
+0f4874fa2411aee330615f1cf5a4c599f79eb34cdf8ed77d2edde497fa1a492f  engine/bridge.so
+e431f01f0907c7396f47ffc93bfe21bb5722eec9dbf2899d1ce37bef0c34288d  engine/codec.c
+8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a  engine/core.py
+build.sh: line 16: $'\r': command not found

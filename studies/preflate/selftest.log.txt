@@ -1,0 +1,6 @@
+CHTG gzip-classic-32k PASS
+NRMD gzip-go-1.26.12 PASS
+PENC gzip-go-1.27.5 PASS
+MURK gzip-zlib PASS
+ETOI stored PASS
+COMPLETE trusted digest and wrong target tests

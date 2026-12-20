@@ -15,6 +15,24 @@ The second command additionally uses Node.js to audit the receipts independently
 
 The file `REVISION` identifies the source commit. `MANIFEST.sha256` detects accidental changes. Preserve an independent copy of the ZIP digest if provenance matters. The private Git history is supplied as `History.bundle`. To inspect it locally, use `git clone --branch main History.bundle source`. No account is needed.
 
+### High-rate, fallback and order experiments
+
+The portable checks also cover [Preflate and missing helpers](../studies/preflate/README.md), [eight new mixed-order sites](../studies/tracks/README.md), [512 original downloads](../studies/relay/REPRODUCE.md), [deadline arithmetic](../studies/window/README.md), [native loopback](../studies/native-link/) and the [receiver package experiment](../studies/receiver/README.md). Measurements live alongside the application for offline checks. The release defaults and browser codec were unchanged by these studies. The measured Linux binaries use a different experimental interface revision.
+
+The Git bundle contains two additional historical branches. In a clone of the bundle, use these commands to obtain the exact experimental trees. The following directories must not already exist. Use the study's pre-measurement revision in a fresh directory before recreating costly physical runs.
+
+~~~sh
+git worktree add --detach ../high-rate adae696
+git worktree add --detach ../natural-orders ef7c0d5
+~~~
+
+For repackaging from a bundle clone, make the two frozen references available locally using these commands.
+
+~~~sh
+git branch evidence-high-rate adae696
+git branch evidence-natural ef7c0d5
+~~~
+
 ## Run a fresh comparison
 
 Use a fresh sibling directory for each study. A frozen version is important. Later writers have a large effect, and rerunning a newer algorithm on old inputs is development. Historical snapshots contain the wording used at registration. Everywhere in the comparisons, “scan” denotes the upstream `--order-search=scan --order-margin=off --pred-margin=off` options. As the [pinned code](https://github.com/entrope/srnx/blob/073cfefda0690195229fc6520d083b8011623e0f/bin/rnx2srnx.c#L622-L626) specifies, the search stops after two consecutive orders fail to improve. No claim is made about the best possible specialist configuration.

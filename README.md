@@ -25,6 +25,12 @@ All 784 measured downloads appear in the evidence explorer. Each historical buil
 
 The [independent review](studies/review/) found only a 1.15% aggregate European saving against a practical fixed comparison, SRNX default with Zstandard 19. Full delivery recovery used 8.77 times its measured decoding CPU. The products differ in fidelity and access. A small offsite archive can save too little to justify engineering work.
 
+## What happens off site?
+
+[High-rate backfill](studies/relay/README.md) measured 512 quarter-hour files from French stations across eight dates. A serial model including CPU and software transfer saved 25.94% at 1 Mb/s. In the [five-minute deadline test](studies/window/README.md), at 16.5 kb/s, 469 original downloads would arrive on time compared with 263 direct. That missed the 95% target. All 64 objects on the last date required literal storage. The [native transfer](studies/native-link/) and [smaller receiver](studies/receiver/README.md) experiments use the same separate 16 files, with paced localhost traffic. The smaller receiver won at 1 Mb/s with a prebuilt trusted catalog. Charging the full build to this one shipment reduced the advantage below the 10% target.
+
+The [independent fallback study](studies/preflate/README.md) rechecked 327 exact reconstructions using generic DEFLATE corrections and their storage cost. Without custom writer helpers, every observation text survived a 162-file drill. Recovering the original downloads required GNU gzip for 139 cases. Twelve still needed a matching writer or a backup. A separate [mode 130 trial](studies/tracks/README.md) improved all eight new mixed-order text files but fell short on effect and specialist wins. This release keeps mode 129.
+
 ## Try a local file
 
 After building, use new destination names. The commands work offline.

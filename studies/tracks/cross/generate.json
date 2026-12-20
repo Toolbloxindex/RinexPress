@@ -1,0 +1,98 @@
+{
+  "platform": "win32",
+  "restored": false,
+  "records": [
+    {
+      "id": 0,
+      "site": "ALJR",
+      "source_sha256": "13d41c154f0197745231b72ce40e3c22772e8113f90b044bcf821e75334d4fe2",
+      "crx_sha256": "f6877bb70ad63487d68ac2efb53741fb82ecd43f8c7e1681db03ae57ec23cc94",
+      "arc_delivery": "200c12eba87fefa54f1eb1100c01117b664003126c04da14a527042646654309",
+      "arc_delivery_bytes": 985840,
+      "arc": "ffb840b685656c0b154de8a16120496fc9425907d8565d6ae5e40daad36c1e0b",
+      "arc_bytes": 985830
+    },
+    {
+      "id": 1,
+      "site": "CAFA",
+      "source_sha256": "2b22b1711b56df845349c875202b3d67f4a7adcf13a20ef4c58172b9b1e7e2a8",
+      "crx_sha256": "88ca153d52215e13727cd9eab4cd647fa0c6c44630f160ef5874b3bedb6f1495",
+      "arc_delivery": "936de2683bf43943fce7729a985b06f0f7054533d41d32b5c1cdc3368db99acb",
+      "arc_delivery_bytes": 680702,
+      "arc": "44255fc499ee0cb343c37a125666200d066209f31d49464379ec671942a7da8d",
+      "arc_bytes": 680653
+    },
+    {
+      "id": 2,
+      "site": "TALV",
+      "source_sha256": "aba086ddd25395da018acba7f9eb4474863d4f845178725bf5ab3fcb1c243ea5",
+      "crx_sha256": "608b0f2c775939476945318e210de85f544a7ca7cca206a361e11c8348611930",
+      "arc_delivery": "b2710b836ac6678c694a8304807fadbb262d9ba750995b632b460636eef50468",
+      "arc_delivery_bytes": 1209627,
+      "arc": "45255a27283904e430d9a9beafe631420a04e8db4e2614d0c59f6934858026d5",
+      "arc_bytes": 1209578
+    },
+    {
+      "id": 3,
+      "site": "KRRM",
+      "source_sha256": "eef2dccb520ec91e310db1c1cd2aa4cf116c96201cdd2e2f9b282a38d5581f0c",
+      "crx_sha256": "564e0a8ba136aa482246e78b3de026e67f0e87cebddfa0ae8a4173e6dce02105",
+      "arc_delivery": "76d5de05fc21b66fcf1dd55abaeb86f671e56484def535a1ba0049b5b739d669",
+      "arc_delivery_bytes": 434909,
+      "arc": "fc3a9835fe43cc873d6479be7ee169031001fb29929026716b186412eba49a25",
+      "arc_bytes": 434899
+    },
+    {
+      "id": 5,
+      "site": "SMDV",
+      "source_sha256": "0e19b7585a1aeb101771275985880cc436efd0b3fcc982c7b1ab37fffb7c974a",
+      "crx_sha256": "56f4e37bed0c4189078dcca7c644795a1e13c45402710060e6ed39aa8ef61227",
+      "arc_delivery": "0e823ea521cac86f287a17d888bbb880bd571d2e97dc5c7da0c66c84fe37422a",
+      "arc_delivery_bytes": 902677,
+      "arc": "f8ac02f3c009f2f8d9b6e2f0e60aacbe9d7ea17d708d8fec1474315628cdef68",
+      "arc_bytes": 902628
+    },
+    {
+      "id": 6,
+      "site": "VICA",
+      "source_sha256": "26fd2b77013660a161a8aa3eb1c15b38edc98caa7c6d81a6f0b41c408fad5b30",
+      "crx_sha256": "ba948896434e9dc1288026cb5d0695b1ebed8123f0e3c9dcc476248bdd678ee2",
+      "arc_delivery": "a5425534e601e71deafeab0247149aa09c89d525c400a337c7251e4a1df0dff9",
+      "arc_delivery_bytes": 509885,
+      "arc": "37c5c21a4008adf7d18f3ac29a350cd4aa5432e0bb3d7d8669fd81bef7f2f49d",
+      "arc_bytes": 509836
+    },
+    {
+      "id": 7,
+      "site": "RIBE",
+      "source_sha256": "03bea776da7ea4c9750c53fd4eb04f89e4a311f44625c1fcfedef4fe64de76fa",
+      "crx_sha256": "d4880b17bcf03012b160bcd8b8c844118367feef41baa96e4cc8a55d17c541ee",
+      "arc_delivery": "7e504c288ca56dc18138d900afc01d903f1de10b3471a0c061619d48026cd58f",
+      "arc_delivery_bytes": 1828290,
+      "arc": "58fe8ac878eec65dfc8aa7f374c66edee842b0677878476b1511c7ae7122a8c7",
+      "arc_bytes": 939327
+    },
+    {
+      "id": 13,
+      "site": "VNAN",
+      "source_sha256": "cb4ddff9a69ecbb7cc8b17dfb77655f75b8dd8647fe625aadc327273a4d6a58f",
+      "crx_sha256": "1affed0d896ece6143bf6dcf8194b18ef9af077727ca89ff475e759b0f45da48",
+      "arc_delivery": "cd6ffb3702b3ce4ffaf7abed5e7ea5e327038951993563dc086cfe9b86a7a256",
+      "arc_delivery_bytes": 1232279,
+      "arc": "0767982dcd4c94ef96521039470070c998225b034be31add6f7d4d96570397c5",
+      "arc_bytes": 1232230
+    },
+    {
+      "id": 20,
+      "site": "SPAB",
+      "source_sha256": "5a0dac78038dca6aac898321add3e291655bd51f42d89ee1db35f7342f2b16e3",
+      "crx_sha256": "8e27289be05ac511b9a0b2ee687a7ee4d2dd0924e2c75e127a6a8647591ed662",
+      "arc_delivery": "1ce43dec0696eff90387de9cadbb9d0eac682b77bea8e4662e4032e4ae899d61",
+      "arc_delivery_bytes": 1039203,
+      "arc": "5fe82ef56805a90325a603195ca30b4e00e38f70719cd0f79a8dcc65a76b5292",
+      "arc_bytes": 1039154
+    }
+  ],
+  "seconds": 26.0,
+  "cpu_s": 24.296875
+}

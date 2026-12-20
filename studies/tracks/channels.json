@@ -1,0 +1,1157 @@
+[
+  {
+    "id": 0,
+    "site": "ALJR",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GRX1200+GNSS",
+    "orders": {
+      "3": 311
+    },
+    "by_observable": {
+      "C": {
+        "3": 78
+      },
+      "D": {
+        "3": 78
+      },
+      "L": {
+        "3": 77
+      },
+      "S": {
+        "3": 78
+      }
+    }
+  },
+  {
+    "id": 1,
+    "site": "CAFA",
+    "exposure": "fresh",
+    "group": "2026308",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 1,
+      "2": 62,
+      "3": 126
+    },
+    "by_observable": {
+      "C": {
+        "3": 63
+      },
+      "D": {
+        "1": 1,
+        "2": 62
+      },
+      "L": {
+        "3": 63
+      }
+    }
+  },
+  {
+    "id": 2,
+    "site": "TALV",
+    "exposure": "temporal",
+    "group": "2024320",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 139,
+      "2": 257,
+      "3": 139
+    },
+    "by_observable": {
+      "C": {
+        "2": 139
+      },
+      "D": {
+        "2": 118
+      },
+      "L": {
+        "3": 139
+      },
+      "S": {
+        "1": 139
+      }
+    }
+  },
+  {
+    "id": 3,
+    "site": "KRRM",
+    "exposure": "fresh",
+    "group": "2024021",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 156
+    },
+    "by_observable": {
+      "C": {
+        "3": 52
+      },
+      "L": {
+        "3": 52
+      },
+      "S": {
+        "3": 52
+      }
+    }
+  },
+  {
+    "id": 4,
+    "site": "GRDO",
+    "exposure": "fresh",
+    "group": "2025275",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 183
+    },
+    "by_observable": {
+      "C": {
+        "3": 61
+      },
+      "L": {
+        "3": 61
+      },
+      "S": {
+        "3": 61
+      }
+    }
+  },
+  {
+    "id": 5,
+    "site": "SMDV",
+    "exposure": "temporal",
+    "group": "2025146",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 99,
+      "2": 182,
+      "3": 99
+    },
+    "by_observable": {
+      "C": {
+        "2": 99
+      },
+      "D": {
+        "2": 83
+      },
+      "L": {
+        "3": 99
+      },
+      "S": {
+        "1": 99
+      }
+    }
+  },
+  {
+    "id": 6,
+    "site": "VICA",
+    "exposure": "fresh",
+    "group": "2024250",
+    "category": "ordinary",
+    "receiver": "LEICA GR25",
+    "orders": {
+      "3": 180
+    },
+    "by_observable": {
+      "C": {
+        "3": 60
+      },
+      "L": {
+        "3": 60
+      },
+      "S": {
+        "3": 60
+      }
+    }
+  },
+  {
+    "id": 7,
+    "site": "RIBE",
+    "exposure": "fresh",
+    "group": "2026060",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 302
+    },
+    "by_observable": {
+      "C": {
+        "3": 101
+      },
+      "D": {
+        "3": 101
+      },
+      "L": {
+        "3": 100
+      }
+    }
+  },
+  {
+    "id": 8,
+    "site": "ORUS",
+    "exposure": "fresh",
+    "group": "2026056",
+    "category": "ordinary",
+    "receiver": "TRIMBLE NETR9",
+    "orders": {
+      "3": 389
+    },
+    "by_observable": {
+      "C": {
+        "3": 130
+      },
+      "L": {
+        "3": 129
+      },
+      "S": {
+        "3": 130
+      }
+    }
+  },
+  {
+    "id": 9,
+    "site": "SMDV",
+    "exposure": "temporal",
+    "group": "2026280",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 102,
+      "2": 186,
+      "3": 102
+    },
+    "by_observable": {
+      "C": {
+        "2": 102
+      },
+      "D": {
+        "2": 84
+      },
+      "L": {
+        "3": 102
+      },
+      "S": {
+        "1": 102
+      }
+    }
+  },
+  {
+    "id": 10,
+    "site": "ANCM",
+    "exposure": "fresh",
+    "group": "2024256",
+    "category": "mixed",
+    "receiver": "TPS NET-G3",
+    "orders": {
+      "2": 32,
+      "3": 94
+    },
+    "by_observable": {
+      "C": {
+        "3": 47
+      },
+      "D": {
+        "2": 32
+      },
+      "L": {
+        "3": 47
+      }
+    }
+  },
+  {
+    "id": 11,
+    "site": "TALV",
+    "exposure": "temporal",
+    "group": "2026280",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 121,
+      "2": 223,
+      "3": 121
+    },
+    "by_observable": {
+      "C": {
+        "2": 121
+      },
+      "D": {
+        "2": 102
+      },
+      "L": {
+        "3": 121
+      },
+      "S": {
+        "1": 121
+      }
+    }
+  },
+  {
+    "id": 12,
+    "site": "VALC",
+    "exposure": "fresh",
+    "group": "2025080",
+    "category": "ordinary",
+    "receiver": "TRIMBLE NETR9",
+    "orders": {
+      "3": 308
+    },
+    "by_observable": {
+      "C": {
+        "3": 103
+      },
+      "L": {
+        "3": 102
+      },
+      "S": {
+        "3": 103
+      }
+    }
+  },
+  {
+    "id": 13,
+    "site": "VNAN",
+    "exposure": "fresh",
+    "group": "2026304",
+    "category": "ordinary",
+    "receiver": "TRIMBLE NETR9",
+    "orders": {
+      "3": 409
+    },
+    "by_observable": {
+      "C": {
+        "3": 137
+      },
+      "L": {
+        "3": 135
+      },
+      "S": {
+        "3": 137
+      }
+    }
+  },
+  {
+    "id": 14,
+    "site": "AGRD",
+    "exposure": "fresh",
+    "group": "2024017",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 440
+    },
+    "by_observable": {
+      "C": {
+        "3": 147
+      },
+      "L": {
+        "3": 146
+      },
+      "S": {
+        "3": 147
+      }
+    }
+  },
+  {
+    "id": 15,
+    "site": "LEOF",
+    "exposure": "fresh",
+    "group": "2026062",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 174
+    },
+    "by_observable": {
+      "C": {
+        "3": 58
+      },
+      "L": {
+        "3": 58
+      },
+      "S": {
+        "3": 58
+      }
+    }
+  },
+  {
+    "id": 16,
+    "site": "AJAL",
+    "exposure": "fresh",
+    "group": "2025271",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 374
+    },
+    "by_observable": {
+      "C": {
+        "3": 125
+      },
+      "L": {
+        "3": 124
+      },
+      "S": {
+        "3": 125
+      }
+    }
+  },
+  {
+    "id": 17,
+    "site": "SMDV",
+    "exposure": "temporal",
+    "group": "2024320",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 107,
+      "2": 195,
+      "3": 107
+    },
+    "by_observable": {
+      "C": {
+        "2": 107
+      },
+      "D": {
+        "2": 88
+      },
+      "L": {
+        "3": 107
+      },
+      "S": {
+        "1": 107
+      }
+    }
+  },
+  {
+    "id": 18,
+    "site": "SMDV",
+    "exposure": "temporal",
+    "group": "2024065",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 96,
+      "2": 176,
+      "3": 96
+    },
+    "by_observable": {
+      "C": {
+        "2": 96
+      },
+      "D": {
+        "2": 80
+      },
+      "L": {
+        "3": 96
+      },
+      "S": {
+        "1": 96
+      }
+    }
+  },
+  {
+    "id": 19,
+    "site": "TIAS",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 636
+    },
+    "by_observable": {
+      "C": {
+        "3": 159
+      },
+      "D": {
+        "3": 159
+      },
+      "L": {
+        "3": 159
+      },
+      "S": {
+        "3": 159
+      }
+    }
+  },
+  {
+    "id": 20,
+    "site": "SPAB",
+    "exposure": "temporal",
+    "group": "2026280",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 495
+    },
+    "by_observable": {
+      "C": {
+        "3": 165
+      },
+      "L": {
+        "3": 165
+      },
+      "S": {
+        "3": 165
+      }
+    }
+  },
+  {
+    "id": 21,
+    "site": "SBDT",
+    "exposure": "fresh",
+    "group": "2026062",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 9,
+      "2": 174,
+      "3": 366
+    },
+    "by_observable": {
+      "C": {
+        "3": 183
+      },
+      "D": {
+        "1": 9,
+        "2": 174
+      },
+      "L": {
+        "3": 183
+      }
+    }
+  },
+  {
+    "id": 22,
+    "site": "SALS",
+    "exposure": "fresh",
+    "group": "2025084",
+    "category": "ordinary",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "3": 441
+    },
+    "by_observable": {
+      "C": {
+        "3": 147
+      },
+      "D": {
+        "3": 147
+      },
+      "L": {
+        "3": 147
+      }
+    }
+  },
+  {
+    "id": 23,
+    "site": "CAAL",
+    "exposure": "fresh",
+    "group": "2025269",
+    "category": "ordinary",
+    "receiver": "LEICA GR25",
+    "orders": {
+      "3": 222
+    },
+    "by_observable": {
+      "C": {
+        "3": 74
+      },
+      "L": {
+        "3": 74
+      },
+      "S": {
+        "3": 74
+      }
+    }
+  },
+  {
+    "id": 24,
+    "site": "MIBR",
+    "exposure": "fresh",
+    "group": "2024252",
+    "category": "ordinary",
+    "receiver": "TRIMBLE NETR9",
+    "orders": {
+      "3": 369
+    },
+    "by_observable": {
+      "C": {
+        "3": 123
+      },
+      "L": {
+        "3": 123
+      },
+      "S": {
+        "3": 123
+      }
+    }
+  },
+  {
+    "id": 25,
+    "site": "MAZO",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 548
+    },
+    "by_observable": {
+      "C": {
+        "3": 137
+      },
+      "D": {
+        "3": 137
+      },
+      "L": {
+        "3": 137
+      },
+      "S": {
+        "3": 137
+      }
+    }
+  },
+  {
+    "id": 26,
+    "site": "SPAB",
+    "exposure": "temporal",
+    "group": "2025146",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 438
+    },
+    "by_observable": {
+      "C": {
+        "3": 146
+      },
+      "L": {
+        "3": 146
+      },
+      "S": {
+        "3": 146
+      }
+    }
+  },
+  {
+    "id": 27,
+    "site": "MAL1",
+    "exposure": "fresh",
+    "group": "2025269",
+    "category": "ordinary",
+    "receiver": "LEICA GR25",
+    "orders": {
+      "3": 201
+    },
+    "by_observable": {
+      "C": {
+        "3": 67
+      },
+      "L": {
+        "3": 67
+      },
+      "S": {
+        "3": 67
+      }
+    }
+  },
+  {
+    "id": 28,
+    "site": "CASO",
+    "exposure": "fresh",
+    "group": "2026306",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 339
+    },
+    "by_observable": {
+      "C": {
+        "3": 113
+      },
+      "D": {
+        "3": 113
+      },
+      "L": {
+        "3": 113
+      }
+    }
+  },
+  {
+    "id": 29,
+    "site": "ARGU",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GRX1200+GNSS",
+    "orders": {
+      "3": 332
+    },
+    "by_observable": {
+      "C": {
+        "3": 83
+      },
+      "D": {
+        "3": 83
+      },
+      "L": {
+        "3": 83
+      },
+      "S": {
+        "3": 83
+      }
+    }
+  },
+  {
+    "id": 30,
+    "site": "PAC1",
+    "exposure": "fresh",
+    "group": "2025086",
+    "category": "mixed",
+    "receiver": "TPS ODYSSEY_E",
+    "orders": {
+      "2": 30,
+      "3": 90
+    },
+    "by_observable": {
+      "C": {
+        "3": 45
+      },
+      "D": {
+        "2": 30
+      },
+      "L": {
+        "3": 45
+      }
+    }
+  },
+  {
+    "id": 31,
+    "site": "GOME",
+    "exposure": "fresh",
+    "group": "2025269",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 438
+    },
+    "by_observable": {
+      "C": {
+        "3": 146
+      },
+      "L": {
+        "3": 146
+      },
+      "S": {
+        "3": 146
+      }
+    }
+  },
+  {
+    "id": 32,
+    "site": "BARM",
+    "exposure": "fresh",
+    "group": "2024256",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 264
+    },
+    "by_observable": {
+      "C": {
+        "3": 88
+      },
+      "L": {
+        "3": 88
+      },
+      "S": {
+        "3": 88
+      }
+    }
+  },
+  {
+    "id": 33,
+    "site": "PTMP",
+    "exposure": "fresh",
+    "group": "2024256",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 144
+    },
+    "by_observable": {
+      "C": {
+        "3": 48
+      },
+      "L": {
+        "3": 48
+      },
+      "S": {
+        "3": 48
+      }
+    }
+  },
+  {
+    "id": 34,
+    "site": "SERB",
+    "exposure": "fresh",
+    "group": "2024021",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "2": 63,
+      "3": 126
+    },
+    "by_observable": {
+      "C": {
+        "3": 63
+      },
+      "D": {
+        "2": 63
+      },
+      "L": {
+        "3": 63
+      }
+    }
+  },
+  {
+    "id": 35,
+    "site": "CATM",
+    "exposure": "fresh",
+    "group": "2025086",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 9,
+      "2": 166,
+      "3": 350
+    },
+    "by_observable": {
+      "C": {
+        "3": 175
+      },
+      "D": {
+        "1": 9,
+        "2": 166
+      },
+      "L": {
+        "3": 175
+      }
+    }
+  },
+  {
+    "id": 36,
+    "site": "SPAB",
+    "exposure": "temporal",
+    "group": "2024065",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 128,
+      "2": 236,
+      "3": 128
+    },
+    "by_observable": {
+      "C": {
+        "2": 128
+      },
+      "D": {
+        "2": 108
+      },
+      "L": {
+        "3": 128
+      },
+      "S": {
+        "1": 128
+      }
+    }
+  },
+  {
+    "id": 37,
+    "site": "TORO",
+    "exposure": "fresh",
+    "group": "2025271",
+    "category": "ordinary",
+    "receiver": "TRIMBLE NETR9",
+    "orders": {
+      "3": 330
+    },
+    "by_observable": {
+      "C": {
+        "3": 110
+      },
+      "L": {
+        "3": 110
+      },
+      "S": {
+        "3": 110
+      }
+    }
+  },
+  {
+    "id": 38,
+    "site": "CNAR",
+    "exposure": "fresh",
+    "group": "2024019",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 252
+    },
+    "by_observable": {
+      "C": {
+        "3": 84
+      },
+      "D": {
+        "3": 84
+      },
+      "L": {
+        "3": 84
+      }
+    }
+  },
+  {
+    "id": 39,
+    "site": "SCA1",
+    "exposure": "fresh",
+    "group": "2026308",
+    "category": "mixed",
+    "receiver": "TPS MR-2",
+    "orders": {
+      "2": 62,
+      "3": 124
+    },
+    "by_observable": {
+      "C": {
+        "3": 62
+      },
+      "D": {
+        "2": 62
+      },
+      "L": {
+        "3": 62
+      }
+    }
+  },
+  {
+    "id": 40,
+    "site": "SNMG",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 616
+    },
+    "by_observable": {
+      "C": {
+        "3": 155
+      },
+      "D": {
+        "3": 155
+      },
+      "L": {
+        "3": 151
+      },
+      "S": {
+        "3": 155
+      }
+    }
+  },
+  {
+    "id": 41,
+    "site": "TALV",
+    "exposure": "temporal",
+    "group": "2024065",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 129,
+      "2": 240,
+      "3": 129
+    },
+    "by_observable": {
+      "C": {
+        "2": 129
+      },
+      "D": {
+        "2": 111
+      },
+      "L": {
+        "3": 129
+      },
+      "S": {
+        "1": 129
+      }
+    }
+  },
+  {
+    "id": 42,
+    "site": "TALV",
+    "exposure": "temporal",
+    "group": "2025146",
+    "category": "mixed",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "1": 120,
+      "2": 222,
+      "3": 120
+    },
+    "by_observable": {
+      "C": {
+        "2": 120
+      },
+      "D": {
+        "2": 102
+      },
+      "L": {
+        "3": 120
+      },
+      "S": {
+        "1": 120
+      }
+    }
+  },
+  {
+    "id": 43,
+    "site": "MORJ",
+    "exposure": "fresh",
+    "group": "2026271",
+    "category": "ordinary",
+    "receiver": "LEICA GRX1200+GNSS",
+    "orders": {
+      "3": 332
+    },
+    "by_observable": {
+      "C": {
+        "3": 83
+      },
+      "D": {
+        "3": 83
+      },
+      "L": {
+        "3": 83
+      },
+      "S": {
+        "3": 83
+      }
+    }
+  },
+  {
+    "id": 44,
+    "site": "CDRD",
+    "exposure": "fresh",
+    "group": "2026304",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 495
+    },
+    "by_observable": {
+      "C": {
+        "3": 165
+      },
+      "L": {
+        "3": 165
+      },
+      "S": {
+        "3": 165
+      }
+    }
+  },
+  {
+    "id": 45,
+    "site": "OTNA",
+    "exposure": "fresh",
+    "group": "2026062",
+    "category": "ordinary",
+    "receiver": "LEICA GR30",
+    "orders": {
+      "3": 505
+    },
+    "by_observable": {
+      "C": {
+        "3": 169
+      },
+      "L": {
+        "3": 167
+      },
+      "S": {
+        "3": 169
+      }
+    }
+  },
+  {
+    "id": 46,
+    "site": "ACSA",
+    "exposure": "fresh",
+    "group": "2025086",
+    "category": "mixed",
+    "receiver": "TPS MR-2",
+    "orders": {
+      "2": 55,
+      "3": 110
+    },
+    "by_observable": {
+      "C": {
+        "3": 55
+      },
+      "D": {
+        "2": 55
+      },
+      "L": {
+        "3": 55
+      }
+    }
+  },
+  {
+    "id": 47,
+    "site": "CBRN",
+    "exposure": "fresh",
+    "group": "2024019",
+    "category": "ordinary",
+    "receiver": "TPS NET-G5",
+    "orders": {
+      "3": 420
+    },
+    "by_observable": {
+      "C": {
+        "3": 140
+      },
+      "D": {
+        "3": 140
+      },
+      "L": {
+        "3": 140
+      }
+    }
+  },
+  {
+    "id": 48,
+    "site": "LUAR",
+    "exposure": "fresh",
+    "group": "2026060",
+    "category": "ordinary",
+    "receiver": "LEICA GR50",
+    "orders": {
+      "3": 405
+    },
+    "by_observable": {
+      "C": {
+        "3": 135
+      },
+      "D": {
+        "3": 135
+      },
+      "L": {
+        "3": 135
+      }
+    }
+  }
+]

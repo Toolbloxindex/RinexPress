@@ -13,6 +13,11 @@ ROOT = Path(__file__).resolve().parents[1]
 STUDIES = ROOT / "studies"
 CORE = ("transfer", "replication", "west", "history")
 REQUIRED = {
+    "native-link",
+    "relay",
+    "receiver",
+    "window",
+    "tracks",
     "classic",
     "development",
     "edges",
@@ -117,6 +122,19 @@ def run_checks(directory, node, demo):
     py("history_sensitivity", "--check")
     py("copy_study", "check")
     py("link", "check")
+    py("preflate_verify")
+    for step in (
+        "relay_select",
+        "relay_inventory_check",
+        "relay_analysis",
+        "relay_pipeline",
+        "window_analysis",
+        "receiver_sensitivity",
+        "track_analysis",
+    ):
+        py(step, "--check")
+    py("native_link", "check")
+    py("receiver_trial", "check")
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())
@@ -132,6 +150,7 @@ def run_checks(directory, node, demo):
         for trial in trials:
             run(node, "tools/audit.cjs", trial)
         run(node, "tools/web_dataset_test.cjs", path)
+        run(node, "tools/relay_audit.cjs")
         run(
             node,
             "--single-threaded",

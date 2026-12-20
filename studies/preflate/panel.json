@@ -1,0 +1,1092 @@
+[
+  {
+    "study": "west",
+    "id": 99,
+    "site": "ALMZ",
+    "cohort": "ERGNSS",
+    "date": "2025013",
+    "sha256": "75bc315b9b5b2339e8f822563218b66d45ac61fe61e6cabdc923386f552a867d",
+    "label": "gzip-classic-32k",
+    "rank": "00ebf5d302c9a48148a5c5bda3875e1bc519d79ea8ffb990ac3b80512eb20624"
+  },
+  {
+    "study": "transfer",
+    "id": 73,
+    "site": "NIUM",
+    "cohort": "BKG-daily",
+    "date": "2026176",
+    "sha256": "6b972cbf46f3424ffa0e281a1e5e984993c8f0d9b41f301f48677924437ad196",
+    "label": "transfer-BKG-daily",
+    "rank": "0123a9facae38985cf117e48da985e0c3aa2acb1fdaf6509ae1348c0da81e462"
+  },
+  {
+    "study": "transfer",
+    "id": 65,
+    "site": "YKRO",
+    "cohort": "BKG-daily",
+    "date": "2026150",
+    "sha256": "00fdeab50974c72d7c486563b40101a53fe0d372c624d63ab7aceeeb77d3e371",
+    "label": "transfer-BKG-daily",
+    "rank": "01d899906a56439485757859e6eaa0d2c53696c24c4bb66e2295b2eddf58d6ea"
+  },
+  {
+    "study": "transfer",
+    "id": 104,
+    "site": "TAPL",
+    "cohort": "NSGI-daily",
+    "date": "2025320",
+    "sha256": "c81eaa735c750f4bc6a31940135d6183085d6e4fa04f509084cbf82f2bb7e7c6",
+    "label": "transfer-NSGI-daily",
+    "rank": "033c34a290def72b91cca621c6604e9926e0a5fc5c4b0be4eab8d5a195902d49"
+  },
+  {
+    "study": "west",
+    "id": 48,
+    "site": "EXSG",
+    "cohort": "IGN-daily",
+    "date": "2026182",
+    "sha256": "a866e706798764a9dbee7406c49402660b7697f139682dd1915fb42147ad7507",
+    "label": "gzip-classic-32k",
+    "rank": "03842d21012f764da26e732f19645713975c28c2267218bb838e3069c922b2ab"
+  },
+  {
+    "study": "transfer",
+    "id": 122,
+    "site": "BRMF",
+    "cohort": "IGN-hourly",
+    "date": "2026150-06",
+    "sha256": "4bec791e096953bad2d7ed1bc7a26d510eee40db0f6f62f3aca74599350543dd",
+    "label": "transfer-IGN-hourly",
+    "rank": "03dca03d48b5981d60b7c1393632dfafbcf96210edd5fbcd1b61526853e63c7f"
+  },
+  {
+    "study": "replication",
+    "id": 8,
+    "site": "JOZE",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "c1beda597768bd1ee756791292a52698e479e5553911c9048717d24d0f40aa25",
+    "label": "primary",
+    "rank": "040517241d0bf980f40d38a52c40805c8f1b2022605852a4e4ddbcb60af4d310"
+  },
+  {
+    "study": "replication",
+    "id": 64,
+    "site": "CPVG",
+    "cohort": "BKG",
+    "date": "2025044",
+    "sha256": "b381a576936a5a9000be893c5b4578ed103002e01280c1e438f3b7268f775577",
+    "label": "gzip-go-1.26.12",
+    "rank": "04809788c821ba225ba24b8b1850f53e487bf2e98125f245fbd9808df33c1dcd"
+  },
+  {
+    "study": "transfer",
+    "id": 119,
+    "site": "HKWA",
+    "cohort": "NSGI-daily",
+    "date": "2026150",
+    "sha256": "a9b96d1990607cffc44d21b611231e6142a89c428c96fadf2ef795d59fdd3f2a",
+    "label": "transfer-NSGI-daily",
+    "rank": "071ad80808ed69b7bc2da7e8d40efb6d0075d61b94c629ce595f02a543b64ab5"
+  },
+  {
+    "study": "transfer",
+    "id": 134,
+    "site": "KITG",
+    "cohort": "BKG-1Hz",
+    "date": "2026150-00",
+    "sha256": "64781ca9d1c5e4fd3474ad621087f9a0db8fefed2635a1847e4232501e95fc05",
+    "label": "transfer-BKG-1Hz",
+    "rank": "07ae2d3952f08b9e8476f58a6973e22cb791fe8bbb4608cfaf1a13d41dadc7d2"
+  },
+  {
+    "study": "west",
+    "id": 30,
+    "site": "BRE2",
+    "cohort": "IGN-1Hz",
+    "date": "2026305",
+    "sha256": "093e69614d9bed3d48d21712665465cc48d3dd7b0b4ce0db05996e3b7374adbb",
+    "label": "gzip-classic-32k",
+    "rank": "082460179445c9a5218076e8dd5682f3a9867884ebf7050d5bbd6c529d2a1306"
+  },
+  {
+    "study": "west",
+    "id": 61,
+    "site": "VLG3",
+    "cohort": "IGN-daily",
+    "date": "2026263",
+    "sha256": "c088801b57698b6234645ea3a44a3f57d9bfc14f195893de20fac1c96c43cb96",
+    "label": "gzip-classic-32k",
+    "rank": "095b122007b286277058b6f916fe118bce53042bb57c792d5d3928fb4a6038fd"
+  },
+  {
+    "study": "replication",
+    "id": 99,
+    "site": "MSGR",
+    "cohort": "BKG",
+    "date": "2026024",
+    "sha256": "f24f0d55892aebceccc6a3a9cd82710bdd21fcc0d9a756185680b3443bd2b692",
+    "label": "gzip-go-1.27.5",
+    "rank": "096bd9495a20921ff72c1f2f7f390131aaaca60648c464c2e7a0f4581c2b3d07"
+  },
+  {
+    "study": "west",
+    "id": 109,
+    "site": "EH01",
+    "cohort": "ERGNSS",
+    "date": "2025226",
+    "sha256": "46abca0debd531f95aa5d36355a90724f8b3746c9872ec123a10966f7f46a56e",
+    "label": "gzip-classic-32k",
+    "rank": "098caa36c5482281603889f536a43b55e1f5075a4469b3d6397183fa53b6e0d9"
+  },
+  {
+    "study": "west",
+    "id": 95,
+    "site": "TRAU",
+    "cohort": "ERGNSS",
+    "date": "2024288",
+    "sha256": "19a4ca7266a43944f0eb93cad65ff13666fa7c0e71ea8388023769cc69514fb2",
+    "label": "gzip-classic-32k",
+    "rank": "09fca1976c3d25329438286e130159e567a2ae044e4fe68fa9f741f748c18329"
+  },
+  {
+    "study": "replication",
+    "id": 24,
+    "site": "MRIB",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "97cc02b35271b6f4f56e5b744c8c863e7a83635f909e015361720d38de771a71",
+    "label": "primary",
+    "rank": "0b5671750823754fe5d8791a791d4303611293b3ab23acae2ca27f948361da31"
+  },
+  {
+    "study": "transfer",
+    "id": 91,
+    "site": "TLSE",
+    "cohort": "BKG-daily",
+    "date": "2026310",
+    "sha256": "7628d49a3dcc9c04e1fd4b4455da193d5b795bfe9fe5c95bd3f256945d630f2d",
+    "label": "transfer-BKG-daily",
+    "rank": "0bade7f7720d4a874342dd89b2dece8b32bbebf72c236194e53a44cb61042d03"
+  },
+  {
+    "study": "replication",
+    "id": 49,
+    "site": "OBE4",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "cad70b65a983b0c26de433f360d4a531b33bd64ebf1192203145c7211797d11c",
+    "label": "primary",
+    "rank": "0d2fdbf3b21ed0f734ffe1a0339797b0b61e8ef36b7fea5fe83e1ae2ede47a87"
+  },
+  {
+    "study": "replication",
+    "id": 17,
+    "site": "KOUR",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "5bbf59d29e88f49461441414b984bd77d56cc1ff3ccdffe8d206b3df39afd4ad",
+    "label": "primary",
+    "rank": "0db314c1ed568df0acfa68b2232d107c3c66bd255a285cac9763e4b791a81e81"
+  },
+  {
+    "study": "replication",
+    "id": 67,
+    "site": "NKAY",
+    "cohort": "BKG",
+    "date": "2025044",
+    "sha256": "caaa8e355bd45363f1722dc953bd673c3b47e0affa3fee23875893c659bd6db6",
+    "label": "gzip-go-1.26.12",
+    "rank": "0f1dd95fc91b16dd9415ee4e22f9ecba1bb41719808a24218e73d5ff70a1758f"
+  },
+  {
+    "study": "transfer",
+    "id": 67,
+    "site": "LPAL",
+    "cohort": "BKG-daily",
+    "date": "2026150",
+    "sha256": "8a1471beaf4e5e51aa767f7bd61a42ce9c537bd96cce48427d02b3407032b30a",
+    "label": "transfer-BKG-daily",
+    "rank": "101249173a5f1703524f8f5d4b8a15387b27e2d8fa834ce725266745d7d98c88"
+  },
+  {
+    "study": "replication",
+    "id": 184,
+    "site": "MAIN",
+    "cohort": "GA",
+    "date": "2026295",
+    "sha256": "c9ab9cd396fb3101653d071ffdb76727e5be2da6166c1f12f4269378060ef44d",
+    "label": "gzip-zlib",
+    "rank": "11c9ad9d215b521c58e0ca2a5d06eaea9ae2bbe168329420a1001b3feb63cee9"
+  },
+  {
+    "study": "transfer",
+    "id": 101,
+    "site": "AMST",
+    "cohort": "NSGI-daily",
+    "date": "2025320",
+    "sha256": "c62c2422b3b52bca3433768ea67afc8351c436759bc63877f04c7756b29d7aff",
+    "label": "transfer-NSGI-daily",
+    "rank": "134ae19f66c9e1bc6c4288c1b1365949f5f8040466c6f46c81f6b524ef8b501a"
+  },
+  {
+    "study": "replication",
+    "id": 33,
+    "site": "DAEJ",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "2c51ba04364bacd22d1d806d3b66dc8923486b5e578f1e9f38d43fc5730fcd9f",
+    "label": "primary",
+    "rank": "138a1d82ff4c5744e380a78fd55568f76b7f7e99c372c1fbfcade33e0bd25106"
+  },
+  {
+    "study": "replication",
+    "id": 122,
+    "site": "USP1",
+    "cohort": "BKG",
+    "date": "2026273",
+    "sha256": "fc531afcd969ffa02df1bb53e4226ffbcf8180efbb0f1eb01ecf805ad22d8a5c",
+    "label": "gzip-go-1.27.5",
+    "rank": "140bb73a5386cfeb1b73f8e25c730f73f0bf1d91b2bc8c1344367426f08b6132"
+  },
+  {
+    "study": "replication",
+    "id": 117,
+    "site": "AMC4",
+    "cohort": "BKG",
+    "date": "2026192",
+    "sha256": "11dac60a3510bf87421180748513afab63a5140ab06dbe367acaf6a68344cf4f",
+    "label": "gzip-go-1.27.5",
+    "rank": "144c626751bd50f70bf60a16c3cd4593e6e67004644e978befbafe800bcaabcb"
+  },
+  {
+    "study": "replication",
+    "id": 95,
+    "site": "KIRU",
+    "cohort": "BKG",
+    "date": "2025353",
+    "sha256": "26daa5f2e45033897e3dd9a80a71ac6688aaedcb4f93430f7ad2086ff89098b1",
+    "label": "gzip-go-1.27.5",
+    "rank": "149290d8743e39d1371f721f07e47906f3f1799edde48ce85b698bd2ca88bd6f"
+  },
+  {
+    "study": "replication",
+    "id": 104,
+    "site": "PENC",
+    "cohort": "BKG",
+    "date": "2026098",
+    "sha256": "5ba3da677ed7aec3982cb8ca108fed8e7a56e3af9b7c5a22541ed3830dbf19ff",
+    "label": "gzip-go-1.27.5",
+    "rank": "14cfa55414355a86f46bbab27495a80a0d000c6876fa52ca2e26a8ea7198ec23"
+  },
+  {
+    "study": "replication",
+    "id": 161,
+    "site": "BMAN",
+    "cohort": "GA",
+    "date": "2025099",
+    "sha256": "353f0ecde5e027eca10b2878f0f219b39887fdc7f2b70a618dd5029a4b14ea6b",
+    "label": "gzip-zlib",
+    "rank": "161a5c84d5f909863d7e60e088b2d2a15809a4116d1aca696c6e44bc66e03294"
+  },
+  {
+    "study": "replication",
+    "id": 144,
+    "site": "FGHD",
+    "cohort": "GA",
+    "date": "2024112",
+    "sha256": "ca665790069abd8add9dffaa344e0ec0b44899c917fbc5149bb4c5eacd5442f7",
+    "label": "gzip-zlib",
+    "rank": "163c376ad0212d795118166b3b13b3a0d3662fe3510d5ba9e68087356cf84408"
+  },
+  {
+    "study": "replication",
+    "id": 37,
+    "site": "UNBD",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "9c00876bb3e1612a6b4f1604f846f5040787c0148fca8c7c916b073d3d30e41a",
+    "label": "primary",
+    "rank": "17cb64b087665f1098ffc88632b08a3b7e809abedf3c4817a49cff4be845aed3"
+  },
+  {
+    "study": "replication",
+    "id": 47,
+    "site": "USN9",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "2a082728504269965a714fbe4aa507fd76c01bf3a928618526fd65c84ce08d84",
+    "label": "primary",
+    "rank": "1849b3da97c545c23d678f14aa553c00d878afd1528e435736349f27eb396e3b"
+  },
+  {
+    "study": "transfer",
+    "id": 143,
+    "site": "ORID",
+    "cohort": "BKG-1Hz",
+    "date": "2026150-07",
+    "sha256": "06a2f10dc062b8af4df9390e84c161e68582c07b8c8b570259df5fb169a8677a",
+    "label": "transfer-BKG-1Hz",
+    "rank": "1af63495c737fbdefe19463a1b9c3e86f04cdc8a88459994665665feb02ab800"
+  },
+  {
+    "study": "replication",
+    "id": 63,
+    "site": "ULAB",
+    "cohort": "BKG",
+    "date": "2024315",
+    "sha256": "972d92075c0c85399bf0010861848910aa14d6745b4cbb92bf2b76be51361c04",
+    "label": "gzip-go-1.26.12",
+    "rank": "1b68b01a241d713a64350626f2783d1b37842a5899f4f75aba4e5026fabbeab8"
+  },
+  {
+    "study": "replication",
+    "id": 48,
+    "site": "TWTF",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "3a3320b5eaa40f1cd47ed3083af1aa2502efca39f6619a4ae3a8dde36b4230bb",
+    "label": "primary",
+    "rank": "1ba6bb029208695ab2832da5bfbd97796ae2dcba89cdc3c80c0571384b334927"
+  },
+  {
+    "study": "replication",
+    "id": 4,
+    "site": "STJO",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "8597d610dcc60a86884c71154aa73c7547a1a0db4725d2d545715948002f2ade",
+    "label": "primary",
+    "rank": "1ca625a45ffa0619e149c06b37e85e33b82718e0f3bc501342b091fcb9892340"
+  },
+  {
+    "study": "replication",
+    "id": 177,
+    "site": "MURK",
+    "cohort": "GA",
+    "date": "2026075",
+    "sha256": "4e94af4972b570d7195946b7fe2ea366ed684d55a1b598b19b415ca517262734",
+    "label": "gzip-zlib",
+    "rank": "1cd102c99c42c468fd383933cb1c906a01bab7c7855362731f582981210e5ef3"
+  },
+  {
+    "study": "replication",
+    "id": 118,
+    "site": "GAMB",
+    "cohort": "BKG",
+    "date": "2026192",
+    "sha256": "5ee1f5017c8deb79d763ed2476b7f6f6e6d9fd52840040b680536a9826e8b73b",
+    "label": "gzip-go-1.27.5",
+    "rank": "1ea10731173ca97506756ef6ab748a5348d33f44eae006f399eed70e82a355ef"
+  },
+  {
+    "study": "replication",
+    "id": 83,
+    "site": "INEG",
+    "cohort": "BKG",
+    "date": "2025218",
+    "sha256": "c91b9806bbbee92c607d4ac0972b9b07ca420af811469a439bf957be9fb7d064",
+    "label": "gzip-go-1.26.12",
+    "rank": "1fe21fc9f0088b2a7ea4106ab2328bbe96eff4d6a30765316d46649b2ef8dbe4"
+  },
+  {
+    "study": "transfer",
+    "id": 110,
+    "site": "EHVN",
+    "cohort": "NSGI-daily",
+    "date": "2026150",
+    "sha256": "d8837a62c21750ebb0f98e7dbb7e5220663fdb451fb2badb703004d008406446",
+    "label": "transfer-NSGI-daily",
+    "rank": "21998f2ff5558db6ffe74395010f0c89dc2599bb5c1760bf6a1582430191f02d"
+  },
+  {
+    "study": "replication",
+    "id": 2,
+    "site": "TAHB",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "fa46400e5b974066f4919b753379ea935a8fbf6c64a4803dba8df063f6217842",
+    "label": "primary",
+    "rank": "225351520179fa8db09d2e1e0e0ec73a0eb0cb736e062fd044df16fc801041dd"
+  },
+  {
+    "study": "replication",
+    "id": 185,
+    "site": "GWAB",
+    "cohort": "GA",
+    "date": "2026295",
+    "sha256": "06f99cad9eae47f9d6f8d0f1021550d639dccb8629401d9e2d94f15535d58759",
+    "label": "gzip-zlib",
+    "rank": "2289fcf5917ff637cc75173affaaa5c04b3a148e4c1583e10c2743ecb387f871"
+  },
+  {
+    "study": "replication",
+    "id": 129,
+    "site": "MGUE",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "782f2b6af351f3a41d739639575fe9cb466b6e976816ad0e125b7c0b7d14030f",
+    "label": "primary",
+    "rank": "249a8411c6c47525223394144e5d33e0ec7470da603da235e9c2b874788dadfe"
+  },
+  {
+    "study": "replication",
+    "id": 62,
+    "site": "KIR8",
+    "cohort": "BKG",
+    "date": "2024315",
+    "sha256": "a8fc63b3b83e6c8284b5d724f60e8fab18f66c03ee052aa9f6ab546ff9c28a3d",
+    "label": "gzip-go-1.26.12",
+    "rank": "2677ca7e14419ffe1954b5e0107117160564f64b48ebb21b14b34a17294f40b6"
+  },
+  {
+    "study": "replication",
+    "id": 158,
+    "site": "BALM",
+    "cohort": "GA",
+    "date": "2024271",
+    "sha256": "448c8a7064e0d266f04fb1873639c7bd4109b4d5865399b349268355be8bf765",
+    "label": "gzip-zlib",
+    "rank": "26b4899870db1cded934627cb4327412982d0e2f1b8c0094f1fe49e7f0f9aff1"
+  },
+  {
+    "study": "replication",
+    "id": 50,
+    "site": "MOBS",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "78b94cba47e5a77a03803cd8b6b8a78f3057247b94d647b9092c47307aa950e6",
+    "label": "primary",
+    "rank": "296b7d48eab8047192b7854697dc6726011884787d94a4cd015c5eb6b72c51f3"
+  },
+  {
+    "study": "replication",
+    "id": 32,
+    "site": "NRMD",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "7ae73118040c8f8584aa6023c7661f96c69e6a764ea375786b08fd996f9b80a5",
+    "label": "gzip-go-1.26.12",
+    "rank": "2c6c9db37924403c9b99c9e7755c6ee2c0eadb3a755986b75676ac7f1f458e1d"
+  },
+  {
+    "study": "replication",
+    "id": 27,
+    "site": "TLSG",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "71e1c839d4e10ecf7058e738787633cedf2869051a0dce16fa5fd1b13bcebc83",
+    "label": "primary",
+    "rank": "2c950f03a5812305caf8359b7ddda19c1e49b823a65a430530552634bf2ab955"
+  },
+  {
+    "study": "replication",
+    "id": 19,
+    "site": "OP71",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "bc99638936c9a1a0fc0116dba931c5fddb8083346f6a2fcc50b7382900ca0318",
+    "label": "primary",
+    "rank": "2e6799f15a6c68685a7f27d4028aada5156ffc5ee52b56581b88aaf6d330b150"
+  },
+  {
+    "study": "replication",
+    "id": 6,
+    "site": "PTVL",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "58bc9a97c7561adbe14f9e21c728bfcdfbb2623b8a1e87b8703a2e68fb82caf4",
+    "label": "primary",
+    "rank": "31b2263fd49798ae87b6e19e08cf62e9ddf8ed6cf25479d07cbbd8041cd48a81"
+  },
+  {
+    "study": "replication",
+    "id": 138,
+    "site": "MAT1",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "f937bfb6b4a158ecebf93a22b9608c91ccb01f49f093492301d52c3f4639c413",
+    "label": "primary",
+    "rank": "33d7e52acef19fb7e23cce5fcb91721a7b9da8015b251e023721d9f3d764bc18"
+  },
+  {
+    "study": "replication",
+    "id": 53,
+    "site": "NVSK",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "932ea0348221d336e4d8f93e3ded139685558847b1751318cc1b837cce5f568f",
+    "label": "primary",
+    "rank": "39559adda061d9d68b8197913fee36e8200ae87f24bb9b5795e1865c65e6e8d9"
+  },
+  {
+    "study": "west",
+    "id": 76,
+    "site": "SPAB",
+    "cohort": "ERGNSS",
+    "date": "2023304",
+    "sha256": "8b4c5520fcb1660b38d2261c2e972d0a05000652136f6a5ce3d5ce8882a280c1",
+    "label": "west-stored",
+    "rank": "3fcaa9431bca04ab22372d3476b49c5a172510b5c0f93d708079629c006143e4"
+  },
+  {
+    "study": "transfer",
+    "id": 123,
+    "site": "AUTN",
+    "cohort": "IGN-hourly",
+    "date": "2026150-09",
+    "sha256": "f1840c8b224c2c40544116f1c8b3557fb8cb90182745ca0e1be173456b60923d",
+    "label": "transfer-IGN-hourly",
+    "rank": "474a942f4c17130ba4de7c400f103724d5948ce3831c8477bbdcb6fc68562c8f"
+  },
+  {
+    "study": "replication",
+    "id": 22,
+    "site": "MIZU",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "bf11b093b5981e6dd0f48ce177feddb660ac202cb1ac3f217d360646efe4f7e6",
+    "label": "primary",
+    "rank": "480518f63c58cfa93585ba35c27b254f682802d06307f1ee319e389760e2eea8"
+  },
+  {
+    "study": "west",
+    "id": 47,
+    "site": "ETOI",
+    "cohort": "IGN-hourly",
+    "date": "2026321",
+    "sha256": "7278602fe7223e4096ca8d1bf3b2cc4271d2f2facf76f602c5709a5e74a25cce",
+    "label": "west-stored",
+    "rank": "4d5d0472338ba240fee40aab37ab8ee53f9c5f4f717c5a07023a82531771ada2"
+  },
+  {
+    "study": "replication",
+    "id": 43,
+    "site": "JOG2",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "abf4bc2eed1dc23b7bc786d897481f9012ed5995a957bd19c0c5bf67864560bb",
+    "label": "primary",
+    "rank": "4e4b289141c4016408263d39fc3849e90f52923e859b78c8befc4f879681439d"
+  },
+  {
+    "study": "replication",
+    "id": 134,
+    "site": "HERS",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "a4bd9f77f141cdd068a526f42960ffd2ce8c72ddacf0bc4d413400733ea44269",
+    "label": "primary",
+    "rank": "4f8e40e54bde324f3aea700f8501d2750b6ac789758084c658c03dc5b1452ef7"
+  },
+  {
+    "study": "replication",
+    "id": 42,
+    "site": "LAUT",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "12f89e3fc417317716ebdd9fea88c076f15621eee3fcb3230f6efc3fd38f169a",
+    "label": "primary",
+    "rank": "56b4ad1a71263948a32152f6d97975083e38cc5e465c2b80724a1e3a02324fa0"
+  },
+  {
+    "study": "replication",
+    "id": 131,
+    "site": "STJ3",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "b8f78a8883996ab6bde6bf633990644a8a659c9ce7b9913781bcb7fa7a5d5201",
+    "label": "primary",
+    "rank": "5954603d606d057d8d8e195a168f8cdaaab146685632ebb97e121e3f898b8042"
+  },
+  {
+    "study": "replication",
+    "id": 9,
+    "site": "THTG",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "2a2b629cbc706ed749c0469147721026fd6350f7df4b8ba42550cd9d9514db40",
+    "label": "primary",
+    "rank": "5a8585bd76ed7f8c07466b003c243592110b21e5d8a0d0cc811c35019e7a7772"
+  },
+  {
+    "study": "replication",
+    "id": 30,
+    "site": "STR1",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "4a8721f0b0a5e93c4d13c29f4366c845b22360cccdb7073ff1d1e3481a6abb69",
+    "label": "primary",
+    "rank": "5ed7ef76b9da27e818892590f58f83ae57948a8a309f7555caf03ac6069422a9"
+  },
+  {
+    "study": "replication",
+    "id": 136,
+    "site": "ZIM3",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "3199c41677aa2ab9b6f9b41e254158168c59598895e6ab261fbf5310db94a366",
+    "label": "primary",
+    "rank": "6662a8ce809ceccaaecc66d50bc0b8ad3b8b7ea9b0c10df32531490ab8dda52e"
+  },
+  {
+    "study": "replication",
+    "id": 1,
+    "site": "ZIMM",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "405975de1b771a085c30d6a26b13789acc4cf990a0bf616b4c907872c2e8382a",
+    "label": "primary",
+    "rank": "6677b4e25a7ff5249615ffe4a56057fa8aff7732545d7cfd4d297f024ed6d40e"
+  },
+  {
+    "study": "replication",
+    "id": 137,
+    "site": "KAT1",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "8b4a879699ba4ada812f2ec829ce24497005efcea1511f3db712c029d8e82c4e",
+    "label": "primary",
+    "rank": "670b2e74bb9dd705e927bfa7c3b8ee07e4e3280c900151eefeca291e0901018a"
+  },
+  {
+    "study": "replication",
+    "id": 135,
+    "site": "SGOC",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "6f63f2f438785d9089ffc67f69fe9fe9669a192195a473b6fdd70ef8ae5513ea",
+    "label": "primary",
+    "rank": "67b401cd9ffa57493300d266c9e01e23aa42ec1ae2eeb8b081e31a71ca33f905"
+  },
+  {
+    "study": "replication",
+    "id": 141,
+    "site": "HRAO",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "878a6ef8cec37b5ea86c299e0c96f1a671955f06a0d844ab380de82bcda3c4b1",
+    "label": "primary",
+    "rank": "67c78f7c1884248047eb900af9d67747876cb0ae30ea63652f9a9cab50b9d901"
+  },
+  {
+    "study": "replication",
+    "id": 133,
+    "site": "IQAL",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "c2f124b982b536a62c837c4eeb7794bd24846924f51e5a824e19e94949118382",
+    "label": "primary",
+    "rank": "68a613485657c4323675b286871d4845126210379c93edd0ba8b83f7f4040978"
+  },
+  {
+    "study": "replication",
+    "id": 34,
+    "site": "WT21",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "e1809119b1efbd0571e32ee6ad5988de4fe025d168f9a56528815eb59fa3a790",
+    "label": "primary",
+    "rank": "6e3c9e35dbb54c76c11ed6c2f6b54084d7aeef3af7dbbe72c1ec0e5cca4f7ff2"
+  },
+  {
+    "study": "replication",
+    "id": 0,
+    "site": "VILL",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "dda495cd4d5d84e58488ac2a82126c2bbaccea9d17b3a35fa9a3cd36dda163bc",
+    "label": "primary",
+    "rank": "74ddd5694478ba562082e734c9c01ad616e5eafc897cc01bda2caed2fde93b43"
+  },
+  {
+    "study": "replication",
+    "id": 7,
+    "site": "MATG",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "c2f86a696f1e322a8738ed7097e3e4c5bf975872ca84ec0bcae69ab46d0cfaab",
+    "label": "primary",
+    "rank": "7a51f170012893f3df43823ae4f93a3750ee15c6e38b34d4788586507583faba"
+  },
+  {
+    "study": "replication",
+    "id": 12,
+    "site": "MBAR",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "eac04336bd5b2cfb2779c2e19d778aabb1b09e4fa419ad401dcc77eae153c522",
+    "label": "primary",
+    "rank": "7de7430cb80e114f6b4e6437b2a8d14de3f2896b70a2e736d72af3c1368bdb3b"
+  },
+  {
+    "study": "replication",
+    "id": 3,
+    "site": "URUM",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "c2e0e9ab1e9ef7a378547cdab1fcf7374c4ac6acebbdeacbf02bb7c21f668f9e",
+    "label": "primary",
+    "rank": "8446802314da3e5338376c6ca71d413c1e3ccd7618834607456099faac08c05a"
+  },
+  {
+    "study": "west",
+    "id": 10,
+    "site": "JOUR",
+    "cohort": "NSGI",
+    "date": "2025110",
+    "sha256": "bda80d0e7434fe59d262cb29079c5e923f7bfabe909142b241ba075845ef45d9",
+    "label": "west-stored",
+    "rank": "84d94db8521adb14e6ede9c2d6b27d8332532c00037b05c89bab2eb0c7114263"
+  },
+  {
+    "study": "replication",
+    "id": 14,
+    "site": "IENG",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "35ac551ad25bbc76c96503c3481c8df22c349625621f69337af8c215133cda00",
+    "label": "primary",
+    "rank": "85e00d09caefe6267eb6540bcb89dbb3f7b903a528b62c9497567aaff9fbae26"
+  },
+  {
+    "study": "replication",
+    "id": 40,
+    "site": "SHPB",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "a21838977d8360f3dd6cb7a45054d1d651e9ea52ed1e020336b5c3d5136c7f1e",
+    "label": "primary",
+    "rank": "88b1f9256906081e8555ea5edc00292a942eeb5b6f127b7995990c9313866b31"
+  },
+  {
+    "study": "replication",
+    "id": 11,
+    "site": "GENO",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "7f51eb4603f928fbea01634131132767a45b27f188953c8ff82cdb5606d6749a",
+    "label": "primary",
+    "rank": "8b01bc3248aec52a785b18e398143b81923e5ca3fd0235290918f9bfaeee0d06"
+  },
+  {
+    "study": "replication",
+    "id": 13,
+    "site": "NLIB",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "3779e68c03a5be4b973fad6b1c7259ea92f87cd1f400f726df80f6f4340cca33",
+    "label": "primary",
+    "rank": "8cb126619c671992889a193289baa6f665b934d1825786b42271f55441e7fe6c"
+  },
+  {
+    "study": "replication",
+    "id": 23,
+    "site": "ALAC",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "8c4b49bf046d1038d3e03e64e1f6891a0c23add58d04f538d2cc156e91aa786a",
+    "label": "primary",
+    "rank": "963be1b789cfaf931ae5344b4911cb4ad18ae063131feba73c944044bf0c96ec"
+  },
+  {
+    "study": "replication",
+    "id": 140,
+    "site": "MAL2",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "e15a41e8a4076680dfea5c7ecc4dcbb2651cdad081a9e445b0ccf70d9b855ca7",
+    "label": "primary",
+    "rank": "a0c918f914371c18c90fc3e4f2c2e56cd339fb16093c408aa5d2480f4d1d182f"
+  },
+  {
+    "study": "replication",
+    "id": 10,
+    "site": "GUAM",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "ae041d04e1d59e45aa7d4a1b73c2b0b152724a53a48190725026952bcf381e48",
+    "label": "primary",
+    "rank": "a7fc1e49f8b6d9c4fa1f242bd18831f9785fef0296a26b17f883af817dcf6c5b"
+  },
+  {
+    "study": "replication",
+    "id": 143,
+    "site": "DAV1",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "9dc9a6f1421e497fc6d7f2ab7a0c133df2bfff534271244af9cd10c4bd0c4503",
+    "label": "primary",
+    "rank": "b0922fe78f110a02a02512142b6982117ebcc3d27934b18c5a2e9221671cf138"
+  },
+  {
+    "study": "replication",
+    "id": 31,
+    "site": "SANT",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "a02eab7b0d7a6db61ad326b1b63c88de5f1b2721cb01369f3cd0a2e05dc6dd35",
+    "label": "primary",
+    "rank": "b407736435d629be679e398845121fe5a176632468724c3dde0bd8dce4e8b664"
+  },
+  {
+    "study": "replication",
+    "id": 15,
+    "site": "DRAO",
+    "cohort": "BKG",
+    "date": "2023121",
+    "sha256": "52c1eac3ace154a4c9bbf2855551c9eb6f67e0966e6dd8283fb0e218f5b636aa",
+    "label": "primary",
+    "rank": "b4e5b7f2c4e880d8868d3783fff988fba9cf65fe75e138780f7922d1289f178f"
+  },
+  {
+    "study": "replication",
+    "id": 16,
+    "site": "SPT0",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "c42919b49fe87a29605af29ade513a8e6036d7a27e311a29aa29669cd13f7969",
+    "label": "primary",
+    "rank": "b70b19cf6e4a3c6f49445e31c3ee5abaff5b20ece9478031405901ca3d3ab7ce"
+  },
+  {
+    "study": "replication",
+    "id": 44,
+    "site": "BRAZ",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "a5075b6d0ee5328f8fef97feb206c642e6b21ec1725e30ba92689f9bab463d22",
+    "label": "primary",
+    "rank": "bd224fe8e5b4741b4e80710246da729af7f267d71ea7a08b0873a2d263e38020"
+  },
+  {
+    "study": "replication",
+    "id": 52,
+    "site": "FLIN",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "c83a588809837ae57f10fecfeeac449b86124d0b818499a86b6739d7bcdba32a",
+    "label": "primary",
+    "rank": "c2eb606b51c3c2d2661ca6a447529761b549a6f491e44c1f7a0f9b843eebac8e"
+  },
+  {
+    "study": "replication",
+    "id": 54,
+    "site": "SEY2",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "f485936d3f01c39ba4288fa04a8c1cf28b612f4088932b1bc2a51971aa7aa6e1",
+    "label": "primary",
+    "rank": "c3fa62f11288278cff00084696971a9a207419a9f011f99198fff82ec13883b9"
+  },
+  {
+    "study": "replication",
+    "id": 51,
+    "site": "MARS",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "016c937f7cb1b53ccc87c9dd9fb7adc21a5d2e892e620613e117a1f1be7adc26",
+    "label": "primary",
+    "rank": "c4f48ecc194c03b551f8d3756fe0e074e35daf37b6358c0b56aedfae9e64f846"
+  },
+  {
+    "study": "replication",
+    "id": 38,
+    "site": "NTUS",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "b1029e3ad608f481241ffe63e4cdee5ccfcfdaaa6ca78afefb18a1b46b0a2655",
+    "label": "primary",
+    "rank": "c9ec4b5093153e9eb25e276baf03c0d0aa5a692fbc423ae0d5d5c9c06635a9a0"
+  },
+  {
+    "study": "replication",
+    "id": 128,
+    "site": "QUIN",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "48c0d1d844ac5037cfdc6b627482f8cfc3e61de43f98bd0ac0ac7c909b2f57ea",
+    "label": "primary",
+    "rank": "ca74c72bf31ba8a7ed049a1a2ce1178e1cc62e6873c90f01ab54404fc029782b"
+  },
+  {
+    "study": "replication",
+    "id": 41,
+    "site": "PIMO",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "329c136af077530ae9192b07458b16c325486a94fa6e12193b8a23b4c2090521",
+    "label": "primary",
+    "rank": "d3acbebcee1a8867f129e310a9a0d6d541ec84781762f0427c7a23193df2c114"
+  },
+  {
+    "study": "replication",
+    "id": 5,
+    "site": "HKSL",
+    "cohort": "BKG",
+    "date": "2023038",
+    "sha256": "10080021632de85e79f1007e35989b9bb4f298143f66f175c0fac4a4ff06249a",
+    "label": "primary",
+    "rank": "d40c42a3fae81df2f34b25a0383cb268473d590f91c213a940ff0a6e78bd0694"
+  },
+  {
+    "study": "west",
+    "id": 140,
+    "site": "SMDV",
+    "cohort": "ERGNSS",
+    "date": "2026338",
+    "sha256": "174bbb1d7b4fdfac2764d08aa9d8e36bce19693d4d9b301c949df17a3a96cd3a",
+    "label": "west-stored",
+    "rank": "d80095d1f1c2e1e2a9af46f22a370698965886b21ce4fcefbc59108ccd8aad3f"
+  },
+  {
+    "study": "replication",
+    "id": 45,
+    "site": "CUSV",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "1f9dc55c37dc6ac20e6c4803db29d3a0cf184744293deba8d628f042e0ec1f31",
+    "label": "primary",
+    "rank": "d8304af1fb92803c654569859910fce5a80d146a260dbb435b9996a7cb91888d"
+  },
+  {
+    "study": "replication",
+    "id": 142,
+    "site": "MAUR",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "5c8b27f918b18c4cf302b9fb77e4562cb846a616c8efee6cfdbae7896ddf061f",
+    "label": "primary",
+    "rank": "ddb6ef5bed458d1ab29121498c3f1d557a6da1cb153ceaf9341e7266873cdbb1"
+  },
+  {
+    "study": "replication",
+    "id": 18,
+    "site": "YARR",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "269fb088c0c9144d400fe5f615b5168a0cb81c8696ec1ebd447595cdc4d8f08f",
+    "label": "primary",
+    "rank": "e1a67818ac5b9a67c677ff4c3375d2be2b797f9c3a1d2b86c2daa1f62039e43c"
+  },
+  {
+    "study": "replication",
+    "id": 55,
+    "site": "WOSB",
+    "cohort": "BKG",
+    "date": "2024188",
+    "sha256": "b1698f46da41c2d483d7d1197e2410dfb6b499d0a6c8fcae96bb4e53e50b3d57",
+    "label": "primary",
+    "rank": "e210551ec457816311f2309321136ea17cb654a378c95689daa1a03988ff6227"
+  },
+  {
+    "study": "replication",
+    "id": 139,
+    "site": "WTZA",
+    "cohort": "BKG",
+    "date": "2026344",
+    "sha256": "f12ab43baf4f83b1aecef2059e8569e0bd73a21d3baacc22913824669a367762",
+    "label": "primary",
+    "rank": "e4148a41e583f77c28e13b619e8658260b01d9eddd0cc8a695ec45645ff93857"
+  },
+  {
+    "study": "replication",
+    "id": 25,
+    "site": "AJAC",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "3388b74800e5e559e2570f5ee0a689e4ddb0aed76c8a00e857db9b18caae2f53",
+    "label": "primary",
+    "rank": "e8adb90f1706124b8ea13b62e7cf6350c00a8350e1477f2e3f4b3be39a6d77d3"
+  },
+  {
+    "study": "replication",
+    "id": 21,
+    "site": "DARW",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "7ab026599c6a490119dedbfa1872fdea73c32fffa000f3715d8007cca0d7339d",
+    "label": "primary",
+    "rank": "e94859706820515c88b092a6dbb624d61892e7872025be359f466f6be83737ec"
+  },
+  {
+    "study": "replication",
+    "id": 26,
+    "site": "BOAV",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "ca0a51ffb3b80f05c0766d48895487178a9b82da898c4e350553707ba9043746",
+    "label": "primary",
+    "rank": "ead5b6309d83ffe092e4ccb8a59a11231af894fba746992357cf34c485be085a"
+  },
+  {
+    "study": "replication",
+    "id": 132,
+    "site": "MRC1",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "927dcc3db89642df91eedb102564fc1ee85056e66b4353c6015d85754fda80f7",
+    "label": "primary",
+    "rank": "ed6040289be4884aa83f72dd89a6ad81769ff9472af4309bbd4bdb5ce6f041b6"
+  },
+  {
+    "study": "replication",
+    "id": 46,
+    "site": "WAB2",
+    "cohort": "BKG",
+    "date": "2024092",
+    "sha256": "86e5c92a78a412051e1cb8ccb357168c35bcdbf64d41d8dddf7d2bd0a2a545f2",
+    "label": "primary",
+    "rank": "edebd9dd254b1d2aca0a666f613340ecd98ec4342596324516d61e8518263717"
+  },
+  {
+    "study": "replication",
+    "id": 130,
+    "site": "WTZ3",
+    "cohort": "BKG",
+    "date": "2026325",
+    "sha256": "9de8f9b08496656e57860d2e3eed53ffc4687b2b8d24d2ca713a0f20748df775",
+    "label": "primary",
+    "rank": "f6c52f701fd8048d6263c6357507241efce3a3185f653b7db2590914dbc08b59"
+  },
+  {
+    "study": "west",
+    "id": 82,
+    "site": "TALV",
+    "cohort": "ERGNSS",
+    "date": "2024048",
+    "sha256": "ba80bc3645178138354f3f17d68184ede01544512e32404c379318390f2d4175",
+    "label": "west-stored",
+    "rank": "f778864b7a93687086605255883c2cc607e60742ba05543dd205d3b0e883efe2"
+  },
+  {
+    "study": "replication",
+    "id": 20,
+    "site": "BAIE",
+    "cohort": "BKG",
+    "date": "2023213",
+    "sha256": "7cad2841b441ccb3b4137d2148d261929ab3b813ed168913bc1290ae8db1326c",
+    "label": "primary",
+    "rank": "f9b61f869763466b2398f65e3d36984f28ba81bbd25233cedb68e820f1511937"
+  },
+  {
+    "study": "replication",
+    "id": 35,
+    "site": "YELL",
+    "cohort": "BKG",
+    "date": "2024010",
+    "sha256": "315665aed0f95d4fff24d1962fdf8fd062e1ea43dd85370e7a524c5ca78145a2",
+    "label": "primary",
+    "rank": "fe4fd777264d5dfc3e71911979f80c96543a2a806d834cf4d97a3982e7adcf56"
+  },
+  {
+    "study": "replication",
+    "id": 28,
+    "site": "HOFN",
+    "cohort": "BKG",
+    "date": "2023289",
+    "sha256": "f2264ca29359953b6682ac7afc730008487d5e9517845bd9e273773597511161",
+    "label": "primary",
+    "rank": "fe97a5c99e1eaef0ddc18a92834dbecda2e65de9556decc843613c5f05341e1b"
+  }
+]

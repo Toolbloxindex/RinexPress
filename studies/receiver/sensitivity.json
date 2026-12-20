@@ -1,0 +1,95 @@
+{
+  "timed_work": {
+    "cpu_s": 55.616099300000016,
+    "nonwire_s": 57.41630339494441,
+    "wire_s": 380.39649671595544
+  },
+  "nonwire_s": {
+    "direct": [
+      0.34376829594839364,
+      0.3125354000367224
+    ],
+    "full": [
+      19.222102059982717,
+      19.08940260799136
+    ],
+    "selected": [
+      18.911064469954,
+      19.00579994393047
+    ]
+  },
+  "estimates": {
+    "selected": [
+      {
+        "mbps": 1,
+        "direct_wire_bytes": 10690422,
+        "packet_wire_bytes": 4826892,
+        "software_bytes": 67801,
+        "software_wire_bytes": 67905,
+        "combined_wire_bytes": 4894797,
+        "wire_bytes_saved": 5795625,
+        "direct_wire_s": 85.523376,
+        "combined_wire_s": 39.158376,
+        "work_budget_s": 46.364999999999995,
+        "timing": "faster",
+        "work_s": 18.567296174005605,
+        "net_s_saved": 27.79770382599439,
+        "break_even_mbps": 2.497132569302764,
+        "with_prebuild_mbps": 1.225523789158091
+      },
+      {
+        "mbps": 1,
+        "direct_wire_bytes": 10690422,
+        "packet_wire_bytes": 4826892,
+        "software_bytes": 67801,
+        "software_wire_bytes": 67905,
+        "combined_wire_bytes": 4894797,
+        "wire_bytes_saved": 5795625,
+        "direct_wire_s": 85.523376,
+        "combined_wire_s": 39.158376,
+        "work_budget_s": 46.364999999999995,
+        "timing": "faster",
+        "work_s": 18.693264543893747,
+        "net_s_saved": 27.671735456106248,
+        "break_even_mbps": 2.4803051329600625,
+        "with_prebuild_mbps": 1.221456817844297
+      }
+    ],
+    "full": [
+      {
+        "mbps": 1,
+        "direct_wire_bytes": 10690422,
+        "packet_wire_bytes": 4826892,
+        "software_bytes": 3362463,
+        "software_wire_bytes": 3362567,
+        "combined_wire_bytes": 8189459,
+        "wire_bytes_saved": 2500963,
+        "direct_wire_s": 85.523376,
+        "combined_wire_s": 65.515672,
+        "work_budget_s": 20.007704,
+        "timing": "faster",
+        "work_s": 18.878333764034323,
+        "net_s_saved": 1.129370235965677,
+        "break_even_mbps": 1.0598236184444028,
+        "with_prebuild_mbps": 0.5245330236221787
+      },
+      {
+        "mbps": 1,
+        "direct_wire_bytes": 10690422,
+        "packet_wire_bytes": 4826892,
+        "software_bytes": 3362463,
+        "software_wire_bytes": 3362567,
+        "combined_wire_bytes": 8189459,
+        "wire_bytes_saved": 2500963,
+        "direct_wire_s": 85.523376,
+        "combined_wire_s": 65.515672,
+        "work_budget_s": 20.007704,
+        "timing": "faster",
+        "work_s": 18.776867207954638,
+        "net_s_saved": 1.2308367920453627,
+        "break_even_mbps": 1.0655507001468238,
+        "with_prebuild_mbps": 0.5259320572237322
+      }
+    ]
+  }
+}

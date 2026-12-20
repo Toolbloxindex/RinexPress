@@ -1,0 +1,21 @@
+{
+  "time": "2026-12-20T20:38:26.289730+00:00",
+  "lib": [
+    "glibc",
+    "2.43"
+  ],
+  "python": "3.14.4",
+  "zstd": "1.5.7",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "cpu": [
+    10
+  ],
+  "nice": 16,
+  "files": {
+    "engine/bridge.so": "0f4874fa2411aee330615f1cf5a4c599f79eb34cdf8ed77d2edde497fa1a492f",
+    "engine/core.py": "8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a",
+    "engine/_native.so": "2b23243163515fccb2bb9401a1865c662186fa0367d821bdef95c4c4fde3c0de",
+    "test.py": "1261e8f3a1e3b503bc53f3044d942b82798d3fc665adb892c5d4d592b896c66d",
+    "panel.json": "824a88f1971ff7be7424140aaf52d65324c1a7aa31fefa93060e4ecb63db40fc"
+  }
+}

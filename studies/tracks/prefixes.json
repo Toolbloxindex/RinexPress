@@ -1,0 +1,2698 @@
+[
+  {
+    "index": 0,
+    "cohort": "RGAPA",
+    "group": "2026060",
+    "site": "PANE",
+    "station": "PANE00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2026/060/PANE00ESP_R_20260600000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 390
+    },
+    "satellites": 33,
+    "prefix_sha256": "86ec201986ced80edb377260c0aae9229fb7ba6b9acdfedf07c99ec4126fae4b",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 1,
+    "cohort": "RGAPA",
+    "group": "2025273",
+    "site": "LENA",
+    "station": "LENA00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2025/273/LENA00ESP_R_20252730000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 408
+    },
+    "satellites": 29,
+    "prefix_sha256": "f91e2ee897521c53829a35775769dc59b267602236e70efda6f8e0fb06dee367",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 2,
+    "cohort": "RGAPA",
+    "group": "2025273",
+    "site": "OVIE",
+    "station": "OVIE00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2025/273/OVIE00ESP_R_20252730000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 516
+    },
+    "satellites": 40,
+    "prefix_sha256": "f090fd285210c845ab373498f3e329f3c55577f8303744409c265ebcbfff2d4a",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 3,
+    "cohort": "RGAPA",
+    "group": "2026060",
+    "site": "LUAR",
+    "station": "LUAR00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2026/060/LUAR00ESP_R_20260600000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 405
+    },
+    "satellites": 44,
+    "prefix_sha256": "80a53d1e855878ffe358ca9f573281f345e1e0af4f7008b34891a19a3b36b921",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 4,
+    "cohort": "RGAPA",
+    "group": "2024019",
+    "site": "GRSL",
+    "station": "GRSL00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2024/019/GRSL00ESP_R_20240190000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 296
+    },
+    "satellites": 24,
+    "prefix_sha256": "1aedb9345785e29b46a2147ff96c371212ef8107444473c7bab1ba149ec8f9ff",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 5,
+    "cohort": "RGAPA",
+    "group": "2024019",
+    "site": "CBRN",
+    "station": "CBRN00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2024/019/CBRN00ESP_R_20240190000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 420
+    },
+    "satellites": 36,
+    "prefix_sha256": "2ccc573145c93397dd321653609e75ae34658fab81e01b8fdeb48059bcba953b",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 6,
+    "cohort": "RGAPA",
+    "group": "2025084",
+    "site": "SALS",
+    "station": "SALS00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2025/084/SALS00ESP_R_20250840000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 441
+    },
+    "satellites": 35,
+    "prefix_sha256": "ea3be649e32e8aabc81814b06e9b320678ccdeb612eeba854f079f4d3188fdd4",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 7,
+    "cohort": "RGAPA",
+    "group": "2024019",
+    "site": "CNAR",
+    "station": "CNAR00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2024/019/CNAR00ESP_R_20240190000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 252
+    },
+    "satellites": 30,
+    "prefix_sha256": "442c531856c1afc2b60a8ef9ddb9bb1b4ca8a1d37cc949ae2b2a0f61eeabe7ba",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 8,
+    "cohort": "RGAPA",
+    "group": "2026306",
+    "site": "CASO",
+    "station": "CASO00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2026/306/CASO00ESP_R_20263060000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 339
+    },
+    "satellites": 27,
+    "prefix_sha256": "d48a531df6330e5327724b497b41daf33e35efac1f1146135dff5ef33cf9a613",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 9,
+    "cohort": "RGAPA",
+    "group": "2024019",
+    "site": "SIRO",
+    "station": "SIRO00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2024/019/SIRO00ESP_R_20240190000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 255
+    },
+    "satellites": 31,
+    "prefix_sha256": "7c703ed6260b3c71e3e50e47fb95fc1f8ba650401035b3eafd6cf7ebcf73ce0f",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 10,
+    "cohort": "RGAPA",
+    "group": "2026060",
+    "site": "RIBE",
+    "station": "RIBE00ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2026/060/RIBE00ESP_R_20260600000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 302
+    },
+    "satellites": 39,
+    "prefix_sha256": "4a548ac8f9055264368f01e916f54cbecd4c1db986e88e7b9f0fb757afd8bbcf",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 11,
+    "cohort": "RGAPA",
+    "group": "2024254",
+    "site": "AVL1",
+    "station": "AVL100ESP",
+    "url": "https://rgapa.cartografia.asturias.es/descargas/daily/30sec/2024/254/AVL100ESP_R_20242540000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 291
+    },
+    "satellites": 36,
+    "prefix_sha256": "d4c0c068ca4cd6e2df92834fe53eaa5f762382a1e386c4f3903b77a6b3e993b5",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 12,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "JADR",
+    "station": "JADR00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/JADR00ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 525
+    },
+    "satellites": 42,
+    "prefix_sha256": "649204007b2fcd6792bc88e09123f2026cb637a206716dab8b21a07c4095d3ef",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 13,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "PUIG",
+    "station": "PUIG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/PUIG00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 309
+    },
+    "satellites": 33,
+    "prefix_sha256": "3f2e8caf8d324154a1fa3b43ec8a2df7aa1b0826b3b6c61a02fe3dff305b1659",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 14,
+    "cohort": "ERGNSS",
+    "group": "2024250",
+    "site": "IGNE",
+    "station": "IGNE00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240906/IGNE00ESP_R_20242500000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 358
+    },
+    "satellites": 36,
+    "prefix_sha256": "a18b2608e7dc0b7637fc3243f5d078a7c404bf55c7c61e5fa0a2a078760dd572",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 15,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "LP01",
+    "station": "LP0100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/LP0100ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 465
+    },
+    "satellites": 38,
+    "prefix_sha256": "90a6571921ab6c44dc3c5e83b8b4cfa16ae2457f8a431182242a4a06cab6bf6c",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 16,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "LZ01",
+    "station": "LZ0100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/LZ0100ESP_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 322
+    },
+    "satellites": 27,
+    "prefix_sha256": "2402729dfbf9d355899105c8c14d5aacfd7b3e02e27d7556c4fb39464b4c5271",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 17,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "BCL1",
+    "station": "BCL100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/BCL100ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 237
+    },
+    "satellites": 28,
+    "prefix_sha256": "89352e22eceb737c48982df015f47588e695f04d2ea15aa7ab1a0f2c6988153b",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 18,
+    "cohort": "ERGNSS",
+    "group": "2024015",
+    "site": "MENC",
+    "station": "MENC00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240115/MENC00ESP_R_20240150000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 521
+    },
+    "satellites": 45,
+    "prefix_sha256": "f94233e73c828b40560fd7750d00135c769378dcc25b014d51b1f3cc3b62745d",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 19,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "MAL1",
+    "station": "MAL100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/MAL100ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 201
+    },
+    "satellites": 24,
+    "prefix_sha256": "cac3e0417506364939bb9bbc1d82cd902dfc5f0eec24d623ad357ad7d58f8a29",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 20,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "BADJ",
+    "station": "BADJ00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/BADJ00ESP_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 372
+    },
+    "satellites": 36,
+    "prefix_sha256": "042ede5bcf1df1b40f250efd5bda21fc2153041ce0b1d4b2f9b3a66049978fc7",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 21,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "LABG",
+    "station": "LABG00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/LABG00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 428
+    },
+    "satellites": 36,
+    "prefix_sha256": "3e8d17a722d76245718b81fb88dc60c0457a606bd0101c74d8f1db64f5d7bab7",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 22,
+    "cohort": "ERGNSS",
+    "group": "2025080",
+    "site": "FRRL",
+    "station": "FRRL00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250321/FRRL00ESP_R_20250800000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 198
+    },
+    "satellites": 25,
+    "prefix_sha256": "2b47cf485058479a883b960765e43d88f60156ae3cb1e0daaeb0fef2502586e6",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 23,
+    "cohort": "ERGNSS",
+    "group": "2025080",
+    "site": "VALC",
+    "station": "VALC00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250321/VALC00ESP_R_20250800000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 308
+    },
+    "satellites": 31,
+    "prefix_sha256": "191d4aae0f0ecb3600b753903acea747614ed6ad24d693273f38cd2ff1aa00b1",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 24,
+    "cohort": "ERGNSS",
+    "group": "2024250",
+    "site": "LRES",
+    "station": "LRES00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240906/LRES00ESP_R_20242500000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 120
+    },
+    "satellites": 18,
+    "prefix_sha256": "98336ada8f81959b254e2e0418be79a7dbff3e11865da2d9cab4ad33f50ff0d9",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 25,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "CAAL",
+    "station": "CAAL00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/CAAL00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 222
+    },
+    "satellites": 22,
+    "prefix_sha256": "1ed38c43a95f80fdfbfaa13498592f16d285103195f5fd60de4e23d3809a2860",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 26,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "ALBO",
+    "station": "ALBO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/ALBO00ESP_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 384
+    },
+    "satellites": 39,
+    "prefix_sha256": "76f8c3eec6b512442a766d82dfe315beb49c904bf8807dfb5fdfa290059919fc",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 27,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "MOTI",
+    "station": "MOTI00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/MOTI00ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 507
+    },
+    "satellites": 40,
+    "prefix_sha256": "b0de46e431c07f94b0f890077c486a8c101a59bab102e3102d1e52db36a8e888",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 28,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "BURB",
+    "station": "BURB00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/BURB00ESP_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 195
+    },
+    "satellites": 23,
+    "prefix_sha256": "488997a9f59a36efee0dc4905a21e926fae3a2c2e61ad01065b2f7ae2b36b2cb",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 29,
+    "cohort": "ERGNSS",
+    "group": "2025080",
+    "site": "OLOT",
+    "station": "OLOT00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250321/OLOT00ESP_R_20250800000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 180
+    },
+    "satellites": 22,
+    "prefix_sha256": "5ab9a63f936b6003939397879fa3b0b51ded8ca4c83ea821c48d618d4d2e489a",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 30,
+    "cohort": "ERGNSS",
+    "group": "2025080",
+    "site": "ARDU",
+    "station": "ARDU00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250321/ARDU00ESP_R_20250800000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 427
+    },
+    "satellites": 36,
+    "prefix_sha256": "ef99d5c38c15d908ad8113278200ebbbaf67075db19dedb9bee1812f4d2c2180",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 31,
+    "cohort": "ERGNSS",
+    "group": "2024015",
+    "site": "FUER",
+    "station": "FUER00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240115/FUER00ESP_R_20240150000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 447
+    },
+    "satellites": 41,
+    "prefix_sha256": "2bad53e34bae507e4673bb462aa3be0fc6c6dccc836abaa771a52b347b41325d",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 32,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "ARAC",
+    "station": "ARAC00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/ARAC00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 280
+    },
+    "satellites": 25,
+    "prefix_sha256": "8216734e451eac4716a9f6b95be971d5e387e16d5b5106205aa496c7d53dc890",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 33,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "ORUS",
+    "station": "ORUS00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/ORUS00ESP_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 389
+    },
+    "satellites": 37,
+    "prefix_sha256": "165ef8a651bfd6000f39a62fe97e7cf0878e3cb39233a284bebc2f82883f6c03",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 34,
+    "cohort": "ERGNSS",
+    "group": "2024250",
+    "site": "BJCI",
+    "station": "BJCI00ATA",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240906/BJCI00ATA_R_20242500000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 466
+    },
+    "satellites": 43,
+    "prefix_sha256": "e13a2c9e524bc8d1c10eebf0496baf620c2ed4736dfbc2d028c6aecbbd31e688",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 35,
+    "cohort": "ERGNSS",
+    "group": "2024250",
+    "site": "VICA",
+    "station": "VICA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240906/VICA00ESP_R_20242500000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 180
+    },
+    "satellites": 21,
+    "prefix_sha256": "d04210c25b27cdb714bb4550b26bd60b2c5cde4538b5854c731dc0e1e8a0e200",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 36,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "ALMO",
+    "station": "ALMO00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/ALMO00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 210
+    },
+    "satellites": 21,
+    "prefix_sha256": "dad01b658d9155a9c7c546fbf727f6c0097b328a930fd1c6087bc4faacc6253c",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 37,
+    "cohort": "ERGNSS",
+    "group": "2026056",
+    "site": "RAE1",
+    "station": "RAE100PRT",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20260225/RAE100PRT_R_20260560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 228
+    },
+    "satellites": 27,
+    "prefix_sha256": "9056e5ce4d96f8c24e1b4d1bc97fd16673a5ce7652a67c8270ed770f02a02e58",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 38,
+    "cohort": "ERGNSS",
+    "group": "2025080",
+    "site": "VILH",
+    "station": "VILH00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250321/VILH00ESP_R_20250800000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 334
+    },
+    "satellites": 33,
+    "prefix_sha256": "d156672478a19b9002f0062bf9c97ab9ab2806349be69c62714ca08e8757c9ab",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 39,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "MAD1",
+    "station": "MAD100ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/MAD100ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 547
+    },
+    "satellites": 43,
+    "prefix_sha256": "1741243971089941b0ca370ed8969afa9699056ad7c076b1491cd9a332170ea3",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 40,
+    "cohort": "ERGNSS",
+    "group": "2025269",
+    "site": "GOME",
+    "station": "GOME00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250926/GOME00ESP_R_20252690000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 438
+    },
+    "satellites": 38,
+    "prefix_sha256": "6935836dd1ff5adfb94f0d7d122eaaef8310bb08365fa29452297d0121debdf5",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 41,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "ULP2",
+    "station": "ULP200ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/ULP200ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 450
+    },
+    "satellites": 40,
+    "prefix_sha256": "ebafe7b089eafd2289136f661bae1b9a5e4b90d8feea1f4d0c3b0b28b3f71960",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 42,
+    "cohort": "ERGNSS",
+    "group": "2026301",
+    "site": "JACA",
+    "station": "JACA00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261028/JACA00ESP_R_20263010000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 261
+    },
+    "satellites": 30,
+    "prefix_sha256": "f7f18a7a91dd5ae2a2399c8c3c8e747d2fb288f406e1900728db717e2c6564f1",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 43,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "VLFF",
+    "station": "VLFF00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/VLFF00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 486
+    },
+    "satellites": 42,
+    "prefix_sha256": "26384cda6572a36a19820531fed459a287a2d8078c2053396a6fecc48ff12f4d",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 44,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "ASTO",
+    "station": "ASTO00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/ASTO00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 463
+    },
+    "satellites": 40,
+    "prefix_sha256": "099f9d644f8d857d452730d67c7274c9920c52a413e76b56f6856f239051a213",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 45,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "PALE",
+    "station": "PALE00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/PALE00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 375
+    },
+    "satellites": 37,
+    "prefix_sha256": "ff85376e70f549fecbbb05797a0031e985d2018a61aa2e71a00b0d9afbb673b9",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 46,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "GUIJ",
+    "station": "GUIJ00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/GUIJ00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 408
+    },
+    "satellites": 36,
+    "prefix_sha256": "dfcd583d9ce3aee09d9cb168c5ebb5c4613e4569b786014af11028ef5bae18aa",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 47,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "PONF",
+    "station": "PONF00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/PONF00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 372
+    },
+    "satellites": 37,
+    "prefix_sha256": "2fc079c7a7de1e3ad8de5192081008074d36178f498f9f71a2da37301cce02ca",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 48,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "VNAN",
+    "station": "VNAN00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/VNAN00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 409
+    },
+    "satellites": 40,
+    "prefix_sha256": "f2e18ca3fbc4e58c9363717b920357f5009e552067bd2deb2b3d3b93f0e6e054",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 49,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "AGRD",
+    "station": "AGRD00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/AGRD00ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 440
+    },
+    "satellites": 39,
+    "prefix_sha256": "1e6c0cdd40a3d93ef554d7e54e0a0863b722738561813f820fe33149f1d025cb",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 50,
+    "cohort": "ITACyL",
+    "group": "2024252",
+    "site": "ARSP",
+    "station": "ARSP00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/252/ARSP00ESP_R_20242520000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 420
+    },
+    "satellites": 36,
+    "prefix_sha256": "abca0a9ecf1ab18cd0e981eeb961a8af6bdd3e7b1a5b7a8acd23c8bc3db8cf39",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 51,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "PDB1",
+    "station": "PDB100ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/PDB100ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 416
+    },
+    "satellites": 37,
+    "prefix_sha256": "20f55d1fcb99c516747253b15d29e0433fb69c842e094f40bae18ea99c2a8a1d",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 52,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "CDRD",
+    "station": "CDRD00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/CDRD00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 495
+    },
+    "satellites": 42,
+    "prefix_sha256": "7d30ac958eda3e84e1cabdfcce27f396067287849e1ec323d09474974c29f513",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 53,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "LERM",
+    "station": "LERM00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/LERM00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 372
+    },
+    "satellites": 38,
+    "prefix_sha256": "dfa99e4218eced1bbfde5956aac9aa9593dce5495b819192ceb7e1a892aa41dd",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 54,
+    "cohort": "ITACyL",
+    "group": "2025082",
+    "site": "GMSR",
+    "station": "GMSR00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/082/GMSR00ESP_R_20250820000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 526
+    },
+    "satellites": 44,
+    "prefix_sha256": "d064e50de98ac701a2173bcb627cece78e486f96466dcc05a6e824bf073dd8cb",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 55,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "ZMRA",
+    "station": "ZMRA00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/ZMRA00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 351
+    },
+    "satellites": 35,
+    "prefix_sha256": "25c661959e2bed25356d2d150d4c63993f189c8d36bce8a125f01105ab74b3b3",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 56,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "AVI2",
+    "station": "AVI200ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/AVI200ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 354
+    },
+    "satellites": 35,
+    "prefix_sha256": "8612d4105a7c5c887d7cd2ebc7419342934319fc450f8170a7a99746c8a8f4a6",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 57,
+    "cohort": "ITACyL",
+    "group": "2024252",
+    "site": "PEN1",
+    "station": "PEN100ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/252/PEN100ESP_R_20242520000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 441
+    },
+    "satellites": 39,
+    "prefix_sha256": "2b5050781539e300005a5d2e5390cf8554d9e854c170a29b37f0a4d67f03da94",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 58,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "SALD",
+    "station": "SALD00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/SALD00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 511
+    },
+    "satellites": 43,
+    "prefix_sha256": "bb7503f5b1c0f77fe9082978de81df3c54e6d10fc98564933745cbf4edba459a",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 59,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "SORI",
+    "station": "SORI00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/SORI00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 396
+    },
+    "satellites": 35,
+    "prefix_sha256": "27f8a542a1b5acfc2761dcb209a1b98d49e0620a9afa42fa1c37f625e100f850",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 60,
+    "cohort": "ITACyL",
+    "group": "2024252",
+    "site": "OLM1",
+    "station": "OLM100ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/252/OLM100ESP_R_20242520000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 357
+    },
+    "satellites": 34,
+    "prefix_sha256": "1454e372d050d02c105b757b0f61a38badb77c689ddc804f3749caabfcc227a6",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 61,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "MYRG",
+    "station": "MYRG00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/MYRG00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 381
+    },
+    "satellites": 38,
+    "prefix_sha256": "839e818a1a5fdac95ae9bc369ee3b3cf3e7b45d930d1aea320a8fe9659dfc930",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 62,
+    "cohort": "ITACyL",
+    "group": "2024252",
+    "site": "VTGD",
+    "station": "VTGD00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/252/VTGD00ESP_R_20242520000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 344
+    },
+    "satellites": 33,
+    "prefix_sha256": "8310408c17c14dd5bb9dfcc4c35d1fb92a04da1d0c48066d787c587db26c55df",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 63,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "PSBR",
+    "station": "PSBR00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/PSBR00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 306
+    },
+    "satellites": 30,
+    "prefix_sha256": "24675a1e3f1d1574ade367f958fe767173226a432041fff8c2225cb2123c191e",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 64,
+    "cohort": "ITACyL",
+    "group": "2026304",
+    "site": "SGVA",
+    "station": "SGVA00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/304/SGVA00ESP_R_20263040000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 501
+    },
+    "satellites": 42,
+    "prefix_sha256": "1855c122234b1e20f966bdc4ed1d2d3eb93649300433b6c73b4898b53841ae31",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 65,
+    "cohort": "ITACyL",
+    "group": "2025082",
+    "site": "RIA1",
+    "station": "RIA100ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/082/RIA100ESP_R_20250820000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 375
+    },
+    "satellites": 38,
+    "prefix_sha256": "26c3141f291deaa64cfc53110e4014269b037ec374c8eec3a982a261145c1a74",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 66,
+    "cohort": "ITACyL",
+    "group": "2024252",
+    "site": "MIBR",
+    "station": "MIBR00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/252/MIBR00ESP_R_20242520000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 369
+    },
+    "satellites": 35,
+    "prefix_sha256": "1d4e4f463f261ec4f5135e688813e6b5f7a76fcc5cccba5c7c8351909a926cff",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 67,
+    "cohort": "ITACyL",
+    "group": "2025082",
+    "site": "BURG",
+    "station": "BURG00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/082/BURG00ESP_R_20250820000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 489
+    },
+    "satellites": 44,
+    "prefix_sha256": "c285b5096b2cafbd43a64531921fc461e6ad3f4c85003a0321572947b011c247",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 68,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "MDPM",
+    "station": "MDPM00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/MDPM00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 418
+    },
+    "satellites": 37,
+    "prefix_sha256": "b30084f537dddb672a05d24ed7129f3db56a51edce9ea7c72fc0427ce7d18631",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 69,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "NVDA",
+    "station": "NVDA00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/NVDA00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 528
+    },
+    "satellites": 42,
+    "prefix_sha256": "6d7b66f02eaee742ed2988c570695a3aa0752ab7598a837a0e1ddcab8f1b9bca",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 70,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "BUOS",
+    "station": "BUOS00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/BUOS00ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 363
+    },
+    "satellites": 36,
+    "prefix_sha256": "12d9d1d65849a173efbd8fb56187b181d6e9234fe968e1001cce7c9cfec67aae",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 71,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "RIAN",
+    "station": "RIAN00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/RIAN00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 360
+    },
+    "satellites": 32,
+    "prefix_sha256": "b06a3859b6d12629babc574bdaf572ad19e963d43c12d18910b5d0365fb52c06",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 72,
+    "cohort": "ITACyL",
+    "group": "2025082",
+    "site": "CRPO",
+    "station": "CRPO00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/082/CRPO00ESP_R_20250820000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 384
+    },
+    "satellites": 39,
+    "prefix_sha256": "ee6713bad49c53996aeeb2018a8a4e573f77c7bbabf1ca5f0c69bff58520d7cf",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 73,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "AJAL",
+    "station": "AJAL00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/AJAL00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 374
+    },
+    "satellites": 33,
+    "prefix_sha256": "ec25e3a4b7c27a9efb0444b8505218aae88125ee36ee3894adac09c0c3b3dd27",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 74,
+    "cohort": "ITACyL",
+    "group": "2025271",
+    "site": "TORO",
+    "station": "TORO00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2025/271/TORO00ESP_R_20252710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 330
+    },
+    "satellites": 32,
+    "prefix_sha256": "024582502f86a88c9553c48e4a1138eed03cee9a1dbf8f033c2ceb54a311a3e4",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 75,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "QINT",
+    "station": "QINT00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/QINT00ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 339
+    },
+    "satellites": 34,
+    "prefix_sha256": "54e3f0eca3fde7a16f4afae0d508190267958ded46162cc1172977a621c96794",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 76,
+    "cohort": "ITACyL",
+    "group": "2026058",
+    "site": "MDNR",
+    "station": "MDNR00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2026/058/MDNR00ESP_R_20260580000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 354
+    },
+    "satellites": 37,
+    "prefix_sha256": "d4d81426cbc900a16186154b158dfd7a78f73002aa89c9c72264277e009a2e97",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 77,
+    "cohort": "ITACyL",
+    "group": "2024017",
+    "site": "STVD",
+    "station": "STVD00ESP",
+    "url": "https://ftp.itacyl.es/RINEX/diario_30s/2024/017/STVD00ESP_R_20240170000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 426
+    },
+    "satellites": 38,
+    "prefix_sha256": "e45a1bba2944d02ca6a4018106f0ed81891e87b7f6f0ec48d194ee5397c7e809",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 78,
+    "cohort": "ISPRA",
+    "group": "2026062",
+    "site": "GAEA",
+    "station": "GAEA00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/062/GAEA00ITA_R_20260620000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 180
+    },
+    "satellites": 18,
+    "prefix_sha256": "0839a69c475db1830fc091c94c3eccc64dc0b43d4283b9de0625a23f0a56a062",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 79,
+    "cohort": "ISPRA",
+    "group": "2024256",
+    "site": "PTMP",
+    "station": "PTMP00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/256/PTMP00ITA_R_20242560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 144
+    },
+    "satellites": 15,
+    "prefix_sha256": "0ed9a3899f03a42395d3208ad8b4847c6be9c3491b9d5d18bf5ac1418883c09b",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 80,
+    "cohort": "ISPRA",
+    "group": "2025275",
+    "site": "OTRN",
+    "station": "OTRN00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/275/OTRN00ITA_R_20252750000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 267
+    },
+    "satellites": 23,
+    "prefix_sha256": "aa7b4347735a30ff80d74c69c5f9c730bd04f8410918849e3cf447c11e54ea6d",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 81,
+    "cohort": "ISPRA",
+    "group": "2026308",
+    "site": "CARF",
+    "station": "CARF00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/308/CARF00ITA_R_20263080000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 338
+    },
+    "satellites": 31,
+    "prefix_sha256": "d98af54312572fa69c62bea6a49cd3fd4231081696a5eb0a58d4b96e57caa8a5",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 82,
+    "cohort": "ISPRA",
+    "group": "2026062",
+    "site": "LEOF",
+    "station": "LEOF00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/062/LEOF00ITA_R_20260620000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 174
+    },
+    "satellites": 17,
+    "prefix_sha256": "37ca274d969c0bb6f7c081bf7c61d1edfb65b8e4157a3d52d8461ed33c50c423",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 83,
+    "cohort": "ISPRA",
+    "group": "2025086",
+    "site": "CATM",
+    "station": "CATM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/086/CATM00ITA_R_20250860000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "1": 9,
+      "2": 166,
+      "3": 350
+    },
+    "satellites": 39,
+    "prefix_sha256": "52c20da19a125b6ae9ffd79c5510714cd00bf66c14f272f8f85e6ae13c537a97",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 84,
+    "cohort": "ISPRA",
+    "group": "2026308",
+    "site": "SCA1",
+    "station": "SCA100ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/308/SCA100ITA_R_20263080000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "2": 62,
+      "3": 124
+    },
+    "satellites": 16,
+    "prefix_sha256": "f44a97f809a597e7cddacaac17a35ad0160d1a16209a70011c0bc108eaf28d89",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 85,
+    "cohort": "ISPRA",
+    "group": "2026062",
+    "site": "TERM",
+    "station": "TERM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/062/TERM00ITA_R_20260620000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 171
+    },
+    "satellites": 17,
+    "prefix_sha256": "85f54a8a206db1fa80324215ed16f292569bd209845e24fea58508750188cba8",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 86,
+    "cohort": "ISPRA",
+    "group": "2025275",
+    "site": "CATO",
+    "station": "CATO00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/275/CATO00ITA_R_20252750000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 159
+    },
+    "satellites": 15,
+    "prefix_sha256": "7d2e0cb1ce87ef0b7ee8d2a7e23de79c8708e48d4117a98c8f9c34878a616228",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 87,
+    "cohort": "ISPRA",
+    "group": "2025275",
+    "site": "GRDO",
+    "station": "GRDO00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/275/GRDO00ITA_R_20252750000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 183
+    },
+    "satellites": 18,
+    "prefix_sha256": "213718e7b6cca16b899f825b2b33d02f59e2fa70988af1acd64bc7d928af0496",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 88,
+    "cohort": "ISPRA",
+    "group": "2024256",
+    "site": "BARM",
+    "station": "BARM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/256/BARM00ITA_R_20242560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 264
+    },
+    "satellites": 25,
+    "prefix_sha256": "84dc248808cd3b1070adf99f11f762c2f1701293678ccc3147316fc1d5870c72",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 89,
+    "cohort": "ISPRA",
+    "group": "2025086",
+    "site": "RGCM",
+    "station": "RGCM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/086/RGCM00ITA_R_20250860000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 408
+    },
+    "satellites": 32,
+    "prefix_sha256": "ba09540bb54153a14e18c3df518ffb68ea47fa250aa2d64c42814fa70faf97c3",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 90,
+    "cohort": "ISPRA",
+    "group": "2026062",
+    "site": "SBDT",
+    "station": "SBDT00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/062/SBDT00ITA_R_20260620000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "1": 9,
+      "2": 174,
+      "3": 366
+    },
+    "satellites": 42,
+    "prefix_sha256": "65aa5aa4a2f4011fac193b828693c8132369f109c22b3853f6972d66a6a6c4ba",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 91,
+    "cohort": "ISPRA",
+    "group": "2026308",
+    "site": "CAFA",
+    "station": "CAFA00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/308/CAFA00ITA_R_20263080000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "1": 1,
+      "2": 62,
+      "3": 126
+    },
+    "satellites": 25,
+    "prefix_sha256": "fdbaf9e5ebd916e2c571a363bb5784df8c7c3b082024c3dd043e8aa0160081a2",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 92,
+    "cohort": "ISPRA",
+    "group": "2024021",
+    "site": "KRRM",
+    "station": "KRRM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/021/KRRM00ITA_R_20240210000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 156
+    },
+    "satellites": 17,
+    "prefix_sha256": "1009afd240cc75dfe6f84e08c8ff50d5aaaee88de40bcb0e0863dc54efca6008",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 93,
+    "cohort": "ISPRA",
+    "group": "2024256",
+    "site": "ANCM",
+    "station": "ANCM00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/256/ANCM00ITA_R_20242560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "2": 32,
+      "3": 94
+    },
+    "satellites": 17,
+    "prefix_sha256": "6f99b9801765e7d8ba60320b324a27673f3e23c2c7df572cb3e3b406d46e66d1",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 94,
+    "cohort": "ISPRA",
+    "group": "2024256",
+    "site": "TRSE",
+    "station": "TRSE00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/256/TRSE00ITA_R_20242560000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 318
+    },
+    "satellites": 28,
+    "prefix_sha256": "9437d2762acffb5324cb489e1ef3ed85b72608bfb1f653220361bbe4f94669dd",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 95,
+    "cohort": "ISPRA",
+    "group": "2025086",
+    "site": "PAC1",
+    "station": "PAC100ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/086/PAC100ITA_R_20250860000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "2": 30,
+      "3": 90
+    },
+    "satellites": 15,
+    "prefix_sha256": "0e6e2c40ddaf093c0f873cc37b33adb4490fb4ec6edb53d7ed4c1f77b09a8a51",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 96,
+    "cohort": "ISPRA",
+    "group": "2025086",
+    "site": "ACSA",
+    "station": "ACSA00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/086/ACSA00ITA_R_20250860000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "2": 55,
+      "3": 110
+    },
+    "satellites": 14,
+    "prefix_sha256": "a5be5c9cc17a520a8bfc9ab3317e52670272562f4e0d103b6e71ff1be509e128",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 97,
+    "cohort": "ISPRA",
+    "group": "2024021",
+    "site": "SERB",
+    "station": "SERB00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2024/021/SERB00ITA_R_20240210000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "mixed",
+    "orders": {
+      "2": 63,
+      "3": 126
+    },
+    "satellites": 15,
+    "prefix_sha256": "e6fd0132df3980c3cc2a8d7d29e34977db55860de9dfc13b0f3e48817cacfc78",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 98,
+    "cohort": "ISPRA",
+    "group": "2025275",
+    "site": "LIDO",
+    "station": "LIDO00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/275/LIDO00ITA_R_20252750000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 207
+    },
+    "satellites": 21,
+    "prefix_sha256": "2555db7045e0466f34967eb01b6b267a4743ad9fb188c467d3785f1c9b3e2908",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 99,
+    "cohort": "ISPRA",
+    "group": "2025275",
+    "site": "PSAL",
+    "station": "PSAL00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/275/PSAL00ITA_R_20252750000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 207
+    },
+    "satellites": 20,
+    "prefix_sha256": "83259e0d275095d56b1ce378dcb225d5206a75336948a830cd665a7632565aa6",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 100,
+    "cohort": "ISPRA",
+    "group": "2026062",
+    "site": "OTNA",
+    "station": "OTNA00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2026/062/OTNA00ITA_R_20260620000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 505
+    },
+    "satellites": 45,
+    "prefix_sha256": "3ef738215c1b57c59c18c566b4bcda3dedf6a5978c8dfafa8ad239d2628a41cb",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 101,
+    "cohort": "ISPRA",
+    "group": "2025086",
+    "site": "CMST",
+    "station": "CMST00ITA",
+    "url": "https://gnss.isprambiente.it/post2024/rinex/2025/086/CMST00ITA_R_20250860000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 183
+    },
+    "satellites": 18,
+    "prefix_sha256": "63c9ea8d5dc5c6dd2549ed1482f8b91fd80f1f532e9bfb63cdbd58f05de435fb",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 102,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "MAZO",
+    "station": "MAZO00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/MAZO/2026/09/28/MAZO00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 548
+    },
+    "satellites": 34,
+    "prefix_sha256": "74bb91ea48b5224750231c9846de4065fafd3bbd059facc7e40a913448a140b0",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 103,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "ALJR",
+    "station": "ALJR00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/ALJR/2026/09/28/ALJR00ESP_S_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 311
+    },
+    "satellites": 24,
+    "prefix_sha256": "5abaf10179ecd221e4f19b2b44c8f2d0c92b2ca3b974a7e6d9641ca8a713e1d9",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 104,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "TERR",
+    "station": "TERR00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/TERR/2026/09/28/TERR00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 460
+    },
+    "satellites": 29,
+    "prefix_sha256": "3eacf8935677994c6c97ec72c3d6bccd0658c51fb4c83bf674c98951daf77717",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 105,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "MORJ",
+    "station": "MORJ00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/MORJ/2026/09/28/MORJ00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 332
+    },
+    "satellites": 26,
+    "prefix_sha256": "0554aaa08f6484085720b6091bd5e707b6bddd6051b60ab13fc22324639eb568",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 106,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "SNMG",
+    "station": "SNMG00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/SNMG/2026/09/28/SNMG00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 616
+    },
+    "satellites": 38,
+    "prefix_sha256": "110f7349d6bd3ebb53bc420560ebabfba58f736a0ad6496b796638fedc22ac88",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 107,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "TIAS",
+    "station": "TIAS00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/TIAS/2026/09/28/TIAS00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 636
+    },
+    "satellites": 39,
+    "prefix_sha256": "847466c4d29393b4eb26790f0755db1a68d525988facef61a715a2937b033e53",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 108,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "ARGU",
+    "station": "ARGU00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/ARGU/2026/09/28/ARGU00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 332
+    },
+    "satellites": 26,
+    "prefix_sha256": "c9bacad8e17656c594218909345f432ce4d47aa53e2e0c63e3971bd6ce721b62",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 109,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "HRIA",
+    "station": "HRIA00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/HRIA/2026/09/28/HRIA00ESP_S_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 316
+    },
+    "satellites": 25,
+    "prefix_sha256": "a3516fcc7be60f849519655c07d7b6750bc5677939b1804249db1f1b2468d98f",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 110,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "GRAF",
+    "station": "GRAF00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/GRAF/2026/09/28/GRAF00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 592
+    },
+    "satellites": 37,
+    "prefix_sha256": "20e64ee267587e8277ceef43edc9e7827ba4bb37b8a6acf6bb9e92b63952d7be",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 111,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "VHMO",
+    "station": "VHMO00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/VHMO/2026/09/28/VHMO00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 240
+    },
+    "satellites": 19,
+    "prefix_sha256": "b480e9b54e3d00578b6979b2f66279ebd94e172b8a63190546f57669370fe40c",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 112,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "STTE",
+    "station": "STTE00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/STTE/2026/09/28/STTE00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 476
+    },
+    "satellites": 29,
+    "prefix_sha256": "71357957b205f6b152efb443d5d0f82172cb015b7488bd07f95b889ece10a72b",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 113,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "AGUI",
+    "station": "AGUI00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/AGUI/2026/09/28/AGUI00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 328
+    },
+    "satellites": 26,
+    "prefix_sha256": "7bc3e2d7d894bf9a78c933d192974f0ca53bc9db3b3f950a7edbf49b6cfa1c41",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 114,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "ALDE",
+    "station": "ALDE00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/ALDE/2026/09/28/ALDE00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 268
+    },
+    "satellites": 22,
+    "prefix_sha256": "42fc7ed160efada47fed2d7c557c233ef8d19c55f0be8273c2e4e1e098aee6d5",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 115,
+    "cohort": "GRAFCAN",
+    "group": "2026271",
+    "site": "FRON",
+    "station": "FRON00ESP",
+    "url": "https://gnss.grafcan.es/RNX3/Diario30s/FRON/2026/09/28/FRON00ESP_R_20262710000_01D_30S_MO.crx.gz",
+    "exposure": "fresh",
+    "category": "ordinary",
+    "orders": {
+      "3": 416
+    },
+    "satellites": 26,
+    "prefix_sha256": "9c32d401a1dc9b42f9d6aaccbb47542e0a87b12e91a9893474a8ec99456b7049",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 116,
+    "cohort": "ERGNSS",
+    "group": "2024065",
+    "site": "SPAB",
+    "station": "SPAB00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240305/SPAB00ESP_R_20240650000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 128,
+      "2": 236,
+      "3": 128
+    },
+    "satellites": 38,
+    "prefix_sha256": "cabd208fff1b00c248d34641705ef2f5212cad2e323a1b8653bc186c16072dcf",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 117,
+    "cohort": "ERGNSS",
+    "group": "2024065",
+    "site": "TALV",
+    "station": "TALV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240305/TALV00ESP_R_20240650000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 129,
+      "2": 240,
+      "3": 129
+    },
+    "satellites": 35,
+    "prefix_sha256": "098c1efa9fbb2fb7b23095bf86ad0f521a31e65a67f274100b7d2de49659157f",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 118,
+    "cohort": "ERGNSS",
+    "group": "2024065",
+    "site": "SMDV",
+    "station": "SMDV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20240305/SMDV00ESP_R_20240650000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 96,
+      "2": 176,
+      "3": 96
+    },
+    "satellites": 22,
+    "prefix_sha256": "5e71979d1f15bcb52ca88be9c43c3ed311d1bf6014460c95ac21119481381b0e",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 119,
+    "cohort": "ERGNSS",
+    "group": "2024320",
+    "site": "TALV",
+    "station": "TALV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241115/TALV00ESP_R_20243200000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 139,
+      "2": 257,
+      "3": 139
+    },
+    "satellites": 38,
+    "prefix_sha256": "ae8ea0f53f68081d754c7b99b3ac857288fc02eedfbd15cb003f037a04744754",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 120,
+    "cohort": "ERGNSS",
+    "group": "2024320",
+    "site": "SMDV",
+    "station": "SMDV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2024/20241115/SMDV00ESP_R_20243200000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 107,
+      "2": 195,
+      "3": 107
+    },
+    "satellites": 25,
+    "prefix_sha256": "045b2b0e47c9f2577864708b8f246911df8102208ab8f0054e4cfe732eae613a",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 121,
+    "cohort": "ERGNSS",
+    "group": "2025146",
+    "site": "SPAB",
+    "station": "SPAB00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250526/SPAB00ESP_R_20251460000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "ordinary",
+    "orders": {
+      "3": 438
+    },
+    "satellites": 37,
+    "prefix_sha256": "fc6095d1bfd4049c56a35a25b60d62d5a021a458bf53d976476d497a17df87a4",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 122,
+    "cohort": "ERGNSS",
+    "group": "2025146",
+    "site": "TALV",
+    "station": "TALV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250526/TALV00ESP_R_20251460000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 120,
+      "2": 222,
+      "3": 120
+    },
+    "satellites": 32,
+    "prefix_sha256": "4eb76e7e73a2adf10dc689cb569d11e3edc7021b0fb74a49693965572254dc30",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 123,
+    "cohort": "ERGNSS",
+    "group": "2025146",
+    "site": "SMDV",
+    "station": "SMDV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2025/20250526/SMDV00ESP_R_20251460000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 99,
+      "2": 182,
+      "3": 99
+    },
+    "satellites": 24,
+    "prefix_sha256": "58c2eda45666953e12c09779c2e7d4e0f9aa43a1808a9bf862a6e710052ea7a2",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 124,
+    "cohort": "ERGNSS",
+    "group": "2026280",
+    "site": "SPAB",
+    "station": "SPAB00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261007/SPAB00ESP_R_20262800000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "ordinary",
+    "orders": {
+      "3": 495
+    },
+    "satellites": 40,
+    "prefix_sha256": "143771c4dc00a3ad0f4bb3120f908294265ff4a302cd57f72c8cafa9745a11de",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 125,
+    "cohort": "ERGNSS",
+    "group": "2026280",
+    "site": "TALV",
+    "station": "TALV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261007/TALV00ESP_R_20262800000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 121,
+      "2": 223,
+      "3": 121
+    },
+    "satellites": 36,
+    "prefix_sha256": "7c0d6a523fa073f12670e2da6272164bef5ddb4c8da8b7a9cb0f65bddcc82b99",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  },
+  {
+    "index": 126,
+    "cohort": "ERGNSS",
+    "group": "2026280",
+    "site": "SMDV",
+    "station": "SMDV00ESP",
+    "url": "https://datos-geodesia.ign.es/ERGNSS/diario_30s/2026/20261007/SMDV00ESP_R_20262800000_01D_30S_MO.crx.gz",
+    "exposure": "temporal",
+    "category": "mixed",
+    "orders": {
+      "1": 102,
+      "2": 186,
+      "3": 102
+    },
+    "satellites": 24,
+    "prefix_sha256": "460b2e6b066f546ff3aafe8547685c4089de346710a9ee54f45b5c3e067c3d4f",
+    "attempts": [
+      {
+        "bytes": 32768,
+        "status": 206
+      }
+    ]
+  }
+]

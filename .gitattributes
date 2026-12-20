@@ -1,3 +1,4 @@
 * text=auto eol=lf
 *.json -text whitespace=cr-at-eol
 *.png -text
+studies/preflate/** -text whitespace=cr-at-eol

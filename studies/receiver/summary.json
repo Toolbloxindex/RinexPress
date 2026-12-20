@@ -1,0 +1,45 @@
+{
+  "checks": {
+    "size": true,
+    "vs_direct": true,
+    "vs_full": true
+  },
+  "decision": "PROMISING",
+  "matches_previous_node": {
+    "direct": true,
+    "index": true,
+    "packet": true
+  },
+  "pacing_valid": true,
+  "software_bytes": {
+    "full": 3362463,
+    "selected": 67801
+  },
+  "times_s": {
+    "direct": [
+      85.86749656498432,
+      85.83618419000413
+    ],
+    "full": [
+      84.73800477292389,
+      84.60530789999757
+    ],
+    "selected": [
+      58.06970393995289,
+      58.1644721259363
+    ]
+  },
+  "total_catalog_zip_bytes": 54058192,
+  "vs_direct": [
+    0.3237289281398128,
+    0.32237817099155586
+  ],
+  "vs_direct_including_prebuild": [
+    0.09936572290302725,
+    0.0979331197957446
+  ],
+  "vs_full": [
+    0.31471475997617837,
+    0.3125198221051806
+  ]
+}

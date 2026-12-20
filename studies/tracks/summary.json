@@ -1,0 +1,3472 @@
+{
+  "status": "STOP",
+  "gates": {
+    "coverage": {
+      "fresh_mixed": true,
+      "distinct_dates": true,
+      "fresh_ordinary": true,
+      "paired": true
+    },
+    "legacy": true,
+    "exchange": true,
+    "text": {
+      "halved": false,
+      "no_mixed_growth": true,
+      "below_minimum_total": true,
+      "wins": false,
+      "no_control_growth": true
+    },
+    "delivery": {
+      "volume": true,
+      "below_minimum_total": true
+    }
+  },
+  "delivery_pass": false,
+  "exchange": {
+    "pairs": 9,
+    "timings": {
+      "generate": {
+        "cpu_s": 24.296875,
+        "seconds": 26.0
+      },
+      "restore": {
+        "cpu_s": 23.878138,
+        "seconds": 24.26517861697357
+      },
+      "web": {
+        "cpu_s": 42.984,
+        "seconds": 47.5530985
+      }
+    },
+    "ids": [
+      0,
+      1,
+      2,
+      3,
+      5,
+      6,
+      7,
+      13,
+      20
+    ]
+  },
+  "fresh_mixed_receivers": {
+    "TPS MR-2": 2,
+    "TPS NET-G3": 1,
+    "TPS NET-G5": 4,
+    "TPS ODYSSEY_E": 1
+  },
+  "panels": {
+    "fresh_mixed": {
+      "selected": 8,
+      "paired": 8,
+      "incomplete": [],
+      "winners": {
+        "scan_xz6": 3,
+        "scan_zstd19": 1,
+        "srnx_xz6": 3,
+        "srnx_zstd19": 1
+      },
+      "fixed_srnx_zstd19": {
+        "n": 8,
+        "bytes": 5973035,
+        "encode_cpu_s": 5.073595699999869,
+        "encode_wall_s": 5.129120327997953,
+        "decode_cpu_s": 0.6248861000000356,
+        "decode_wall_s": 0.6252627477515489
+      },
+      "minimum": {
+        "n": 8,
+        "bytes": 5947865,
+        "encode_cpu_s": 7.994792899999696,
+        "encode_wall_s": 8.101592242950574,
+        "decode_cpu_s": 0.7717042999995749,
+        "decode_wall_s": 0.7839016157668084
+      },
+      "raw_comparator_input": 8,
+      "loader_corrections": 0,
+      "profiles": {
+        "rxp": {
+          "vs_minimum": {
+            "n": 8,
+            "bytes": 8951293,
+            "reference": 5947865,
+            "wins": 0,
+            "ties": 0,
+            "median": -0.5148486844925024,
+            "aggregate": -0.5049590062988989,
+            "worst": -0.7013532837413313,
+            "best": -0.3529886609524129
+          },
+          "vs_fixed": {
+            "n": 8,
+            "bytes": 8951293,
+            "reference": 5973035,
+            "wins": 0,
+            "ties": 0,
+            "median": -0.5061959282159229,
+            "aggregate": -0.49861720214262933,
+            "worst": -0.6991595892476261,
+            "best": -0.3529886609524129
+          },
+          "vs_download": {
+            "n": 8,
+            "bytes": 8951293,
+            "reference": 12875407,
+            "wins": 8,
+            "ties": 0,
+            "median": 0.314483221878033,
+            "aggregate": 0.3047759189282327,
+            "worst": 0.230824055819707,
+            "best": 0.33267882552239547
+          },
+          "cost_all": {
+            "n": 8,
+            "bytes": 8951293,
+            "encode_cpu_s": 1.5022263999997705,
+            "encode_wall_s": 1.5069884008262306,
+            "decode_cpu_s": 1.4202750000000322,
+            "decode_wall_s": 1.4205250231316313
+          },
+          "cost_paired": {
+            "n": 8,
+            "bytes": 8951293,
+            "encode_cpu_s": 1.5022263999997705,
+            "encode_wall_s": 1.5069884008262306,
+            "decode_cpu_s": 1.4202750000000322,
+            "decode_wall_s": 1.4205250231316313
+          }
+        },
+        "arc": {
+          "vs_minimum": {
+            "n": 8,
+            "bytes": 5872608,
+            "reference": 5947865,
+            "wins": 5,
+            "ties": 0,
+            "median": 0.02936884666222974,
+            "aggregate": 0.012652775407646272,
+            "worst": -0.22303249659178473,
+            "best": 0.1299566398845967
+          },
+          "vs_fixed": {
+            "n": 8,
+            "bytes": 5872608,
+            "reference": 5973035,
+            "wins": 5,
+            "ties": 0,
+            "median": 0.03410503217046436,
+            "aggregate": 0.016813395535100664,
+            "worst": -0.22145554036579973,
+            "best": 0.1299566398845967
+          },
+          "vs_download": {
+            "n": 8,
+            "bytes": 5872608,
+            "reference": 12875407,
+            "wins": 8,
+            "ties": 0,
+            "median": 0.5218042402386884,
+            "aggregate": 0.5438895252010286,
+            "worst": 0.46577708840697357,
+            "best": 0.5766761133562643
+          },
+          "cost_all": {
+            "n": 8,
+            "bytes": 5872608,
+            "encode_cpu_s": 1.5183947000002433,
+            "encode_wall_s": 1.5187267642468214,
+            "decode_cpu_s": 1.395257400000105,
+            "decode_wall_s": 1.3956118838395923
+          },
+          "cost_paired": {
+            "n": 8,
+            "bytes": 5872608,
+            "encode_cpu_s": 1.5183947000002433,
+            "encode_wall_s": 1.5187267642468214,
+            "decode_cpu_s": 1.395257400000105,
+            "decode_wall_s": 1.3956118838395923
+          }
+        },
+        "arc_delivery": {
+          "vs_minimum": {
+            "n": 8,
+            "bytes": 5873000,
+            "reference": 5947865,
+            "wins": 5,
+            "ties": 0,
+            "median": 0.02931502728252701,
+            "aggregate": 0.012586869406081006,
+            "worst": -0.2231232588465414,
+            "best": 0.1298539007330124
+          },
+          "vs_fixed": {
+            "n": 8,
+            "bytes": 5873000,
+            "reference": 5973035,
+            "wins": 5,
+            "ties": 0,
+            "median": 0.03401724083091239,
+            "aggregate": 0.01674776725734907,
+            "worst": -0.2215461855933285,
+            "best": 0.1298539007330124
+          },
+          "vs_download": {
+            "n": 8,
+            "bytes": 5873000,
+            "reference": 12875407,
+            "wins": 8,
+            "ties": 0,
+            "median": 0.5217553168092463,
+            "aggregate": 0.5438590795615238,
+            "worst": 0.4657178959372222,
+            "best": 0.5766597356776365
+          },
+          "cost_all": {
+            "n": 8,
+            "bytes": 5873000,
+            "encode_cpu_s": 6.390000000000043,
+            "encode_wall_s": 6.396178903058171,
+            "decode_cpu_s": 5.046774400000203,
+            "decode_wall_s": 5.0538941122358665,
+            "extract_cpu_s": 1.3169958000000008,
+            "extract_wall_s": 1.3169843532377854,
+            "recipes": {
+              "gzip-classic-32k": 8
+            }
+          },
+          "cost_paired": {
+            "n": 8,
+            "bytes": 5873000,
+            "encode_cpu_s": 6.390000000000043,
+            "encode_wall_s": 6.396178903058171,
+            "decode_cpu_s": 5.046774400000203,
+            "decode_wall_s": 5.0538941122358665,
+            "extract_cpu_s": 1.3169958000000008,
+            "extract_wall_s": 1.3169843532377854,
+            "recipes": {
+              "gzip-classic-32k": 8
+            }
+          }
+        }
+      },
+      "change": {
+        "n": 8,
+        "bytes": 5872608,
+        "reference": 8951293,
+        "wins": 8,
+        "ties": 0,
+        "median": 0.3353821860821259,
+        "aggregate": 0.3439374624425767,
+        "worst": 0.28114136653482313,
+        "best": 0.3775511829995331
+      },
+      "halved": 0,
+      "grew": 0
+    },
+    "fresh_ordinary": {
+      "selected": 30,
+      "paired": 30,
+      "incomplete": [],
+      "winners": {
+        "scan_xz6": 12,
+        "scan_zstd19": 13,
+        "srnx_xz6": 3,
+        "srnx_zstd19": 2
+      },
+      "fixed_srnx_zstd19": {
+        "n": 30,
+        "bytes": 31296740,
+        "encode_cpu_s": 26.86629170000008,
+        "encode_wall_s": 26.939779734238982,
+        "decode_cpu_s": 3.128459199999697,
+        "decode_wall_s": 3.130004841950722
+      },
+      "minimum": {
+        "n": 30,
+        "bytes": 31257123,
+        "encode_cpu_s": 53.40256910000067,
+        "encode_wall_s": 53.583861284772865,
+        "decode_cpu_s": 3.635195700000545,
+        "decode_wall_s": 3.639867943013087
+      },
+      "raw_comparator_input": 25,
+      "loader_corrections": 0,
+      "profiles": {
+        "rxp": {
+          "vs_minimum": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 31257123,
+            "wins": 22,
+            "ties": 0,
+            "median": 0.044120796289956805,
+            "aggregate": 0.03518295653761864,
+            "worst": -0.16155671417152156,
+            "best": 0.1505637292911562
+          },
+          "vs_fixed": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 31296740,
+            "wins": 22,
+            "ties": 0,
+            "median": 0.04485488360501987,
+            "aggregate": 0.036404270860159876,
+            "worst": -0.15686947790264522,
+            "best": 0.15060366679011927
+          },
+          "vs_download": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 66274606,
+            "wins": 30,
+            "ties": 0,
+            "median": 0.5493203949433703,
+            "aggregate": 0.5449628927254581,
+            "worst": 0.4862017435710058,
+            "best": 0.5771108541624848
+          },
+          "cost_all": {
+            "n": 30,
+            "bytes": 30157405,
+            "encode_cpu_s": 7.838065500000165,
+            "encode_wall_s": 7.885439470293932,
+            "decode_cpu_s": 7.193680599999876,
+            "decode_wall_s": 7.205282923649065
+          },
+          "cost_paired": {
+            "n": 30,
+            "bytes": 30157405,
+            "encode_cpu_s": 7.838065500000165,
+            "encode_wall_s": 7.885439470293932,
+            "decode_cpu_s": 7.193680599999876,
+            "decode_wall_s": 7.205282923649065
+          }
+        },
+        "arc": {
+          "vs_minimum": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 31257123,
+            "wins": 22,
+            "ties": 0,
+            "median": 0.044120796289956805,
+            "aggregate": 0.03518295653761864,
+            "worst": -0.16155671417152156,
+            "best": 0.1505637292911562
+          },
+          "vs_fixed": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 31296740,
+            "wins": 22,
+            "ties": 0,
+            "median": 0.04485488360501987,
+            "aggregate": 0.036404270860159876,
+            "worst": -0.15686947790264522,
+            "best": 0.15060366679011927
+          },
+          "vs_download": {
+            "n": 30,
+            "bytes": 30157405,
+            "reference": 66274606,
+            "wins": 30,
+            "ties": 0,
+            "median": 0.5493203949433703,
+            "aggregate": 0.5449628927254581,
+            "worst": 0.4862017435710058,
+            "best": 0.5771108541624848
+          },
+          "cost_all": {
+            "n": 30,
+            "bytes": 30157405,
+            "encode_cpu_s": 7.884078700000365,
+            "encode_wall_s": 7.918244716245681,
+            "decode_cpu_s": 7.467818999999673,
+            "decode_wall_s": 7.475180706242099
+          },
+          "cost_paired": {
+            "n": 30,
+            "bytes": 30157405,
+            "encode_cpu_s": 7.884078700000365,
+            "encode_wall_s": 7.918244716245681,
+            "decode_cpu_s": 7.467818999999673,
+            "decode_wall_s": 7.475180706242099
+          }
+        },
+        "arc_delivery": {
+          "vs_minimum": {
+            "n": 30,
+            "bytes": 37065561,
+            "reference": 31257123,
+            "wins": 16,
+            "ties": 0,
+            "median": 0.011917173224986331,
+            "aggregate": -0.18582765918667563,
+            "worst": -1.0952514779204634,
+            "best": 0.08785246353270339
+          },
+          "vs_fixed": {
+            "n": 30,
+            "bytes": 37065561,
+            "reference": 31296740,
+            "wins": 16,
+            "ties": 0,
+            "median": 0.012605374584751396,
+            "aggregate": -0.184326578423184,
+            "worst": -1.0840577946668026,
+            "best": 0.0878916242410799
+          },
+          "vs_download": {
+            "n": 30,
+            "bytes": 37065561,
+            "reference": 66274606,
+            "wins": 24,
+            "ties": 0,
+            "median": 0.5458557524239269,
+            "aggregate": 0.440727554080065,
+            "worst": -5.511401712292305e-05,
+            "best": 0.577070210567003
+          },
+          "cost_all": {
+            "n": 30,
+            "bytes": 37065561,
+            "encode_cpu_s": 29.783079799999772,
+            "encode_wall_s": 29.8086923006922,
+            "decode_cpu_s": 25.72447150000015,
+            "decode_wall_s": 25.765892710885964,
+            "extract_cpu_s": 5.441895099999924,
+            "extract_wall_s": 5.449954672716558,
+            "recipes": {
+              "gzip-classic-32k": 12,
+              "gzip-zlib": 12,
+              "stored": 6
+            }
+          },
+          "cost_paired": {
+            "n": 30,
+            "bytes": 37065561,
+            "encode_cpu_s": 29.783079799999772,
+            "encode_wall_s": 29.8086923006922,
+            "decode_cpu_s": 25.72447150000015,
+            "decode_wall_s": 25.765892710885964,
+            "extract_cpu_s": 5.441895099999924,
+            "extract_wall_s": 5.449954672716558,
+            "recipes": {
+              "gzip-classic-32k": 12,
+              "gzip-zlib": 12,
+              "stored": 6
+            }
+          }
+        }
+      },
+      "change": {
+        "n": 30,
+        "bytes": 30157405,
+        "reference": 30157405,
+        "wins": 0,
+        "ties": 30,
+        "median": 0.0,
+        "aggregate": 0.0,
+        "worst": 0.0,
+        "best": 0.0
+      },
+      "halved": 0,
+      "grew": 0
+    },
+    "fresh_other-low": {
+      "selected": 0,
+      "paired": 0,
+      "incomplete": [],
+      "winners": {},
+      "fixed_srnx_zstd19": {
+        "n": 0
+      },
+      "minimum": {
+        "n": 0
+      },
+      "raw_comparator_input": 0,
+      "loader_corrections": 0,
+      "profiles": {
+        "rxp": {
+          "vs_minimum": {
+            "n": 0
+          },
+          "vs_fixed": {
+            "n": 0
+          },
+          "vs_download": {
+            "n": 0
+          },
+          "cost_all": {
+            "n": 0
+          },
+          "cost_paired": {
+            "n": 0
+          }
+        },
+        "arc": {
+          "vs_minimum": {
+            "n": 0
+          },
+          "vs_fixed": {
+            "n": 0
+          },
+          "vs_download": {
+            "n": 0
+          },
+          "cost_all": {
+            "n": 0
+          },
+          "cost_paired": {
+            "n": 0
+          }
+        },
+        "arc_delivery": {
+          "vs_minimum": {
+            "n": 0
+          },
+          "vs_fixed": {
+            "n": 0
+          },
+          "vs_download": {
+            "n": 0
+          },
+          "cost_all": {
+            "n": 0
+          },
+          "cost_paired": {
+            "n": 0
+          }
+        }
+      },
+      "change": {
+        "n": 0
+      },
+      "halved": 0,
+      "grew": 0
+    },
+    "temporal_mixed": {
+      "selected": 9,
+      "paired": 9,
+      "incomplete": [],
+      "winners": {
+        "scan_xz6": 2,
+        "srnx_xz6": 7
+      },
+      "fixed_srnx_zstd19": {
+        "n": 9,
+        "bytes": 10439778,
+        "encode_cpu_s": 9.101984700000017,
+        "encode_wall_s": 9.223202650784515,
+        "decode_cpu_s": 1.3300231999997862,
+        "decode_wall_s": 1.3707853610394523
+      },
+      "minimum": {
+        "n": 9,
+        "bytes": 10410680,
+        "encode_cpu_s": 11.385514399999792,
+        "encode_wall_s": 11.741796294809319,
+        "decode_cpu_s": 1.5481113999998257,
+        "decode_wall_s": 1.5811735430033877
+      },
+      "raw_comparator_input": 9,
+      "loader_corrections": 0,
+      "profiles": {
+        "rxp": {
+          "vs_minimum": {
+            "n": 9,
+            "bytes": 40067453,
+            "reference": 10410680,
+            "wins": 0,
+            "ties": 0,
+            "median": -2.87322283876489,
+            "aggregate": -2.8486874056257614,
+            "worst": -2.946924109356044,
+            "best": -2.747035681610247
+          },
+          "vs_fixed": {
+            "n": 9,
+            "bytes": 40067453,
+            "reference": 10439778,
+            "wins": 0,
+            "ties": 0,
+            "median": -2.850828506561065,
+            "aggregate": -2.837960251645198,
+            "worst": -2.939948802285289,
+            "best": -2.7327603492590096
+          },
+          "vs_download": {
+            "n": 9,
+            "bytes": 40067453,
+            "reference": 24670046,
+            "wins": 0,
+            "ties": 0,
+            "median": -0.6223014904876984,
+            "aggregate": -0.6241336963862978,
+            "worst": -0.6487057553878104,
+            "best": -0.5978726295809569
+          },
+          "cost_all": {
+            "n": 9,
+            "bytes": 40067453,
+            "encode_cpu_s": 3.056103300000231,
+            "encode_wall_s": 3.0567233331967145,
+            "decode_cpu_s": 2.9070987000000343,
+            "decode_wall_s": 2.907957616262138
+          },
+          "cost_paired": {
+            "n": 9,
+            "bytes": 40067453,
+            "encode_cpu_s": 3.056103300000231,
+            "encode_wall_s": 3.0567233331967145,
+            "decode_cpu_s": 2.9070987000000343,
+            "decode_wall_s": 2.907957616262138
+          }
+        },
+        "arc": {
+          "vs_minimum": {
+            "n": 9,
+            "bytes": 9417990,
+            "reference": 10410680,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.09414074412930772,
+            "aggregate": 0.09535304129989587,
+            "worst": 0.07202931965459726,
+            "best": 0.12204260285964401
+          },
+          "vs_fixed": {
+            "n": 9,
+            "bytes": 9417990,
+            "reference": 10439778,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.09759185669929576,
+            "aggregate": 0.09787449503236563,
+            "worst": 0.07396006636015194,
+            "best": 0.12357534435448947
+          },
+          "vs_download": {
+            "n": 9,
+            "bytes": 9417990,
+            "reference": 24670046,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.6174737129532667,
+            "aggregate": 0.6182418954549173,
+            "worst": 0.602365638579742,
+            "best": 0.6355452297919814
+          },
+          "cost_all": {
+            "n": 9,
+            "bytes": 9417990,
+            "encode_cpu_s": 2.7013807000000867,
+            "encode_wall_s": 2.701444583130069,
+            "decode_cpu_s": 2.5620933999999522,
+            "decode_wall_s": 2.5626785109052435
+          },
+          "cost_paired": {
+            "n": 9,
+            "bytes": 9417990,
+            "encode_cpu_s": 2.7013807000000867,
+            "encode_wall_s": 2.701444583130069,
+            "decode_cpu_s": 2.5620933999999522,
+            "decode_wall_s": 2.5626785109052435
+          }
+        },
+        "arc_delivery": {
+          "vs_minimum": {
+            "n": 9,
+            "bytes": 9418431,
+            "reference": 10410680,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.09410338517840805,
+            "aggregate": 0.0953106809545582,
+            "worst": 0.07199084035645965,
+            "best": 0.12199494212625231
+          },
+          "vs_fixed": {
+            "n": 9,
+            "bytes": 9418431,
+            "reference": 10439778,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.09755464007728905,
+            "aggregate": 0.09783225275479995,
+            "worst": 0.07392166712249436,
+            "best": 0.12352776682739455
+          },
+          "vs_download": {
+            "n": 9,
+            "bytes": 9418431,
+            "reference": 24670046,
+            "wins": 9,
+            "ties": 0,
+            "median": 0.6174560615737754,
+            "aggregate": 0.6182240195255412,
+            "worst": 0.6023491502450705,
+            "best": 0.6355254450260089
+          },
+          "cost_all": {
+            "n": 9,
+            "bytes": 9418431,
+            "encode_cpu_s": 10.570061500000108,
+            "encode_wall_s": 10.571138790226541,
+            "decode_cpu_s": 9.159308099999976,
+            "decode_wall_s": 9.232728675706312,
+            "extract_cpu_s": 2.383554899999993,
+            "extract_wall_s": 2.4399013180518523,
+            "recipes": {
+              "gzip-classic-32k": 9
+            }
+          },
+          "cost_paired": {
+            "n": 9,
+            "bytes": 9418431,
+            "encode_cpu_s": 10.570061500000108,
+            "encode_wall_s": 10.571138790226541,
+            "decode_cpu_s": 9.159308099999976,
+            "decode_wall_s": 9.232728675706312,
+            "extract_cpu_s": 2.383554899999993,
+            "extract_wall_s": 2.4399013180518523,
+            "recipes": {
+              "gzip-classic-32k": 9
+            }
+          }
+        }
+      },
+      "change": {
+        "n": 9,
+        "bytes": 9417990,
+        "reference": 40067453,
+        "wins": 9,
+        "ties": 0,
+        "median": 0.7634811056709493,
+        "aggregate": 0.7649466263802693,
+        "worst": 0.7548754659525345,
+        "best": 0.776184775482554
+      },
+      "halved": 9,
+      "grew": 0
+    },
+    "temporal_ordinary": {
+      "selected": 2,
+      "paired": 2,
+      "incomplete": [],
+      "winners": {
+        "scan_xz6": 2
+      },
+      "fixed_srnx_zstd19": {
+        "n": 2,
+        "bytes": 2390914,
+        "encode_cpu_s": 1.740363699999989,
+        "encode_wall_s": 1.7469666540855542,
+        "decode_cpu_s": 0.2784828999999718,
+        "decode_wall_s": 0.27844063099473715
+      },
+      "minimum": {
+        "n": 2,
+        "bytes": 2386276,
+        "encode_cpu_s": 4.996564800000044,
+        "encode_wall_s": 5.063138219178654,
+        "decode_cpu_s": 0.38866059999986646,
+        "decode_wall_s": 0.3886355428257957
+      },
+      "raw_comparator_input": 2,
+      "loader_corrections": 0,
+      "profiles": {
+        "rxp": {
+          "vs_minimum": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 2386276,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.1275454152651388,
+            "aggregate": 0.12754476011995258,
+            "worst": 0.12675901826598734,
+            "best": 0.12833181226429022
+          },
+          "vs_fixed": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 2390914,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.12923784133210026,
+            "aggregate": 0.12923718711756257,
+            "worst": 0.12850692044558962,
+            "best": 0.1299687622186109
+          },
+          "vs_download": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 5878974,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.6458633412761843,
+            "aggregate": 0.6458703508469334,
+            "worst": 0.6445652538262575,
+            "best": 0.6471614287261112
+          },
+          "cost_all": {
+            "n": 2,
+            "bytes": 2081919,
+            "encode_cpu_s": 0.6204083999999739,
+            "encode_wall_s": 0.6203735170420259,
+            "decode_cpu_s": 0.6004606000000194,
+            "decode_wall_s": 0.6026974190026522
+          },
+          "cost_paired": {
+            "n": 2,
+            "bytes": 2081919,
+            "encode_cpu_s": 0.6204083999999739,
+            "encode_wall_s": 0.6203735170420259,
+            "decode_cpu_s": 0.6004606000000194,
+            "decode_wall_s": 0.6026974190026522
+          }
+        },
+        "arc": {
+          "vs_minimum": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 2386276,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.1275454152651388,
+            "aggregate": 0.12754476011995258,
+            "worst": 0.12675901826598734,
+            "best": 0.12833181226429022
+          },
+          "vs_fixed": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 2390914,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.12923784133210026,
+            "aggregate": 0.12923718711756257,
+            "worst": 0.12850692044558962,
+            "best": 0.1299687622186109
+          },
+          "vs_download": {
+            "n": 2,
+            "bytes": 2081919,
+            "reference": 5878974,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.6458633412761843,
+            "aggregate": 0.6458703508469334,
+            "worst": 0.6445652538262575,
+            "best": 0.6471614287261112
+          },
+          "cost_all": {
+            "n": 2,
+            "bytes": 2081919,
+            "encode_cpu_s": 0.6184786999999687,
+            "encode_wall_s": 0.6197503129951656,
+            "decode_cpu_s": 0.6185624000000303,
+            "decode_wall_s": 0.6186771070351824
+          },
+          "cost_paired": {
+            "n": 2,
+            "bytes": 2081919,
+            "encode_cpu_s": 0.6184786999999687,
+            "encode_wall_s": 0.6197503129951656,
+            "decode_cpu_s": 0.6185624000000303,
+            "decode_wall_s": 0.6186771070351824
+          }
+        },
+        "arc_delivery": {
+          "vs_minimum": {
+            "n": 2,
+            "bytes": 2082017,
+            "reference": 2386276,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.12750434706178887,
+            "aggregate": 0.1275036919451061,
+            "worst": 0.12671798427644515,
+            "best": 0.12829070984713256
+          },
+          "vs_fixed": {
+            "n": 2,
+            "bytes": 2082017,
+            "reference": 2390914,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.12919685279026638,
+            "aggregate": 0.1291961986085656,
+            "worst": 0.1284659685907631,
+            "best": 0.12992773698976964
+          },
+          "vs_download": {
+            "n": 2,
+            "bytes": 2082017,
+            "reference": 5878974,
+            "wins": 2,
+            "ties": 0,
+            "median": 0.6458466712147619,
+            "aggregate": 0.645853681271596,
+            "worst": 0.6445484937478067,
+            "best": 0.6471448486817173
+          },
+          "cost_all": {
+            "n": 2,
+            "bytes": 2082017,
+            "encode_cpu_s": 2.7352736999999934,
+            "encode_wall_s": 2.748240434913896,
+            "decode_cpu_s": 2.481794999999977,
+            "decode_wall_s": 2.489491708925925,
+            "extract_cpu_s": 0.5680556000000934,
+            "extract_wall_s": 0.5874106349656358,
+            "recipes": {
+              "gzip-classic-32k": 2
+            }
+          },
+          "cost_paired": {
+            "n": 2,
+            "bytes": 2082017,
+            "encode_cpu_s": 2.7352736999999934,
+            "encode_wall_s": 2.748240434913896,
+            "decode_cpu_s": 2.481794999999977,
+            "decode_wall_s": 2.489491708925925,
+            "extract_cpu_s": 0.5680556000000934,
+            "extract_wall_s": 0.5874106349656358,
+            "recipes": {
+              "gzip-classic-32k": 2
+            }
+          }
+        }
+      },
+      "change": {
+        "n": 2,
+        "bytes": 2081919,
+        "reference": 2081919,
+        "wins": 0,
+        "ties": 2,
+        "median": 0.0,
+        "aggregate": 0.0,
+        "worst": 0.0,
+        "best": 0.0
+      },
+      "halved": 0,
+      "grew": 0
+    }
+  },
+  "mixed_by_group": {
+    "receiver": {
+      "TPS MR-2": {
+        "selected": 2,
+        "paired": 2,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 2
+        },
+        "fixed_srnx_zstd19": {
+          "n": 2,
+          "bytes": 1069944,
+          "encode_cpu_s": 0.8905300000000125,
+          "encode_wall_s": 0.9449879920575768,
+          "decode_cpu_s": 0.08823129999996127,
+          "decode_wall_s": 0.0885157868033275
+        },
+        "minimum": {
+          "n": 2,
+          "bytes": 1062144,
+          "encode_cpu_s": 2.0829089000001204,
+          "encode_wall_s": 2.1817102879285812,
+          "decode_cpu_s": 0.1309182999997347,
+          "decode_wall_s": 0.14308388601057231
+        },
+        "raw_comparator_input": 2,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1643138,
+              "reference": 1062144,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5470551298295254,
+              "aggregate": -0.5470011599180525,
+              "worst": -0.5567251395547881,
+              "best": -0.5373851201042626
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1643138,
+              "reference": 1069944,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5357238803619802,
+              "aggregate": -0.5357233649611568,
+              "worst": -0.5362373347553959,
+              "best": -0.5352104259685645
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1643138,
+              "reference": 2429065,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.3234182936529558,
+              "aggregate": 0.3235512429679733,
+              "worst": 0.3141577617835161,
+              "best": 0.33267882552239547
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1643138,
+              "encode_cpu_s": 0.26633609999987584,
+              "encode_wall_s": 0.2663121649529785,
+              "decode_cpu_s": 0.2492498000000296,
+              "decode_wall_s": 0.24926407006569207
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1643138,
+              "encode_cpu_s": 0.26633609999987584,
+              "encode_wall_s": 0.2663121649529785,
+              "decode_cpu_s": 0.2492498000000296,
+              "decode_wall_s": 0.24926407006569207
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1118830,
+              "reference": 1062144,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.0533128612760929,
+              "aggregate": -0.05336941130392866,
+              "worst": -0.063445161000382,
+              "best": -0.043180561551803796
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1118830,
+              "reference": 1069944,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.0457072499255035,
+              "aggregate": -0.04569024173227758,
+              "worst": -0.0626512110920879,
+              "best": -0.028763288758919085
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1118830,
+              "reference": 2429065,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.539203418541079,
+              "aggregate": 0.5393989045167585,
+              "worst": 0.5255869203472403,
+              "best": 0.5528199167349178
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1118830,
+              "encode_cpu_s": 0.25571130000014364,
+              "encode_wall_s": 0.2556981050875038,
+              "decode_cpu_s": 0.2527610000001914,
+              "decode_wall_s": 0.25303299096412957
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1118830,
+              "encode_cpu_s": 0.25571130000014364,
+              "encode_wall_s": 0.2556981050875038,
+              "decode_cpu_s": 0.2527610000001914,
+              "decode_wall_s": 0.25303299096412957
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1118928,
+              "reference": 1062144,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.05340513035894383,
+              "aggregate": -0.053461677512653655,
+              "worst": -0.06353691511433686,
+              "best": -0.04327334560355079
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1118928,
+              "reference": 1069944,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.045798843596522275,
+              "aggregate": -0.04578183531100693,
+              "worst": -0.06274289670399581,
+              "best": -0.028854790489048737
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1118928,
+              "reference": 2429065,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.5391630654821845,
+              "aggregate": 0.5393585597750575,
+              "worst": 0.5255459879575238,
+              "best": 0.5527801430068452
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1118928,
+              "encode_cpu_s": 1.151937200000134,
+              "encode_wall_s": 1.1572733619250357,
+              "decode_cpu_s": 0.8969423000000916,
+              "decode_wall_s": 0.9031736650504172,
+              "extract_cpu_s": 0.2228628000000299,
+              "extract_wall_s": 0.2228305240860209,
+              "recipes": {
+                "gzip-classic-32k": 2
+              }
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1118928,
+              "encode_cpu_s": 1.151937200000134,
+              "encode_wall_s": 1.1572733619250357,
+              "decode_cpu_s": 0.8969423000000916,
+              "decode_wall_s": 0.9031736650504172,
+              "extract_cpu_s": 0.2228628000000299,
+              "extract_wall_s": 0.2228305240860209,
+              "recipes": {
+                "gzip-classic-32k": 2
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 2,
+          "bytes": 1118830,
+          "reference": 1643138,
+          "wins": 2,
+          "ties": 0,
+          "median": 0.3190822157939075,
+          "aggregate": 0.31908944957757657,
+          "worst": 0.3082766659480475,
+          "best": 0.32988776563976746
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "TPS NET-G3": {
+        "selected": 1,
+        "paired": 1,
+        "incomplete": [],
+        "winners": {
+          "srnx_zstd19": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 1,
+          "bytes": 476936,
+          "encode_cpu_s": 0.2341365000000053,
+          "encode_wall_s": 0.2341461059404537,
+          "decode_cpu_s": 0.02734540000000152,
+          "decode_wall_s": 0.0273344530723989
+        },
+        "minimum": {
+          "n": 1,
+          "bytes": 476936,
+          "encode_cpu_s": 0.2341365000000053,
+          "encode_wall_s": 0.2341461059404537,
+          "decode_cpu_s": 0.02734540000000152,
+          "decode_wall_s": 0.0273344530723989
+        },
+        "raw_comparator_input": 1,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 476936,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.3529886609524129,
+              "aggregate": -0.3529886609524129,
+              "worst": -0.3529886609524129,
+              "best": -0.3529886609524129
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 476936,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.3529886609524129,
+              "aggregate": -0.3529886609524129,
+              "worst": -0.3529886609524129,
+              "best": -0.3529886609524129
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.25048406336787304,
+              "aggregate": 0.25048406336787304,
+              "worst": 0.25048406336787304,
+              "best": 0.25048406336787304
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 645289,
+              "encode_cpu_s": 0.09472710000000006,
+              "encode_wall_s": 0.09471332596149296,
+              "decode_cpu_s": 0.07893039999999019,
+              "decode_wall_s": 0.0789208390051499
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 645289,
+              "encode_cpu_s": 0.09472710000000006,
+              "encode_wall_s": 0.09471332596149296,
+              "decode_cpu_s": 0.07893039999999019,
+              "decode_wall_s": 0.0789208390051499
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1299566398845967,
+              "aggregate": 0.1299566398845967,
+              "worst": 0.1299566398845967,
+              "best": 0.1299566398845967
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1299566398845967,
+              "aggregate": 0.1299566398845967,
+              "worst": 0.1299566398845967,
+              "best": 0.1299566398845967
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5180215601301367,
+              "aggregate": 0.5180215601301367,
+              "worst": 0.5180215601301367,
+              "best": 0.5180215601301367
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 414955,
+              "encode_cpu_s": 0.08962370000000419,
+              "encode_wall_s": 0.08960539801046252,
+              "decode_cpu_s": 0.08802620000000161,
+              "decode_wall_s": 0.08801718894392252
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 414955,
+              "encode_cpu_s": 0.08962370000000419,
+              "encode_wall_s": 0.08960539801046252,
+              "decode_cpu_s": 0.08802620000000161,
+              "decode_wall_s": 0.08801718894392252
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1298539007330124,
+              "aggregate": 0.1298539007330124,
+              "worst": 0.1298539007330124,
+              "best": 0.1298539007330124
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1298539007330124,
+              "aggregate": 0.1298539007330124,
+              "worst": 0.1298539007330124,
+              "best": 0.1298539007330124
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5179646456609687,
+              "aggregate": 0.5179646456609687,
+              "worst": 0.5179646456609687,
+              "best": 0.5179646456609687
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 415004,
+              "encode_cpu_s": 0.41043469999999616,
+              "encode_wall_s": 0.410428280942142,
+              "decode_cpu_s": 0.3298817999999528,
+              "decode_wall_s": 0.32989633292891085,
+              "extract_cpu_s": 0.08709690000000592,
+              "extract_wall_s": 0.0870806840248406,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 415004,
+              "encode_cpu_s": 0.41043469999999616,
+              "encode_wall_s": 0.410428280942142,
+              "decode_cpu_s": 0.3298817999999528,
+              "decode_wall_s": 0.32989633292891085,
+              "extract_cpu_s": 0.08709690000000592,
+              "extract_wall_s": 0.0870806840248406,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 1,
+          "bytes": 414955,
+          "reference": 645289,
+          "wins": 1,
+          "ties": 0,
+          "median": 0.3569470423329702,
+          "aggregate": 0.3569470423329702,
+          "worst": 0.3569470423329702,
+          "best": 0.3569470423329702
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "TPS NET-G5": {
+        "selected": 4,
+        "paired": 4,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 1,
+          "srnx_xz6": 3
+        },
+        "fixed_srnx_zstd19": {
+          "n": 4,
+          "bytes": 3956093,
+          "encode_cpu_s": 3.6237529999998634,
+          "encode_wall_s": 3.6248294269898906,
+          "decode_cpu_s": 0.47430080000010366,
+          "decode_wall_s": 0.4744220108259469
+        },
+        "minimum": {
+          "n": 4,
+          "bytes": 3938744,
+          "encode_cpu_s": 4.970917799999726,
+          "encode_wall_s": 4.978833017987199,
+          "decode_cpu_s": 0.5806955999999752,
+          "decode_wall_s": 0.5807608966715634
+        },
+        "raw_comparator_input": 4,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 4,
+              "bytes": 6026136,
+              "reference": 3938744,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5148486844925024,
+              "aggregate": -0.5299638666539385,
+              "worst": -0.7013532837413313,
+              "best": -0.48267325267544275
+            },
+            "vs_fixed": {
+              "n": 4,
+              "bytes": 6026136,
+              "reference": 3956093,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5061959282159229,
+              "aggregate": -0.5232543825435853,
+              "worst": -0.6991595892476261,
+              "best": -0.47767678719171286
+            },
+            "vs_download": {
+              "n": 4,
+              "bytes": 6026136,
+              "reference": 8757593,
+              "wins": 4,
+              "ties": 0,
+              "median": 0.3165343685152643,
+              "aggregate": 0.31189585996974284,
+              "worst": 0.26017606804296245,
+              "best": 0.33021644940617545
+            },
+            "cost_all": {
+              "n": 4,
+              "bytes": 6026136,
+              "encode_cpu_s": 1.0419615000000277,
+              "encode_wall_s": 1.0467970529571176,
+              "decode_cpu_s": 0.9890875000000676,
+              "decode_wall_s": 0.9893200349761173
+            },
+            "cost_paired": {
+              "n": 4,
+              "bytes": 6026136,
+              "encode_cpu_s": 1.0419615000000277,
+              "encode_wall_s": 1.0467970529571176,
+              "decode_cpu_s": 0.9890875000000676,
+              "decode_wall_s": 0.9893200349761173
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 4,
+              "bytes": 3896589,
+              "reference": 3938744,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.02936884666222974,
+              "aggregate": 0.010702650388042483,
+              "worst": -0.22303249659178473,
+              "best": 0.06290471990718818
+            },
+            "vs_fixed": {
+              "n": 4,
+              "bytes": 3896589,
+              "reference": 3956093,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.03490005198453883,
+              "aggregate": 0.015041102420999708,
+              "worst": -0.22145554036579973,
+              "best": 0.06606264038191254
+            },
+            "vs_download": {
+              "n": 4,
+              "bytes": 3896589,
+              "reference": 8757593,
+              "wins": 4,
+              "ties": 0,
+              "median": 0.5429341070344507,
+              "aggregate": 0.5550616476467907,
+              "worst": 0.5099253548003536,
+              "best": 0.5766761133562643
+            },
+            "cost_all": {
+              "n": 4,
+              "bytes": 3896589,
+              "encode_cpu_s": 1.0839698000000055,
+              "encode_wall_s": 1.0843490611296147,
+              "decode_cpu_s": 0.9610859999999661,
+              "decode_wall_s": 0.9611882800236344
+            },
+            "cost_paired": {
+              "n": 4,
+              "bytes": 3896589,
+              "encode_cpu_s": 1.0839698000000055,
+              "encode_wall_s": 1.0843490611296147,
+              "decode_cpu_s": 0.9610859999999661,
+              "decode_wall_s": 0.9611882800236344
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 4,
+              "bytes": 3896785,
+              "reference": 3938744,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.02931502728252701,
+              "aggregate": 0.010652888331914946,
+              "worst": -0.2231232588465414,
+              "best": 0.0628684652902737
+            },
+            "vs_fixed": {
+              "n": 4,
+              "bytes": 3896785,
+              "reference": 3956093,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.03484653158485728,
+              "aggregate": 0.014991558590761137,
+              "worst": -0.2215461855933285,
+              "best": 0.06602650793955116
+            },
+            "vs_download": {
+              "n": 4,
+              "bytes": 3896785,
+              "reference": 8757593,
+              "wins": 4,
+              "ties": 0,
+              "median": 0.542908449033608,
+              "aggregate": 0.5550392670680174,
+              "worst": 0.5098889859549457,
+              "best": 0.5766597356776365
+            },
+            "cost_all": {
+              "n": 4,
+              "bytes": 3896785,
+              "encode_cpu_s": 4.383264999999994,
+              "encode_wall_s": 4.384050665190443,
+              "decode_cpu_s": 3.496129400000058,
+              "decode_wall_s": 3.496970996260643,
+              "extract_cpu_s": 0.9215427000000602,
+              "extract_wall_s": 0.9215962650487199,
+              "recipes": {
+                "gzip-classic-32k": 4
+              }
+            },
+            "cost_paired": {
+              "n": 4,
+              "bytes": 3896785,
+              "encode_cpu_s": 4.383264999999994,
+              "encode_wall_s": 4.384050665190443,
+              "decode_cpu_s": 3.496129400000058,
+              "decode_wall_s": 3.496970996260643,
+              "extract_cpu_s": 0.9215427000000602,
+              "extract_wall_s": 0.9215962650487199,
+              "recipes": {
+                "gzip-classic-32k": 4
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 4,
+          "bytes": 3896589,
+          "reference": 6026136,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.35442286344708074,
+          "aggregate": 0.35338515426800854,
+          "worst": 0.28114136653482313,
+          "best": 0.3775511829995331
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "TPS ODYSSEY_E": {
+        "selected": 1,
+        "paired": 1,
+        "incomplete": [],
+        "winners": {
+          "scan_zstd19": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 1,
+          "bytes": 470062,
+          "encode_cpu_s": 0.32517619999998715,
+          "encode_wall_s": 0.3251568030100316,
+          "decode_cpu_s": 0.03500859999996919,
+          "decode_wall_s": 0.03499049704987556
+        },
+        "minimum": {
+          "n": 1,
+          "bytes": 470041,
+          "encode_cpu_s": 0.7068296999998438,
+          "encode_wall_s": 0.7069028310943395,
+          "decode_cpu_s": 0.03274499999986347,
+          "decode_wall_s": 0.03272238001227379
+        },
+        "raw_comparator_input": 1,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 636730,
+              "reference": 470041,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.35462651130433304,
+              "aggregate": -0.35462651130433304,
+              "worst": -0.35462651130433304,
+              "best": -0.35462651130433304
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 636730,
+              "reference": 470062,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.3545659934221443,
+              "aggregate": -0.3545659934221443,
+              "worst": -0.3545659934221443,
+              "best": -0.3545659934221443
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 636730,
+              "reference": 827808,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.230824055819707,
+              "aggregate": 0.230824055819707,
+              "worst": 0.230824055819707,
+              "best": 0.230824055819707
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 636730,
+              "encode_cpu_s": 0.09920169999986683,
+              "encode_wall_s": 0.09916585695464164,
+              "decode_cpu_s": 0.10300729999994473,
+              "decode_wall_s": 0.10302007908467203
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 636730,
+              "encode_cpu_s": 0.09920169999986683,
+              "encode_wall_s": 0.09916585695464164,
+              "decode_cpu_s": 0.10300729999994473,
+              "decode_wall_s": 0.10302007908467203
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 442234,
+              "reference": 470041,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.059158669137373124,
+              "aggregate": 0.059158669137373124,
+              "worst": 0.059158669137373124,
+              "best": 0.059158669137373124
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 442234,
+              "reference": 470062,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.05920070118409912,
+              "aggregate": 0.05920070118409912,
+              "worst": 0.05920070118409912,
+              "best": 0.05920070118409912
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 442234,
+              "reference": 827808,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.46577708840697357,
+              "aggregate": 0.46577708840697357,
+              "worst": 0.46577708840697357,
+              "best": 0.46577708840697357
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 442234,
+              "encode_cpu_s": 0.08908990000008998,
+              "encode_wall_s": 0.08907420001924038,
+              "decode_cpu_s": 0.09338419999994585,
+              "decode_wall_s": 0.09337342390790582
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 442234,
+              "encode_cpu_s": 0.08908990000008998,
+              "encode_wall_s": 0.08907420001924038,
+              "decode_cpu_s": 0.09338419999994585,
+              "decode_wall_s": 0.09337342390790582
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 442283,
+              "reference": 470041,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.059054422912043845,
+              "aggregate": 0.059054422912043845,
+              "worst": 0.059054422912043845,
+              "best": 0.059054422912043845
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 442283,
+              "reference": 470062,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.05909645961596555,
+              "aggregate": 0.05909645961596555,
+              "worst": 0.05909645961596555,
+              "best": 0.05909645961596555
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 442283,
+              "reference": 827808,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.4657178959372222,
+              "aggregate": 0.4657178959372222,
+              "worst": 0.4657178959372222,
+              "best": 0.4657178959372222
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 442283,
+              "encode_cpu_s": 0.44436309999991863,
+              "encode_wall_s": 0.44442659500055015,
+              "decode_cpu_s": 0.32382090000010066,
+              "decode_wall_s": 0.32385311799589545,
+              "extract_cpu_s": 0.0854933999999048,
+              "extract_wall_s": 0.08547688007820398,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 442283,
+              "encode_cpu_s": 0.44436309999991863,
+              "encode_wall_s": 0.44442659500055015,
+              "decode_cpu_s": 0.32382090000010066,
+              "decode_wall_s": 0.32385311799589545,
+              "extract_cpu_s": 0.0854933999999048,
+              "extract_wall_s": 0.08547688007820398,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 1,
+          "bytes": 442234,
+          "reference": 636730,
+          "wins": 1,
+          "ties": 0,
+          "median": 0.3054607133321816,
+          "aggregate": 0.3054607133321816,
+          "worst": 0.3054607133321816,
+          "best": 0.3054607133321816
+        },
+        "halved": 0,
+        "grew": 0
+      }
+    },
+    "cohort": {
+      "ISPRA": {
+        "selected": 8,
+        "paired": 8,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 3,
+          "scan_zstd19": 1,
+          "srnx_xz6": 3,
+          "srnx_zstd19": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 8,
+          "bytes": 5973035,
+          "encode_cpu_s": 5.073595699999869,
+          "encode_wall_s": 5.129120327997953,
+          "decode_cpu_s": 0.6248861000000356,
+          "decode_wall_s": 0.6252627477515489
+        },
+        "minimum": {
+          "n": 8,
+          "bytes": 5947865,
+          "encode_cpu_s": 7.994792899999696,
+          "encode_wall_s": 8.101592242950574,
+          "decode_cpu_s": 0.7717042999995749,
+          "decode_wall_s": 0.7839016157668084
+        },
+        "raw_comparator_input": 8,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 8,
+              "bytes": 8951293,
+              "reference": 5947865,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5148486844925024,
+              "aggregate": -0.5049590062988989,
+              "worst": -0.7013532837413313,
+              "best": -0.3529886609524129
+            },
+            "vs_fixed": {
+              "n": 8,
+              "bytes": 8951293,
+              "reference": 5973035,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5061959282159229,
+              "aggregate": -0.49861720214262933,
+              "worst": -0.6991595892476261,
+              "best": -0.3529886609524129
+            },
+            "vs_download": {
+              "n": 8,
+              "bytes": 8951293,
+              "reference": 12875407,
+              "wins": 8,
+              "ties": 0,
+              "median": 0.314483221878033,
+              "aggregate": 0.3047759189282327,
+              "worst": 0.230824055819707,
+              "best": 0.33267882552239547
+            },
+            "cost_all": {
+              "n": 8,
+              "bytes": 8951293,
+              "encode_cpu_s": 1.5022263999997705,
+              "encode_wall_s": 1.5069884008262306,
+              "decode_cpu_s": 1.4202750000000322,
+              "decode_wall_s": 1.4205250231316313
+            },
+            "cost_paired": {
+              "n": 8,
+              "bytes": 8951293,
+              "encode_cpu_s": 1.5022263999997705,
+              "encode_wall_s": 1.5069884008262306,
+              "decode_cpu_s": 1.4202750000000322,
+              "decode_wall_s": 1.4205250231316313
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 8,
+              "bytes": 5872608,
+              "reference": 5947865,
+              "wins": 5,
+              "ties": 0,
+              "median": 0.02936884666222974,
+              "aggregate": 0.012652775407646272,
+              "worst": -0.22303249659178473,
+              "best": 0.1299566398845967
+            },
+            "vs_fixed": {
+              "n": 8,
+              "bytes": 5872608,
+              "reference": 5973035,
+              "wins": 5,
+              "ties": 0,
+              "median": 0.03410503217046436,
+              "aggregate": 0.016813395535100664,
+              "worst": -0.22145554036579973,
+              "best": 0.1299566398845967
+            },
+            "vs_download": {
+              "n": 8,
+              "bytes": 5872608,
+              "reference": 12875407,
+              "wins": 8,
+              "ties": 0,
+              "median": 0.5218042402386884,
+              "aggregate": 0.5438895252010286,
+              "worst": 0.46577708840697357,
+              "best": 0.5766761133562643
+            },
+            "cost_all": {
+              "n": 8,
+              "bytes": 5872608,
+              "encode_cpu_s": 1.5183947000002433,
+              "encode_wall_s": 1.5187267642468214,
+              "decode_cpu_s": 1.395257400000105,
+              "decode_wall_s": 1.3956118838395923
+            },
+            "cost_paired": {
+              "n": 8,
+              "bytes": 5872608,
+              "encode_cpu_s": 1.5183947000002433,
+              "encode_wall_s": 1.5187267642468214,
+              "decode_cpu_s": 1.395257400000105,
+              "decode_wall_s": 1.3956118838395923
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 8,
+              "bytes": 5873000,
+              "reference": 5947865,
+              "wins": 5,
+              "ties": 0,
+              "median": 0.02931502728252701,
+              "aggregate": 0.012586869406081006,
+              "worst": -0.2231232588465414,
+              "best": 0.1298539007330124
+            },
+            "vs_fixed": {
+              "n": 8,
+              "bytes": 5873000,
+              "reference": 5973035,
+              "wins": 5,
+              "ties": 0,
+              "median": 0.03401724083091239,
+              "aggregate": 0.01674776725734907,
+              "worst": -0.2215461855933285,
+              "best": 0.1298539007330124
+            },
+            "vs_download": {
+              "n": 8,
+              "bytes": 5873000,
+              "reference": 12875407,
+              "wins": 8,
+              "ties": 0,
+              "median": 0.5217553168092463,
+              "aggregate": 0.5438590795615238,
+              "worst": 0.4657178959372222,
+              "best": 0.5766597356776365
+            },
+            "cost_all": {
+              "n": 8,
+              "bytes": 5873000,
+              "encode_cpu_s": 6.390000000000043,
+              "encode_wall_s": 6.396178903058171,
+              "decode_cpu_s": 5.046774400000203,
+              "decode_wall_s": 5.0538941122358665,
+              "extract_cpu_s": 1.3169958000000008,
+              "extract_wall_s": 1.3169843532377854,
+              "recipes": {
+                "gzip-classic-32k": 8
+              }
+            },
+            "cost_paired": {
+              "n": 8,
+              "bytes": 5873000,
+              "encode_cpu_s": 6.390000000000043,
+              "encode_wall_s": 6.396178903058171,
+              "decode_cpu_s": 5.046774400000203,
+              "decode_wall_s": 5.0538941122358665,
+              "extract_cpu_s": 1.3169958000000008,
+              "extract_wall_s": 1.3169843532377854,
+              "recipes": {
+                "gzip-classic-32k": 8
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 8,
+          "bytes": 5872608,
+          "reference": 8951293,
+          "wins": 8,
+          "ties": 0,
+          "median": 0.3353821860821259,
+          "aggregate": 0.3439374624425767,
+          "worst": 0.28114136653482313,
+          "best": 0.3775511829995331
+        },
+        "halved": 0,
+        "grew": 0
+      }
+    },
+    "group": {
+      "2024021": {
+        "selected": 1,
+        "paired": 1,
+        "incomplete": [],
+        "winners": {
+          "srnx_xz6": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 1,
+          "bytes": 540569,
+          "encode_cpu_s": 0.45816549999983636,
+          "encode_wall_s": 0.4581867150263861,
+          "decode_cpu_s": 0.05461490000004687,
+          "decode_wall_s": 0.054599898983724415
+        },
+        "minimum": {
+          "n": 1,
+          "bytes": 539872,
+          "encode_cpu_s": 0.4566626999998107,
+          "encode_wall_s": 0.45668010599911213,
+          "decode_cpu_s": 0.07055380000008427,
+          "decode_wall_s": 0.07053418690338731
+        },
+        "raw_comparator_input": 1,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 918513,
+              "reference": 539872,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.7013532837413313,
+              "aggregate": -0.7013532837413313,
+              "worst": -0.7013532837413313,
+              "best": -0.7013532837413313
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 918513,
+              "reference": 540569,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.6991595892476261,
+              "aggregate": -0.6991595892476261,
+              "worst": -0.6991595892476261,
+              "best": -0.6991595892476261
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 918513,
+              "reference": 1347307,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.3182600550579786,
+              "aggregate": 0.3182600550579786,
+              "worst": 0.3182600550579786,
+              "best": 0.3182600550579786
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 918513,
+              "encode_cpu_s": 0.1394511999999395,
+              "encode_wall_s": 0.13943646498955786,
+              "decode_cpu_s": 0.14195900000004258,
+              "decode_wall_s": 0.14203677896875888
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 918513,
+              "encode_cpu_s": 0.1394511999999395,
+              "encode_wall_s": 0.13943646498955786,
+              "decode_cpu_s": 0.14195900000004258,
+              "decode_wall_s": 0.14203677896875888
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 660281,
+              "reference": 539872,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.22303249659178473,
+              "aggregate": -0.22303249659178473,
+              "worst": -0.22303249659178473,
+              "best": -0.22303249659178473
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 660281,
+              "reference": 540569,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.22145554036579973,
+              "aggregate": -0.22145554036579973,
+              "worst": -0.22145554036579973,
+              "best": -0.22145554036579973
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 660281,
+              "reference": 1347307,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5099253548003536,
+              "aggregate": 0.5099253548003536,
+              "worst": 0.5099253548003536,
+              "best": 0.5099253548003536
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 660281,
+              "encode_cpu_s": 0.14946420000001126,
+              "encode_wall_s": 0.14944762003142387,
+              "decode_cpu_s": 0.14487850000000435,
+              "decode_wall_s": 0.14486839401070029
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 660281,
+              "encode_cpu_s": 0.14946420000001126,
+              "encode_wall_s": 0.14944762003142387,
+              "decode_cpu_s": 0.14487850000000435,
+              "decode_wall_s": 0.14486839401070029
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 660330,
+              "reference": 539872,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.2231232588465414,
+              "aggregate": -0.2231232588465414,
+              "worst": -0.2231232588465414,
+              "best": -0.2231232588465414
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 660330,
+              "reference": 540569,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.2215461855933285,
+              "aggregate": -0.2215461855933285,
+              "worst": -0.2215461855933285,
+              "best": -0.2215461855933285
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 660330,
+              "reference": 1347307,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5098889859549457,
+              "aggregate": 0.5098889859549457,
+              "worst": 0.5098889859549457,
+              "best": 0.5098889859549457
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 660330,
+              "encode_cpu_s": 0.7074433999999883,
+              "encode_wall_s": 0.7074895810801536,
+              "decode_cpu_s": 0.5270259000000124,
+              "decode_wall_s": 0.5270282910205424,
+              "extract_cpu_s": 0.13979070000004867,
+              "extract_wall_s": 0.139758366975002,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 660330,
+              "encode_cpu_s": 0.7074433999999883,
+              "encode_wall_s": 0.7074895810801536,
+              "decode_cpu_s": 0.5270259000000124,
+              "decode_wall_s": 0.5270282910205424,
+              "extract_cpu_s": 0.13979070000004867,
+              "extract_wall_s": 0.139758366975002,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 1,
+          "bytes": 660281,
+          "reference": 918513,
+          "wins": 1,
+          "ties": 0,
+          "median": 0.28114136653482313,
+          "aggregate": 0.28114136653482313,
+          "worst": 0.28114136653482313,
+          "best": 0.28114136653482313
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "2024256": {
+        "selected": 1,
+        "paired": 1,
+        "incomplete": [],
+        "winners": {
+          "srnx_zstd19": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 1,
+          "bytes": 476936,
+          "encode_cpu_s": 0.2341365000000053,
+          "encode_wall_s": 0.2341461059404537,
+          "decode_cpu_s": 0.02734540000000152,
+          "decode_wall_s": 0.0273344530723989
+        },
+        "minimum": {
+          "n": 1,
+          "bytes": 476936,
+          "encode_cpu_s": 0.2341365000000053,
+          "encode_wall_s": 0.2341461059404537,
+          "decode_cpu_s": 0.02734540000000152,
+          "decode_wall_s": 0.0273344530723989
+        },
+        "raw_comparator_input": 1,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 476936,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.3529886609524129,
+              "aggregate": -0.3529886609524129,
+              "worst": -0.3529886609524129,
+              "best": -0.3529886609524129
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 476936,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.3529886609524129,
+              "aggregate": -0.3529886609524129,
+              "worst": -0.3529886609524129,
+              "best": -0.3529886609524129
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 645289,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.25048406336787304,
+              "aggregate": 0.25048406336787304,
+              "worst": 0.25048406336787304,
+              "best": 0.25048406336787304
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 645289,
+              "encode_cpu_s": 0.09472710000000006,
+              "encode_wall_s": 0.09471332596149296,
+              "decode_cpu_s": 0.07893039999999019,
+              "decode_wall_s": 0.0789208390051499
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 645289,
+              "encode_cpu_s": 0.09472710000000006,
+              "encode_wall_s": 0.09471332596149296,
+              "decode_cpu_s": 0.07893039999999019,
+              "decode_wall_s": 0.0789208390051499
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1299566398845967,
+              "aggregate": 0.1299566398845967,
+              "worst": 0.1299566398845967,
+              "best": 0.1299566398845967
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1299566398845967,
+              "aggregate": 0.1299566398845967,
+              "worst": 0.1299566398845967,
+              "best": 0.1299566398845967
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 414955,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5180215601301367,
+              "aggregate": 0.5180215601301367,
+              "worst": 0.5180215601301367,
+              "best": 0.5180215601301367
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 414955,
+              "encode_cpu_s": 0.08962370000000419,
+              "encode_wall_s": 0.08960539801046252,
+              "decode_cpu_s": 0.08802620000000161,
+              "decode_wall_s": 0.08801718894392252
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 414955,
+              "encode_cpu_s": 0.08962370000000419,
+              "encode_wall_s": 0.08960539801046252,
+              "decode_cpu_s": 0.08802620000000161,
+              "decode_wall_s": 0.08801718894392252
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1298539007330124,
+              "aggregate": 0.1298539007330124,
+              "worst": 0.1298539007330124,
+              "best": 0.1298539007330124
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 476936,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.1298539007330124,
+              "aggregate": 0.1298539007330124,
+              "worst": 0.1298539007330124,
+              "best": 0.1298539007330124
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 415004,
+              "reference": 860941,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5179646456609687,
+              "aggregate": 0.5179646456609687,
+              "worst": 0.5179646456609687,
+              "best": 0.5179646456609687
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 415004,
+              "encode_cpu_s": 0.41043469999999616,
+              "encode_wall_s": 0.410428280942142,
+              "decode_cpu_s": 0.3298817999999528,
+              "decode_wall_s": 0.32989633292891085,
+              "extract_cpu_s": 0.08709690000000592,
+              "extract_wall_s": 0.0870806840248406,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 415004,
+              "encode_cpu_s": 0.41043469999999616,
+              "encode_wall_s": 0.410428280942142,
+              "decode_cpu_s": 0.3298817999999528,
+              "decode_wall_s": 0.32989633292891085,
+              "extract_cpu_s": 0.08709690000000592,
+              "extract_wall_s": 0.0870806840248406,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 1,
+          "bytes": 414955,
+          "reference": 645289,
+          "wins": 1,
+          "ties": 0,
+          "median": 0.3569470423329702,
+          "aggregate": 0.3569470423329702,
+          "worst": 0.3569470423329702,
+          "best": 0.3569470423329702
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "2025086": {
+        "selected": 3,
+        "paired": 3,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 1,
+          "scan_zstd19": 1,
+          "srnx_xz6": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 3,
+          "bytes": 2377058,
+          "encode_cpu_s": 2.175842100000068,
+          "encode_wall_s": 2.2305999929085374,
+          "decode_cpu_s": 0.25387289999991935,
+          "decode_wall_s": 0.2541779048042372
+        },
+        "minimum": {
+          "n": 3,
+          "bytes": 2368157,
+          "encode_cpu_s": 3.0071084999998448,
+          "encode_wall_s": 3.1060288299340755,
+          "decode_cpu_s": 0.32065549999958876,
+          "decode_wall_s": 0.33288533391896635
+        },
+        "raw_comparator_input": 3,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 3,
+              "bytes": 3528798,
+              "reference": 2368157,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5182753210955369,
+              "aggregate": -0.49010306326818703,
+              "worst": -0.5373851201042626,
+              "best": -0.35462651130433304
+            },
+            "vs_fixed": {
+              "n": 3,
+              "bytes": 3528798,
+              "reference": 2377058,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5088939580827373,
+              "aggregate": -0.48452330569973473,
+              "worst": -0.5362373347553959,
+              "best": -0.3545659934221443
+            },
+            "vs_download": {
+              "n": 3,
+              "bytes": 3528798,
+              "reference": 5047489,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.3141577617835161,
+              "aggregate": 0.300880497213565,
+              "worst": 0.230824055819707,
+              "best": 0.31480868197254996
+            },
+            "cost_all": {
+              "n": 3,
+              "bytes": 3528798,
+              "encode_cpu_s": 0.58008859999984,
+              "encode_wall_s": 0.580068307928741,
+              "decode_cpu_s": 0.5498704000000316,
+              "decode_wall_s": 0.5499174420256168
+            },
+            "cost_paired": {
+              "n": 3,
+              "bytes": 3528798,
+              "encode_cpu_s": 0.58008859999984,
+              "encode_wall_s": 0.580068307928741,
+              "decode_cpu_s": 0.5498704000000316,
+              "decode_wall_s": 0.5499174420256168
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 3,
+              "bytes": 2299274,
+              "reference": 2368157,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.054951322503079,
+              "aggregate": 0.029087176230292163,
+              "worst": -0.063445161000382,
+              "best": 0.059158669137373124
+            },
+            "vs_fixed": {
+              "n": 3,
+              "bytes": 2299274,
+              "reference": 2377058,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.05920070118409912,
+              "aggregate": 0.032722802725049197,
+              "worst": -0.0626512110920879,
+              "best": 0.060790740812248056
+            },
+            "vs_download": {
+              "n": 3,
+              "bytes": 2299274,
+              "reference": 5047489,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.5255869203472403,
+              "aggregate": 0.5444717165307343,
+              "worst": 0.46577708840697357,
+              "best": 0.573503474674823
+            },
+            "cost_all": {
+              "n": 3,
+              "bytes": 2299274,
+              "encode_cpu_s": 0.6046991000001753,
+              "encode_wall_s": 0.6047563421307132,
+              "decode_cpu_s": 0.5264603000000534,
+              "decode_wall_s": 0.5266927119810134
+            },
+            "cost_paired": {
+              "n": 3,
+              "bytes": 2299274,
+              "encode_cpu_s": 0.6046991000001753,
+              "encode_wall_s": 0.6047563421307132,
+              "decode_cpu_s": 0.5264603000000534,
+              "decode_wall_s": 0.5266927119810134
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 3,
+              "bytes": 2299421,
+              "reference": 2368157,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.054915400856254765,
+              "aggregate": 0.029025102643110232,
+              "worst": -0.06353691511433686,
+              "best": 0.059054422912043845
+            },
+            "vs_fixed": {
+              "n": 3,
+              "bytes": 2299421,
+              "reference": 2377058,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.05909645961596555,
+              "aggregate": 0.03266096157519085,
+              "worst": -0.06274289670399581,
+              "best": 0.06075504112385533
+            },
+            "vs_download": {
+              "n": 3,
+              "bytes": 2299421,
+              "reference": 5047489,
+              "wins": 3,
+              "ties": 0,
+              "median": 0.5255459879575238,
+              "aggregate": 0.5444425931388855,
+              "worst": 0.4657178959372222,
+              "best": 0.5734872633854796
+            },
+            "cost_all": {
+              "n": 3,
+              "bytes": 2299421,
+              "encode_cpu_s": 2.4097017999999935,
+              "encode_wall_s": 2.4153141350252554,
+              "decode_cpu_s": 1.9287655000001678,
+              "decode_wall_s": 1.9351081801578403,
+              "extract_cpu_s": 0.5261657999999443,
+              "extract_wall_s": 0.5261836081044748,
+              "recipes": {
+                "gzip-classic-32k": 3
+              }
+            },
+            "cost_paired": {
+              "n": 3,
+              "bytes": 2299421,
+              "encode_cpu_s": 2.4097017999999935,
+              "encode_wall_s": 2.4153141350252554,
+              "decode_cpu_s": 1.9287655000001678,
+              "decode_wall_s": 1.9351081801578403,
+              "extract_cpu_s": 0.5261657999999443,
+              "extract_wall_s": 0.5261836081044748,
+              "recipes": {
+                "gzip-classic-32k": 3
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 3,
+          "bytes": 2299274,
+          "reference": 3528798,
+          "wins": 3,
+          "ties": 0,
+          "median": 0.3082766659480475,
+          "aggregate": 0.3484257245668355,
+          "worst": 0.3054607133321816,
+          "best": 0.3775511829995331
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "2026062": {
+        "selected": 1,
+        "paired": 1,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 1,
+          "bytes": 1356122,
+          "encode_cpu_s": 0.8536344999999983,
+          "encode_wall_s": 0.8538818820379674,
+          "decode_cpu_s": 0.1499024000000304,
+          "decode_wall_s": 0.15000842593144625
+        },
+        "minimum": {
+          "n": 1,
+          "bytes": 1351552,
+          "encode_cpu_s": 2.622151699999904,
+          "encode_wall_s": 2.6299334949580953,
+          "decode_cpu_s": 0.1754487999999128,
+          "decode_wall_s": 0.1754983658902347
+        },
+        "raw_comparator_input": 1,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 2003910,
+              "reference": 1351552,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.48267325267544275,
+              "aggregate": -0.48267325267544275,
+              "worst": -0.48267325267544275,
+              "best": -0.48267325267544275
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 2003910,
+              "reference": 1356122,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.47767678719171286,
+              "aggregate": -0.47767678719171286,
+              "worst": -0.47767678719171286,
+              "best": -0.47767678719171286
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 2003910,
+              "reference": 2991877,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.33021644940617545,
+              "aggregate": 0.33021644940617545,
+              "worst": 0.33021644940617545,
+              "best": 0.33021644940617545
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 2003910,
+              "encode_cpu_s": 0.35487710000001016,
+              "encode_wall_s": 0.3596722650108859,
+              "decode_cpu_s": 0.35895759999999655,
+              "decode_wall_s": 0.3590050609782338
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 2003910,
+              "encode_cpu_s": 0.35487710000001016,
+              "encode_wall_s": 0.3596722650108859,
+              "decode_cpu_s": 0.35895759999999655,
+              "decode_wall_s": 0.3590050609782338
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 1266533,
+              "reference": 1351552,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.06290471990718818,
+              "aggregate": 0.06290471990718818,
+              "worst": 0.06290471990718818,
+              "best": 0.06290471990718818
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 1266533,
+              "reference": 1356122,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.06606264038191254,
+              "aggregate": 0.06606264038191254,
+              "worst": 0.06606264038191254,
+              "best": 0.06606264038191254
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 1266533,
+              "reference": 2991877,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5766761133562643,
+              "aggregate": 0.5766761133562643,
+              "worst": 0.5766761133562643,
+              "best": 0.5766761133562643
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 1266533,
+              "encode_cpu_s": 0.3533613000000173,
+              "encode_wall_s": 0.3535709319403395,
+              "decode_cpu_s": 0.3361939999999777,
+              "decode_wall_s": 0.33626793697476387
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 1266533,
+              "encode_cpu_s": 0.3533613000000173,
+              "encode_wall_s": 0.3535709319403395,
+              "decode_cpu_s": 0.3361939999999777,
+              "decode_wall_s": 0.33626793697476387
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 1,
+              "bytes": 1266582,
+              "reference": 1351552,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.0628684652902737,
+              "aggregate": 0.0628684652902737,
+              "worst": 0.0628684652902737,
+              "best": 0.0628684652902737
+            },
+            "vs_fixed": {
+              "n": 1,
+              "bytes": 1266582,
+              "reference": 1356122,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.06602650793955116,
+              "aggregate": 0.06602650793955116,
+              "worst": 0.06602650793955116,
+              "best": 0.06602650793955116
+            },
+            "vs_download": {
+              "n": 1,
+              "bytes": 1266582,
+              "reference": 2991877,
+              "wins": 1,
+              "ties": 0,
+              "median": 0.5766597356776365,
+              "aggregate": 0.5766597356776365,
+              "worst": 0.5766597356776365,
+              "best": 0.5766597356776365
+            },
+            "cost_all": {
+              "n": 1,
+              "bytes": 1266582,
+              "encode_cpu_s": 1.508799099999976,
+              "encode_wall_s": 1.5090338450390846,
+              "decode_cpu_s": 1.2273264000000381,
+              "decode_wall_s": 1.22755270707421,
+              "extract_cpu_s": 0.3045220999999856,
+              "extract_wall_s": 0.304549164022319,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            },
+            "cost_paired": {
+              "n": 1,
+              "bytes": 1266582,
+              "encode_cpu_s": 1.508799099999976,
+              "encode_wall_s": 1.5090338450390846,
+              "decode_cpu_s": 1.2273264000000381,
+              "decode_wall_s": 1.22755270707421,
+              "extract_cpu_s": 0.3045220999999856,
+              "extract_wall_s": 0.304549164022319,
+              "recipes": {
+                "gzip-classic-32k": 1
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 1,
+          "bytes": 1266533,
+          "reference": 2003910,
+          "wins": 1,
+          "ties": 0,
+          "median": 0.36796912036967727,
+          "aggregate": 0.36796912036967727,
+          "worst": 0.36796912036967727,
+          "best": 0.36796912036967727
+        },
+        "halved": 0,
+        "grew": 0
+      },
+      "2026308": {
+        "selected": 2,
+        "paired": 2,
+        "incomplete": [],
+        "winners": {
+          "scan_xz6": 1,
+          "srnx_xz6": 1
+        },
+        "fixed_srnx_zstd19": {
+          "n": 2,
+          "bytes": 1222350,
+          "encode_cpu_s": 1.3518170999999604,
+          "encode_wall_s": 1.352305632084608,
+          "decode_cpu_s": 0.13915050000003748,
+          "decode_wall_s": 0.13914206495974213
+        },
+        "minimum": {
+          "n": 2,
+          "bytes": 1211348,
+          "encode_cpu_s": 1.6747335000001304,
+          "encode_wall_s": 1.674803706118837,
+          "decode_cpu_s": 0.17770079999998756,
+          "decode_wall_s": 0.17764927598182112
+        },
+        "raw_comparator_input": 2,
+        "loader_corrections": 0,
+        "profiles": {
+          "rxp": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1854783,
+              "reference": 1211348,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5340735937221279,
+              "aggregate": -0.5311727100717548,
+              "worst": -0.5567251395547881,
+              "best": -0.5114220478894679
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1854783,
+              "reference": 1222350,
+              "wins": 0,
+              "ties": 0,
+              "median": -0.5193541621588365,
+              "aggregate": -0.5173910909314027,
+              "worst": -0.5352104259685645,
+              "best": -0.5034978983491084
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1854783,
+              "reference": 2627793,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.29642744678267896,
+              "aggregate": 0.2941670063052912,
+              "worst": 0.26017606804296245,
+              "best": 0.33267882552239547
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1854783,
+              "encode_cpu_s": 0.3330823999999808,
+              "encode_wall_s": 0.33309803693555295,
+              "decode_cpu_s": 0.2905575999999712,
+              "decode_wall_s": 0.29064490215387195
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1854783,
+              "encode_cpu_s": 0.3330823999999808,
+              "encode_wall_s": 0.33309803693555295,
+              "decode_cpu_s": 0.2905575999999712,
+              "decode_wall_s": 0.29064490215387195
+            }
+          },
+          "arc": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1231565,
+              "reference": 1211348,
+              "wins": 1,
+              "ties": 0,
+              "median": -0.019697095365211657,
+              "aggregate": -0.016689671341348647,
+              "worst": -0.043180561551803796,
+              "best": 0.0037863708213804813
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1231565,
+              "reference": 1222350,
+              "wins": 1,
+              "ties": 0,
+              "median": -0.009876962801044742,
+              "aggregate": -0.007538757311735591,
+              "worst": -0.028763288758919085,
+              "best": 0.0090093631568296
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1231565,
+              "reference": 2627793,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.5325923280644981,
+              "aggregate": 0.5313310447207981,
+              "worst": 0.5123647393940783,
+              "best": 0.5528199167349178
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1231565,
+              "encode_cpu_s": 0.32124640000003524,
+              "encode_wall_s": 0.32134647213388234,
+              "decode_cpu_s": 0.299698400000068,
+              "decode_wall_s": 0.29976565192919225
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1231565,
+              "encode_cpu_s": 0.32124640000003524,
+              "encode_wall_s": 0.32134647213388234,
+              "decode_cpu_s": 0.299698400000068,
+              "decode_wall_s": 0.29976565192919225
+            }
+          },
+          "arc_delivery": {
+            "vs_minimum": {
+              "n": 2,
+              "bytes": 1231663,
+              "reference": 1211348,
+              "wins": 1,
+              "ties": 0,
+              "median": -0.01977934594737577,
+              "aggregate": -0.016770572948483838,
+              "worst": -0.04327334560355079,
+              "best": 0.0037146537087992507
+            },
+            "vs_fixed": {
+              "n": 2,
+              "bytes": 1231663,
+              "reference": 1222350,
+              "wins": 1,
+              "ties": 0,
+              "median": -0.009958384221594754,
+              "aggregate": -0.007618930748149057,
+              "worst": -0.028854790489048737,
+              "best": 0.008938022045859232
+            },
+            "vs_download": {
+              "n": 2,
+              "bytes": 1231663,
+              "reference": 2627793,
+              "wins": 2,
+              "ties": 0,
+              "median": 0.5325548888442908,
+              "aggregate": 0.5312937510679113,
+              "worst": 0.5123296346817364,
+              "best": 0.5527801430068452
+            },
+            "cost_all": {
+              "n": 2,
+              "bytes": 1231663,
+              "encode_cpu_s": 1.3536210000000892,
+              "encode_wall_s": 1.3539130609715357,
+              "decode_cpu_s": 1.0337748000000317,
+              "decode_wall_s": 1.034308601054363,
+              "extract_cpu_s": 0.25942030000001637,
+              "extract_wall_s": 0.25941253011114895,
+              "recipes": {
+                "gzip-classic-32k": 2
+              }
+            },
+            "cost_paired": {
+              "n": 2,
+              "bytes": 1231663,
+              "encode_cpu_s": 1.3536210000000892,
+              "encode_wall_s": 1.3539130609715357,
+              "decode_cpu_s": 1.0337748000000317,
+              "decode_wall_s": 1.034308601054363,
+              "extract_cpu_s": 0.25942030000001637,
+              "extract_wall_s": 0.25941253011114895,
+              "recipes": {
+                "gzip-classic-32k": 2
+              }
+            }
+          }
+        },
+        "change": {
+          "n": 2,
+          "bytes": 1231565,
+          "reference": 1854783,
+          "wins": 2,
+          "ties": 0,
+          "median": 0.3353821860821259,
+          "aggregate": 0.336005883168004,
+          "worst": 0.32988776563976746,
+          "best": 0.34087660652448426
+        },
+        "halved": 0,
+        "grew": 0
+      }
+    }
+  },
+  "exploratory_omissions": {
+    "site": {
+      "ACSA": {
+        "arc": {
+          "n": 7,
+          "bytes": 5304690,
+          "reference": 5413829,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054951322503079,
+          "aggregate": 0.020159299453307446,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5305033,
+          "reference": 5413829,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054915400856254765,
+          "aggregate": 0.020095943185497733,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "ANCM": {
+        "arc": {
+          "n": 7,
+          "bytes": 5457653,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.0024266445424533933,
+          "worst": -0.22303249659178473,
+          "best": 0.06290471990718818
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5457996,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.0023639495230151956,
+          "worst": -0.2231232588465414,
+          "best": 0.0628684652902737
+        }
+      },
+      "CAFA": {
+        "arc": {
+          "n": 7,
+          "bytes": 5191955,
+          "reference": 5264625,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.054951322503079,
+          "aggregate": 0.01380345228767481,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5192298,
+          "reference": 5264625,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.054915400856254765,
+          "aggregate": 0.01373830044874991,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "CATM": {
+        "arc": {
+          "n": 7,
+          "bytes": 4583486,
+          "reference": 4583785,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 6.522993552271758e-05,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 4583829,
+          "reference": 4583785,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": -9.59905405685476e-06,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "PAC1": {
+        "arc": {
+          "n": 7,
+          "bytes": 5430374,
+          "reference": 5477824,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.008662198712481452,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5430717,
+          "reference": 5477824,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.008599582607984484,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "SBDT": {
+        "arc": {
+          "n": 7,
+          "bytes": 4606075,
+          "reference": 4596313,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": -0.002123876246025891,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 4606418,
+          "reference": 4596313,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": -0.0021985012770018054,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "SCA1": {
+        "arc": {
+          "n": 7,
+          "bytes": 5321696,
+          "reference": 5419757,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054951322503079,
+          "aggregate": 0.01809324661603832,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5322039,
+          "reference": 5419757,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054915400856254765,
+          "aggregate": 0.018029959645792237,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "SERB": {
+        "arc": {
+          "n": 7,
+          "bytes": 5212327,
+          "reference": 5407993,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054951322503079,
+          "aggregate": 0.03618089002703961,
+          "worst": -0.063445161000382,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5212670,
+          "reference": 5407993,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054915400856254765,
+          "aggregate": 0.03611746538873109,
+          "worst": -0.06353691511433686,
+          "best": 0.1298539007330124
+        }
+      }
+    },
+    "group": {
+      "2024021": {
+        "arc": {
+          "n": 7,
+          "bytes": 5212327,
+          "reference": 5407993,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054951322503079,
+          "aggregate": 0.03618089002703961,
+          "worst": -0.063445161000382,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5212670,
+          "reference": 5407993,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.054915400856254765,
+          "aggregate": 0.03611746538873109,
+          "worst": -0.06353691511433686,
+          "best": 0.1298539007330124
+        }
+      },
+      "2024256": {
+        "arc": {
+          "n": 7,
+          "bytes": 5457653,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.0024266445424533933,
+          "worst": -0.22303249659178473,
+          "best": 0.06290471990718818
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5457996,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.0023639495230151956,
+          "worst": -0.2231232588465414,
+          "best": 0.0628684652902737
+        }
+      },
+      "2025086": {
+        "arc": {
+          "n": 5,
+          "bytes": 3573334,
+          "reference": 3579708,
+          "wins": 3,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.0017805921600309298,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 5,
+          "bytes": 3573579,
+          "reference": 3579708,
+          "wins": 3,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.0017121508234749874,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "2026062": {
+        "arc": {
+          "n": 7,
+          "bytes": 4606075,
+          "reference": 4596313,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": -0.002123876246025891,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 4606418,
+          "reference": 4596313,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": -0.0021985012770018054,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "2026308": {
+        "arc": {
+          "n": 6,
+          "bytes": 4641043,
+          "reference": 4736517,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.057054995820226065,
+          "aggregate": 0.02015700566471101,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 6,
+          "bytes": 4641337,
+          "reference": 4736517,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.05698491188414931,
+          "aggregate": 0.020094934737909735,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      }
+    },
+    "receiver": {
+      "TPS MR-2": {
+        "arc": {
+          "n": 6,
+          "bytes": 4753778,
+          "reference": 4885721,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.057054995820226065,
+          "aggregate": 0.027005840079693456,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 6,
+          "bytes": 4754072,
+          "reference": 4885721,
+          "wins": 5,
+          "ties": 0,
+          "median": 0.05698491188414931,
+          "aggregate": 0.026945664723794092,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      },
+      "TPS NET-G3": {
+        "arc": {
+          "n": 7,
+          "bytes": 5457653,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.0024266445424533933,
+          "worst": -0.22303249659178473,
+          "best": 0.06290471990718818
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5457996,
+          "reference": 5470929,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.0023639495230151956,
+          "worst": -0.2231232588465414,
+          "best": 0.0628684652902737
+        }
+      },
+      "TPS NET-G5": {
+        "arc": {
+          "n": 4,
+          "bytes": 1976019,
+          "reference": 2009121,
+          "wins": 2,
+          "ties": 0,
+          "median": 0.007989053792784664,
+          "aggregate": 0.016475861832114642,
+          "worst": -0.063445161000382,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 4,
+          "bytes": 1976215,
+          "reference": 2009121,
+          "wins": 2,
+          "ties": 0,
+          "median": 0.007890538654246528,
+          "aggregate": 0.01637830673214804,
+          "worst": -0.06353691511433686,
+          "best": 0.1298539007330124
+        }
+      },
+      "TPS ODYSSEY_E": {
+        "arc": {
+          "n": 7,
+          "bytes": 5430374,
+          "reference": 5477824,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037863708213804813,
+          "aggregate": 0.008662198712481452,
+          "worst": -0.22303249659178473,
+          "best": 0.1299566398845967
+        },
+        "arc_delivery": {
+          "n": 7,
+          "bytes": 5430717,
+          "reference": 5477824,
+          "wins": 4,
+          "ties": 0,
+          "median": 0.0037146537087992507,
+          "aggregate": 0.008599582607984484,
+          "worst": -0.2231232588465414,
+          "best": 0.1298539007330124
+        }
+      }
+    }
+  },
+  "literals": {
+    "RIBE-7": {
+      "text_already_at_least_download": false,
+      "published_bytes": 1828202,
+      "text_bytes": 939327,
+      "delivery_bytes": 1828290
+    },
+    "SALS-22": {
+      "text_already_at_least_download": false,
+      "published_bytes": 2534764,
+      "text_bytes": 1106667,
+      "delivery_bytes": 2534852
+    },
+    "CASO-28": {
+      "text_already_at_least_download": false,
+      "published_bytes": 2266270,
+      "text_bytes": 1029758,
+      "delivery_bytes": 2266358
+    },
+    "CNAR-38": {
+      "text_already_at_least_download": false,
+      "published_bytes": 1596690,
+      "text_bytes": 725133,
+      "delivery_bytes": 1596778
+    },
+    "CBRN-47": {
+      "text_already_at_least_download": false,
+      "published_bytes": 2222419,
+      "text_bytes": 1000925,
+      "delivery_bytes": 2222507
+    },
+    "LUAR-48": {
+      "text_already_at_least_download": false,
+      "published_bytes": 2545614,
+      "text_bytes": 1285229,
+      "delivery_bytes": 2545702
+    }
+  },
+  "legacy_hashes": 49,
+  "elapsed_cpu_s": 2200.7347159000005,
+  "record_wall_s": 2209.0532549846685
+}
