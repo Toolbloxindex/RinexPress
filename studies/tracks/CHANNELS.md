@@ -9,3 +9,16 @@ The [frozen prefix counts](prefixes.json) suggest a potential difficulty for the
 This check uses the [Compact RINEX reset syntax](https://www.gsi.go.jp/common/000045517.pdf#page=8) in a single epoch. It cannot characterize all subsequent arcs. An assigned order describes how values are stored. It does not imply a particular physical process, receiver behavior, observation quality or compression gain.
 
 With the 49 original files in the local cache, run `python tools/track_channels.py --check`. The two [synthetic tests](../../tests/test_track_channels.py) check missing signals, trailing control fields, line endings, continuation records, mismatched totals and incomplete schemas.
+
+## What the initial declarations show
+
+The [49 channel records](channels.json) reproduce all 49 sets of locked order counts. Every lower-order reset at the eight new mixed sites is for Doppler. At the nine repeated Spanish mixed station-days every signal-strength observation is first order, with code and Doppler second order. This distinction is visible without running a compressor.
+
+| First-epoch group | Station files | C | L | D | S | Share at order one |
+|---|---:|---|---|---|---|---:|
+| New mixed, ISPRA | 8 | 3 | 3 | 1 or 2 | none | 0–1.71% |
+| Repeated mixed, ERGNSS | 9 | 2 | 3 | 2 | 1 | 25.90–26.16% |
+| New ordinary TPS NET-G5, RGAPA | 2 | 3 | 3 | 3 | none | 0% |
+| Repeated ordinary SPAB, LEICA GR50 | 2 | 3 | 3 | none | 3 | 0% |
+
+The two ordinary TPS NET-G5 records are SALS and CBRN. The same receiver label occurs in both mixed groups. The name SPAB also persists when the receiver field and reset pattern change. A station list or hardware label alone would therefore be a poor substitute for reading the order declarations.
