@@ -1,0 +1,1903 @@
+{
+  "loader_build": {
+    "loader_lf_sha256": "10165df248d221e250e32ef670ea21395f8e1584b14b4e96d56a26d9fcfb2115",
+    "patched_loader_sha256": "ad4eb30c7ce79352cad3afba66a159e4463d075ef287585ce1a61ee867055f89",
+    "binaries": {
+      "rnx2srnx": "0d84fe6c2391aa5c66d5eb74a9c608b0ce49370be149a5efbe06f43643b42a37",
+      "srnx2rnx": "7e5439c8994e7b1fd79251e55ca380afafc563bc7af47d6decf69d8f848c5c8e",
+      "rnxcmp": "ca889114d1640dac34824f1bd5ee3232d3c035909a2efb4a3ce1fb5c0dead4b7"
+    }
+  },
+  "normalization": [
+    {
+      "id": 17,
+      "site": "GOP7",
+      "cohort": "BKG-daily",
+      "source_sha256": "27306029030d348483dc9e87c9817b96a4f48b9ba675fc26463dc9517e78b681",
+      "cause": "satellite_id",
+      "example": "R 8",
+      "status": 1,
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 102794,
+        "normalized": 29280,
+        "original_rinex_sha256": "c30dd2129232f45c47d1cfd6554af2715a1ac1ae3e03be80b8766a14e8750dd3",
+        "normalized_rinex_sha256": "3f9b2c00d2dc4bab12688e32321bf92e3eae9241288e6735c82bab0d473b0823",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.7402544749202207,
+        "cpu_s": 0.7256704
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.381119942991063,
+            "cpu_s": 0.3739330999999999
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1021889,
+          "decode": {
+            "wall_s": 0.10706704598851502,
+            "cpu_s": 0.10035320000000025
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 1.4432340590283275,
+            "cpu_s": 1.4368422000000005
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1021889,
+          "decode": {
+            "wall_s": 0.09683459298685193,
+            "cpu_s": 0.09273259999999972
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 1004868,
+          "encode": {
+            "wall_s": 0.3444809560896829,
+            "cpu_s": 0.3444931000000002
+          },
+          "decode": {
+            "wall_s": 0.03310076904017478,
+            "cpu_s": 0.033112499999999656
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 1019759,
+          "encode": {
+            "wall_s": 0.03487987699918449,
+            "cpu_s": 0.034896900000000564
+          },
+          "decode": {
+            "wall_s": 0.0011015050113201141,
+            "cpu_s": 0.0011102000000002832
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 1002974,
+          "encode": {
+            "wall_s": 0.22402244294062257,
+            "cpu_s": 0.22403429999999958
+          },
+          "decode": {
+            "wall_s": 0.0013500070199370384,
+            "cpu_s": 0.0013592999999998412
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 1004010,
+          "encode": {
+            "wall_s": 0.16972886491566896,
+            "cpu_s": 0.1697166000000001
+          },
+          "decode": {
+            "wall_s": 0.004707824089564383,
+            "cpu_s": 0.004719399999999929
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 39,
+      "site": "JPRE",
+      "cohort": "BKG-daily",
+      "source_sha256": "ffb4b24ee4bd3ae84872530165e9224c93c5f06fba938419a7a81465f3184be2",
+      "cause": "satellite_id",
+      "example": "R 6",
+      "status": 1,
+      "conversion": {
+        "epochs": 2870,
+        "events": 0,
+        "satellite_lines": 93978,
+        "normalized": 29343,
+        "original_rinex_sha256": "18cd9ecaf7eea87b63570919bd03e42cc168cbc1d7615da390ab586a7cb11f60",
+        "normalized_rinex_sha256": "0775db861b4642b8882576a7b53c8977e72aa17a774420d99f1ac328f7652c9a",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.44528587104287,
+        "cpu_s": 0.437680799999999
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.29232469003181905,
+            "cpu_s": 0.28485239999999923
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 855894,
+          "decode": {
+            "wall_s": 0.08366302598733455,
+            "cpu_s": 0.07858959999999993
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 1.0964690929977223,
+            "cpu_s": 1.0910979000000003
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 855894,
+          "decode": {
+            "wall_s": 0.07646958995610476,
+            "cpu_s": 0.07231779999999954
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 837852,
+          "encode": {
+            "wall_s": 0.2569723119959235,
+            "cpu_s": 0.25672110000000004
+          },
+          "decode": {
+            "wall_s": 0.029366850038059056,
+            "cpu_s": 0.029382499999999645
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 838937,
+          "encode": {
+            "wall_s": 0.028199944063089788,
+            "cpu_s": 0.028265700000000393
+          },
+          "decode": {
+            "wall_s": 0.0008680039318278432,
+            "cpu_s": 0.0008765999999997831
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 836232,
+          "encode": {
+            "wall_s": 0.18505124503280967,
+            "cpu_s": 0.18505289999999963
+          },
+          "decode": {
+            "wall_s": 0.0010990049922838807,
+            "cpu_s": 0.001107499999999817
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 836411,
+          "encode": {
+            "wall_s": 0.0900070599745959,
+            "cpu_s": 0.09001919999999952
+          },
+          "decode": {
+            "wall_s": 0.003925220109522343,
+            "cpu_s": 0.0039343999999994494
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 41,
+      "site": "LCK4",
+      "cohort": "BKG-daily",
+      "source_sha256": "20ca24273e5ab1e447e641149989a885d97a29c302e574fe1db0d55aef9a5c8e",
+      "cause": "satellite_id",
+      "example": "J 3",
+      "status": 1,
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 171887,
+        "normalized": 53992,
+        "original_rinex_sha256": "0b42b1f20b5759269c028d0d8d33910e187c2a1c722bf745a6b50280acb5a5c0",
+        "normalized_rinex_sha256": "a45504fffb82f198bad4359cceebcc52f353dc082e3ad0a97c0ba7b6ac044b63",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 1.0076114470139146,
+        "cpu_s": 1.0003952000000007
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.577693750965409,
+            "cpu_s": 0.5720512000000006
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1770449,
+          "decode": {
+            "wall_s": 0.18171462789177895,
+            "cpu_s": 0.17786779999999958
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 2.975964599987492,
+            "cpu_s": 2.9684635000000004
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1770449,
+          "decode": {
+            "wall_s": 0.2681082700146362,
+            "cpu_s": 0.25949180000000105
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 1742160,
+          "encode": {
+            "wall_s": 0.8297091419808567,
+            "cpu_s": 0.8297191000000002
+          },
+          "decode": {
+            "wall_s": 0.0584787999978289,
+            "cpu_s": 0.05849459999999951
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 1759087,
+          "encode": {
+            "wall_s": 0.06965015700552613,
+            "cpu_s": 0.06966649999999852
+          },
+          "decode": {
+            "wall_s": 0.002539312932640314,
+            "cpu_s": 0.0025506000000010687
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 1738700,
+          "encode": {
+            "wall_s": 0.6312272290233523,
+            "cpu_s": 0.6312293000000011
+          },
+          "decode": {
+            "wall_s": 0.005545827909372747,
+            "cpu_s": 0.005559300000001599
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 1742717,
+          "encode": {
+            "wall_s": 0.43570512905716896,
+            "cpu_s": 0.4357210000000009
+          },
+          "decode": {
+            "wall_s": 0.013994871056638658,
+            "cpu_s": 0.014005999999998409
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 42,
+      "site": "MSSA",
+      "cohort": "BKG-daily",
+      "source_sha256": "0e047e58d4d69395946a36605cce5e7c98856eb61ce77d43c0ca64c3219d9938",
+      "cause": "satellite_id",
+      "example": "R 3",
+      "status": 1,
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 104644,
+        "normalized": 41123,
+        "original_rinex_sha256": "aa4e1e25d9e8945a31b405068bbb991c340b8d3fce25eb5c3e2c84cfc1d3031e",
+        "normalized_rinex_sha256": "f44fd3b9134e5e47d14b095f69dee435769d5a067d4aa80feb16269abc085346",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 1.0367101030424237,
+        "cpu_s": 1.0185017999999992
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.6047196929575875,
+            "cpu_s": 0.5772726999999982
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1021655,
+          "decode": {
+            "wall_s": 0.2138327939901501,
+            "cpu_s": 0.18615080000000006
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 2.0536794039653614,
+            "cpu_s": 2.046198000000004
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1021657,
+          "decode": {
+            "wall_s": 0.13272037892602384,
+            "cpu_s": 0.12594610000000017
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 1001140,
+          "encode": {
+            "wall_s": 0.5926840309984982,
+            "cpu_s": 0.592691300000002
+          },
+          "decode": {
+            "wall_s": 0.04247661796398461,
+            "cpu_s": 0.04155739999999852
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 1008464,
+          "encode": {
+            "wall_s": 0.06062550994101912,
+            "cpu_s": 0.06065410000000071
+          },
+          "decode": {
+            "wall_s": 0.0024679130874574184,
+            "cpu_s": 0.002492300000000114
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 1000034,
+          "encode": {
+            "wall_s": 0.540465127909556,
+            "cpu_s": 0.5403471999999994
+          },
+          "decode": {
+            "wall_s": 0.0035603169817477465,
+            "cpu_s": 0.003576100000000082
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 999676,
+          "encode": {
+            "wall_s": 0.24431792192626745,
+            "cpu_s": 0.24433529999999948
+          },
+          "decode": {
+            "wall_s": 0.005336225964128971,
+            "cpu_s": 0.005347099999998051
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 46,
+      "site": "DRDN",
+      "cohort": "BKG-daily",
+      "source_sha256": "0f702d42e5d122632321bc09918b64f18422320e852e2e945f3d8d755c878051",
+      "cause": "satellite_id",
+      "example": "I 9",
+      "status": 1,
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 120772,
+        "normalized": 43732,
+        "original_rinex_sha256": "8dc98f3c9015f6699e9125136fea15e8e77f129679bc94b2be191a32453a60a2",
+        "normalized_rinex_sha256": "45d485a543d46062a11d42f1f854adc6164abc4b8d289d4af2b033712f7e947d",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.984553421032615,
+        "cpu_s": 0.9626376999999948
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.5281779400538653,
+            "cpu_s": 0.5210714000000038
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1224929,
+          "decode": {
+            "wall_s": 0.17714928602799773,
+            "cpu_s": 0.16540900000000036
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 1.8668891320703551,
+            "cpu_s": 1.8550587999999983
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1224929,
+          "decode": {
+            "wall_s": 0.12810374097898602,
+            "cpu_s": 0.1228864999999999
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 1207040,
+          "encode": {
+            "wall_s": 0.44945924601051956,
+            "cpu_s": 0.4494749999999996
+          },
+          "decode": {
+            "wall_s": 0.03594137902837247,
+            "cpu_s": 0.0359513999999983
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 1222143,
+          "encode": {
+            "wall_s": 0.03323846694547683,
+            "cpu_s": 0.03325129999999987
+          },
+          "decode": {
+            "wall_s": 0.0010903050424531102,
+            "cpu_s": 0.0010977000000025328
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 1204138,
+          "encode": {
+            "wall_s": 0.2681528399698436,
+            "cpu_s": 0.26815290000000047
+          },
+          "decode": {
+            "wall_s": 0.002464212942868471,
+            "cpu_s": 0.0024775999999988585
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 1207300,
+          "encode": {
+            "wall_s": 0.18432322097942233,
+            "cpu_s": 0.18434019999999762
+          },
+          "decode": {
+            "wall_s": 0.006661333027295768,
+            "cpu_s": 0.006673900000002675
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 48,
+      "site": "DUBI",
+      "cohort": "BKG-daily",
+      "source_sha256": "cf3e5e8eab999e4b8c4179cb8b5a856e4981433eb5da05359630e18b36e6c5da",
+      "cause": "other",
+      "example": null,
+      "status": 1,
+      "conversion": {
+        "epochs": 2880,
+        "events": 0,
+        "satellite_lines": 115107,
+        "normalized": 0,
+        "original_rinex_sha256": "cc6d529a09922d9a18000b680557f09cb77c83c3344981e5ac03cf72ced5500a",
+        "normalized_rinex_sha256": "cc6d529a09922d9a18000b680557f09cb77c83c3344981e5ac03cf72ced5500a",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.7749572730390355,
+        "cpu_s": 0.7623490999999909
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.010575653053820133,
+            "cpu_s": 0.004661499999997432
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 109
+          },
+          "verified": false
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.013031264999881387,
+            "cpu_s": 0.005777599999998273
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 109
+          },
+          "verified": false
+        }
+      },
+      "pairable": false
+    },
+    {
+      "id": 130,
+      "site": "GOPE",
+      "cohort": "BKG-1Hz",
+      "source_sha256": "8831540003c55cf08457d54419fc036773cad112d91ca82acca5ddbd702dfc55",
+      "cause": "satellite_id",
+      "example": "R 5",
+      "status": 1,
+      "conversion": {
+        "epochs": 900,
+        "events": 0,
+        "satellite_lines": 40973,
+        "normalized": 9000,
+        "original_rinex_sha256": "12de7b9bb93145b0ef32a98434e63eb4cb7846a1f5ac120dfd764e14d2e35223",
+        "normalized_rinex_sha256": "5932f3ffda2d2284fbb42ed6565fc7c4be4e3993f3c3b893abc2372b48a8085d",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.24019217502791435,
+        "cpu_s": 0.23090090000000174
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.1570091680623591,
+            "cpu_s": 0.15088389999999308
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 376568,
+          "decode": {
+            "wall_s": 0.0454112229635939,
+            "cpu_s": 0.040570600000005896
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.5865015690214932,
+            "cpu_s": 0.5762429999999945
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 376568,
+          "decode": {
+            "wall_s": 0.05522637104149908,
+            "cpu_s": 0.05043870000000439
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 363468,
+          "encode": {
+            "wall_s": 0.10303720401134342,
+            "cpu_s": 0.10305059999999955
+          },
+          "decode": {
+            "wall_s": 0.010178549913689494,
+            "cpu_s": 0.01018760000000185
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 363844,
+          "encode": {
+            "wall_s": 0.005186525988392532,
+            "cpu_s": 0.005197299999998961
+          },
+          "decode": {
+            "wall_s": 0.0003488019574433565,
+            "cpu_s": 0.0003527999999981546
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 362799,
+          "encode": {
+            "wall_s": 0.08389331097714603,
+            "cpu_s": 0.08390200000000192
+          },
+          "decode": {
+            "wall_s": 0.00032390106935054064,
+            "cpu_s": 0.0003276999999997088
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 362964,
+          "encode": {
+            "wall_s": 0.11585946707054973,
+            "cpu_s": 0.115869
+          },
+          "decode": {
+            "wall_s": 0.0036082169972360134,
+            "cpu_s": 0.003723000000000809
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "id": 149,
+      "site": "SIN1",
+      "cohort": "BKG-1Hz",
+      "source_sha256": "a90cc880fd1c20a1f65a390a19c0ea046d3b8481d98b1052195e352c5748a1a6",
+      "cause": "other",
+      "example": null,
+      "status": 1,
+      "conversion": {
+        "epochs": 900,
+        "events": 0,
+        "satellite_lines": 44263,
+        "normalized": 0,
+        "original_rinex_sha256": "eef61f50a23d53dbe888abb73a53c39dbeccb9fc8c40cdba3a479f9428a2284b",
+        "normalized_rinex_sha256": "eef61f50a23d53dbe888abb73a53c39dbeccb9fc8c40cdba3a479f9428a2284b",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.28698690398596227,
+        "cpu_s": 0.277270699999999
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.010229449952021241,
+            "cpu_s": 0.0035880999999982066
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 109
+          },
+          "verified": false
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.008532741921953857,
+            "cpu_s": 0.003046400000002336
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 109
+          },
+          "verified": false
+        }
+      },
+      "pairable": false
+    },
+    {
+      "id": 153,
+      "site": "UCAL",
+      "cohort": "BKG-1Hz",
+      "source_sha256": "61be1a0dfdb6261a58d337fd6616c113a4f1cc29f2aa87836804f5b19309fcad",
+      "cause": "other",
+      "example": null,
+      "status": 1,
+      "conversion": {
+        "epochs": 900,
+        "events": 0,
+        "satellite_lines": 31873,
+        "normalized": 0,
+        "original_rinex_sha256": "03cd667349144fed93e4e45fb80a804fc3a208eea7b2c3dad753c6de571b12ad",
+        "normalized_rinex_sha256": "03cd667349144fed93e4e45fb80a804fc3a208eea7b2c3dad753c6de571b12ad",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.21197483700234443,
+        "cpu_s": 0.20158109999999851
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.008143340004608035,
+            "cpu_s": 0.0029453999999979885
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 81
+          },
+          "verified": false
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.006366331013850868,
+            "cpu_s": 0.002152199999997606
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 81
+          },
+          "verified": false
+        }
+      },
+      "pairable": false
+    },
+    {
+      "id": 155,
+      "site": "CUUT",
+      "cohort": "BKG-1Hz",
+      "source_sha256": "bed9e500a37c8b882a761ccf79cbce64e3227bce66f7c3322c9d88d17a7d5a39",
+      "cause": "other",
+      "example": null,
+      "status": 1,
+      "conversion": {
+        "epochs": 900,
+        "events": 0,
+        "satellite_lines": 39599,
+        "normalized": 0,
+        "original_rinex_sha256": "ee890b5c70b4069999485948273d399a38cc4dc19467272a891f75433adf7f3a",
+        "normalized_rinex_sha256": "ee890b5c70b4069999485948273d399a38cc4dc19467272a891f75433adf7f3a",
+        "diagnostic_bytes": 0
+      },
+      "conversion_time": {
+        "wall_s": 0.2071138130268082,
+        "cpu_s": 0.19850990000000124
+      },
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.007516435929574072,
+            "cpu_s": 0.002675700000001058
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 91
+          },
+          "verified": false
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.007220134953968227,
+            "cpu_s": 0.002495999999997167
+          },
+          "encoder": {
+            "status": 1,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 91
+          },
+          "verified": false
+        }
+      },
+      "pairable": false
+    }
+  ],
+  "loader": [
+    {
+      "site": "M0SE",
+      "id": 0,
+      "cohort": "BKG-daily",
+      "counts": {
+        "G": 20,
+        "R": 16,
+        "E": 20,
+        "C": 24,
+        "S": 4
+      },
+      "originally_paired": true,
+      "input_sha256": "17b8c25995f8a1260e6e019d7ebb6ba02fe6bd1e9daee39811fe5a218ab8e968",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.8524161110399291,
+            "cpu_s": 0.8456362000000031
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 2177808,
+          "decode": {
+            "wall_s": 0.19491846300661564,
+            "cpu_s": 0.19051170000000184
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 2.8540730790700763,
+            "cpu_s": 2.8478995000000005
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 2177804,
+          "decode": {
+            "wall_s": 0.2170654690125957,
+            "cpu_s": 0.21204839999999692
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "SUTH",
+      "id": 40,
+      "cohort": "BKG-daily",
+      "counts": {
+        "G": 17,
+        "E": 15,
+        "R": 15,
+        "C": 15
+      },
+      "originally_paired": true,
+      "input_sha256": "8658fdec20b5b0449d63ad9121902b1b0c8488a3cde75773f896957c8fcdebbe",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.723840398946777,
+            "cpu_s": 0.7173367999999982
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 2130460,
+          "decode": {
+            "wall_s": 0.17141632293350995,
+            "cpu_s": 0.1673726000000002
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 2.3527285719756037,
+            "cpu_s": 2.345847299999999
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 2130456,
+          "decode": {
+            "wall_s": 0.1485720999771729,
+            "cpu_s": 0.14381249999999923
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "DUBI",
+      "id": 48,
+      "cohort": "BKG-daily",
+      "counts": {
+        "C": 10,
+        "E": 13,
+        "G": 10,
+        "J": 16,
+        "R": 10
+      },
+      "originally_paired": false,
+      "input_sha256": "cf3e5e8eab999e4b8c4179cb8b5a856e4981433eb5da05359630e18b36e6c5da",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.6319092040648684,
+            "cpu_s": 0.6236922000000007
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1328553,
+          "decode": {
+            "wall_s": 0.14123796101193875,
+            "cpu_s": 0.13005560000000216
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 2.3105303910560906,
+            "cpu_s": 2.2954142999999974
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1328555,
+          "decode": {
+            "wall_s": 0.17517198692075908,
+            "cpu_s": 0.15861259999999788
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 1297508,
+          "encode": {
+            "wall_s": 0.532569395028986,
+            "cpu_s": 0.5325600000000001
+          },
+          "decode": {
+            "wall_s": 0.04475572693627328,
+            "cpu_s": 0.044765600000001626
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 1312821,
+          "encode": {
+            "wall_s": 0.03578388097230345,
+            "cpu_s": 0.03579650000000001
+          },
+          "decode": {
+            "wall_s": 0.001029305043630302,
+            "cpu_s": 0.0010387999999998954
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 1294875,
+          "encode": {
+            "wall_s": 0.3503116730134934,
+            "cpu_s": 0.3503235999999994
+          },
+          "decode": {
+            "wall_s": 0.0025932129938155413,
+            "cpu_s": 0.0026210999999989326
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 1298332,
+          "encode": {
+            "wall_s": 0.19070446491241455,
+            "cpu_s": 0.19072019999999767
+          },
+          "decode": {
+            "wall_s": 0.005842329002916813,
+            "cpu_s": 0.005852499999999594
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "LICC",
+      "id": 79,
+      "cohort": "BKG-daily",
+      "counts": {
+        "G": 11,
+        "R": 7,
+        "C": 21,
+        "E": 15,
+        "S": 6
+      },
+      "originally_paired": true,
+      "input_sha256": "48edd6112ae1b798c5268acbfb2125145fda8f1c52ce1c76e4edc9d7e5878e61",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.47818422003183514,
+            "cpu_s": 0.4717917000000007
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1222262,
+          "decode": {
+            "wall_s": 0.142257219995372,
+            "cpu_s": 0.1378600999999975
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 1.7162317839683965,
+            "cpu_s": 1.7096413000000013
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 1222262,
+          "decode": {
+            "wall_s": 0.1571200949838385,
+            "cpu_s": 0.15242619999999718
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "SIN1",
+      "id": 149,
+      "cohort": "BKG-1Hz",
+      "counts": {
+        "C": 7,
+        "E": 13,
+        "G": 13,
+        "J": 13,
+        "R": 13
+      },
+      "originally_paired": false,
+      "input_sha256": "a90cc880fd1c20a1f65a390a19c0ea046d3b8481d98b1052195e352c5748a1a6",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.16012184403371066,
+            "cpu_s": 0.1529831000000037
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 561498,
+          "decode": {
+            "wall_s": 0.04294582596048713,
+            "cpu_s": 0.03870500000000021
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.5680950951064005,
+            "cpu_s": 0.5592211999999961
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 561419,
+          "decode": {
+            "wall_s": 0.04748324991669506,
+            "cpu_s": 0.04256939999999787
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 537236,
+          "encode": {
+            "wall_s": 0.20026845496613532,
+            "cpu_s": 0.2002758
+          },
+          "decode": {
+            "wall_s": 0.016866187914274633,
+            "cpu_s": 0.016876099999997507
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 540786,
+          "encode": {
+            "wall_s": 0.02881985204294324,
+            "cpu_s": 0.028846600000001388
+          },
+          "decode": {
+            "wall_s": 0.0007850039983168244,
+            "cpu_s": 0.0007909999999995421
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 538235,
+          "encode": {
+            "wall_s": 0.16855688800569624,
+            "cpu_s": 0.16856510000000213
+          },
+          "decode": {
+            "wall_s": 0.0005921040428802371,
+            "cpu_s": 0.0005977000000001453
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 539440,
+          "encode": {
+            "wall_s": 0.08554655103944242,
+            "cpu_s": 0.08555799999999891
+          },
+          "decode": {
+            "wall_s": 0.0028799150604754686,
+            "cpu_s": 0.0028946000000047434
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "UCAL",
+      "id": 153,
+      "cohort": "BKG-1Hz",
+      "counts": {
+        "C": 7,
+        "E": 16,
+        "G": 14,
+        "J": 13,
+        "R": 14
+      },
+      "originally_paired": false,
+      "input_sha256": "61be1a0dfdb6261a58d337fd6616c113a4f1cc29f2aa87836804f5b19309fcad",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.12442425603512675,
+            "cpu_s": 0.11729710000000182
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 408838,
+          "decode": {
+            "wall_s": 0.040561213972978294,
+            "cpu_s": 0.03540709999999336
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.41776390094310045,
+            "cpu_s": 0.41147089999999764
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 408838,
+          "decode": {
+            "wall_s": 0.03791159891989082,
+            "cpu_s": 0.03373820000000194
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 389428,
+          "encode": {
+            "wall_s": 0.11985253193415701,
+            "cpu_s": 0.11986559999999713
+          },
+          "decode": {
+            "wall_s": 0.012259165057912469,
+            "cpu_s": 0.012267899999997667
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 391950,
+          "encode": {
+            "wall_s": 0.01450987602584064,
+            "cpu_s": 0.014520600000011541
+          },
+          "decode": {
+            "wall_s": 0.0004977029748260975,
+            "cpu_s": 0.0005019000000032747
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 389934,
+          "encode": {
+            "wall_s": 0.10043282900005579,
+            "cpu_s": 0.10033779999999126
+          },
+          "decode": {
+            "wall_s": 0.0013162069953978062,
+            "cpu_s": 0.0013311000000015838
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 390954,
+          "encode": {
+            "wall_s": 0.08800966397393495,
+            "cpu_s": 0.08802239999999983
+          },
+          "decode": {
+            "wall_s": 0.001979210996069014,
+            "cpu_s": 0.001991099999997914
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    },
+    {
+      "site": "CUUT",
+      "id": 155,
+      "cohort": "BKG-1Hz",
+      "counts": {
+        "C": 4,
+        "E": 13,
+        "G": 13,
+        "J": 10,
+        "R": 13
+      },
+      "originally_paired": false,
+      "input_sha256": "bed9e500a37c8b882a761ccf79cbce64e3227bce66f7c3322c9d88d17a7d5a39",
+      "methods": {
+        "srnx": {
+          "encode": {
+            "wall_s": 0.12587896396871656,
+            "cpu_s": 0.11966329999999914
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 443150,
+          "decode": {
+            "wall_s": 0.033288175938650966,
+            "cpu_s": 0.0292256999999978
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan": {
+          "encode": {
+            "wall_s": 0.4425760329468176,
+            "cpu_s": 0.4358087000000026
+          },
+          "encoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "verified": true,
+          "size": 443150,
+          "decode": {
+            "wall_s": 0.03274947206955403,
+            "cpu_s": 0.028670899999994504
+          },
+          "decoder": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          },
+          "compare_restored": {
+            "status": 0,
+            "warnings": 0,
+            "stdout_bytes": 0,
+            "stderr_bytes": 0
+          }
+        },
+        "scan_xz6": {
+          "size": 422332,
+          "encode": {
+            "wall_s": 0.12012643297202885,
+            "cpu_s": 0.1201389000000006
+          },
+          "decode": {
+            "wall_s": 0.012248864979483187,
+            "cpu_s": 0.01227250000000879
+          },
+          "verified": true
+        },
+        "scan_zstd9": {
+          "size": 424763,
+          "encode": {
+            "wall_s": 0.020644408999942243,
+            "cpu_s": 0.02065709999999399
+          },
+          "decode": {
+            "wall_s": 0.0007373039843514562,
+            "cpu_s": 0.0007443000000080247
+          },
+          "verified": true
+        },
+        "scan_zstd19": {
+          "size": 422870,
+          "encode": {
+            "wall_s": 0.09519930207170546,
+            "cpu_s": 0.09520940000000166
+          },
+          "decode": {
+            "wall_s": 0.00043200200889259577,
+            "cpu_s": 0.00043589999999937845
+          },
+          "verified": true
+        },
+        "scan_brotli9": {
+          "size": 423969,
+          "encode": {
+            "wall_s": 0.06476764101535082,
+            "cpu_s": 0.06477900000000147
+          },
+          "decode": {
+            "wall_s": 0.0025712139904499054,
+            "cpu_s": 0.0025799000000006345
+          },
+          "verified": true
+        }
+      },
+      "pairable": true
+    }
+  ]
+}
