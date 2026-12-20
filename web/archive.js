@@ -84,6 +84,9 @@ async function makeCodec(wasm, getGoWriter) {
     if (equalBytes(body.subarray(-4), new Uint8Array([0, 0, 255, 255]))) {
       if (equalBytes(source, gzip(header, await goBody(raw), raw))) return [2, 0];
     }
+    if (equalBytes(body.subarray(-6), new Uint8Array([0, 0, 255, 255, 3, 0]))) {
+      if (equalBytes(source, gzip(header, await goBody(raw, 6), raw))) return [6, 5];
+    }
     if (equalBytes(header.subarray(4, 8), new Uint8Array([0, 9, 110, 136]))) {
       if (equalBytes(source, gzip(header, await goBody(raw, 4), raw))) return [4, 5];
     }
@@ -95,6 +98,9 @@ async function makeCodec(wasm, getGoWriter) {
         trial = native.deflate(raw, level);
       }
       if (equalBytes(source, gzip(header, trial, raw))) return [3, level];
+    }
+    if (header[9] === 255 && equalBytes(header.subarray(4, 8), new Uint8Array(4))) {
+      if (equalBytes(source, gzip(header, await goBody(raw, 7), raw))) return [7, 5];
     }
     let legacy = native.deflate(raw.subarray(0, 262144), 6, true);
     if (raw.length > 262144) {
@@ -151,9 +157,9 @@ async function makeCodec(wasm, getGoWriter) {
     const v = dataView(x), kind = x[4], level = x[5];
     const n = v.getUint16(6, true), size = Number(v.getBigUint64(8, true));
     const m = Number(v.getBigUint64(16, true));
-    requireTrue(kind <= 5 && size <= LIMIT && n + m <= size && HEADER + n + m === x.length &&
+    requireTrue(kind <= 7 && size <= LIMIT && n + m <= size && HEADER + n + m === x.length &&
       (kind !== 0 || m === size) && ((kind <= 1) === (n === 0)), "Invalid RXP1 header or lengths.");
-    requireTrue([[0], [0], [0], [1, 6, 9], [5], [6]][kind].includes(level), "Invalid gzip level.");
+    requireTrue([[0], [0], [0], [1, 6, 9], [5], [6], [5], [5]][kind].includes(level), "Invalid gzip level.");
     const check = await digest(concatBytes(x.subarray(0, 56), x.subarray(HEADER)));
     requireTrue(equalBytes(check, x.subarray(56, HEADER)), "Archive checksum mismatch. No data will be released.");
     const header = x.subarray(HEADER, HEADER + n);

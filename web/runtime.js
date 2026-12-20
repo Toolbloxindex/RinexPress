@@ -3,7 +3,7 @@
 "use strict";
 
 const LIMIT = 48 * 1024 * 1024;
-const RECIPE = ["stored", "compact-rinex", "gzip-go-1.26.12", "gzip-zlib", "gzip-go-1.27.5", "gzip-classic-32k"];
+const RECIPE = ["stored", "compact-rinex", "gzip-go-1.26.12", "gzip-zlib", "gzip-go-1.27.5", "gzip-classic-32k", "gzip-parallel-1m", "gzip-kp-1.20.4"];
 const MAGIC = new Uint8Array([82, 88, 80, 49]); // RXP1
 const ARC = new Uint8Array([65, 82, 67, 49]); // ARC1
 const HEADER = 88;
@@ -127,7 +127,8 @@ async function nativeEngine(wasm) {
 }
 
 async function startGo(wasm, kind = 2) {
-  const key = kind === 4 ? "gzip127" : "gzip126";
+  const key = ({ 2: "gzip126", 4: "gzip127", 6: "gzipParallel", 7: "gzipK20" })[kind];
+  requireTrue(!!key, "Unknown Go writer.");
   const runtime = new Go();
   const { instance } = await WebAssembly.instantiate(wasm, runtime.importObject);
   const started = runtime.run(instance);

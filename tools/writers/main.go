@@ -1,3 +1,5 @@
+//go:build !js
+
 // Command writers tests candidate DEFLATE streams on known gzip payloads.
 // Set one block worker to make memory use and CPU comparisons predictable.
 package main

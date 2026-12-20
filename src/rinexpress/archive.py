@@ -14,6 +14,7 @@ from . import core
 
 # Stored bytes are a valid result when a gzip encoder cannot be reproduced.
 STORED, CRX, GO_GZIP, ZLIB_GZIP, GO_GZIP27, CLASSIC_GZIP = 0, 1, 2, 3, 4, 5
+PARALLEL_GZIP, KP20_GZIP = 6, 7
 NAMES = {
     STORED: "stored",
     CRX: "compact-rinex",
@@ -21,12 +22,16 @@ NAMES = {
     ZLIB_GZIP: "gzip-zlib",
     GO_GZIP27: "gzip-go-1.27.5",
     CLASSIC_GZIP: "gzip-classic-32k",
+    PARALLEL_GZIP: "gzip-parallel-1m",
+    KP20_GZIP: "gzip-kp-1.20.4",
 }
 MAGIC = b"RXP1"
 HEAD = struct.Struct("<4sBBHQQ32s32s")
 HELPER = core.FILE / ("_regzip.exe" if os.name == "nt" else "_regzip")
 HELPER27 = core.FILE / ("_regzip27.exe" if os.name == "nt" else "_regzip27")
 CLASSIC = core.FILE / ("_classic.dll" if os.name == "nt" else "_classic.so")
+PARALLEL = core.FILE / ("_parallel.exe" if os.name == "nt" else "_parallel")
+KP20 = core.FILE / ("_kp20.exe" if os.name == "nt" else "_kp20")
 MAX_FILE = core.MAX
 MAX_ARCHIVE = MAX_FILE + HEAD.size
 GZIP_MAGIC = b"\x1f\x8b"
@@ -124,6 +129,33 @@ def _go_body(raw: bytes, level: int = 0) -> bytes:
     return r.stdout[10:-8]
 
 
+def _historical(raw: bytes, kind: int) -> bytes:
+    if kind == PARALLEL_GZIP:
+        program, name = PARALLEL, "pgzip"
+    elif kind == KP20_GZIP:
+        program, name = KP20, "gzip"
+    else:
+        raise ArchiveError("Invalid historical writer")
+    if not program.is_file():
+        raise ArchiveError(
+            "Run tools/build_writers.py or request just the verified payload."
+        )
+    try:
+        stream = subprocess.run(
+            [str(program), name, "-1", "1048576"],
+            input=raw,
+            capture_output=True,
+            check=True,
+            timeout=240,
+            env=dict(os.environ, GOMAXPROCS="1"),
+        ).stdout
+    except (OSError, subprocess.SubprocessError) as exc:
+        raise ArchiveError("Pinned historical writer failed") from exc
+    if len(stream) < 20 or not stream.startswith(b"\x1f\x8b\x08\x00"):
+        raise ArchiveError("Invalid historical writer output")
+    return stream[10:-8]
+
+
 def _gzip(header: bytes, body: bytes, raw: bytes) -> bytes:
     return header + body + struct.pack("<II", zlib.crc32(raw), len(raw))
 
@@ -137,7 +169,13 @@ def _recipe(source: bytes, raw: bytes, header: bytes):
         and _gzip(header, _go_body(raw), raw) == source
     ):
         return GO_GZIP, 0
-    # This timestamp occurs in one archive family. It is a cheap hint only.
+    if (
+        body.endswith(b"\0\0\xff\xff\x03\0")
+        and PARALLEL.is_file()
+        and _gzip(header, _historical(raw, PARALLEL_GZIP), raw) == source
+    ):
+        return PARALLEL_GZIP, 5
+    # This timestamp occurs in more than one archive family. It is a cheap hint only.
     # A different stream with the same timestamp must pass the full byte test.
     if (
         header[4:8] == b"\x00\x09\x6e\x88"
@@ -156,6 +194,13 @@ def _recipe(source: bytes, raw: bytes, header: bytes):
             trial = _deflate(raw, level)
         if _gzip(header, trial, raw) == source:
             return ZLIB_GZIP, level
+    if (
+        header[4:8] == bytes(4)
+        and header[9] == 255
+        and KP20.is_file()
+        and _gzip(header, _historical(raw, KP20_GZIP), raw) == source
+    ):
+        return KP20_GZIP, 5
     if CLASSIC.is_file():
         short = raw[:262144]
         trial = _classic(short, 6)
@@ -232,7 +277,13 @@ def _parse(blob: bytes) -> Record:
         raise ArchiveError("Inconsistent lengths")
     if (kind == STORED and m != size) or ((kind in (STORED, CRX)) != (n == 0)):
         raise ArchiveError("Wrong header for recipe")
-    levels = {ZLIB_GZIP: (1, 6, 9), GO_GZIP27: (5,), CLASSIC_GZIP: (6,)}.get(kind, (0,))
+    levels = {
+        ZLIB_GZIP: (1, 6, 9),
+        GO_GZIP27: (5,),
+        CLASSIC_GZIP: (6,),
+        PARALLEL_GZIP: (5,),
+        KP20_GZIP: (5,),
+    }.get(kind, (0,))
     if level not in levels:
         raise ArchiveError("Unsupported compression level")
     if core.digest(blob[: HEAD.size - 32] + blob[HEAD.size :]) != check:
@@ -277,6 +328,8 @@ def decode(blob: bytes, *, payload_only=False) -> bytes:
                 body = _deflate(raw, r.level)
             elif r.kind == CLASSIC_GZIP:
                 body = _classic(raw, r.level)
+            elif r.kind in (PARALLEL_GZIP, KP20_GZIP):
+                body = _historical(raw, r.kind)
             else:
                 body = _go_body(raw, r.level)
             result = _gzip(r.header, body, raw)

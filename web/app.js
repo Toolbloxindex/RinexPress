@@ -25,7 +25,7 @@ const contents = (id, value) => { $(id).textContent = value; };
 const max = 48*1024*1024;
 const state = { file: null, worker: null, output: null, profile: null, example: false, token: 0 };
 const workerUrl = URL.createObjectURL(new Blob([$("workerSource").textContent],{type:"text/javascript"}));
-const programName = ["Literal copy", "CRX text", "Go 1.26.12", "zlib", "Go 1.27.5", "Classic gzip"];
+const programName = ["Literal copy", "CRX text", "Go 1.26.12", "zlib", "Go 1.27.5", "Classic gzip", "Parallel gzip", "Klauspost 1.20.4"];
 
 function buttonText(id, text) { $(id).querySelector("span").textContent = text; }
 function wait(title, info, error=false) {

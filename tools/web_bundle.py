@@ -29,8 +29,14 @@ def notice():
     items = []
     for label, p in [
         ("Go 1.26.12 and Go 1.27.5", OUT / "COPYING-go.txt"),
+        ("klauspost/compress 1.17.11", OUT / "COPYING-compress@v1.17.11.txt"),
+        ("klauspost/compress 1.20.4", OUT / "COPYING-compress@v1.20.4.txt"),
+        ("klauspost/pgzip 1.2.6", OUT / "COPYING-pgzip@v1.2.6.txt"),
         ("Zstandard 1.5.7", OUT / ZSTD / "LICENSE"),
-        ("zlib 1.3.2 modified by RinexPress for the optional classic 32K-token writer", OUT / ZLIB / "LICENSE"),
+        (
+            "zlib 1.3.2 modified by RinexPress for the optional classic 32K-token writer",
+            OUT / ZLIB / "LICENSE",
+        ),
     ]:
         items.append(label + "\n" + read(p).strip())
     return "\n\n".join(items)
@@ -54,6 +60,8 @@ def worker():
         js.replace("@@ENGINE@@", asset("engine.wasm"))
         .replace("@@DEFLATE@@", asset("deflate.wasm"))
         .replace("@@DEFLATE27@@", asset("deflate27.wasm"))
+        .replace("@@PARALLEL@@", asset("parallel.wasm"))
+        .replace("@@KP20@@", asset("kp20.wasm"))
     )
 
 

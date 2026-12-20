@@ -31,3 +31,5 @@ dist/
 .vscode/
 .pytest_cache/
 .ruff_cache/
+_parallel
+_kp20
