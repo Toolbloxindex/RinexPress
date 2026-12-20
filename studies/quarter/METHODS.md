@@ -1,0 +1,47 @@
+# Two fresh French dates and a 128 KiB writer
+
+Can a compatible pair of computers send a completed high-rate observation file over a bottleneck in time to make the exact original available within five minutes of its last observation? The [earlier calculation](../window/) missed its 95% service target. The [writer diagnosis](../gzip128/) reproduced the 64 literal gzip streams on its last date from their exact CRX bytes. Neither supplies independent confirmation. The new [protocol](plan.json) asks separately whether the new writer transfers and whether delivery meets the deadline.
+
+## Fixed inputs
+
+The [IGN RGP servers](https://rgp.ign.fr/DONNEES/serveurs.php) offer public station records. The [general product description](https://rgp.ign.fr/DONNEES/type.php) describes hourly one-second observation data. The evidence for these specific quarter-hour products is the earlier [directory inventory](../relay/inventory.json), the exact [preassigned URLs](selection.json) ending in `15M_01S_MO.crx.gz`, the downloaded identities and the epoch checks. No station agreement, publishing delay or five-minute commitment by IGN is inferred.
+
+The lock at `7744fb2` precedes access to either new date. [Selection](../../tools/quarter_select.py) takes every unexposed station in the already recorded day 351 listing after excluding 1,639 previously probed codes. Day 352 and day 353 of 2026, 18 and 19 December, were distinct from all 188 prior dates. The exact filenames were fixed in `97248d3`. There were no new directory queries.
+
+| Stratum | Codes | Hours per day | Days | Assigned quarters |
+|---|---:|---|---:|---:|
+| Unseen | 11 | 04–09 on day 352, 13–18 on day 353 | 2 | 528 |
+| Repeated | 8 | 10 and 22 on both dates | 2 | 128 |
+
+The [acquisition ledger](acquisition.json) counts response bodies under an 850,000,000-byte limit. A maximum of two fetches ran concurrently. One attempt per object returned 655 valid gzip members and one HTTP 404 at EBN2 on day 353 at 10:45. This repeated-site assignment counts as a miss for every route. The 386,951,764 bytes charged include 236 bytes for the HTTP error. The [input manifest](inputs.json) was frozen in `872cb46`. Each admitted original and each inflated CRX digest was new against 1,454 earlier files and every other admitted entry. The independent panel has all 528 files. The repeated panel has 127.
+
+Filename source R denotes a receiver product and S a product derived from a stream, following the [RINEX 3.05 naming conventions](https://files.igs.org/pub/data/format/rinex305.pdf). Seven new codes are S and four are R. The TRIMBLE ALLOY label spans all seven S codes and two R codes. The remaining two R codes report TRIMBLE NETR9. An S product generated only at a central server might be unavailable at the field end of a proposed link. Replaying a historical published file under a deadline does not show that the station actually had it in time.
+
+## Compatibility
+
+The experimental pack option `--gzip128` or `archive.encode(source, gzip128=True)` preserves the old default and mode 129. Recipe 8 requires an updated receiver, even to extract CRX. Older receivers reject it. Install trusted compatible software at both ends before using this option. Keep the original file and check recovery. Never load software obtained with a data packet.
+
+The [Python encoder](../../src/rinexpress/archive.py) tries this writer only after existing gzip recipes have failed. It recreates 128 KiB slices at zlib level 6 with the preceding 32 KiB dictionary. It closes the nonfinal blocks on byte boundaries, following the layout in [pigz 2.8](https://github.com/madler/pigz/blob/v2.8/pigz.c#L1692-L1723). The Python implementation finishes a copy of the zlib state and infers the earlier residue from the terminal empty fixed block. The independent [WebAssembly bridge](../../web/engine.c) uses [zlib’s pending-bit API](https://www.zlib.net/manual.html) directly. The [fixed-block specification](https://www.rfc-editor.org/rfc/rfc1951#section-3.2.6) explains the ten-bit alignment step. The writer identity is established by complete byte equality, irrespective of how a publisher made the stream. An unreproducible stream stays literal.
+
+The [new package](receiver.json) and the [actual previous package](../relay/host.json) differ in the CLI and archive module only. The scorer extracts two installations of each independently, verifying the pinned ZIP and every member first. On every file it checks the new default against the previous sender and requires that an opt-in archive either reproduce those bytes or use recipe 8 in place of a literal. For a recipe 8 archive the old decoder must reject it. The exact and CRX-only archives must each reconstruct the appropriate target and return verified text. There is no cost credit for discarding an original wrapper.
+
+[Development controls](controls/) cover the first known literal per day 351 station, a classic file on each earlier date and the four earlier exceptions. Windows produced legacy exact, opt-in exact and text archives. Linux and Node/WebAssembly restored and regenerated all 57. All eight designated day 351 files became valid smaller recipe 8 archives, the seven classics remained identical and all four other exceptions stayed literal. These records are outside the confirmation. The required physical checks on the new sample use the first acquired quarter per station and date, adding the first new-writer file per stratum and date unless already included.
+
+## What the five minutes means
+
+[IGS station guidance, section 5.1.1](https://igs.git-pages.gfz-potsdam.de/igs-cors-guidelines/en/data/recording/) encourages prompt availability of high-rate observation and navigation files where applicable. The interval starts at the last recorded observation. This is a feasibility calculation for making an observation file available over **one** bottleneck, assuming preinstalled software, one station per link, no backlog and no competing traffic. It does not measure station acquisition, time of file creation, actual publication, navigation-file delivery, field throughput or delays to additional data centres. It says nothing about real-time streams. A positive service result would justify the next paired-file test.
+
+The [clock](../../tools/window_epochs.py) uses CRX2RNX 4.1.0, flags zero and one with satellite rows, and timestamps in the same time system as the labels. It checks bounds and strict increase using integer tenths of a microsecond. The age at scheduled close is 900 seconds minus the last qualifying offset. Missing or invalid observations count as misses. The 900-epoch check reports the presence of the expected grid, which cannot establish measurement quality.
+
+The [reference field study](https://gi.copernicus.org/articles/15/75/2026/) describes a theoretical 22 kb/s IP uplink on a satellite terminal. That deployment actually used another transport and notes power and volume limits. As in the previous trial, 16.5 **decimal** kb/s is a scenario at 75% of that ceiling. The rate is a chosen application throughput. No modem was tested.
+
+- Direct delivery receives the entire source with no processing or custom framing charge.
+- For both exact archive routes, add 1,024 bytes of framing per quarter. Charge five times the measured single-core sender CPU for encoding and independent verification plus the measured receiver CPU for restoring the original. The fivefold factor is a hypothetical slower sender. The text route additionally charges five times the sender gunzip CPU. It supplies unwrapped CRX only.
+- Each route also pays for the file age and 15 seconds of other processing or link delay. Transfer and processing are serialized. Finishing in at most 300 seconds counts as success. The remaining seconds measure the budget for extra acquisition, link or availability delay. A negative budget measures lateness.
+- The [model](../../tools/quarter_model.py) reports frequencies at 5.5, 11, 16.5, 22, 44 and 128 kb/s, another 60 or 120 seconds of delay, alternative sender factors and wall-time sensitivity. Its 95% required rate is the smallest observed threshold covering at least 95% of assigned quarters, including impossible rates at the end. Such a rate need not exist.
+
+## Decision
+
+The [analysis](../../tools/quarter_analysis.py) resamples 11 whole station records of 48 quarters each, preserving both days together, 10,000 times with replacement and seed 20261224. The 2.5th and 97.5th percentiles are descriptive station-cluster intervals. The two dates cannot establish seasonal or provider-to-provider generality. An equivalent separate summary resamples the eight repeated codes in 16-quarter groups. It cannot change the primary decision.
+
+Fresh coverage requires 480 acquisitions, nine codes with at least 44 quarters each and 225 on each date. The repeated panel requires 112 acquisitions at seven or more codes. The five-minute service must reach 95% of all 528 fresh assignments, improve on direct by at least 20 percentage points with a positive lower interval bound, and save at least 40% of original bytes on acquired files. The writer effect also needs 48 or more legacy literals across at least three new codes, at least 90% converted to smaller archives, fewer total bytes than legacy, and no change to earlier successful matches. Only passing both and every compatibility and physical check can advance the broad confirmation. The previous five-minute miss remains on record.
