@@ -1,0 +1,263 @@
+{
+  "wall_s": 121.7944792,
+  "cpu_s": 120.312,
+  "wasm": "75fb5095b5de9525f2f761e558f67d4ec8a622c89f257d8d3cdb213a2ac6fbec",
+  "rows": [
+    {
+      "site": "HKZU",
+      "recipe": "gzip-classic-32k",
+      "sha256": "de6ba48b5ce31567404836f7c9270065a731b272297b74548b3c9a96c3b18af1",
+      "bytes": 2684319,
+      "original": 5375515,
+      "verified": true
+    },
+    {
+      "site": "WSRT",
+      "recipe": "gzip-classic-32k",
+      "sha256": "19d712ac8a6504195aba93c1e819bbe7b88d9f7b4ba2c3f82d4b80803f102011",
+      "bytes": 2441337,
+      "original": 4698147,
+      "verified": true
+    },
+    {
+      "site": "BRD2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "9d3d6638557e0768954fee9e45a25e98ab9131aac3083c9abb1c5c6f560e63fd",
+      "bytes": 1446634,
+      "original": 3346348,
+      "verified": true
+    },
+    {
+      "site": "HHO2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "10a0cf3ba3d81bf68b457a8b1e511b801bb843f4e332222b5e9fae9d946cc823",
+      "bytes": 2160751,
+      "original": 4850831,
+      "verified": true
+    },
+    {
+      "site": "SEUS",
+      "recipe": "gzip-classic-32k",
+      "sha256": "799c9e626f963bd379a50bf720709b3286de9c6c5c0d29b221db2fb23d020ec7",
+      "bytes": 2096780,
+      "original": 5226276,
+      "verified": true
+    },
+    {
+      "site": "AMST",
+      "recipe": "gzip-classic-32k",
+      "sha256": "c5e983335373d374b4a21441c74fc667bba985088552c6ac523e32363cfe632e",
+      "bytes": 1929222,
+      "original": 4506745,
+      "verified": true
+    },
+    {
+      "site": "KOS1",
+      "recipe": "gzip-classic-32k",
+      "sha256": "409bf821c568a08cf5846b99379168c4d099e407cc8f9146150be1058aad9959",
+      "bytes": 3060581,
+      "original": 6535131,
+      "verified": true
+    },
+    {
+      "site": "HOOG",
+      "recipe": "gzip-classic-32k",
+      "sha256": "9a2c6faac6bb65d5fe86d97ad31f220d1cfb5c7fac1c413308d0ba607ddd7ed4",
+      "bytes": 2018452,
+      "original": 4729515,
+      "verified": true
+    },
+    {
+      "site": "TAPL",
+      "recipe": "gzip-classic-32k",
+      "sha256": "1421b8df93c8396405232be3f9a589779373ae4c1fa95f981e8b24a1418b6e82",
+      "bytes": 1986333,
+      "original": 4540230,
+      "verified": true
+    },
+    {
+      "site": "AUA2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "97341b30d4a07a5d10f3de49296fb4a2868b8b46712b6c5a54a85333d3b80097",
+      "bytes": 1066018,
+      "original": 2239602,
+      "verified": true
+    },
+    {
+      "site": "LWRD",
+      "recipe": "gzip-classic-32k",
+      "sha256": "a81de35568fb9e86e1f1258c14a73008a33f515c4bbbff7bfe00a7a5d10e126d",
+      "bytes": 1931139,
+      "original": 4555997,
+      "verified": true
+    },
+    {
+      "site": "UTR2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "efb31997a5624a432677737a8898418198f7450b1278a5d6568469def98d4166",
+      "bytes": 1594608,
+      "original": 3673365,
+      "verified": true
+    },
+    {
+      "site": "BOXM",
+      "recipe": "gzip-classic-32k",
+      "sha256": "b10e401cf8d6937b94a7bfc8e6969f19d1899192b8fa62f5120ee468bfadd9cf",
+      "bytes": 2182081,
+      "original": 4765093,
+      "verified": true
+    },
+    {
+      "site": "OLDE",
+      "recipe": "gzip-classic-32k",
+      "sha256": "dd203b36298d80e495d3eca49383a05b9434976d5933d54d29d2486586159a1d",
+      "bytes": 1879155,
+      "original": 4359747,
+      "verified": true
+    },
+    {
+      "site": "EHVN",
+      "recipe": "gzip-classic-32k",
+      "sha256": "74185a2a9df93d45bada63e04e7936fdb2299ae8773cf6ee43231909fe41e9ce",
+      "bytes": 2038501,
+      "original": 4680016,
+      "verified": true
+    },
+    {
+      "site": "RIL2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "cc1996e767af6560d68811ff1f85d00fa18bb5574191537a091e4c539bcbfc8b",
+      "bytes": 2116253,
+      "original": 4704608,
+      "verified": true
+    },
+    {
+      "site": "CBW1",
+      "recipe": "gzip-classic-32k",
+      "sha256": "a7ae9c36a40a0ae730177039ac717a00dd7d55e633ab2147964bcff4380bfb35",
+      "bytes": 2108870,
+      "original": 4907800,
+      "verified": true
+    },
+    {
+      "site": "ROE2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "1ea98f60dc66d7c8b6acfd92d6a78966bb6602ac83d37655f368ced920020978",
+      "bytes": 1401683,
+      "original": 3197363,
+      "verified": true
+    },
+    {
+      "site": "APEL",
+      "recipe": "gzip-classic-32k",
+      "sha256": "8f3331409174836e15a5c27e47031d9c4bdae5e76e93ddfe7ca3b0e5e989b659",
+      "bytes": 2215637,
+      "original": 5053316,
+      "verified": true
+    },
+    {
+      "site": "WIL2",
+      "recipe": "gzip-classic-32k",
+      "sha256": "2aa75df5940dcf66dd27844eeb43e4abcfa382cea8e08befa2076ab5f12d3053",
+      "bytes": 1978191,
+      "original": 4574411,
+      "verified": true
+    },
+    {
+      "site": "LITH",
+      "recipe": "gzip-classic-32k",
+      "sha256": "abf8ba2ec39268cd4edecfbcdf00c275074667dafa0ff6dad3ef858b3171a92e",
+      "bytes": 2069920,
+      "original": 4702344,
+      "verified": true
+    },
+    {
+      "site": "AUA1",
+      "recipe": "gzip-classic-32k",
+      "sha256": "c121e81f0ff24328df4c8436f410c0a30cec35ef76b1e5398f5770980e5f126e",
+      "bytes": 1077685,
+      "original": 2259616,
+      "verified": true
+    },
+    {
+      "site": "HARL",
+      "recipe": "gzip-classic-32k",
+      "sha256": "44de0c971d3d211e7c0076bab16f9b6042839a27bcc89dfa917d5c8759e9b105",
+      "bytes": 2172195,
+      "original": 4786417,
+      "verified": true
+    },
+    {
+      "site": "HKWA",
+      "recipe": "gzip-classic-32k",
+      "sha256": "49eb71c2c51ba533574c077088bf8167d7d5c4ad7dce3556673109d3cc6a2d44",
+      "bytes": 2379718,
+      "original": 4795499,
+      "verified": true
+    },
+    {
+      "site": "PUYV",
+      "recipe": "gzip-classic-32k",
+      "sha256": "69a8be89c03778cedd41017de2782d9b46cf4e3ca8e0bf263156ccc503345ed9",
+      "bytes": 64434,
+      "original": 143537,
+      "verified": true
+    },
+    {
+      "site": "MLVL",
+      "recipe": "gzip-classic-32k",
+      "sha256": "7fab223190b10da7b52332b00638ba5611ee3fd648f419be291cb4a4f32f23a4",
+      "bytes": 63818,
+      "original": 143683,
+      "verified": true
+    },
+    {
+      "site": "BRMF",
+      "recipe": "gzip-classic-32k",
+      "sha256": "b2145352251b86a077e7575583fb2b13fc89cd7dc1c78af252463474ca33573b",
+      "bytes": 81131,
+      "original": 183437,
+      "verified": true
+    },
+    {
+      "site": "AUTN",
+      "recipe": "gzip-classic-32k",
+      "sha256": "05f63ed086bfc6ee749c095b11ff7735ee724d7c573aa9170e6f4924f4874401",
+      "bytes": 74420,
+      "original": 162823,
+      "verified": true
+    },
+    {
+      "site": "EGLT",
+      "recipe": "gzip-classic-32k",
+      "sha256": "ef5861e809253a6d0a8422532680c9a2ff6339b6a7849278b77e96f588f2a849",
+      "bytes": 61008,
+      "original": 137476,
+      "verified": true
+    },
+    {
+      "site": "AXPV",
+      "recipe": "gzip-classic-32k",
+      "sha256": "d433e6728d7671cc9d6e9375f624b0f32a18d9791d00460274a70a2841669529",
+      "bytes": 72840,
+      "original": 161142,
+      "verified": true
+    },
+    {
+      "site": "KOUG",
+      "recipe": "gzip-classic-32k",
+      "sha256": "a9e5e9b97dbd17f1870689ab25f4a1447526c0cc937b86b5a4ec7a555d4e9598",
+      "bytes": 104976,
+      "original": 221084,
+      "verified": true
+    },
+    {
+      "site": "IGNP",
+      "recipe": "stored",
+      "sha256": "7cc7bf197a4373880d540111e197da010c0041f967adfcdba9368597836a6a99",
+      "bytes": 206773,
+      "original": 206685,
+      "verified": true
+    }
+  ]
+}

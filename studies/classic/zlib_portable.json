@@ -1,0 +1,232 @@
+{
+  "verified_streams": 32,
+  "original_matches": 30,
+  "cpu_s": 35.7810359,
+  "wall_s": 36.29542963998392,
+  "checks": [
+    {
+      "site": "HKZU",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "04f74881b44e49914cb6ff0e76fec7b94890f4358198880a33fa1391881447d3"
+    },
+    {
+      "site": "WSRT",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "8e4d213a7120806d6eeed489d102c606eaf4e6b46833d2eea53997f2681afa59"
+    },
+    {
+      "site": "BRD2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "02f01dfa4114a3cc08b10bdee41f771850c177b55905e5ddc4faedd301d56310"
+    },
+    {
+      "site": "HHO2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "8771f4c59ea6ffc40be0c98517d322a4a68f5f0b2ddbb6eedebca55d1e129a1f"
+    },
+    {
+      "site": "SEUS",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "80775aab8158142a274fd65e640c20e14e215a918760dccc433c72116d5cd60d"
+    },
+    {
+      "site": "AMST",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "c62c2422b3b52bca3433768ea67afc8351c436759bc63877f04c7756b29d7aff"
+    },
+    {
+      "site": "KOS1",
+      "match": false,
+      "delta": 781,
+      "first_difference": 0,
+      "candidate_sha256": "26060b716e0b64dcd738178f4c9c031d33e552ed8ef6168268cc0ea0a82685d4"
+    },
+    {
+      "site": "HOOG",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "a9cf71a82b53d4a009008499f011b030edfcb790d0f524acd532ac1dfe4f2649"
+    },
+    {
+      "site": "TAPL",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "c81eaa735c750f4bc6a31940135d6183085d6e4fa04f509084cbf82f2bb7e7c6"
+    },
+    {
+      "site": "AUA2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "879c803786d3ef0e9419e3a098a33b3f2967b3d9ef574212c4cf1dad94c4a287"
+    },
+    {
+      "site": "LWRD",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "10becb4dae69d6593f62cf1c67c25388f9f46a873a566589ac111520f55c210b"
+    },
+    {
+      "site": "UTR2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "4091680847e1f2e0160e83d1b821d9ade10036db482e61a19e65b09038208c85"
+    },
+    {
+      "site": "BOXM",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "e65f8bf2015ab33dcdd05368add1cf020791520c22085d9ce9cbde5641999196"
+    },
+    {
+      "site": "OLDE",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "3803bc375ab14750e19378f751496f39ba210dc01034fbf09592ad42d4a40784"
+    },
+    {
+      "site": "EHVN",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "d8837a62c21750ebb0f98e7dbb7e5220663fdb451fb2badb703004d008406446"
+    },
+    {
+      "site": "RIL2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "c3272069bb896e0b193764a825594e284f2d39e322f004eb520615cc27b5294b"
+    },
+    {
+      "site": "CBW1",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "1df735b49e8114b96cfc14b94a8ca11bc48630cd8a09e7d030a17dae021f67c6"
+    },
+    {
+      "site": "ROE2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "017914dfda1bfcb7475727ea8d1c671ff64e13435e81bcaf6c116ca8261c8612"
+    },
+    {
+      "site": "APEL",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "47ed99de5408624bbd094191a54527f8dbf1c3da5acd3ea9f6a43e811ccb0785"
+    },
+    {
+      "site": "WIL2",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "e1371db586f0a0ed0fbdbbba632acbc6bfa9edec521d13b9757c069e3e0d43be"
+    },
+    {
+      "site": "LITH",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "6ae499f92cd336d5f0c330edd9530a9076cef82345b6a58e4a975855df2188f5"
+    },
+    {
+      "site": "AUA1",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "31aa83f6007a5b6632c0feda484a105eacc259d72947ec788df58e1048a4f259"
+    },
+    {
+      "site": "HARL",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "d6dede75beac6faba232242afd55fdfb28d855ad9b4710f81fafeab8cc757f4a"
+    },
+    {
+      "site": "HKWA",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "a9b96d1990607cffc44d21b611231e6142a89c428c96fadf2ef795d59fdd3f2a"
+    },
+    {
+      "site": "PUYV",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "30c6dceeab2e872a7daac8b5c2b23bd77a5e2eb2031c652860cf6cfef1b543ad"
+    },
+    {
+      "site": "MLVL",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "5df52c568a89bc6b80963eed0f7ea9d4c8ed75bb28f7866088aa0e960314e230"
+    },
+    {
+      "site": "BRMF",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "4bec791e096953bad2d7ed1bc7a26d510eee40db0f6f62f3aca74599350543dd"
+    },
+    {
+      "site": "AUTN",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "f1840c8b224c2c40544116f1c8b3557fb8cb90182745ca0e1be173456b60923d"
+    },
+    {
+      "site": "EGLT",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "22cc9a4d1fcca06b280e6fe93178bea5533f7a28d2a1743ae8bd52cf4e86bca8"
+    },
+    {
+      "site": "AXPV",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "215aedc1e4ef302cd010a8dae0dc6b9e3b67950503d2c86a65009c6ea750d350"
+    },
+    {
+      "site": "KOUG",
+      "match": true,
+      "delta": 0,
+      "first_difference": null,
+      "candidate_sha256": "099a183a8e57ba569f8b438254166cd7451cc22987163163eadeb43c80671c06"
+    },
+    {
+      "site": "IGNP",
+      "match": false,
+      "delta": -21081,
+      "first_difference": 2,
+      "candidate_sha256": "d1166996a8ca4344c83602042863aaa0215749c696369ce1bf3ae27b03effa63"
+    }
+  ]
+}

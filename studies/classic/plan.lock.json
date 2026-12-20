@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T19:02:36+00:00",
+  "sha256": "24013ebea6008008714f95e1b78e77c471fa84bd1780d74afbdfd1af628dcd38",
+  "snapshot": {
+    "run": "legacy-gzip",
+    "created_utc": "2026-12-20T19:02:36+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "Can small reproducible writer recipes eliminate stored fallbacks outside the original BKG daily sample without a deflate side stream?",
+    "user_and_decision": "Archive owner managing legacy gzip downloads at different data centers. Decide if an additional writer is worth packaging and validating on new archives.",
+    "closest_work_and_urls": "GNU gzip https://www.gnu.org/software/gzip/ , zlib https://zlib.net/manual.html , existing reversible recompression approaches https://github.com/microsoft/preflate-rs and https://github.com/google/archive-patcher .",
+    "novel_difference": "First identify the minimum number of additional writer recipes needed to reverse a whole file. Keep the original header verbatim. Compare native GNU, tuned zlib settings and both fixed Go recipes. This probes utility only. Reversible gzip as a concept has public prior art.",
+    "data_version_access_and_rights": "Known v0.2 legacy test failures only. 24 NSGI, 8 IGN, 28 high-rate BKG. Hash check against published studies/transfer/inputs.json before any tests. Do not look at the 192 file outcomes.",
+    "ground_truth_and_limitations": "Require the entire published gzip stream reproduced with the original header plus generated body and trailer. No filename or header alone sufficient. Compression estimate uses mode 127 size already verified, 88 bytes charged even on literal. No speed claim.",
+    "independent_unit_and_split": "60 distinct already tested stations. Count separately by provider and report unmatched examples. Use comparison on unseen stations for any further conclusion.",
+    "baselines_and_budget": "Run both existing Go settings and zlib defaults, plus GNU gzip -n levels 6 and 1 and zlib 15-bit window with memLevel 9, 8, 7 and levels 1 to 9, full input if initial 1024 compressed bytes agree on first 256 KiB. Stop at first exact reproduction per source in specified priority. Determine if one mode per source suffix group covers the large majority.",
+    "primary_metric_and_minimum_effect": "Pass only if >=80% of 32 NSGI and IGN combined can be restored using <=2 additional settings across the two providers, and their aggregate projected delivery saving >=25%. BKG 1Hz descriptive only. No fallback counts as a success.",
+    "stop_condition": "STOP simple recipes if the NSGI and IGN coverage or size gate fails. Separate side-stream reconstruction would need its own study. No implied expansion of the current deployment scope.",
+    "negative_control": "Mutated gzip trailer must always be rejected even on a matching payload. Missing writer always falls back. Check two Go helpers built with pinned versions against direct retry.",
+    "cost_ceiling_and_time_limit": "0 CU. Up to 30 minutes on one CPU. Only public archives from cache.",
+    "command": "python3 -m methods.legacy_gzip"
+  }
+}

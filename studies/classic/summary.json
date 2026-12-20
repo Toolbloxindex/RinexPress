@@ -1,0 +1,711 @@
+{
+  "pass": true,
+  "gzip": "gzip 1.14",
+  "zlib": "1.3.1",
+  "cpu_s": 99.01499589999999,
+  "wall_s": 106.13659330504015,
+  "cohorts": {
+    "NSGI-daily": {
+      "recipes": {
+        "gzip-6": 24
+      },
+      "covered2": 24,
+      "n": 24,
+      "source": 107063932,
+      "two_mode_volume": 48036063,
+      "gain": 0.5513329082664365
+    },
+    "IGN-hourly": {
+      "recipes": {
+        "gzip-6": 7
+      },
+      "covered2": 7,
+      "n": 8,
+      "source": 1359867,
+      "two_mode_volume": 729400,
+      "gain": 0.46362401617216975
+    },
+    "BKG-1Hz": {
+      "recipes": {
+        "go27-5": 28
+      },
+      "covered2": 28,
+      "n": 28,
+      "source": 30895369,
+      "two_mode_volume": 14061745,
+      "gain": 0.5448591340663386
+    },
+    "NSGI+IGN": {
+      "recipes": {
+        "gzip-6": 31
+      },
+      "covered2": 31,
+      "n": 32,
+      "source": 108423799,
+      "two_mode_volume": 48765463,
+      "gain": 0.5502328506308841
+    }
+  },
+  "records": [
+    {
+      "site": "HKZU",
+      "id": 96,
+      "cohort": "NSGI-daily",
+      "original": 5375515,
+      "stored": 5375603,
+      "projected": 2684319,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "WSRT",
+      "id": 97,
+      "cohort": "NSGI-daily",
+      "original": 4698147,
+      "stored": 4698235,
+      "projected": 2441337,
+      "recipe": "gzip-6",
+      "header_length": 49,
+      "match": true
+    },
+    {
+      "site": "BRD2",
+      "id": 98,
+      "cohort": "NSGI-daily",
+      "original": 3346348,
+      "stored": 3346436,
+      "projected": 1446634,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "HHO2",
+      "id": 99,
+      "cohort": "NSGI-daily",
+      "original": 4850831,
+      "stored": 4850919,
+      "projected": 2160751,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "SEUS",
+      "id": 100,
+      "cohort": "NSGI-daily",
+      "original": 5226276,
+      "stored": 5226364,
+      "projected": 2096780,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "AMST",
+      "id": 101,
+      "cohort": "NSGI-daily",
+      "original": 4506745,
+      "stored": 4506833,
+      "projected": 1929222,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KOS1",
+      "id": 102,
+      "cohort": "NSGI-daily",
+      "original": 6535131,
+      "stored": 6535219,
+      "projected": 3060581,
+      "recipe": "gzip-6",
+      "header_length": 49,
+      "match": true
+    },
+    {
+      "site": "HOOG",
+      "id": 103,
+      "cohort": "NSGI-daily",
+      "original": 4729515,
+      "stored": 4729603,
+      "projected": 2018452,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "TAPL",
+      "id": 104,
+      "cohort": "NSGI-daily",
+      "original": 4540230,
+      "stored": 4540318,
+      "projected": 1986333,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "AUA2",
+      "id": 105,
+      "cohort": "NSGI-daily",
+      "original": 2239602,
+      "stored": 2239690,
+      "projected": 1066018,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "LWRD",
+      "id": 106,
+      "cohort": "NSGI-daily",
+      "original": 4555997,
+      "stored": 4556085,
+      "projected": 1931139,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "UTR2",
+      "id": 107,
+      "cohort": "NSGI-daily",
+      "original": 3673365,
+      "stored": 3673453,
+      "projected": 1594608,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "BOXM",
+      "id": 108,
+      "cohort": "NSGI-daily",
+      "original": 4765093,
+      "stored": 4765181,
+      "projected": 2182081,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "OLDE",
+      "id": 109,
+      "cohort": "NSGI-daily",
+      "original": 4359747,
+      "stored": 4359835,
+      "projected": 1879155,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "EHVN",
+      "id": 110,
+      "cohort": "NSGI-daily",
+      "original": 4680016,
+      "stored": 4680104,
+      "projected": 2038501,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "RIL2",
+      "id": 111,
+      "cohort": "NSGI-daily",
+      "original": 4704608,
+      "stored": 4704696,
+      "projected": 2116253,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "CBW1",
+      "id": 112,
+      "cohort": "NSGI-daily",
+      "original": 4907800,
+      "stored": 4907888,
+      "projected": 2108870,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "ROE2",
+      "id": 113,
+      "cohort": "NSGI-daily",
+      "original": 3197363,
+      "stored": 3197451,
+      "projected": 1401683,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "APEL",
+      "id": 114,
+      "cohort": "NSGI-daily",
+      "original": 5053316,
+      "stored": 5053404,
+      "projected": 2215637,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "WIL2",
+      "id": 115,
+      "cohort": "NSGI-daily",
+      "original": 4574411,
+      "stored": 4574499,
+      "projected": 1978191,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "LITH",
+      "id": 116,
+      "cohort": "NSGI-daily",
+      "original": 4702344,
+      "stored": 4702432,
+      "projected": 2069920,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "AUA1",
+      "id": 117,
+      "cohort": "NSGI-daily",
+      "original": 2259616,
+      "stored": 2259704,
+      "projected": 1077685,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "HARL",
+      "id": 118,
+      "cohort": "NSGI-daily",
+      "original": 4786417,
+      "stored": 4786505,
+      "projected": 2172195,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "HKWA",
+      "id": 119,
+      "cohort": "NSGI-daily",
+      "original": 4795499,
+      "stored": 4795587,
+      "projected": 2379718,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "PUYV",
+      "id": 120,
+      "cohort": "IGN-hourly",
+      "original": 143537,
+      "stored": 143625,
+      "projected": 64434,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "MLVL",
+      "id": 121,
+      "cohort": "IGN-hourly",
+      "original": 143683,
+      "stored": 143771,
+      "projected": 63818,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "BRMF",
+      "id": 122,
+      "cohort": "IGN-hourly",
+      "original": 183437,
+      "stored": 183525,
+      "projected": 81131,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "AUTN",
+      "id": 123,
+      "cohort": "IGN-hourly",
+      "original": 162823,
+      "stored": 162911,
+      "projected": 74420,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "EGLT",
+      "id": 124,
+      "cohort": "IGN-hourly",
+      "original": 137476,
+      "stored": 137564,
+      "projected": 61008,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "AXPV",
+      "id": 125,
+      "cohort": "IGN-hourly",
+      "original": 161142,
+      "stored": 161230,
+      "projected": 72840,
+      "recipe": "gzip-6",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KOUG",
+      "id": 126,
+      "cohort": "IGN-hourly",
+      "original": 221084,
+      "stored": 221172,
+      "projected": 104976,
+      "recipe": "gzip-6",
+      "header_length": 49,
+      "match": true
+    },
+    {
+      "site": "IGNP",
+      "id": 127,
+      "cohort": "IGN-hourly",
+      "original": 206685,
+      "stored": 206773,
+      "projected": 206773,
+      "recipe": "stored",
+      "header_length": 49,
+      "match": false
+    },
+    {
+      "site": "MATE",
+      "id": 128,
+      "cohort": "BKG-1Hz",
+      "original": 1067439,
+      "stored": 1067527,
+      "projected": 532691,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "MET3",
+      "id": 129,
+      "cohort": "BKG-1Hz",
+      "original": 1556281,
+      "stored": 1556369,
+      "projected": 612121,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "GOPE",
+      "id": 130,
+      "cohort": "BKG-1Hz",
+      "original": 762376,
+      "stored": 762464,
+      "projected": 486473,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "HARB",
+      "id": 131,
+      "cohort": "BKG-1Hz",
+      "original": 1522403,
+      "stored": 1522491,
+      "projected": 601640,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "EBRE",
+      "id": 132,
+      "cohort": "BKG-1Hz",
+      "original": 967722,
+      "stored": 967810,
+      "projected": 368198,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "ONSA",
+      "id": 133,
+      "cohort": "BKG-1Hz",
+      "original": 1165840,
+      "stored": 1165928,
+      "projected": 600897,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KITG",
+      "id": 134,
+      "cohort": "BKG-1Hz",
+      "original": 1477348,
+      "stored": 1477436,
+      "projected": 589956,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "CHPG",
+      "id": 135,
+      "cohort": "BKG-1Hz",
+      "original": 1058600,
+      "stored": 1058688,
+      "projected": 409837,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "NRMG",
+      "id": 136,
+      "cohort": "BKG-1Hz",
+      "original": 1519981,
+      "stored": 1520069,
+      "projected": 649323,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "NICO",
+      "id": 137,
+      "cohort": "BKG-1Hz",
+      "original": 841772,
+      "stored": 841860,
+      "projected": 417375,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KIR0",
+      "id": 138,
+      "cohort": "BKG-1Hz",
+      "original": 1427899,
+      "stored": 1427987,
+      "projected": 645375,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "THTI",
+      "id": 139,
+      "cohort": "BKG-1Hz",
+      "original": 550621,
+      "stored": 550709,
+      "projected": 260228,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "SOFI",
+      "id": 140,
+      "cohort": "BKG-1Hz",
+      "original": 853784,
+      "stored": 853872,
+      "projected": 440933,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KERG",
+      "id": 141,
+      "cohort": "BKG-1Hz",
+      "original": 1233917,
+      "stored": 1234005,
+      "projected": 475807,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "METG",
+      "id": 142,
+      "cohort": "BKG-1Hz",
+      "original": 1466433,
+      "stored": 1466521,
+      "projected": 590664,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "ORID",
+      "id": 143,
+      "cohort": "BKG-1Hz",
+      "original": 811379,
+      "stored": 811467,
+      "projected": 376695,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "THU2",
+      "id": 144,
+      "cohort": "BKG-1Hz",
+      "original": 1632317,
+      "stored": 1632405,
+      "projected": 838570,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "SCTB",
+      "id": 145,
+      "cohort": "BKG-1Hz",
+      "original": 693216,
+      "stored": 693304,
+      "projected": 342108,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "WARN",
+      "id": 146,
+      "cohort": "BKG-1Hz",
+      "original": 1223702,
+      "stored": 1223790,
+      "projected": 655204,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "CACE",
+      "id": 147,
+      "cohort": "BKG-1Hz",
+      "original": 941166,
+      "stored": 941254,
+      "projected": 416446,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "KRGG",
+      "id": 148,
+      "cohort": "BKG-1Hz",
+      "original": 1488822,
+      "stored": 1488910,
+      "projected": 550411,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "SIN1",
+      "id": 149,
+      "cohort": "BKG-1Hz",
+      "original": 886058,
+      "stored": 886146,
+      "projected": 509386,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "WROC",
+      "id": 150,
+      "cohort": "BKG-1Hz",
+      "original": 1145003,
+      "stored": 1145091,
+      "projected": 418266,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "WARK",
+      "id": 151,
+      "cohort": "BKG-1Hz",
+      "original": 599845,
+      "stored": 599933,
+      "projected": 292026,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "MAR6",
+      "id": 152,
+      "cohort": "BKG-1Hz",
+      "original": 1299745,
+      "stored": 1299833,
+      "projected": 585328,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "UCAL",
+      "id": 153,
+      "cohort": "BKG-1Hz",
+      "original": 643605,
+      "stored": 643693,
+      "projected": 372163,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "VIS0",
+      "id": 154,
+      "cohort": "BKG-1Hz",
+      "original": 1358249,
+      "stored": 1358337,
+      "projected": 612768,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    },
+    {
+      "site": "CUUT",
+      "id": 155,
+      "cohort": "BKG-1Hz",
+      "original": 699846,
+      "stored": 699934,
+      "projected": 410856,
+      "recipe": "go27-5",
+      "header_length": 10,
+      "match": true
+    }
+  ]
+}
