@@ -6,8 +6,9 @@ const path = require("node:path");
 const crypto = require("node:crypto");
 const assert = require("node:assert/strict");
 const mode = process.argv[2] || "transfer";
-assert(["transfer", "replication"].includes(mode));
-const newer = mode === "replication";
+assert(["transfer", "replication", "west", "history"].includes(mode));
+const newer = mode !== "transfer";
+const extended = ["west","history"].includes(mode);
 const root = path.join(__dirname, "..", "studies", mode);
 const read = file => fs.readFileSync(path.join(root,file));
 const json = file => JSON.parse(read(file));
@@ -31,8 +32,8 @@ const selection = json("selection.json");
 const plan = json("plan.lock.json");
 assert.equal(digest("plan.json"),plan.sha256);
 assert.deepEqual(json("plan.json"),plan.snapshot);
-assert(plan.snapshot.data_version_access_and_rights.includes(digest("selection.json")));
-assert.equal(selection.length,newer?192:156);
+assert(JSON.stringify(plan.snapshot).includes(digest("selection.json")));
+assert.equal(selection.length,{transfer:156,replication:192,west:144,history:292}[mode]);
 assert.equal(names(inputs,"site").length,selection.length);
 assert.equal(inputs.length,selection.length);
 for (const x of inputs) for (const [k,v] of Object.entries(selection[x.id])) assert.equal(x[k],v);
@@ -45,10 +46,19 @@ const prior = JSON.parse(read("../development/inputs.json"));
 for(const x of prior) assert(!inputSet.has(x.url.split("/").pop().slice(0,4)));
 if (newer) {
   const transfer = JSON.parse(read("../transfer/inputs.json"));
-  const oldDates = new Set(transfer.map(x=>x.group.slice(0,7)));
-  const oldData = new Set([...prior,...transfer].map(x=>x.crx_sha256));
-  for (const x of transfer) assert(!inputSet.has(x.site));
-  for (const x of valid) assert(!oldDates.has(x.group) && !oldData.has(x.crx_sha256));
+  const studies = ["transfer",...(extended?["replication","edges"]:[]),...(mode==="history"?["west"]:[])];
+  const old = studies.flatMap(k=>json("../"+k+"/inputs.json"));
+  const prefix=extended?json("../edges/screening.json"):[];
+  const oldDates = new Set(["2025100",...[...old,...prefix].map(x=>x.group.slice(0,7))]);
+  const oldData = new Set([...prior,...old].map(x=>x.crx_sha256));
+  const previous = new Set(old.map(x=>x.site));
+  const screened = new Set(prefix.map(x=>x.site));
+  for(const x of valid) {
+    assert(!oldDates.has(x.group.slice(0,7)) && !oldData.has(x.crx_sha256));
+    const exposure=previous.has(x.site)?"full":screened.has(x.site)?"prefix":"new";
+    if(mode==="history")assert.equal(x.prior,exposure);
+    if(mode!=="history" || x.cohort!=="BKG")assert.equal(exposure,"new");
+  }
 }
 const retries = [71,74,115,116];
 const data = valid.map((x,i)=>{
@@ -68,9 +78,14 @@ const data = valid.map((x,i)=>{
   const match=m.delivery.recipe!=="stored";
   if(!match) assert.equal(exact,orig+88);
   assert.equal(r.paired,m.srnx.verified && m.scan.verified);
+  if(extended && r.corrected_reference){
+    assert(r.paired && !(r.standard_final.scan.verified && r.standard_final.srnx.verified));
+  }
   const item={
     site:x.site,day:x.group,family:x.receiver.split(" ")[0]||"UNKNOWN",
     cohort:x.cohort,orig,n,exact,match,paired:r.paired,
+    service: x.cohort.startsWith("IGN-")?"IGN":x.cohort,
+    corrected:!!r.corrected_reference,
     retried:newer?r.attempt>1:retries.includes(r.id),
     converted:r.reference_input==="converted",
     genericGain:1-n/generic
@@ -139,8 +154,11 @@ function compare(group, summary) {
   return q;
 }
 const audit={study:mode,plan:plan.sha256,receipts:digest("measurements.jsonl"),groups:{}};
-for (const cohort of names(data,"cohort")){
-  const group=data.filter(x=>x.cohort===cohort);
+if (mode==="west") for (const c of names(data,"cohort")) compare(data.filter(x=>x.cohort===c),checks.strata[c]);
+const groupNames=mode==="west"?["all","NSGI+IGN",...names(data,"service")]:names(data,"cohort");
+for (const cohort of groupNames){
+  const group=data.filter(x=>mode!=="west"?x.cohort===cohort:
+    cohort==="all" || x.service===cohort || (cohort==="NSGI+IGN" && x.service!=="ERGNSS"));
   const stored=newer?checks.groups[cohort]:checks.cohorts[cohort];
   const result=compare(group,stored);
   const diagnostic={all:result, no_retry:results(group.filter(x=>!x.retried)),
@@ -161,8 +179,38 @@ for (const cohort of names(data,"cohort")){
     }
     diagnostic["leave_one_"+key+"_out"]=spans;
   }
+  if(extended) {
+    diagnostic.uncorrected = results(group.filter(x=>!x.corrected));
+    diagnostic.corrected = group.filter(x=>x.corrected).map(x=>x.site);
+    const days=names(group,"day").map(k=>results(group.filter(x=>x.day===k)));
+    const ne=days.filter(x=>x.median_exact>0).length;
+    const np=days.filter(x=>x.median>0).length;
+    near(ne,stored.positive_dates);
+    if(mode==="history"){
+      near(np,stored.positive_payload_dates);
+      assert.deepEqual(diagnostic.corrected,stored.corrected);
+      const [need,numDays,required]=({BKG:[154,40,30],GA:[68,12,9],RBMC:[57,12,9]})[cohort];
+      const covered=result.acquired>=need&&result.paired>=.9*result.acquired&&days.filter(x=>x.paired>0).length===numDays;
+      const textPass=covered?result.median_direct>=.10&&result.median>=.05&&stored.ci95_median_payload[0]>0
+        &&result.payload_bytes_paired<result.best_bytes_paired&&result.wins>=.8*result.acquired&&np>=required
+        &&result.encode>=5&&result.decode>=5:null;
+      const wholePass=covered?textPass&&result.gross>=.45&&stored.ci95_aggregate_delivery[0]>.35
+        &&result.matched>=.85*result.acquired&&result.median_exact>=.05&&stored.ci95_median_exact[0]>0
+        &&result.exact_volume>0&&result.exact_wins>=.8*result.acquired&&ne>=required&&result.time_ratio<=1:null;
+      assert.deepEqual([textPass,wholePass],[checks.acceptance[cohort].payload_pass,checks.acceptance[cohort].delivery_pass]);
+    }
+  }
   audit.groups[cohort]=diagnostic;
   console.log(cohort,"recomputed",result.acquired,"records",result.paired,"pairs",result.wins,"payload wins");
+}
+if(mode==="west" && checks.sufficient_coverage) {
+  const regions=["NSGI+IGN","ERGNSS"],services=["NSGI","IGN","ERGNSS"];
+  const q = audit.groups.all.all;
+  const ok=regions.every(k=>audit.groups[k].all.gross>=.40&&checks.groups[k].ci95_aggregate_delivery[0]>.30&&
+    audit.groups[k].all.matched>=.8*audit.groups[k].all.acquired)&&services.every(k=>audit.groups[k].all.gross>=.25&&audit.groups[k].all.median_exact>0)&&
+    q.median_exact>=.05&&checks.groups.all.ci95_median_exact[0]>0&&q.exact_volume>0&&q.exact_wins>=.75*q.acquired&&
+    checks.groups.all.positive_dates>=23&&q.time_ratio<=1&&q.encode>=5&&q.decode>=5;
+  assert.equal(checks.decision,ok?"PASS":"STOP");
 }
 const output=JSON.stringify(audit,null,2)+"\n";
 if(process.argv.includes("--save"))fs.writeFileSync(path.join(root,"audit.json"),output);
