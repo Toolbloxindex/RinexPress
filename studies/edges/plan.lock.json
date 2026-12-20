@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T18:46:23+00:00",
+  "sha256": "a13d00d610a8032e632d7d007658d081e43cefc744216d75f54eab35574c951f",
+  "snapshot": {
+    "run": "rxp-edges",
+    "created_utc": "2026-12-20T18:46:23+00:00",
+    "stage": "confirmation",
+    "parent_run": "space-ids",
+    "question": "Do the two format-specific fixes hold up on new stations, including data outside the original network?",
+    "user_and_decision": "Design choice for the default predictor in a byte-exact archive. Gate the ID and zero changes separately and report a combined decision. No change to already registered transfer results.",
+    "closest_work_and_urls": "SRNX https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f and RINEX https://files.igs.org/pub/data/format/rinex305.pdf . Internal pilots sparse-zero and space-ids.",
+    "novel_difference": "Isolate improvements using mode 127 vs 128 (manage explicitly represented numeric zeros separately), then 128 vs 129 (blank-padded one-digit satellite numbers). Extract risk strata from the first input epoch without measuring any compression. Code 8549b4d C SHA256 e431f01f0907c7396f47ffc93bfe21bb5722eec9dbf2899d1ce37bef0c34288d, unmodified native Windows build.",
+    "data_version_access_and_rights": "Public daily 30s mixed CRX from BKG IGS and EUREF https://igs.bkg.bund.de/ and Geoscience Australia https://data.gnss.ga.gov.au/docs/home/gnss-data.html . No raw data distributed. Screen SHA256 741e58530082b57ae48dc2cddb75170f6d3c92aa4048bd56cf58ef794f0815ba, algorithm tools/edge_select.py SHA256 205d08ac5b0b87b0997b31ebbbf5d3071cd30b74d975eac4ee23eff8ec7155f3 before fresh prefixes. Read at most 32768 compressed bytes per successful prefix.",
+    "ground_truth_and_limitations": "Verify every new source hash and prefix against first fetch, then CRX round trip via three fixed modes, entire container charged. Payload only. No competing format superiority claim in this trial. Prior pilots on previously seen data motivated two changes. Input-based enrichment cannot establish average deployment savings.",
+    "independent_unit_and_split": "824 unused four-character codes across 18 dates, excluding all 354 prior stations and dates, limited to 400 GA. One observation file per station, assignment by fixed hash. Read first 32 KiB of observation text after header. Dense zeros if >=60 resets, >=10 zeros and zero fraction >=10%. Padded if any space-padded ID in first regular epoch. Controls >=60 resets with zero such occurrences and no padding. Select up to 32 padded-only, 32 dense-only, 8 both, 48 controls by fixed hash. Other and screen failures excluded and counted. Keep mixed group descriptive. Resample date then station within date 10000 times seed 4231 per comparison for descriptive median intervals. Independent of concurrent v0.3 outcomes which are still sealed.",
+    "baselines_and_budget": "Alternate 127,128,129 versus reversed by file ID. Native Windows same process. No per-file selection. Gate 128/127 on dense-only, 129/128 on padded-only, 129/127 on ordinary. Report CPU including encoding and decoding by mode. Separate secondary check on the full unbiased 192 v0.3 cohort after that study is complete. Compare 129 vs 127 sizes and no more than 0.1% aggregate increase across each of the two sources. Secondary results cannot rescue either primary.",
+    "primary_metric_and_minimum_effect": "Each targeted stratum requires median >=10% saving, lower bootstrap endpoint >0 and >=80% wins. Require ordinary aggregate inflation <=0.05%, worst file inflation <=0.5%, aggregate encode plus restore CPU <=1.6 times mode 127 in controls and every file restored exactly. All gates for combined default recommendation.",
+    "stop_condition": "Minimum six usable stations over >=2 dates per primary affected stratum and 32 controls. INCONCLUSIVE where sparse or acquisition below 90% of selected in a tested stratum. STOP a failed powered stratum, any wrong byte or control gate miss. No substitutions or tuning. Report each stratum separately if aggregate inconclusive.",
+    "negative_control": "Ordinary stations excluded both patterns in prefix only. Do not remove any later occurrence. Synthetic matched complete, zero and padded fixtures from pilots. Verify every mode and report control tail.",
+    "cost_ceiling_and_time_limit": "0 CU. Max 2 GB of station reads, 3 hours wall. Two read threads, single native CPU worker for trials, cache every completed station.",
+    "command": "python tools/edge_select.py && python tools/edge_fetch.py && python tools/edge_test.py && python tools/edge_analysis.py"
+  }
+}
