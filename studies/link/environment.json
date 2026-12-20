@@ -1,0 +1,35 @@
+{
+  "command": "affe79217435406b760bc48070e47449b4d3aa2440106ed8568050d072600047",
+  "engine": "768b0e66571424a68984bb03a80af8434dd16ea59012809141b2f30019b33332",
+  "host": "Windows",
+  "node": "v22.17.1",
+  "prepare": {
+    "action": "prepare",
+    "files": 16,
+    "indexSHA256": "363369b96209707917771f14e068351b41adbee14c14048988061f0e0e3b964c",
+    "metadataBytes": 4636,
+    "originals": 0,
+    "packed": 16,
+    "packetBytes": 4825954,
+    "savedBytes": 5863140,
+    "seconds": 19.9886499,
+    "sourceBytes": 10689094
+  },
+  "prepare_wall_s": 20.115162099944428,
+  "python": "3.12.14",
+  "receiver_bytes": 5314600,
+  "wire": {
+    "cold": {
+      "bytes": 10141596,
+      "sha256": "19781bc6f30dd5131582075d82ef66ed5aa42a776e157ca9613276475c4541da"
+    },
+    "direct": {
+      "bytes": 10690422,
+      "sha256": "5b68de3cf791e02a569b771bf070d12c973262facadf8d1f978e156c8d5d8081"
+    },
+    "packet": {
+      "bytes": 4826892,
+      "sha256": "414070d959d5f8b574cf6bcf7053e6c5429c5fc9933eb1ce08ed04afb46a453c"
+    }
+  }
+}

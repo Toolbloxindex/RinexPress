@@ -6,6 +6,8 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 
 **Copy a folder.** The ZIP includes a [Node command](docs/copy.md) that runs without compiling the codec. A [24-file exercise](studies/packet/) reproduced all downloads in Windows and Linux. It saved 45.56% including the index, or 35.94% charging the decoder and command once. The sample was reused, with three deliberately hard cases.
 
+**Check the link speed.** A separate [paced transfer of 16 fresh files](studies/link/) cut total time about 42% on a 1 Mb/s connection with advance preparation and the receiver already installed. At 5 and 20 Mb/s the existing downloads arrived sooner. Sending the application and including preparation also lost at 1 Mb/s.
+
 ## Current evidence
 
 **Go for a limited private trial of a second copy. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.

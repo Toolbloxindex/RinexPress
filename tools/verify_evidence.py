@@ -19,6 +19,7 @@ REQUIRED = {
     "edges",
     "history",
     "packet",
+    "link",
     "replication",
     "space-ids",
     "sparse-zero",
@@ -117,6 +118,7 @@ def run_checks(directory, node, demo):
         py("cross_audit", trial)
     py("west_influence", "--check")
     py("copy_study", "check")
+    py("link", "check")
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())
