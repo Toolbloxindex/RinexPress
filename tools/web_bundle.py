@@ -28,7 +28,7 @@ def read(p):
 def notice():
     items = []
     for label, p in [
-        ("Go 1.26.12", OUT / "COPYING-go.txt"),
+        ("Go 1.26.12 and Go 1.27.5", OUT / "COPYING-go.txt"),
         ("Zstandard 1.5.7", OUT / ZSTD / "LICENSE"),
         ("zlib 1.3.2", OUT / ZLIB / "LICENSE"),
     ]:
@@ -50,8 +50,10 @@ def worker():
         APP / "worker.js",
     ]
     js = "\n;\n".join(read(p) for p in pieces)
-    return js.replace("@@ENGINE@@", asset("engine.wasm")).replace(
-        "@@DEFLATE@@", asset("deflate.wasm")
+    return (
+        js.replace("@@ENGINE@@", asset("engine.wasm"))
+        .replace("@@DEFLATE@@", asset("deflate.wasm"))
+        .replace("@@DEFLATE27@@", asset("deflate27.wasm"))
     )
 
 

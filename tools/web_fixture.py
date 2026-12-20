@@ -1,6 +1,7 @@
 """Produce a local artificial file and independent Python reference."""
 
 import gzip
+import subprocess
 import sys
 from pathlib import Path
 
@@ -24,6 +25,17 @@ def make():
         z = gzip.compress(data, compresslevel=level, mtime=0)
         (OUT / f"sample-{level}.gz").write_bytes(z)
         (OUT / f"sample-{level}.rxp").write_bytes(archive.encode(z))
+    for kind, helper, args in [(2, archive.HELPER, []), (4, archive.HELPER27, ["5"])]:
+        if not helper.is_file():
+            continue
+        z = subprocess.check_output([helper, *args], input=data)
+        if kind == 4:
+            z = z[:4] + b"\x00\x09\x6e\x88" + z[8:]
+        encoded = archive.encode(z)
+        if encoded[4] != kind or archive.decode(encoded) != z:
+            raise ValueError("Go sample failed")
+        (OUT / f"go-{kind}.gz").write_bytes(z)
+        (OUT / f"go-{kind}.rxp").write_bytes(encoded)
     print("Synthetic self-test bytes", len(data), len(blob))
 
 

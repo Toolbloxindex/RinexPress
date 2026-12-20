@@ -1,4 +1,4 @@
-// Go 1.26.12 DEFLATE reproduction in the local Web Worker.
+// Compile once per Go release. Each exposes its own DEFLATE writer.
 //go:build js && wasm
 
 package main
@@ -7,6 +7,7 @@ import (
 	"bytes"
 	"compress/gzip"
 	"io"
+	"runtime"
 	"syscall/js"
 )
 
@@ -23,7 +24,14 @@ func compress(_ js.Value, args []js.Value) any {
 		return js.Null()
 	}
 	var dst bytes.Buffer
-	w := gzip.NewWriter(&dst)
+	level := gzip.DefaultCompression
+	if runtime.Version() == "go1.27.5" {
+		level = 5
+	}
+	w, err := gzip.NewWriterLevel(&dst, level)
+	if err != nil {
+		return js.Null()
+	}
 	// Match the stdin copy in tools/regzip.go, including buffer boundaries.
 	type reader struct{ io.Reader }
 	if _, err := io.Copy(w, reader{bytes.NewReader(b)}); err != nil {
@@ -41,6 +49,10 @@ func compress(_ js.Value, args []js.Value) any {
 }
 
 func main() {
-	js.Global().Set("gzip126", js.FuncOf(compress))
+	name := "gzip126"
+	if runtime.Version() == "go1.27.5" {
+		name = "gzip127"
+	}
+	js.Global().Set(name, js.FuncOf(compress))
 	select {}
 }

@@ -15,7 +15,8 @@ for (const file of [path.join(bin, "wasm_exec.js"), ...["runtime.js", "archive.j
 }
 
 async function check() {
-  const codec = await makeCodec(read(path.join(bin, "engine.wasm")), () => startGo(read(path.join(bin, "deflate.wasm"))));
+  const codec = await makeCodec(read(path.join(bin, "engine.wasm")),
+    kind => startGo(read(path.join(bin, kind === 4 ? "deflate27.wasm" : "deflate.wasm")), kind));
   const file = read(path.join(bin, "sample.crx"));
   const archived = read(path.join(bin, "sample.rxp"));
   assert.deepEqual((await codec.decode(archived)).bytes, file);
@@ -37,6 +38,16 @@ async function check() {
     const enc = await codec.roundtrip(z);
     assert.equal(enc.profile.kind, 3);
     assert.deepEqual(enc.bytes,read(path.join(bin,"sample-"+level+".rxp")));
+  }
+  for (const kind of [2,4]) {
+    const zfile = path.join(bin, "go-" + kind + ".gz");
+    if (!fs.existsSync(zfile)) {console.log("Optional helper fixture absent:",kind);continue;}
+    const source = read(zfile);
+    const enc = await codec.roundtrip(source);
+    assert.equal(enc.profile.kind, kind);
+    assert.deepEqual(enc.bytes,read(path.join(bin, "go-" + kind + ".rxp")));
+    assert.deepEqual((await codec.decode(enc.bytes)).bytes,source);
+    console.log("Matched reference for",enc.profile.recipe);
   }
   for (let mode = 0; mode < 128; mode++) {
     const arc = await codec.roundtrip(file, {mode});

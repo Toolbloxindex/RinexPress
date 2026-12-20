@@ -1,4 +1,4 @@
-"""Build the offline browser engines with ziglang 0.14.1 and Go 1.26.12."""
+"""Build the offline engines with ziglang 0.14.1, Go 1.26.12 and Go 1.27.5."""
 
 import argparse
 import hashlib
@@ -81,8 +81,11 @@ def build(offline=False, only="both"):
             cwd=ROOT,
             check=True,
         )
-    if only in ("both", "go"):
-        go = env.get("GO", "go")
+    for tag, expect in [("", "1.26.12"), ("27", "1.27.5")]:
+        if only not in ("both", "go" + tag):
+            continue
+        env.pop("GOROOT", None)
+        go = env.get("GO" + tag, "go")
         env.update(
             GOTOOLCHAIN="local",
             GOENV="off",
@@ -90,14 +93,14 @@ def build(offline=False, only="both"):
             CGO_ENABLED="0",
             GOTELEMETRY="off",
             GOCACHE=str(ROOT / "build/go-cache"),
-            GOMAXPROCS="3",
+            GOMAXPROCS="2",
             GOOS="js",
             GOARCH="wasm",
         )
-        if "go1.26.12 " not in subprocess.check_output(
+        if "go" + expect + " " not in subprocess.check_output(
             [go, "version"], env=env, text=True
         ):
-            raise RuntimeError("Requires Go 1.26.12")
+            raise RuntimeError("Requires Go " + expect)
         gopath = Path(
             subprocess.check_output([go, "env", "GOROOT"], env=env, text=True).strip()
         )
@@ -110,7 +113,7 @@ def build(offline=False, only="both"):
                 "-ldflags",
                 "-s -w",
                 "-o",
-                str(OUT / "deflate.wasm"),
+                str(OUT / ("deflate" + tag + ".wasm")),
                 str(ROOT / "web/deflate_js.go"),
             ],
             env=env,
@@ -121,8 +124,11 @@ def build(offline=False, only="both"):
             ("lib/wasm/wasm_exec.js", "wasm_exec.js"),
             ("LICENSE", "COPYING-go.txt"),
         ]:
-            (OUT / target).write_bytes((gopath / src).read_bytes())
-    for name in ("engine.wasm", "deflate.wasm", "wasm_exec.js"):
+            data = (gopath / src).read_bytes()
+            if tag and (OUT / target).exists() and (OUT / target).read_bytes() != data:
+                raise RuntimeError("Go runtime support files differ")
+            (OUT / target).write_bytes(data)
+    for name in ("engine.wasm", "deflate.wasm", "deflate27.wasm", "wasm_exec.js"):
         if (OUT / name).exists():
             b = (OUT / name).read_bytes()
             print(name, len(b), hashlib.sha256(b).hexdigest(), flush=True)
@@ -131,6 +137,6 @@ def build(offline=False, only="both"):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--offline", action="store_true")
-    p.add_argument("--only", choices=("both", "c", "go"), default="both")
+    p.add_argument("--only", choices=("both", "c", "go", "go27"), default="both")
     a = p.parse_args()
     build(a.offline, a.only)

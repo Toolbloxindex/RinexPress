@@ -11,16 +11,18 @@ from dataclasses import dataclass
 from . import core
 
 # Stored bytes are a valid result when a gzip encoder cannot be reproduced.
-STORED, CRX, GO_GZIP, ZLIB_GZIP = 0, 1, 2, 3
+STORED, CRX, GO_GZIP, ZLIB_GZIP, GO_GZIP27 = 0, 1, 2, 3, 4
 NAMES = {
     STORED: "stored",
     CRX: "compact-rinex",
     GO_GZIP: "gzip-go-1.26.12",
     ZLIB_GZIP: "gzip-zlib",
+    GO_GZIP27: "gzip-go-1.27.5",
 }
 MAGIC = b"RXP1"
 HEAD = struct.Struct("<4sBBHQQ32s32s")
 HELPER = core.FILE / ("_regzip.exe" if os.name == "nt" else "_regzip")
+HELPER27 = core.FILE / ("_regzip27.exe" if os.name == "nt" else "_regzip27")
 MAX_FILE = core.MAX
 MAX_ARCHIVE = MAX_FILE + HEAD.size
 GZIP_MAGIC = b"\x1f\x8b"
@@ -69,14 +71,15 @@ def _deflate(raw: bytes, level: int) -> bytes:
     return z.compress(raw) + z.flush()
 
 
-def _go_body(raw: bytes) -> bytes:
-    if not HELPER.is_file():
+def _go_body(raw: bytes, level: int = 0) -> bytes:
+    helper, flag = (HELPER27, "--gzip27") if level == 5 else (HELPER, "--gzip")
+    if not helper.is_file():
         raise ArchiveError(
-            "Go gzip helper missing. Rebuild with --gzip or extract the verified CRX payload."
+            f"Go gzip helper missing. Rebuild with {flag} or extract the verified CRX payload."
         )
     try:
         r = subprocess.run(
-            [str(HELPER)],
+            [str(helper)] + ([str(level)] if level else []),
             input=raw,
             capture_output=True,
             timeout=240,
@@ -102,6 +105,14 @@ def _recipe(source: bytes, raw: bytes, header: bytes):
         and _gzip(header, _go_body(raw), raw) == source
     ):
         return GO_GZIP, 0
+    # This timestamp occurs in one archive family. It is a cheap hint only.
+    # A different stream with the same timestamp must pass the full byte test.
+    if (
+        header[4:8] == b"\x00\x09\x6e\x88"
+        and HELPER27.is_file()
+        and _gzip(header, _go_body(raw, 5), raw) == source
+    ):
+        return GO_GZIP27, 5
     levels = [9, 6, 1] if header[8] == 2 else [1, 6, 9] if header[8] == 4 else [6, 9, 1]
     # Avoid full passes for encoders with different first blocks.
     for level in levels:
@@ -180,7 +191,8 @@ def _parse(blob: bytes) -> Record:
         raise ArchiveError("Inconsistent lengths")
     if (kind == STORED and m != size) or ((kind in (STORED, CRX)) != (n == 0)):
         raise ArchiveError("Wrong header for recipe")
-    if level not in (1, 6, 9) if kind == ZLIB_GZIP else level != 0:
+    levels = {ZLIB_GZIP: (1, 6, 9), GO_GZIP27: (5,)}.get(kind, (0,))
+    if level not in levels:
         raise ArchiveError("Unsupported compression level")
     if core.digest(blob[: HEAD.size - 32] + blob[HEAD.size :]) != check:
         raise ArchiveError("Container checksum mismatch")
@@ -220,7 +232,11 @@ def decode(blob: bytes, *, payload_only=False) -> bytes:
         elif payload_only:
             return raw
         else:
-            body = _go_body(raw) if r.kind == GO_GZIP else _deflate(raw, r.level)
+            body = (
+                _deflate(raw, r.level)
+                if r.kind == ZLIB_GZIP
+                else _go_body(raw, r.level)
+            )
             result = _gzip(r.header, body, raw)
     if len(result) != r.size or core.digest(result) != r.digest:
         raise ArchiveError(

@@ -86,6 +86,36 @@ class ArchiveTests(unittest.TestCase):
             self.assertEqual(archive.decode(blob, payload_only=True), self.raw)
             self.assertEqual(archive.decode(archive.encode(z)), z)
 
+    @unittest.skipUnless(
+        archive.HELPER27.is_file(), "Optional Go 1.27 build unavailable"
+    )
+    def test_go27_lossless_and_fallback(self):
+        z = subprocess.check_output([archive.HELPER27, "5"], input=self.raw)
+        stamp = b"\x00\x09\x6e\x88"
+        z = z[:4] + stamp + z[8:]
+        blob = archive.encode(z)
+        meta = archive.inspect(blob)
+        self.assertEqual(meta["recipe"], "gzip-go-1.27.5")
+        self.assertEqual(meta["gzip_level"], 5)
+        self.assertEqual(archive.decode(blob), z)
+        with patch.object(archive, "HELPER27", Path("/no-second-writer")):
+            with self.assertRaises(archive.ArchiveError):
+                archive.decode(blob)
+            self.assertEqual(archive.decode(blob, payload_only=True), self.raw)
+            literal = archive.encode(z)
+            self.assertEqual(archive.inspect(literal)["recipe"], "stored")
+            self.assertEqual(archive.decode(literal), z)
+        # A conflicting deflater with the same timestamp must not be misidentified.
+        other = self.gzip()
+        other = other[:4] + stamp + other[8:]
+        zlib_blob = archive.encode(other)
+        self.assertEqual(archive.inspect(zlib_blob)["recipe"], "gzip-zlib")
+        self.assertEqual(archive.decode(zlib_blob), other)
+        info = archive._parse(blob)
+        for level in (0, 1, 6, 9):
+            with self.assertRaises(archive.ArchiveError):
+                archive.decode(archive._frame(4, level, info.header, info.content, z))
+
     def test_byte_integrity(self):
         rng = random.Random(4798)
         blob = archive.encode(self.gzip())

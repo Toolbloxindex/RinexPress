@@ -3,6 +3,7 @@
 
 const ENGINE_DATA = "@@ENGINE@@";
 const GO_DATA = "@@DEFLATE@@";
+const GO_DATA27 = "@@DEFLATE27@@";
 async function bytesFromAsset(encoded) {
   requireTrue(typeof DecompressionStream === "function", "Use a recent browser with gzip and WebAssembly support.");
   const s = atob(encoded), a = new Uint8Array(s.length);
@@ -17,7 +18,8 @@ self.onmessage = async event => {
     const { input, open, payloadOnly } = event.data;
     const source = new Uint8Array(input);
     stage("Starting local codec");
-    const codec = await makeCodec(await bytesFromAsset(ENGINE_DATA), async () => startGo(await bytesFromAsset(GO_DATA)));
+    const codec = await makeCodec(await bytesFromAsset(ENGINE_DATA), async kind =>
+      startGo(await bytesFromAsset(kind === 4 ? GO_DATA27 : GO_DATA), kind));
     let result;
     if (open) {
       const t0 = performance.now();

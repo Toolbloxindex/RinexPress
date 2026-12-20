@@ -11,7 +11,7 @@ SRC = ROOT / "src" / "rinexpress"
 BUILD = ROOT / "build"
 
 
-def build(zig=False, regzip=False):
+def build(zig=False, regzip=False, regzip27=False):
     env = os.environ.copy()
     BUILD.mkdir(exist_ok=True)
     env.update(
@@ -32,8 +32,14 @@ def build(zig=False, regzip=False):
     )
     os.replace(temp, dest)
     print("Built", dest.name, flush=True)
-    if regzip:
-        go = env.get("GO", "go")
+    for enabled, tag, expect, key in (
+        (regzip, "", "1.26.12", "GO"),
+        (regzip27, "27", "1.27.5", "GO27"),
+    ):
+        if not enabled:
+            continue
+        go = env.get(key, "go")
+        env.pop("GOROOT", None)
         env.update(
             GOTOOLCHAIN="local",
             GOPROXY="off",
@@ -44,11 +50,11 @@ def build(zig=False, regzip=False):
             GOMAXPROCS="4",
         )
         version = subprocess.check_output([go, "version"], env=env, text=True)
-        if "go1.26.12 " not in version:
+        if "go" + expect + " " not in version:
             raise RuntimeError(
-                f"Exact delivery experiment requires Go 1.26.12. Found {version}"
+                f"Set {key} to Go {expect} for this helper. Found {version}"
             )
-        target = SRC / ("_regzip.exe" if os.name == "nt" else "_regzip")
+        target = SRC / ("_regzip" + tag + (".exe" if os.name == "nt" else ""))
         subprocess.run(
             [
                 go,
@@ -80,5 +86,10 @@ if __name__ == "__main__":
         action="store_true",
         help="build the optional Go 1.26.12 gzip re-encoder",
     )
+    p.add_argument(
+        "--gzip27",
+        action="store_true",
+        help="build the optional Go 1.27.5 gzip re-encoder",
+    )
     a = p.parse_args()
-    build(a.zig, a.gzip)
+    build(a.zig, a.gzip, a.gzip27)

@@ -8,6 +8,7 @@ __pycache__/
 *.lib
 *.exe
 _regzip
+_regzip27
 *.o
 *.a
 *.obj
