@@ -1,0 +1,474 @@
+{
+  "all": {
+    "sample_n": 512,
+    "directory_n": 88942,
+    "sample_mean": 590422.927734375,
+    "directory_nominal_mean": 653466.5699332149,
+    "relative_mean": 0.9035243039207299,
+    "direct_count_by_kbps": {
+      "5.5": {
+        "direct_bytes": 195250.0,
+        "sample": 4,
+        "listed_definite": 191,
+        "listed_nominal": 198,
+        "listed_possible": 209
+      },
+      "11": {
+        "direct_bytes": 390500,
+        "sample": 19,
+        "listed_definite": 2763,
+        "listed_nominal": 2782,
+        "listed_possible": 2798
+      },
+      "16.5": {
+        "direct_bytes": 585750.0,
+        "sample": 263,
+        "listed_definite": 37472,
+        "listed_nominal": 37998,
+        "listed_possible": 38488
+      },
+      "22": {
+        "direct_bytes": 781000,
+        "sample": 498,
+        "listed_definite": 72652,
+        "listed_nominal": 72756,
+        "listed_possible": 72838
+      },
+      "44": {
+        "direct_bytes": 1562000,
+        "sample": 512,
+        "listed_definite": 88625,
+        "listed_nominal": 88918,
+        "listed_possible": 88942
+      },
+      "128": {
+        "direct_bytes": 4544000,
+        "sample": 512,
+        "listed_definite": 88942,
+        "listed_nominal": 88942,
+        "listed_possible": 88942
+      }
+    }
+  },
+  "by_day": {
+    "2026293": {
+      "sample_n": 64,
+      "directory_n": 7014,
+      "sample_mean": 608294.34375,
+      "directory_nominal_mean": 683151.4519532364,
+      "relative_mean": 0.8904238467338271,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 5,
+          "listed_nominal": 5,
+          "listed_possible": 5
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 293,
+          "listed_nominal": 294,
+          "listed_possible": 296
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 36,
+          "listed_definite": 2912,
+          "listed_nominal": 2936,
+          "listed_possible": 2957
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 64,
+          "listed_definite": 5365,
+          "listed_nominal": 5372,
+          "listed_possible": 5379
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 6952,
+          "listed_nominal": 7006,
+          "listed_possible": 7014
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 7014,
+          "listed_nominal": 7014,
+          "listed_possible": 7014
+        }
+      }
+    },
+    "2026300": {
+      "sample_n": 64,
+      "directory_n": 9445,
+      "sample_mean": 686396.0625,
+      "directory_nominal_mean": 661541.1655902594,
+      "relative_mean": 1.0375712022207475,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 3,
+          "listed_nominal": 3,
+          "listed_possible": 3
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 236,
+          "listed_nominal": 239,
+          "listed_possible": 240
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 24,
+          "listed_definite": 4144,
+          "listed_nominal": 4200,
+          "listed_possible": 4241
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 55,
+          "listed_definite": 7717,
+          "listed_nominal": 7727,
+          "listed_possible": 7737
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 9375,
+          "listed_nominal": 9442,
+          "listed_possible": 9445
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 9445,
+          "listed_nominal": 9445,
+          "listed_possible": 9445
+        }
+      }
+    },
+    "2026313": {
+      "sample_n": 64,
+      "directory_n": 9830,
+      "sample_mean": 560625.9375,
+      "directory_nominal_mean": 658137.009155646,
+      "relative_mean": 0.8518377324187446,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 27,
+          "listed_nominal": 31,
+          "listed_possible": 33
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 321,
+          "listed_nominal": 323,
+          "listed_possible": 324
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 47,
+          "listed_definite": 4592,
+          "listed_nominal": 4651,
+          "listed_possible": 4694
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 64,
+          "listed_definite": 7934,
+          "listed_nominal": 7945,
+          "listed_possible": 7955
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 9734,
+          "listed_nominal": 9830,
+          "listed_possible": 9830
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 9830,
+          "listed_nominal": 9830,
+          "listed_possible": 9830
+        }
+      }
+    },
+    "2026323": {
+      "sample_n": 64,
+      "directory_n": 12334,
+      "sample_mean": 535639.484375,
+      "directory_nominal_mean": 651933.6097778499,
+      "relative_mean": 0.8216166130129757,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 4,
+          "listed_definite": 44,
+          "listed_nominal": 45,
+          "listed_possible": 48
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 8,
+          "listed_definite": 334,
+          "listed_nominal": 336,
+          "listed_possible": 337
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 39,
+          "listed_definite": 5138,
+          "listed_nominal": 5202,
+          "listed_possible": 5279
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 64,
+          "listed_definite": 10185,
+          "listed_nominal": 10199,
+          "listed_possible": 10212
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 12245,
+          "listed_nominal": 12321,
+          "listed_possible": 12334
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 12334,
+          "listed_nominal": 12334,
+          "listed_possible": 12334
+        }
+      }
+    },
+    "2026330": {
+      "sample_n": 64,
+      "directory_n": 12305,
+      "sample_mean": 589342.265625,
+      "directory_nominal_mean": 643502.5618041446,
+      "relative_mean": 0.9158351506366982,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 27,
+          "listed_nominal": 27,
+          "listed_possible": 30
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 330,
+          "listed_nominal": 333,
+          "listed_possible": 336
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 37,
+          "listed_definite": 5366,
+          "listed_nominal": 5461,
+          "listed_possible": 5543
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 64,
+          "listed_definite": 10262,
+          "listed_nominal": 10275,
+          "listed_possible": 10289
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 12305,
+          "listed_nominal": 12305,
+          "listed_possible": 12305
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 12305,
+          "listed_nominal": 12305,
+          "listed_possible": 12305
+        }
+      }
+    },
+    "2026339": {
+      "sample_n": 64,
+      "directory_n": 12630,
+      "sample_mean": 538914.8125,
+      "directory_nominal_mean": 644454.4478226445,
+      "relative_mean": 0.8362341424142219,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 23,
+          "listed_nominal": 23,
+          "listed_possible": 25
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 11,
+          "listed_definite": 405,
+          "listed_nominal": 408,
+          "listed_possible": 413
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 32,
+          "listed_definite": 5221,
+          "listed_nominal": 5288,
+          "listed_possible": 5366
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 63,
+          "listed_definite": 10566,
+          "listed_nominal": 10584,
+          "listed_possible": 10590
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 12630,
+          "listed_nominal": 12630,
+          "listed_possible": 12630
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 12630,
+          "listed_nominal": 12630,
+          "listed_possible": 12630
+        }
+      }
+    },
+    "2026346": {
+      "sample_n": 64,
+      "directory_n": 12779,
+      "sample_mean": 606282.671875,
+      "directory_nominal_mean": 655440.2831989983,
+      "relative_mean": 0.925000625405452,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 25,
+          "listed_nominal": 26,
+          "listed_possible": 26
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 415,
+          "listed_nominal": 418,
+          "listed_possible": 420
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 25,
+          "listed_definite": 4627,
+          "listed_nominal": 4710,
+          "listed_possible": 4778
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 60,
+          "listed_definite": 10326,
+          "listed_nominal": 10347,
+          "listed_possible": 10362
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 12779,
+          "listed_nominal": 12779,
+          "listed_possible": 12779
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 12779,
+          "listed_nominal": 12779,
+          "listed_possible": 12779
+        }
+      }
+    },
+    "2026351": {
+      "sample_n": 64,
+      "directory_n": 12605,
+      "sample_mean": 597887.84375,
+      "directory_nominal_mean": 645511.8642602141,
+      "relative_mean": 0.9262228579411264,
+      "direct_count_by_kbps": {
+        "5.5": {
+          "direct_bytes": 195250.0,
+          "sample": 0,
+          "listed_definite": 37,
+          "listed_nominal": 38,
+          "listed_possible": 39
+        },
+        "11": {
+          "direct_bytes": 390500,
+          "sample": 0,
+          "listed_definite": 429,
+          "listed_nominal": 431,
+          "listed_possible": 432
+        },
+        "16.5": {
+          "direct_bytes": 585750.0,
+          "sample": 23,
+          "listed_definite": 5472,
+          "listed_nominal": 5550,
+          "listed_possible": 5630
+        },
+        "22": {
+          "direct_bytes": 781000,
+          "sample": 64,
+          "listed_definite": 10297,
+          "listed_nominal": 10307,
+          "listed_possible": 10314
+        },
+        "44": {
+          "direct_bytes": 1562000,
+          "sample": 64,
+          "listed_definite": 12605,
+          "listed_nominal": 12605,
+          "listed_possible": 12605
+        },
+        "128": {
+          "direct_bytes": 4544000,
+          "sample": 64,
+          "listed_definite": 12605,
+          "listed_nominal": 12605,
+          "listed_possible": 12605
+        }
+      }
+    }
+  },
+  "receiver_files": {
+    "TRIMBLE ALLOY": 360,
+    "TRIMBLE NETR9": 128,
+    "TRIMBLE NETR8": 8,
+    "TRIMBLE SPS855": 8,
+    "LEICA GR25": 8
+  },
+  "source_files": {
+    "S": 344,
+    "R": 168
+  }
+}

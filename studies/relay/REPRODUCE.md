@@ -6,6 +6,7 @@ Run the following from the root of a result-bearing checkout. There is no need t
 
 ```sh
 python tools/relay_select.py --check
+python tools/relay_inventory_check.py --check
 python tools/relay_analysis.py --check
 python tools/relay_pipeline.py --check
 python tools/window_analysis.py --check
