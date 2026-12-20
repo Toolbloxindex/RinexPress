@@ -1,0 +1,117 @@
+{
+  "decision": "PROMISING",
+  "conditions": {
+    "platform": true,
+    "latest": true,
+    "all_literal": true
+  },
+  "differences": [],
+  "elapsed_s": 302.14147901535034,
+  "costs": {
+    "win32": {
+      "aligned": {
+        "cpu_s": 121.578125,
+        "wall_s": 139.78400000045076
+      },
+      "sync": {
+        "cpu_s": 119.875,
+        "wall_s": 139.2260000014212
+      }
+    },
+    "linux": {
+      "aligned": {
+        "cpu_s": 97.0912774000002,
+        "wall_s": 97.3195287588751
+      },
+      "sync": {
+        "cpu_s": 96.68571609999994,
+        "wall_s": 96.91276691632811
+      }
+    }
+  },
+  "panels": {
+    "all": {
+      "files": 512,
+      "nonzero_time": 64,
+      "published": 302296539,
+      "old": 158311275,
+      "aligned": {
+        "exact": 64,
+        "estimated_total": 137130631
+      },
+      "sync": {
+        "exact": 0,
+        "estimated_total": 158311275
+      }
+    },
+    "last": {
+      "files": 64,
+      "nonzero_time": 64,
+      "published": 38264822,
+      "old": 38270454,
+      "aligned": {
+        "exact": 64,
+        "estimated_total": 17089810
+      },
+      "sync": {
+        "exact": 0,
+        "estimated_total": 38270454
+      },
+      "misses": []
+    },
+    "earlier_literal": {
+      "files": 4,
+      "nonzero_time": 0,
+      "published": 2059415,
+      "old": 2059767,
+      "aligned": {
+        "exact": 0,
+        "estimated_total": 2059767
+      },
+      "sync": {
+        "exact": 0,
+        "estimated_total": 2059767
+      },
+      "misses": [
+        124,
+        379,
+        387,
+        410
+      ]
+    },
+    "literal": {
+      "files": 68,
+      "nonzero_time": 64,
+      "published": 40324237,
+      "old": 40330221,
+      "aligned": {
+        "exact": 64,
+        "estimated_total": 19149577
+      },
+      "sync": {
+        "exact": 0,
+        "estimated_total": 40330221
+      },
+      "misses": [
+        124,
+        379,
+        387,
+        410
+      ]
+    },
+    "classic": {
+      "files": 444,
+      "nonzero_time": 0,
+      "published": 261972302,
+      "old": 117981054,
+      "aligned": {
+        "exact": 0,
+        "estimated_total": 117981054
+      },
+      "sync": {
+        "exact": 0,
+        "estimated_total": 117981054
+      }
+    }
+  }
+}
