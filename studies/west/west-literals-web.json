@@ -1,0 +1,37 @@
+{
+  "engine": "75fb5095b5de9525f2f761e558f67d4ec8a622c89f257d8d3cdb213a2ac6fbec",
+  "cases": [
+    {
+      "id": 10,
+      "site": "JOUR",
+      "delivery": "074df0fb501e74fd074983a4edd35027049bb81d18e8c5ddab2bfa4e431b630f",
+      "rxp": "3e5c8e8f58d2d254c1ee341ed3e6ff6ae5308cad4ed41a96cf626e6b86bb68e4"
+    },
+    {
+      "id": 47,
+      "site": "ETOI",
+      "delivery": "47bd3a7a28ed30130e91716204e163c7b791d69eb1f2d6c931f3e56fe432222f",
+      "rxp": "5a16aadbb3e15e6fec7ef4dfb7047c45a88d9975b1c0ae68a14ab830766fbba2"
+    },
+    {
+      "id": 76,
+      "site": "SPAB",
+      "delivery": "a5073e6f7bfddc2a3a79cf03db532da467b598b0d9d46592a2a0370909a0a622",
+      "rxp": "c9a7818b7955d74f7bd4daa613adf015a4a85a33a8c63130c178ceaced58f32a"
+    },
+    {
+      "id": 82,
+      "site": "TALV",
+      "delivery": "37a30199135f5b63b239b1e169cb53dba18052625a3387cc58937863ec7d72c9",
+      "rxp": "ccf302042bd361bad87c10a16584fc86f83a18e05bff3c1f02b240b79f2083ff"
+    },
+    {
+      "id": 140,
+      "site": "SMDV",
+      "delivery": "527d10478abe0ff7e7410dbfef611e31a2e8d33da5a13bab40e1218b5b30778c",
+      "rxp": "c75b95eb6e83130aec660b5fc7e883bc12b0300368337c61d4307fb81f2166e2"
+    }
+  ],
+  "seconds": 11.3720925,
+  "cpu_s": 11.468
+}
