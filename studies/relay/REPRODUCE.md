@@ -14,7 +14,7 @@ python tools/native_link.py check
 python tools/receiver_trial.py check
 ```
 
-These checks recompute the decisions from recorded measurements and check the recorded identities. They cannot establish that the hardware or data are still available. To repeat the measurements, use a separate checkout with no prior measurements or build artifacts. Commit `2b84330` contains all four protocols, input manifests and analysis tools before any main-panel timing. Never use a fresh run to replace a published receipt.
+These checks recompute the decisions from recorded measurements and check the recorded identities. They cannot establish that the hardware or data are still available. To repeat the measurements, use a separate checkout with no prior measurements or build artifacts. Commit `9fc219e` contains all four protocols, input manifests, the size audit and analysis tools before any main-panel timing. Never use a fresh run to replace a published receipt.
 
 ## Build the measurement system
 
