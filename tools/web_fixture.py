@@ -21,6 +21,14 @@ def make():
         raise ValueError("Synthetic example failed")
     (OUT / "sample.crx").write_bytes(data)
     (OUT / "sample.rxp").write_bytes(blob)
+    long = synthetic(700, 10)
+    header = bytes.fromhex("1f8b0800010203040003")
+    source = archive._gzip(header, archive._deflate128(long), long)
+    frame = archive.encode(source, gzip128=True)
+    if frame[4] != 8 or archive.decode(frame) != source:
+        raise ValueError("128 KiB dictionary sample failed")
+    (OUT / "dictionary.gz").write_bytes(source)
+    (OUT / "dictionary.rxp").write_bytes(frame)
     for level in (1, 6, 9):
         z = gzip.compress(data, compresslevel=level, mtime=0)
         (OUT / f"sample-{level}.gz").write_bytes(z)

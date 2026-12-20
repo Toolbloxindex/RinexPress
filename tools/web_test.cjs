@@ -22,6 +22,24 @@ async function check() {
   assert.deepEqual((await codec.decode(archived)).bytes, file);
   const a = await codec.roundtrip(file);
   assert.deepEqual(a.bytes, archived);
+  const dictionary = read(path.join(bin, "dictionary.gz"));
+  const exact = read(path.join(bin, "dictionary.rxp"));
+  const plain = new Uint8Array(zlib.gunzipSync(dictionary));
+  assert.equal((await codec.roundtrip(dictionary)).profile.kind, 0);
+  assert.deepEqual((await codec.roundtrip(dictionary, {gzip128:true})).bytes, exact);
+  assert.deepEqual((await codec.decode(exact)).bytes, dictionary);
+  assert.deepEqual((await codec.decode(exact, {payloadOnly:true})).bytes, plain);
+  await assert.rejects(() => codec.encode(dictionary, {gzip128:"false"}), /boolean/);
+  await assert.rejects(() => codec.encode(dictionary, {gzip128:true, payloadOnly:true}), /original/);
+  const damaged = exact.slice();
+  damaged[5] = 5;
+  await assert.rejects(() => codec.decode(damaged), /level/);
+  damaged[5] = 6;
+  damaged[24] ^= 1;
+  damaged.set(await digest(concatBytes(damaged.subarray(0,56), damaged.subarray(88))), 56);
+  await assert.rejects(() => codec.decode(damaged), /Recovered bytes/);
+  const extracted = await codec.decode(damaged, {payloadOnly:true});
+  assert(!extracted.sourceVerified && equalBytes(extracted.bytes, plain));
   const trials = [new Uint8Array(0), new Uint8Array([0,2,3,7]), new Uint8Array(500).fill(1),
     ...[1,6,9].map(level => new Uint8Array(zlib.gzipSync(file, {level})))];
   for (const x of trials) {
