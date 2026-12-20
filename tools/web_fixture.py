@@ -36,6 +36,15 @@ def make():
             raise ValueError("Go sample failed")
         (OUT / f"go-{kind}.gz").write_bytes(z)
         (OUT / f"go-{kind}.rxp").write_bytes(encoded)
+    if archive.CLASSIC.is_file():
+        long = data * 8
+        header = bytes.fromhex("1f8b0800000000000003")
+        gz = archive._gzip(header, archive._classic(long, 6), long)
+        frame = archive.encode(gz)
+        if frame[4] != 5 or archive.decode(frame) != gz:
+            raise ValueError("Classic sample failed")
+        (OUT / "classic.gz").write_bytes(gz)
+        (OUT / "classic.rxp").write_bytes(frame)
     print("Synthetic self-test bytes", len(data), len(blob))
 
 

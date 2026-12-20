@@ -96,6 +96,12 @@ async function makeCodec(wasm, getGoWriter) {
       }
       if (equalBytes(source, gzip(header, trial, raw))) return [3, level];
     }
+    let legacy = native.deflate(raw.subarray(0, 262144), 6, true);
+    if (raw.length > 262144) {
+      if (legacy.length >= 2048 && !equalBytes(legacy.subarray(0, 1024), body.subarray(0, 1024))) return [0, 0];
+      legacy = native.deflate(raw, 6, true);
+    }
+    if (equalBytes(source, gzip(header, legacy, raw))) return [5, 6];
     return [0, 0];
   }
 
@@ -113,7 +119,7 @@ async function makeCodec(wasm, getGoWriter) {
     return concatBytes(head, check, header, inner);
   }
 
-  async function encode(source, { payloadOnly = false, mode = 127, stage = () => {} } = {}) {
+  async function encode(source, { payloadOnly = false, mode = 129, stage = () => {} } = {}) {
     requireTrue(source.length <= LIMIT, "This browser demo accepts files up to 48 MiB.");
     requireTrue(Number.isInteger(mode) && ((mode >= 0 && mode <= 129) || mode === 255), "Invalid mode.");
     let original = source, raw = source, header = empty, kind = 1, level = 0;
@@ -145,9 +151,9 @@ async function makeCodec(wasm, getGoWriter) {
     const v = dataView(x), kind = x[4], level = x[5];
     const n = v.getUint16(6, true), size = Number(v.getBigUint64(8, true));
     const m = Number(v.getBigUint64(16, true));
-    requireTrue(kind <= 4 && size <= LIMIT && n + m <= size && HEADER + n + m === x.length &&
+    requireTrue(kind <= 5 && size <= LIMIT && n + m <= size && HEADER + n + m === x.length &&
       (kind !== 0 || m === size) && ((kind <= 1) === (n === 0)), "Invalid RXP1 header or lengths.");
-    requireTrue(kind === 3 ? [1, 6, 9].includes(level) : level === (kind === 4 ? 5 : 0), "Invalid gzip level.");
+    requireTrue([[0], [0], [0], [1, 6, 9], [5], [6]][kind].includes(level), "Invalid gzip level.");
     const check = await digest(concatBytes(x.subarray(0, 56), x.subarray(HEADER)));
     requireTrue(equalBytes(check, x.subarray(56, HEADER)), "Archive checksum mismatch. No data will be released.");
     const header = x.subarray(HEADER, HEADER + n);
@@ -168,7 +174,8 @@ async function makeCodec(wasm, getGoWriter) {
       else if (payloadOnly) return { bytes: raw, profile, sourceVerified: false };
       else {
         stage("Recreating gzip");
-        const body = r.kind === 3 ? native.deflate(raw, r.level) : await goBody(raw, r.kind);
+        const body = (r.kind === 3 || r.kind === 5)
+          ? native.deflate(raw, r.level, r.kind === 5) : await goBody(raw, r.kind);
         bytes = gzip(r.header, body, raw);
       }
     }

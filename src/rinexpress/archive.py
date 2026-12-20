@@ -2,6 +2,8 @@
 
 from __future__ import annotations
 
+import ctypes as C
+import functools
 import os
 import struct
 import subprocess
@@ -11,18 +13,20 @@ from dataclasses import dataclass
 from . import core
 
 # Stored bytes are a valid result when a gzip encoder cannot be reproduced.
-STORED, CRX, GO_GZIP, ZLIB_GZIP, GO_GZIP27 = 0, 1, 2, 3, 4
+STORED, CRX, GO_GZIP, ZLIB_GZIP, GO_GZIP27, CLASSIC_GZIP = 0, 1, 2, 3, 4, 5
 NAMES = {
     STORED: "stored",
     CRX: "compact-rinex",
     GO_GZIP: "gzip-go-1.26.12",
     ZLIB_GZIP: "gzip-zlib",
     GO_GZIP27: "gzip-go-1.27.5",
+    CLASSIC_GZIP: "gzip-classic-32k",
 }
 MAGIC = b"RXP1"
 HEAD = struct.Struct("<4sBBHQQ32s32s")
 HELPER = core.FILE / ("_regzip.exe" if os.name == "nt" else "_regzip")
 HELPER27 = core.FILE / ("_regzip27.exe" if os.name == "nt" else "_regzip27")
+CLASSIC = core.FILE / ("_classic.dll" if os.name == "nt" else "_classic.so")
 MAX_FILE = core.MAX
 MAX_ARCHIVE = MAX_FILE + HEAD.size
 GZIP_MAGIC = b"\x1f\x8b"
@@ -69,6 +73,34 @@ def _header(source: bytes) -> bytes:
 def _deflate(raw: bytes, level: int) -> bytes:
     z = zlib.compressobj(level, zlib.DEFLATED, -15)
     return z.compress(raw) + z.flush()
+
+
+@functools.lru_cache(maxsize=1)
+def _load_classic(path):
+    try:
+        lib = C.CDLL(str(path))
+        fn = lib.rx_deflate
+    except (OSError, AttributeError) as exc:
+        raise ArchiveError(
+            "Cannot load classic writer. Rebuild with tools/build_compat.py."
+        ) from exc
+    fn.argtypes = [C.c_char_p, C.c_uint, C.c_char_p, C.c_uint, C.c_int]
+    fn.restype = C.c_uint
+    return fn
+
+
+def _classic(raw: bytes, level: int) -> bytes:
+    if level != 6 or not CLASSIC.is_file():
+        raise ArchiveError(
+            "Classic writer missing. Run tools/build_compat.py or extract the verified CRX payload."
+        )
+    fn = _load_classic(CLASSIC)
+    cap = len(raw) + (len(raw) >> 8) + 1024
+    dst = C.create_string_buffer(cap)
+    n = fn(raw, len(raw), dst, cap, level)
+    if n == 0 or n > cap:
+        raise ArchiveError("Classic DEFLATE failed")
+    return dst[:n]
 
 
 def _go_body(raw: bytes, level: int = 0) -> bytes:
@@ -124,6 +156,15 @@ def _recipe(source: bytes, raw: bytes, header: bytes):
             trial = _deflate(raw, level)
         if _gzip(header, trial, raw) == source:
             return ZLIB_GZIP, level
+    if CLASSIC.is_file():
+        short = raw[:262144]
+        trial = _classic(short, 6)
+        if short != raw:
+            if len(trial) >= 2048 and trial[:1024] != body[:1024]:
+                return STORED, 0
+            trial = _classic(raw, 6)
+        if _gzip(header, trial, raw) == source:
+            return CLASSIC_GZIP, 6
     return STORED, 0
 
 
@@ -191,7 +232,7 @@ def _parse(blob: bytes) -> Record:
         raise ArchiveError("Inconsistent lengths")
     if (kind == STORED and m != size) or ((kind in (STORED, CRX)) != (n == 0)):
         raise ArchiveError("Wrong header for recipe")
-    levels = {ZLIB_GZIP: (1, 6, 9), GO_GZIP27: (5,)}.get(kind, (0,))
+    levels = {ZLIB_GZIP: (1, 6, 9), GO_GZIP27: (5,), CLASSIC_GZIP: (6,)}.get(kind, (0,))
     if level not in levels:
         raise ArchiveError("Unsupported compression level")
     if core.digest(blob[: HEAD.size - 32] + blob[HEAD.size :]) != check:
@@ -232,11 +273,12 @@ def decode(blob: bytes, *, payload_only=False) -> bytes:
         elif payload_only:
             return raw
         else:
-            body = (
-                _deflate(raw, r.level)
-                if r.kind == ZLIB_GZIP
-                else _go_body(raw, r.level)
-            )
+            if r.kind == ZLIB_GZIP:
+                body = _deflate(raw, r.level)
+            elif r.kind == CLASSIC_GZIP:
+                body = _classic(raw, r.level)
+            else:
+                body = _go_body(raw, r.level)
             result = _gzip(r.header, body, raw)
     if len(result) != r.size or core.digest(result) != r.digest:
         raise ArchiveError(

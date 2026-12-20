@@ -116,6 +116,34 @@ class ArchiveTests(unittest.TestCase):
             with self.assertRaises(archive.ArchiveError):
                 archive.decode(archive._frame(4, level, info.header, info.content, z))
 
+    @unittest.skipUnless(
+        archive.CLASSIC.is_file(), "Optional 32K-token writer unavailable"
+    )
+    def test_classic_writer(self):
+        raw = self.raw * 8
+        # The retained name is opaque, including the path separator.
+        header = bytes.fromhex("1f8b0808000000000003") + b"../station.crx\0"
+        source = archive._gzip(header, archive._classic(raw, 6), raw)
+        self.assertEqual(gzip.decompress(source), raw)
+        for mode in (127, 128, 129):
+            blob = archive.encode(source, mode=mode)
+            self.assertEqual(archive.inspect(blob)["recipe"], "gzip-classic-32k")
+            self.assertEqual(archive.decode(blob), source)
+            self.assertEqual(archive.decode(blob, payload_only=True), raw)
+            info = archive._parse(blob)
+            self.assertEqual(info.header, header)
+            for level in (0, 1, 5, 9):
+                invalid = archive._frame(5, level, info.header, info.content, source)
+                with self.assertRaises(archive.ArchiveError):
+                    archive.decode(invalid)
+        with patch.object(archive, "CLASSIC", Path("/no-classic")):
+            literal = archive.encode(source)
+            self.assertEqual(archive.inspect(literal)["recipe"], "stored")
+            self.assertEqual(archive.decode(literal), source)
+            self.assertEqual(archive.decode(blob, payload_only=True), raw)
+            with self.assertRaises(archive.ArchiveError):
+                archive.decode(blob)
+
     def test_byte_integrity(self):
         rng = random.Random(4798)
         blob = archive.encode(self.gzip())

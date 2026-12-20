@@ -49,6 +49,14 @@ async function check() {
     assert.deepEqual((await codec.decode(enc.bytes)).bytes,source);
     console.log("Matched reference for",enc.profile.recipe);
   }
+  if (fs.existsSync(path.join(bin, "classic.gz"))) {
+    const source = read(path.join(bin, "classic.gz"));
+    const enc = await codec.roundtrip(source);
+    assert.equal(enc.profile.kind, 5);
+    assert.deepEqual(enc.bytes,read(path.join(bin, "classic.rxp")));
+    assert.deepEqual((await codec.decode(enc.bytes)).bytes,source);
+    console.log("Matched reference for",enc.profile.recipe);
+  }
   for (let mode = 0; mode < 130; mode++) {
     const arc = await codec.roundtrip(file, {mode});
     assert.equal(arc.profile.mode, mode);
@@ -71,7 +79,8 @@ async function check() {
     const fname = row.url.split("/").pop();
     const z = read(path.join(process.argv[2], fname));
     assert.equal(sha(z), row.source_sha256);
-    const enc = await codec.roundtrip(z);
+    // Compare to archived version 0.2 receipts in the original mode.
+    const enc = await codec.roundtrip(z, {mode: 127});
     const inner = await codec.decode(enc.bytes, {payloadOnly:true});
     assert.equal(sha(inner.bytes), row.crx_sha256);
     assert.equal(enc.profile.kind, 2);

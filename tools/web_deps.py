@@ -27,9 +27,11 @@ SOURCE = {
 }
 
 
-def fetch(offline=False):
+def fetch(offline=False, only=None):
     OUT.mkdir(exist_ok=True, parents=True)
     for name, (url, digest) in SOURCE.items():
+        if only is not None and name != only:
+            continue
         p = OUT / (name + ".tar.gz")
         if not p.exists() and not offline:
             with open_public(url, timeout=60) as response:

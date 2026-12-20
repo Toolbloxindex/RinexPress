@@ -3,7 +3,7 @@
 "use strict";
 
 const LIMIT = 48 * 1024 * 1024;
-const RECIPE = ["stored", "compact-rinex", "gzip-go-1.26.12", "gzip-zlib", "gzip-go-1.27.5"];
+const RECIPE = ["stored", "compact-rinex", "gzip-go-1.26.12", "gzip-zlib", "gzip-go-1.27.5", "gzip-classic-32k"];
 const MAGIC = new Uint8Array([82, 88, 80, 49]); // RXP1
 const ARC = new Uint8Array([65, 82, 67, 49]); // ARC1
 const HEADER = 88;
@@ -110,11 +110,12 @@ async function nativeEngine(wasm) {
       return read(dst, n);
     });
   }
-  function deflate(x, level) {
+  function deflate(x, level, classic = false) {
     return memoryScope((alloc, write, read) => {
-      const cap = x.length + (x.length >> 8) + 128;
+      const cap = x.length + (x.length >> 8) + 1024;
       const dst = alloc(cap);
-      const n = e.gz_deflate(write(x), x.length, dst, cap, level);
+      const fn = classic ? e.rx_deflate : e.gz_deflate;
+      const n = fn(write(x), x.length, dst, cap, level);
       requireTrue(n > 0 && n <= cap, "Local DEFLATE failed.");
       return read(dst, n);
     });

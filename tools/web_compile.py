@@ -7,6 +7,7 @@ import subprocess
 import sys
 from pathlib import Path
 
+from build_compat import altered
 from web_deps import OUT, ROOT, ZLIB, ZSTD, fetch
 
 
@@ -27,7 +28,7 @@ def build(offline=False, only="both"):
             if p.stem not in ("threading", "pool", "zstdmt_compress")
         ]
         lsrc = [
-            lib / (k + ".c")
+            altered() if k == "deflate" else lib / (k + ".c")
             for k in [
                 "adler32",
                 "crc32",
@@ -39,7 +40,13 @@ def build(offline=False, only="both"):
                 "zutil",
             ]
         ]
-        inputs = [ROOT / "src/rinexpress/codec.c", ROOT / "web/engine.c", *zsrc, *lsrc]
+        inputs = [
+            ROOT / "src/rinexpress/codec.c",
+            ROOT / "web/engine.c",
+            ROOT / "tools/compat_writer.c",
+            *zsrc,
+            *lsrc,
+        ]
         exports = (
             "malloc",
             "free",
@@ -51,6 +58,7 @@ def build(offline=False, only="both"):
             "layout_cap",
             "gz_unpack",
             "gz_deflate",
+            "rx_deflate",
             "checksum",
         )
         cmd = [

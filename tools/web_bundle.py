@@ -30,7 +30,7 @@ def notice():
     for label, p in [
         ("Go 1.26.12 and Go 1.27.5", OUT / "COPYING-go.txt"),
         ("Zstandard 1.5.7", OUT / ZSTD / "LICENSE"),
-        ("zlib 1.3.2", OUT / ZLIB / "LICENSE"),
+        ("zlib 1.3.2 modified by RinexPress for the optional classic 32K-token writer", OUT / ZLIB / "LICENSE"),
     ]:
         items.append(label + "\n" + read(p).strip())
     return "\n\n".join(items)
