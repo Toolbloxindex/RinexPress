@@ -68,7 +68,7 @@ def value(slot):
     return (Decimal(number.decode("ascii")) if number else None, slot[14:])
 
 
-def selected_fields(body):
+def selected_fields(body, numeric=False):
     names = labels(body).get("J", [])
     slots = [j for j, k in enumerate(names) if re.fullmatch(r"[CLS]1[CS]", k)]
     records = {}
@@ -76,6 +76,9 @@ def selected_fields(body):
     for line in body.split(b"END OF HEADER", 1)[1].splitlines()[1:]:
         if line.startswith(b">"):
             epoch = tuple(line[1:30].split()) if line[31:32] in (b"0", b"1") else None
+            if epoch and numeric:
+                # Expanded and decoded text can pad dates and times differently.
+                epoch = tuple(Decimal(part.decode("ascii")) for part in epoch)
         elif epoch and re.fullmatch(rb"J[0-9]{2}", line[:3]):
             key = epoch, line[:3]
             demand(key not in records, "Repeated satellite in epoch")
@@ -84,9 +87,9 @@ def selected_fields(body):
     return [names[k] for k in slots], records
 
 
-def verify_fields(body, result):
-    names, source = selected_fields(body)
-    after, restored = selected_fields(result)
+def verify_fields(body, result, numeric=False):
+    names, source = selected_fields(body, numeric)
+    after, restored = selected_fields(result, numeric)
     common = set(source) & set(restored)
     report = {
         "source_names": names,
@@ -106,7 +109,7 @@ def verify_fields(body, result):
     return report
 
 
-def diagnose(folder, body, tag):
+def diagnose(folder, body, tag, numeric):
     text = tag + ".rnx"
     coded = tag + ".srnx"
     decoded = tag + "-decoded.rnx"
@@ -118,11 +121,11 @@ def diagnose(folder, body, tag):
         "self": run(folder, "rnxcmp", "--full", text, text),
         "vs_coded": run(folder, "rnxcmp", "--full", text, coded),
         "vs_decoded": run(folder, "rnxcmp", "--full", text, decoded),
-        "ordered_slots": verify_fields(body, (folder / decoded).read_bytes()),
+        "ordered_slots": verify_fields(body, (folder / decoded).read_bytes(), numeric),
     }
 
 
-def main(dest):
+def main(dest, numeric=False):
     from compare import cpu
 
     begin, c = time.perf_counter(), cpu()
@@ -147,8 +150,8 @@ def main(dest):
             candidate, _ = expand(gzip.decompress(data))
     with tempfile.TemporaryDirectory(prefix="duplicate-diagnostic-") as tmp:
         folder = Path(tmp)
-        original = diagnose(folder, candidate, "original")
-        artificial = diagnose(folder, unique_aliases(candidate), "unique")
+        original = diagnose(folder, candidate, "original", numeric)
+        artificial = diagnose(folder, unique_aliases(candidate), "unique", numeric)
     result = {
         "post_hoc": True,
         "site": "NRMD",
@@ -159,6 +162,8 @@ def main(dest):
         "cpu_s": cpu() - c,
         "wall_s": time.perf_counter() - begin,
     }
+    if numeric:
+        result["timestamp_comparison"] = "numeric"
     demand(not dest.exists(), "Use a fresh destination")
     write(dest, result)
     print("Headers with duplicates", len(duplicates))
@@ -169,4 +174,6 @@ def main(dest):
 if __name__ == "__main__":
     p = argparse.ArgumentParser(description=__doc__)
     p.add_argument("--out", type=Path, default=OUT / "duplicates.json")
-    main(p.parse_args().out)
+    p.add_argument("--numeric", action="store_true")
+    args = p.parse_args()
+    main(args.out, args.numeric)
