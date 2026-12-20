@@ -56,6 +56,10 @@
       <div class="choice">
         <label for="payload"><input type="checkbox" id="payload"><span>Keep only the CRX payload</span></label>
         <p id="choiceHelp">Off preserves the exact download, including gzip.</p>
+        <div class="dictionary">
+          <label for="gzip128"><input type="checkbox" id="gzip128" aria-describedby="compatHelp"><span>Try the 128 KiB gzip writer</span></label>
+          <p id="compatHelp">Use only if the receiver supports v0.6 recipe 8. <button id="sample128" class="link" type="button">Try a synthetic example</button></p>
+        </div>
       </div>
       <button class="primary" id="go"><span>Pack &amp; verify</span><svg class="icon"><use href="#ico-arrow"/></svg></button>
       <button class="secondary" id="cancel" hidden>Cancel operation</button>
@@ -277,15 +281,16 @@
      <hr>
      <h3>Inside a modeled payload</h3>
      <p>RinexPress uses already decoded satellite observations to predict the next integers. It records the differences and any exceptions. The layout, including spacing and quality flags, has its own compressed stream.</p>
-     <p class="small muted">Version 0.5 includes Go 1.26.12 and 1.27.5, Zstandard 1.5.7, zlib 1.3.2, a classic writer, parallel gzip and the November 2026 Klauspost gzip writer. The browser accepts single-member gzip files. Both input and expanded data must fit the file limit.</p>
+     <p class="small muted">Version 0.6 adds an optional 128 KiB writer. Older receivers reject files encoded with recipe 8. Leave this option off for v0.5 receivers. The app also includes Go 1.26.12 and 1.27.5, Zstandard 1.5.7, zlib 1.3.2, a classic writer, parallel gzip and the November 2026 Klauspost gzip writer. The browser accepts single-member gzip files. Both input and expanded data must fit the file limit.</p>
     </aside>
    </div>
    <details class="proof"><summary><span>Third-party notices</span><svg class="icon"><use href="#ico-down"/></svg></summary><pre class="license">@@NOTICES@@</pre></details>
  </div>
 </main>
-<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build &nbsp; / &nbsp; v0.5</span></footer>
+<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build &nbsp; / &nbsp; v0.6</span></footer>
 <script id="workerSource" type="application/x-rxp-worker">@@WORKER@@</script>
 <script id="demoData" type="application/x-rxp-data">@@EXAMPLE@@</script>
+<script id="dictionaryData" type="application/x-rxp-data">@@DICTIONARY@@</script>
 <script id="studyData" type="application/json">@@STUDY@@</script>
 <script>@@APP@@</script>
 <script>@@REPORT@@</script>

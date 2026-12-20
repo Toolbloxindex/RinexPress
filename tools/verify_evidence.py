@@ -13,6 +13,9 @@ ROOT = Path(__file__).resolve().parents[1]
 STUDIES = ROOT / "studies"
 CORE = ("transfer", "replication", "west", "history")
 REQUIRED = {
+    "quarter",
+    "gzip128",
+    "demand",
     "native-link",
     "relay",
     "receiver",
@@ -135,6 +138,11 @@ def run_checks(directory, node, demo):
         py(step, "--check")
     py("native_link", "check")
     py("receiver_trial", "check")
+    py("gzip128_probe", "check")
+    py("quarter_select", "--check")
+    py("quarter_refetch")
+    py("quarter_analysis", "--check")
+    py("demand_trial", "check")
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())
@@ -151,6 +159,7 @@ def run_checks(directory, node, demo):
             run(node, "tools/audit.cjs", trial)
         run(node, "tools/web_dataset_test.cjs", path)
         run(node, "tools/relay_audit.cjs")
+        run(node, "tools/quarter_audit.cjs")
         run(node, "tools/web_relay_test.cjs", path)
         run(
             node,

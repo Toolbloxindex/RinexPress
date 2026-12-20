@@ -27,7 +27,7 @@ const contents = (id, value) => { $(id).textContent = value; };
 const max = 48*1024*1024;
 const state = { file: null, worker: null, output: null, profile: null, example: false, token: 0 };
 const workerUrl = URL.createObjectURL(new Blob([$("workerSource").textContent],{type:"text/javascript"}));
-const programName = ["Literal copy", "CRX text", "Go 1.26.12", "zlib", "Go 1.27.5", "Classic gzip", "Parallel gzip", "Klauspost 1.20.4"];
+const programName = ["Literal copy", "CRX text", "Go 1.26.12", "zlib", "Go 1.27.5", "Classic gzip", "Parallel gzip", "Klauspost 1.20.4", "128 KiB gzip"];
 
 function buttonText(id, text) { $(id).querySelector("span").textContent = text; }
 function wait(title, info, error=false) {
@@ -45,6 +45,10 @@ function options() {
   const allow = has && (open || state.gzip);
   if (!allow) $("payload").checked = false;
   $("payload").disabled = !!state.worker || !allow;
+  const exactGzip = has && state.gzip && !open && !$("payload").checked;
+  if (!exactGzip) $("gzip128").checked = false;
+  $("gzip128").disabled = !!state.worker || !exactGzip;
+  $("sample128").disabled = !!state.worker;
   $("clear").disabled = !has && !state.worker;
   $("go").disabled = !has;
   $("go").hidden = !!state.worker;
@@ -129,14 +133,16 @@ function showStats(p,sourceVerified) {
   buttonText("save", opening ? "Save restored file" : "Save archive");
   $("exampleFile").hidden = !state.example;
   const info=[];
-  if (state.example) info.push("Synthetic example with four satellites and 240 epochs. See the field results for measured station files.");
+  if (state.example==="dictionary") info.push("Synthetic data with 700 epochs. Switch the optional writer off and pack again to compare.");
+  else if (state.example) info.push("Synthetic example with four satellites and 240 epochs. See the field results for measured station files.");
   if (!p.kind) info.push("Literal copy. A matching, smaller encoding was unavailable. The 88-byte archive header adds space.");
+  if (p.kind===8 && !opening) info.push("Recipe 8 requires a v0.6 receiver.");
   if (partial) info.push(opening ? "Only the extracted payload is being saved." : "This archive keeps only the uncompressed CRX. The original gzip wrapper is absent.");
   if (opening && !sourceVerified) info.push("The outer header records the original size. The gzip file was not recreated or checked.");
-  if (state.example && !hasStudy) info[0] = "Synthetic example with four satellites and 240 epochs. Its size illustrates this file only.";
+  if (state.example===true && !hasStudy) info[0] = "Synthetic example with four satellites and 240 epochs. Its size illustrates this file only.";
   $("scope").hidden = !info.length;
   contents("scopeText",info.join(" "));
-  $("scope").classList.toggle("attention",partial || !p.kind);
+  $("scope").classList.toggle("attention",partial || !p.kind || p.kind===8);
   $("waiting").hidden = true;
   $("result").hidden = false;
   const h = opening ? p.resultHash : p.originalHash;
@@ -170,7 +176,7 @@ async function start() {
   terminate();
   resetResult();
   if (!state.file) return;
-  const token=state.token, open=state.open, payloadOnly=$("payload").checked;
+  const token=state.token, open=state.open, payloadOnly=$("payload").checked, gzip128=$("gzip128").checked;
   wait("Preparing file","The browser checks the result before enabling download.");
   try {
     const worker=new Worker(workerUrl);
@@ -186,11 +192,11 @@ async function start() {
       if (data.type==="failed") { fail(data.error); return; }
       terminate();
       state.output=new Uint8Array(data.buffer);
-      state.profile={...data.profile,sourceVerified:data.sourceVerified,payloadOnly,operation:open?"restore":"pack"};
+      state.profile={...data.profile,sourceVerified:data.sourceVerified,payloadOnly,gzip128,operation:open?"restore":"pack"};
       showStats(state.profile,data.sourceVerified);
     };
     const input=await state.file.arrayBuffer();
-    if (token===state.token) worker.postMessage({input,open,payloadOnly}, [input]);
+    if (token===state.token) worker.postMessage({input,open,payloadOnly,gzip128}, [input]);
   } catch(e) { if (token===state.token) fail(e.message); }
 }
 
@@ -212,6 +218,7 @@ async function selectFile(file,example=false) {
     if (!open && ext.endsWith(".gz") && !gzip) throw new Error("The selected file lacks a gzip header.");
     if (!open && !gzip && !(new TextDecoder()).decode(prefix).includes("CRINEX")) throw new Error("Expected a Compact RINEX file.");
     Object.assign(state,{file,example,open,gzip});
+    $("gzip128").checked = example==="dictionary";
     contents("filename",file.name);
     $("filename").title=file.name;
     contents("filedesc",(example?"Synthetic example":open?"RXP1 archive":gzip?"Gzip file":"Compact RINEX")+" · "+bytesLabel(file.size));
@@ -225,7 +232,11 @@ function example() {
   const buf=Uint8Array.from(atob($("demoData").textContent), c=>c.charCodeAt(0));
   selectFile(new File([buf],"example.crx.gz",{type:"application/gzip"}),true);
 }
-$("payload").addEventListener("change",()=>{
+$("sample128").onclick=()=>{
+  const buf=Uint8Array.from(atob($("dictionaryData").textContent),c=>c.charCodeAt(0));
+  selectFile(new File([buf],"dictionary.crx.gz",{type:"application/gzip"}),"dictionary");
+};
+for (const id of ["payload","gzip128"]) $(id).addEventListener("change",()=>{
   resetResult();
   options();
   wait("Recovery setting changed","Run the operation again to create a fresh verified copy.");

@@ -1,0 +1,3419 @@
+{
+  "decision": "GO",
+  "assumptions": {
+    "kbps": 16.5,
+    "sender_multiplier": 5,
+    "reserve_s": 15,
+    "framing_bytes": 1024,
+    "deadline_s": 300,
+    "installed": true,
+    "draws": 10000,
+    "seed": 20261224
+  },
+  "fresh": {
+    "exposure": "fresh",
+    "role": "primary",
+    "coverage": {
+      "eligible": true,
+      "acquired": 528,
+      "by_day": {
+        "2026352": 264,
+        "2026353": 264
+      },
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    "primary": {
+      "assigned": 528,
+      "missing": 0,
+      "invalid_time": 0,
+      "direct": 285,
+      "proposed": 528,
+      "lost": 0,
+      "rescued": 243,
+      "difference": 0.4602272727272727,
+      "direct_95_s": 414.3539393939394,
+      "proposed_95_s": 209.18643176969698,
+      "extra_s_at_95": 90.81356823030302,
+      "direct_95_kbps": 23.14380281690141,
+      "proposed_95_kbps": 11.115395168867222
+    },
+    "interval": {
+      "direct": [
+        0.35984848484848486,
+        0.696969696969697
+      ],
+      "proposed": [
+        1.0,
+        1.0
+      ],
+      "difference": [
+        0.30303030303030304,
+        0.6401515151515151
+      ]
+    },
+    "service": {
+      "decision": "GO",
+      "checks": {
+        "on_time": true,
+        "improvement": true,
+        "lower": true,
+        "byte_saving": true
+      }
+    },
+    "writer": {
+      "literal_files": 528,
+      "literal_sites": 11,
+      "eligible": true,
+      "previous_matches": 0,
+      "recaptured": 528,
+      "unchanged_literals": [],
+      "saved_vs_legacy": 169105800,
+      "checks": {
+        "preserved": true,
+        "recaptured": true,
+        "gain": true
+      },
+      "decision": "GO"
+    },
+    "cost": {
+      "original": 309457473,
+      "acquired": 528,
+      "legacy": {
+        "bytes": 309503937,
+        "saving": -0.0001501466406661489,
+        "recipes": {
+          "stored": 528
+        },
+        "encode_cpu_s": 176.3121440999999,
+        "encode_wall_s": 177.20765001117252,
+        "verify_cpu_s": 2.096175099999628,
+        "verify_wall_s": 2.0964085242012516,
+        "decode_cpu_s": 2.1586806000004377,
+        "decode_wall_s": 2.158947477582842,
+        "extract_cpu_s": 5.387511100000714,
+        "extract_wall_s": 5.39792098023463
+      },
+      "delivery": {
+        "bytes": 140398137,
+        "saving": 0.5463087847292025,
+        "recipes": {
+          "gzip-128k": 528
+        },
+        "encode_cpu_s": 310.46428910000026,
+        "encode_wall_s": 311.66095905250404,
+        "verify_cpu_s": 134.0859316,
+        "verify_wall_s": 134.56367836880963,
+        "decode_cpu_s": 133.94833179999895,
+        "decode_wall_s": 134.4854733295506,
+        "extract_cpu_s": 38.527594300001326,
+        "extract_wall_s": 38.703547060722485
+      },
+      "text": {
+        "bytes": 140392857,
+        "saving": 0.5463258468474601,
+        "recipes": {
+          "compact-rinex": 528
+        },
+        "encode_cpu_s": 43.9236726000007,
+        "encode_wall_s": 44.126323373406194,
+        "verify_cpu_s": 41.95937520000139,
+        "verify_wall_s": 42.145175975281745,
+        "decode_cpu_s": 41.43848400000087,
+        "decode_wall_s": 41.64052430295851,
+        "extract_cpu_s": 41.20165839999956,
+        "extract_wall_s": 41.359466656227596
+      },
+      "gunzip_cpu_s": 4.17821190000043,
+      "gunzip_wall_s": 4.193924351828173
+    },
+    "sensitivity": {
+      "legacy": {
+        "kbps": {
+          "5.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 1211.0618181818181,
+            "proposed_95_s": 1214.7994621272728,
+            "extra_s_at_95": -914.7994621272728,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          },
+          "11": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 48,
+            "proposed": 48,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 613.5309090909091,
+            "proposed_95_s": 616.4598257636363,
+            "extra_s_at_95": -316.45982576363633,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          },
+          "16.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 276,
+            "lost": 9,
+            "rescued": 0,
+            "difference": -0.017045454545454544,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 417.0132803090909,
+            "extra_s_at_95": -117.01328030909087,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          },
+          "22": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 473,
+            "proposed": 473,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 314.76545454545453,
+            "proposed_95_s": 317.29000758181814,
+            "extra_s_at_95": -17.290007581818145,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          },
+          "44": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 165.38272727272727,
+            "proposed_95_s": 167.70509849090905,
+            "extra_s_at_95": 132.29490150909095,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          },
+          "128": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 67.3503125,
+            "proposed_95_s": 69.66353539999967,
+            "extra_s_at_95": 230.33646460000034,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.349440976245635
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 53,
+            "proposed": 53,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 474.3539393939394,
+            "proposed_95_s": 477.0132803090909,
+            "extra_s_at_95": -177.01328030909087,
+            "direct_95_kbps": 29.343035714285715,
+            "proposed_95_kbps": 29.66351910163384
+          },
+          "120": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 19,
+            "proposed": 18,
+            "lost": 1,
+            "rescued": 0,
+            "difference": -0.001893939393939394,
+            "direct_95_s": 534.3539393939394,
+            "proposed_95_s": 537.0132803090909,
+            "extra_s_at_95": -237.01328030909087,
+            "direct_95_kbps": 40.07829268292683,
+            "proposed_95_kbps": 40.65816469394855
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 281,
+            "lost": 4,
+            "rescued": 0,
+            "difference": -0.007575757575757576,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 415.32201070909093,
+            "extra_s_at_95": -115.32201070909093,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.210180655086422
+          },
+          "10": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 268,
+            "lost": 17,
+            "rescued": 0,
+            "difference": -0.032196969696969696,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 419.1273673090908,
+            "extra_s_at_95": -119.1273673090908,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.52588414086906
+          },
+          "20": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 241,
+            "lost": 44,
+            "rescued": 0,
+            "difference": -0.08333333333333333,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 423.35554130909065,
+            "extra_s_at_95": -123.35554130909065,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 23.91538568926824
+          }
+        },
+        "wall": {
+          "assigned": 528,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 285,
+          "proposed": 276,
+          "lost": 9,
+          "rescued": 0,
+          "difference": -0.017045454545454544,
+          "direct_95_s": 414.3539393939394,
+          "proposed_95_s": 417.0139363971307,
+          "extra_s_at_95": -117.01393639713069,
+          "direct_95_kbps": 23.14380281690141,
+          "proposed_95_kbps": 23.349495323254686
+        }
+      },
+      "delivery": {
+        "kbps": {
+          "5.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 48,
+            "lost": 0,
+            "rescued": 48,
+            "difference": 0.09090909090909091,
+            "direct_95_s": 1211.0618181818181,
+            "proposed_95_s": 584.117825709091,
+            "extra_s_at_95": -284.117825709091,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          },
+          "11": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 48,
+            "proposed": 497,
+            "lost": 0,
+            "rescued": 449,
+            "difference": 0.8503787878787878,
+            "direct_95_s": 613.5309090909091,
+            "proposed_95_s": 302.91928025454547,
+            "extra_s_at_95": -2.9192802545454697,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          },
+          "16.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 209.18643176969698,
+            "extra_s_at_95": 90.81356823030302,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          },
+          "22": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 473,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 55,
+            "difference": 0.10416666666666667,
+            "direct_95_s": 314.76545454545453,
+            "proposed_95_s": 162.32000752727274,
+            "extra_s_at_95": 137.67999247272726,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          },
+          "44": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 165.38272727272727,
+            "proposed_95_s": 92.28784887272701,
+            "extra_s_at_95": 207.712151127273,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          },
+          "128": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 67.3503125,
+            "proposed_95_s": 46.095025800000045,
+            "extra_s_at_95": 253.90497419999997,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.115395168867222
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 53,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 475,
+            "difference": 0.8996212121212122,
+            "direct_95_s": 474.3539393939394,
+            "proposed_95_s": 269.186431769697,
+            "extra_s_at_95": 30.81356823030302,
+            "direct_95_kbps": 29.343035714285715,
+            "proposed_95_kbps": 14.17076421420902
+          },
+          "120": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 19,
+            "proposed": 450,
+            "lost": 0,
+            "rescued": 431,
+            "difference": 0.8162878787878788,
+            "direct_95_s": 534.3539393939394,
+            "proposed_95_s": 329.186431769697,
+            "extra_s_at_95": -29.18643176969698,
+            "direct_95_kbps": 40.07829268292683,
+            "proposed_95_kbps": 19.54257240259162
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 204.89734576969698,
+            "extra_s_at_95": 95.10265423030302,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.946675333114943
+          },
+          "10": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 214.54778926969698,
+            "extra_s_at_95": 85.45221073030302,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.333752431519173
+          },
+          "20": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 225.46986816060502,
+            "extra_s_at_95": 74.53013183939498,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.839019640792436
+          }
+        },
+        "wall": {
+          "assigned": 528,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 285,
+          "proposed": 528,
+          "lost": 0,
+          "rescued": 243,
+          "difference": 0.4602272727272727,
+          "direct_95_s": 414.3539393939394,
+          "proposed_95_s": 209.18694884288004,
+          "extra_s_at_95": 90.81305115711996,
+          "direct_95_kbps": 23.14380281690141,
+          "proposed_95_kbps": 11.115415822520436
+        }
+      },
+      "text": {
+        "kbps": {
+          "5.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 48,
+            "lost": 0,
+            "rescued": 48,
+            "difference": 0.09090909090909091,
+            "direct_95_s": 1211.0618181818181,
+            "proposed_95_s": 579.5321066545454,
+            "extra_s_at_95": -279.5321066545454,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          },
+          "11": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 48,
+            "proposed": 506,
+            "lost": 0,
+            "rescued": 458,
+            "difference": 0.8674242424242424,
+            "direct_95_s": 613.5309090909091,
+            "proposed_95_s": 298.3408339272727,
+            "extra_s_at_95": 1.6591660727273165,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          },
+          "16.5": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 204.61276061818182,
+            "extra_s_at_95": 95.38723938181818,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          },
+          "22": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 473,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 55,
+            "difference": 0.10416666666666667,
+            "direct_95_s": 314.76545454545453,
+            "proposed_95_s": 157.75021516363637,
+            "extra_s_at_95": 142.24978483636363,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          },
+          "44": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 165.38272727272727,
+            "proposed_95_s": 87.45639698181819,
+            "extra_s_at_95": 212.5436030181818,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          },
+          "128": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 528,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 67.3503125,
+            "proposed_95_s": 41.39089860000019,
+            "extra_s_at_95": 258.6091013999998,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.935475345636974
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 53,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 475,
+            "difference": 0.8996212121212122,
+            "direct_95_s": 474.3539393939394,
+            "proposed_95_s": 264.6127606181818,
+            "extra_s_at_95": 35.387239381818176,
+            "direct_95_kbps": 29.343035714285715,
+            "proposed_95_kbps": 13.87975136018133
+          },
+          "120": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 19,
+            "proposed": 457,
+            "lost": 0,
+            "rescued": 438,
+            "difference": 0.8295454545454546,
+            "direct_95_s": 534.3539393939394,
+            "proposed_95_s": 324.6127606181818,
+            "extra_s_at_95": -24.612760618181824,
+            "direct_95_kbps": 40.07829268292683,
+            "proposed_95_kbps": 18.993963286861483
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 203.77304968484847,
+            "extra_s_at_95": 96.22695031515153,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.903197152235085
+          },
+          "10": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 205.6768411181818,
+            "extra_s_at_95": 94.32315888181819,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 10.976652341617354
+          },
+          "20": {
+            "assigned": 528,
+            "missing": 0,
+            "invalid_time": 0,
+            "direct": 285,
+            "proposed": 528,
+            "lost": 0,
+            "rescued": 243,
+            "difference": 0.4602272727272727,
+            "direct_95_s": 414.3539393939394,
+            "proposed_95_s": 207.8050021181818,
+            "extra_s_at_95": 92.19499788181821,
+            "direct_95_kbps": 23.14380281690141,
+            "proposed_95_kbps": 11.060187067476205
+          }
+        },
+        "wall": {
+          "assigned": 528,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 285,
+          "proposed": 528,
+          "lost": 0,
+          "rescued": 243,
+          "difference": 0.4602272727272727,
+          "direct_95_s": 414.3539393939394,
+          "proposed_95_s": 204.6125818098301,
+          "extra_s_at_95": 95.38741819016991,
+          "direct_95_kbps": 23.14380281690141,
+          "proposed_95_kbps": 10.935465016256545
+        }
+      }
+    },
+    "complete_grid": 525,
+    "timed": 528,
+    "misses": [],
+    "by_group": {
+      "2026352": {
+        "timing": {
+          "assigned": 264,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 108,
+          "proposed": 264,
+          "lost": 0,
+          "rescued": 156,
+          "difference": 0.5909090909090909,
+          "direct_95_s": 416.9658181818182,
+          "proposed_95_s": 208.99642410303017,
+          "extra_s_at_95": 91.00357589696983,
+          "direct_95_kbps": 23.295549295774645,
+          "proposed_95_kbps": 11.107604258345233
+        },
+        "cost": {
+          "original": 160627259,
+          "acquired": 264,
+          "legacy": {
+            "bytes": 160650491,
+            "saving": -0.000144632985364046,
+            "recipes": {
+              "stored": 264
+            },
+            "encode_cpu_s": 90.17794780000003,
+            "encode_wall_s": 90.77833750587888,
+            "verify_cpu_s": 1.0705412999999888,
+            "verify_wall_s": 1.0728054989594966,
+            "decode_cpu_s": 1.1073863000001016,
+            "decode_wall_s": 1.1089337938465178,
+            "extract_cpu_s": 2.793828800000134,
+            "extract_wall_s": 2.8023740970529616
+          },
+          "delivery": {
+            "bytes": 72678461,
+            "saving": 0.5475334544555728,
+            "recipes": {
+              "gzip-128k": 264
+            },
+            "encode_cpu_s": 160.48539059999976,
+            "encode_wall_s": 161.1608177992748,
+            "verify_cpu_s": 70.05669179999997,
+            "verify_wall_s": 70.34415351005737,
+            "decode_cpu_s": 69.8836638000002,
+            "decode_wall_s": 70.22561054793186,
+            "extract_cpu_s": 20.054315000000077,
+            "extract_wall_s": 20.17512171692215
+          },
+          "text": {
+            "bytes": 72675821,
+            "saving": 0.5475498900220914,
+            "recipes": {
+              "compact-rinex": 264
+            },
+            "encode_cpu_s": 22.819283300000155,
+            "encode_wall_s": 22.93500987056177,
+            "verify_cpu_s": 21.739023899999793,
+            "verify_wall_s": 21.85240472527221,
+            "decode_cpu_s": 21.57872570000012,
+            "decode_wall_s": 21.712343150982633,
+            "extract_cpu_s": 21.368701299999916,
+            "extract_wall_s": 21.49354796449188
+          },
+          "gunzip_cpu_s": 2.1947500999999323,
+          "gunzip_wall_s": 2.2024939957773313
+        }
+      },
+      "2026353": {
+        "timing": {
+          "assigned": 264,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 177,
+          "proposed": 264,
+          "lost": 0,
+          "rescued": 87,
+          "difference": 0.32954545454545453,
+          "direct_95_s": 412.17793939393937,
+          "proposed_95_s": 209.65434357878797,
+          "extra_s_at_95": 90.34565642121203,
+          "direct_95_kbps": 23.01738028169014,
+          "proposed_95_kbps": 11.138692064244724
+        },
+        "cost": {
+          "original": 148830214,
+          "acquired": 264,
+          "legacy": {
+            "bytes": 148853446,
+            "saving": -0.00015609733652599544,
+            "recipes": {
+              "stored": 264
+            },
+            "encode_cpu_s": 86.13419629999987,
+            "encode_wall_s": 86.42931250529364,
+            "verify_cpu_s": 1.025633799999639,
+            "verify_wall_s": 1.023603025241755,
+            "decode_cpu_s": 1.051294300000336,
+            "decode_wall_s": 1.0500136837363243,
+            "extract_cpu_s": 2.59368230000058,
+            "extract_wall_s": 2.595546883181669
+          },
+          "delivery": {
+            "bytes": 67719676,
+            "saving": 0.5449870414081377,
+            "recipes": {
+              "gzip-128k": 264
+            },
+            "encode_cpu_s": 149.97889850000047,
+            "encode_wall_s": 150.50014125322923,
+            "verify_cpu_s": 64.02923980000003,
+            "verify_wall_s": 64.21952485875227,
+            "decode_cpu_s": 64.06466799999873,
+            "decode_wall_s": 64.25986278161872,
+            "extract_cpu_s": 18.473279300001252,
+            "extract_wall_s": 18.528425343800336
+          },
+          "text": {
+            "bytes": 67717036,
+            "saving": 0.5450047797418338,
+            "recipes": {
+              "compact-rinex": 264
+            },
+            "encode_cpu_s": 21.10438930000055,
+            "encode_wall_s": 21.191313502844423,
+            "verify_cpu_s": 20.220351300001596,
+            "verify_wall_s": 20.292771250009537,
+            "decode_cpu_s": 19.85975830000075,
+            "decode_wall_s": 19.928181151975878,
+            "extract_cpu_s": 19.832957099999646,
+            "extract_wall_s": 19.865918691735715
+          },
+          "gunzip_cpu_s": 1.983461800000498,
+          "gunzip_wall_s": 1.9914303560508415
+        }
+      }
+    },
+    "by_site": {
+      "ALU2": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 32,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 16,
+          "difference": 0.3333333333333333,
+          "direct_95_s": 332.5289696969697,
+          "proposed_95_s": 162.04545507272726,
+          "extra_s_at_95": 137.95454492727274,
+          "direct_95_kbps": 18.38988732394366,
+          "proposed_95_kbps": 8.348038433475052
+        },
+        "cost": {
+          "original": 27215783,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 27220007,
+            "saving": -0.00015520405935043335,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.931696100000146,
+            "encode_wall_s": 15.989975112956017,
+            "verify_cpu_s": 0.1762005999997429,
+            "verify_wall_s": 0.1758889618795365,
+            "decode_cpu_s": 0.19512320000014727,
+            "decode_wall_s": 0.19460176897700876,
+            "extract_cpu_s": 0.4746359000001832,
+            "extract_wall_s": 0.4741928947623819
+          },
+          "delivery": {
+            "bytes": 11987198,
+            "saving": 0.559549765663549,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 27.626037800000134,
+            "encode_wall_s": 27.708843019790947,
+            "verify_cpu_s": 12.021366000000203,
+            "verify_wall_s": 12.041414872161113,
+            "decode_cpu_s": 11.84174379999997,
+            "decode_wall_s": 11.88141088874545,
+            "extract_cpu_s": 3.409359600000197,
+            "extract_wall_s": 3.4239022872643545
+          },
+          "text": {
+            "bytes": 11986718,
+            "saving": 0.5595674024884751,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.985540300000013,
+            "encode_wall_s": 3.993295006803237,
+            "verify_cpu_s": 3.6760201000001653,
+            "verify_wall_s": 3.6769328756490722,
+            "decode_cpu_s": 3.6879766999999286,
+            "decode_wall_s": 3.6980559868970886,
+            "extract_cpu_s": 3.722029099999953,
+            "extract_wall_s": 3.728345451760106
+          },
+          "gunzip_cpu_s": 0.38955830000014957,
+          "gunzip_wall_s": 0.38901243591681123
+        }
+      },
+      "ARDN": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 30,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 18,
+          "difference": 0.375,
+          "direct_95_s": 336.4780606060606,
+          "proposed_95_s": 166.31057973636328,
+          "extra_s_at_95": 133.68942026363672,
+          "direct_95_kbps": 18.61932394366197,
+          "proposed_95_kbps": 8.601047971748622
+        },
+        "cost": {
+          "original": 27393299,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 27397523,
+            "saving": -0.00015419829499174753,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 16.19261040000008,
+            "encode_wall_s": 16.277225970872678,
+            "verify_cpu_s": 0.19333180000007033,
+            "verify_wall_s": 0.19397076370660216,
+            "decode_cpu_s": 0.19134240000035163,
+            "decode_wall_s": 0.19154854863882065,
+            "extract_cpu_s": 0.4981904000000519,
+            "extract_wall_s": 0.49987744295503944
+          },
+          "delivery": {
+            "bytes": 12262507,
+            "saving": 0.552353770898496,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 28.11554040000002,
+            "encode_wall_s": 28.19992263801396,
+            "verify_cpu_s": 11.808358599999956,
+            "verify_wall_s": 11.839556404738687,
+            "decode_cpu_s": 11.960058599999776,
+            "decode_wall_s": 12.003728103125468,
+            "extract_cpu_s": 3.3947797000001785,
+            "extract_wall_s": 3.400084165856242
+          },
+          "text": {
+            "bytes": 12262027,
+            "saving": 0.5523712934320177,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.911448800000059,
+            "encode_wall_s": 3.924657145398669,
+            "verify_cpu_s": 3.6993487000001792,
+            "verify_wall_s": 3.7107502705184743,
+            "decode_cpu_s": 3.6694995999999733,
+            "decode_wall_s": 3.679091500933282,
+            "extract_cpu_s": 3.526682699999789,
+            "extract_wall_s": 3.541922149481252
+          },
+          "gunzip_cpu_s": 0.38242930000006936,
+          "gunzip_wall_s": 0.38361400249414146
+        }
+      },
+      "BRM2": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 26,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 22,
+          "difference": 0.4583333333333333,
+          "direct_95_s": 338.4979393939394,
+          "proposed_95_s": 164.83507673636365,
+          "extra_s_at_95": 135.16492326363635,
+          "direct_95_kbps": 18.73667605633803,
+          "proposed_95_kbps": 8.509001303180252
+        },
+        "cost": {
+          "original": 27792657,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 27796881,
+            "saving": -0.0001519825902216443,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.934491699999967,
+            "encode_wall_s": 16.004834673716687,
+            "verify_cpu_s": 0.18836129999996842,
+            "verify_wall_s": 0.18807272764388472,
+            "decode_cpu_s": 0.19309029999993044,
+            "decode_wall_s": 0.19258116255514324,
+            "extract_cpu_s": 0.4725645999999202,
+            "extract_wall_s": 0.4730528964428231
+          },
+          "delivery": {
+            "bytes": 12326436,
+            "saving": 0.5564858732290332,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 27.588267999999893,
+            "encode_wall_s": 27.659644351224415,
+            "verify_cpu_s": 11.894236299999854,
+            "verify_wall_s": 11.93643084098585,
+            "decode_cpu_s": 12.114244099999837,
+            "decode_wall_s": 12.166584902908653,
+            "extract_cpu_s": 3.4260906000001086,
+            "extract_wall_s": 3.4438532035565004
+          },
+          "text": {
+            "bytes": 12325956,
+            "saving": 0.556503143977922,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.923009899999883,
+            "encode_wall_s": 3.93246768694371,
+            "verify_cpu_s": 3.688173400000082,
+            "verify_wall_s": 3.6937097812769935,
+            "decode_cpu_s": 3.660225999999952,
+            "decode_wall_s": 3.6695265430025756,
+            "extract_cpu_s": 3.6436676000001142,
+            "extract_wall_s": 3.6542179628740996
+          },
+          "gunzip_cpu_s": 0.3970557999999542,
+          "gunzip_wall_s": 0.3983500835020095
+        }
+      },
+      "CHE2": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 28,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 20,
+          "difference": 0.4166666666666667,
+          "direct_95_s": 331.3546666666667,
+          "proposed_95_s": 161.42668809696983,
+          "extra_s_at_95": 138.57331190303017,
+          "direct_95_kbps": 18.321661971830984,
+          "proposed_95_kbps": 8.311093496730365
+        },
+        "cost": {
+          "original": 27597702,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 27601926,
+            "saving": -0.0001530562218550191,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 16.271520200000168,
+            "encode_wall_s": 16.35157840710599,
+            "verify_cpu_s": 0.1866049000000345,
+            "verify_wall_s": 0.1867607260355726,
+            "decode_cpu_s": 0.18897240000009674,
+            "decode_wall_s": 0.18939183559268713,
+            "extract_cpu_s": 0.4814193000000557,
+            "extract_wall_s": 0.48245684267021716
+          },
+          "delivery": {
+            "bytes": 12232070,
+            "saving": 0.5567721544351772,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 28.86632860000003,
+            "encode_wall_s": 28.992941597360186,
+            "verify_cpu_s": 12.152399499999945,
+            "verify_wall_s": 12.209264951990917,
+            "decode_cpu_s": 12.169010099999667,
+            "decode_wall_s": 12.251954488223419,
+            "extract_cpu_s": 3.470467100000036,
+            "extract_wall_s": 3.495827471255325
+          },
+          "text": {
+            "bytes": 12231590,
+            "saving": 0.5567895471876607,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 4.036512099999712,
+            "encode_wall_s": 4.052075620624237,
+            "verify_cpu_s": 3.899972900000165,
+            "verify_wall_s": 3.912166550871916,
+            "decode_cpu_s": 3.815939199999974,
+            "decode_wall_s": 3.841233465820551,
+            "extract_cpu_s": 3.8323066999999185,
+            "extract_wall_s": 3.8599127685884014
+          },
+          "gunzip_cpu_s": 0.3767677000000731,
+          "gunzip_wall_s": 0.38504851050674915
+        }
+      },
+      "CRAU": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 32,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 16,
+          "difference": 0.3333333333333333,
+          "direct_95_s": 328.1711515151515,
+          "proposed_95_s": 159.81723169696969,
+          "extra_s_at_95": 140.18276830303031,
+          "direct_95_kbps": 18.136704225352112,
+          "proposed_95_kbps": 8.225273156970204
+        },
+        "cost": {
+          "original": 26901915,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 26906139,
+            "saving": -0.00015701484448227276,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.831527499999922,
+            "encode_wall_s": 15.906125189270824,
+            "verify_cpu_s": 0.18711700000027065,
+            "verify_wall_s": 0.1869418293936178,
+            "decode_cpu_s": 0.1914412999999371,
+            "decode_wall_s": 0.1910142534179613,
+            "extract_cpu_s": 0.47595750000003534,
+            "extract_wall_s": 0.4751110161887482
+          },
+          "delivery": {
+            "bytes": 11882231,
+            "saving": 0.5583128189944842,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 27.594606900000358,
+            "encode_wall_s": 27.715177804930136,
+            "verify_cpu_s": 11.661503599999875,
+            "verify_wall_s": 11.716191520914435,
+            "decode_cpu_s": 11.614403099999919,
+            "decode_wall_s": 11.661599814193323,
+            "extract_cpu_s": 3.323512100000272,
+            "extract_wall_s": 3.335499770590104
+          },
+          "text": {
+            "bytes": 11881751,
+            "saving": 0.5583306615904482,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.800487900000306,
+            "encode_wall_s": 3.8183162320638075,
+            "verify_cpu_s": 3.5979673999999164,
+            "verify_wall_s": 3.633401212282479,
+            "decode_cpu_s": 3.5913726000003123,
+            "decode_wall_s": 3.596799507504329,
+            "extract_cpu_s": 3.4684013000001386,
+            "extract_wall_s": 3.4724546214565635
+          },
+          "gunzip_cpu_s": 0.35004400000006797,
+          "gunzip_wall_s": 0.3508009281940758
+        }
+      },
+      "DEQU": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 14,
+          "difference": 0.2916666666666667,
+          "direct_95_s": 327.5107878787879,
+          "proposed_95_s": 162.25497800606053,
+          "extra_s_at_95": 137.74502199393947,
+          "direct_95_kbps": 18.098338028169014,
+          "proposed_95_kbps": 8.371243489909789
+        },
+        "cost": {
+          "original": 26505563,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 26509787,
+            "saving": -0.00015936277226025197,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.364319499999993,
+            "encode_wall_s": 15.440063310787082,
+            "verify_cpu_s": 0.18683040000027518,
+            "verify_wall_s": 0.18686222785618156,
+            "decode_cpu_s": 0.1914817999999059,
+            "decode_wall_s": 0.19214505946729332,
+            "extract_cpu_s": 0.4671613000001855,
+            "extract_wall_s": 0.4695419940399006
+          },
+          "delivery": {
+            "bytes": 11912598,
+            "saving": 0.5505623479870999,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 27.090148399999322,
+            "encode_wall_s": 27.23741060832981,
+            "verify_cpu_s": 11.22256189999976,
+            "verify_wall_s": 11.255490095587447,
+            "decode_cpu_s": 11.364178200000282,
+            "decode_wall_s": 11.407726435456425,
+            "extract_cpu_s": 3.279299900000211,
+            "extract_wall_s": 3.309675056952983
+          },
+          "text": {
+            "bytes": 11912118,
+            "saving": 0.5505804573930386,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.6425272000004725,
+            "encode_wall_s": 3.665011514676735,
+            "verify_cpu_s": 3.441041499999926,
+            "verify_wall_s": 3.4642880068859085,
+            "decode_cpu_s": 3.45900829999988,
+            "decode_wall_s": 3.4680049328599125,
+            "extract_cpu_s": 3.4900913000000173,
+            "extract_wall_s": 3.49710579845123
+          },
+          "gunzip_cpu_s": 0.34901429999987954,
+          "gunzip_wall_s": 0.3499301295960322
+        }
+      },
+      "FEUR": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 14,
+          "difference": 0.2916666666666667,
+          "direct_95_s": 329.2130909090909,
+          "proposed_95_s": 160.95628431515127,
+          "extra_s_at_95": 139.04371568484873,
+          "direct_95_kbps": 18.197239436619718,
+          "proposed_95_kbps": 8.285666053228486
+        },
+        "cost": {
+          "original": 26938435,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 26942659,
+            "saving": -0.0001568019820008537,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.613594200000051,
+            "encode_wall_s": 15.724957533879206,
+            "verify_cpu_s": 0.17543039999964094,
+            "verify_wall_s": 0.17491116374731064,
+            "decode_cpu_s": 0.1843797000001075,
+            "decode_wall_s": 0.18385231296997517,
+            "extract_cpu_s": 0.4808645000001661,
+            "extract_wall_s": 0.48148984683211893
+          },
+          "delivery": {
+            "bytes": 11901386,
+            "saving": 0.558200541345479,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 27.42755889999978,
+            "encode_wall_s": 27.557926761335693,
+            "verify_cpu_s": 11.627607200000199,
+            "verify_wall_s": 11.658716663601808,
+            "decode_cpu_s": 11.668605800000165,
+            "decode_wall_s": 11.705340715823695,
+            "extract_cpu_s": 3.449733500000235,
+            "extract_wall_s": 3.474000518792309
+          },
+          "text": {
+            "bytes": 11900906,
+            "saving": 0.5582183597525245,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 3.84620340000032,
+            "encode_wall_s": 3.880641850992106,
+            "verify_cpu_s": 3.6519544000001076,
+            "verify_wall_s": 3.6710964969825,
+            "decode_cpu_s": 3.5674414000002628,
+            "decode_wall_s": 3.586057734093629,
+            "extract_cpu_s": 3.5270842000001323,
+            "extract_wall_s": 3.528604917693883
+          },
+          "gunzip_cpu_s": 0.3548398999999165,
+          "gunzip_wall_s": 0.3544559518340975
+        }
+      },
+      "FILF": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 21,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 27,
+          "difference": 0.5625,
+          "direct_95_s": 350.7941818181818,
+          "proposed_95_s": 180.9525871757574,
+          "extra_s_at_95": 119.0474128242426,
+          "direct_95_kbps": 19.451070422535214,
+          "proposed_95_kbps": 9.464583996485965
+        },
+        "cost": {
+          "original": 28389099,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 28393323,
+            "saving": -0.0001487895054366195,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 15.725358599999822,
+            "encode_wall_s": 15.972688654088415,
+            "verify_cpu_s": 0.1981752999996047,
+            "verify_wall_s": 0.20033030479680747,
+            "decode_cpu_s": 0.20298349999998777,
+            "decode_wall_s": 0.2051880331709981,
+            "extract_cpu_s": 0.4880549000004919,
+            "extract_wall_s": 0.4951691229362041
+          },
+          "delivery": {
+            "bytes": 13490282,
+            "saving": 0.5248076735369446,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 28.263471800000247,
+            "encode_wall_s": 28.53964774310589,
+            "verify_cpu_s": 12.49336850000023,
+            "verify_wall_s": 12.6205309930956,
+            "decode_cpu_s": 12.469119699999453,
+            "decode_wall_s": 12.592275235336274,
+            "extract_cpu_s": 3.6312713999995196,
+            "extract_wall_s": 3.6625192654319108
+          },
+          "text": {
+            "bytes": 13489802,
+            "saving": 0.5248245814352896,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 4.141148999999956,
+            "encode_wall_s": 4.206811968237162,
+            "verify_cpu_s": 4.018595000000317,
+            "verify_wall_s": 4.077917350339703,
+            "decode_cpu_s": 4.033197600000307,
+            "decode_wall_s": 4.120555593399331,
+            "extract_cpu_s": 3.9100674000000595,
+            "extract_wall_s": 3.9746334824012592
+          },
+          "gunzip_cpu_s": 0.39065650000000574,
+          "gunzip_wall_s": 0.39539677184075117
+        }
+      },
+      "HOLA": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 0,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 48,
+          "difference": 1.0,
+          "direct_95_s": 416.9658181818182,
+          "proposed_95_s": 206.23441259696983,
+          "extra_s_at_95": 93.76558740303017,
+          "direct_95_kbps": 23.295549295774645,
+          "proposed_95_kbps": 10.93170284959418
+        },
+        "cost": {
+          "original": 34841535,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 34845759,
+            "saving": -0.00012123461265423074,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 17.799645999999996,
+            "encode_wall_s": 17.849424885585904,
+            "verify_cpu_s": 0.22264900000018883,
+            "verify_wall_s": 0.2220876201754436,
+            "decode_cpu_s": 0.23231620000026965,
+            "decode_wall_s": 0.23191367671824992,
+            "extract_cpu_s": 0.5907755999998585,
+            "extract_wall_s": 0.5906749489950016
+          },
+          "delivery": {
+            "bytes": 15905373,
+            "saving": 0.5434939074871414,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 32.98404619999988,
+            "encode_wall_s": 33.063950686948374,
+            "verify_cpu_s": 15.050576899999896,
+            "verify_wall_s": 15.100833071162924,
+            "decode_cpu_s": 14.901837400000346,
+            "decode_wall_s": 14.931773941614665,
+            "extract_cpu_s": 4.218117700000306,
+            "extract_wall_s": 4.227034754934721
+          },
+          "text": {
+            "bytes": 15904893,
+            "saving": 0.5435076841476703,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 4.765938699999737,
+            "encode_wall_s": 4.775910974945873,
+            "verify_cpu_s": 4.572473300000212,
+            "verify_wall_s": 4.580768403830007,
+            "decode_cpu_s": 4.558417400000195,
+            "decode_wall_s": 4.581520099658519,
+            "extract_cpu_s": 4.5298738999998704,
+            "extract_wall_s": 4.540708174696192
+          },
+          "gunzip_cpu_s": 0.4613163000001066,
+          "gunzip_wall_s": 0.4616908394964412
+        }
+      },
+      "MELS": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 0,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 48,
+          "difference": 1.0,
+          "direct_95_s": 437.6077575757576,
+          "proposed_95_s": 220.96194017575786,
+          "extra_s_at_95": 79.03805982424214,
+          "direct_95_kbps": 24.494816901408452,
+          "proposed_95_kbps": 11.798708550329074
+        },
+        "cost": {
+          "original": 39333889,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 39338113,
+            "saving": -0.00010738831342105293,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 19.796639099999652,
+            "encode_wall_s": 19.813939182669856,
+            "verify_cpu_s": 0.27075619999965284,
+            "verify_wall_s": 0.2702518942533061,
+            "decode_cpu_s": 0.2700278999997181,
+            "decode_wall_s": 0.2696441784501076,
+            "extract_cpu_s": 0.6700956999996492,
+            "extract_wall_s": 0.6692607904551551
+          },
+          "delivery": {
+            "bytes": 18576381,
+            "saving": 0.5277257989923143,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 36.18180140000055,
+            "encode_wall_s": 36.20832424995024,
+            "verify_cpu_s": 17.048573300000214,
+            "verify_wall_s": 17.06873886741232,
+            "decode_cpu_s": 16.70165819999977,
+            "decode_wall_s": 16.726446692366153,
+            "extract_cpu_s": 4.8441074000003255,
+            "extract_wall_s": 4.849525798112154
+          },
+          "text": {
+            "bytes": 18575901,
+            "saving": 0.5277380022097484,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 5.482178100000112,
+            "encode_wall_s": 5.4888285173801705,
+            "verify_cpu_s": 5.380474400000139,
+            "verify_wall_s": 5.387838760856539,
+            "decode_cpu_s": 5.098819800000172,
+            "decode_wall_s": 5.103252094821073,
+            "extract_cpu_s": 5.245535799999686,
+            "extract_wall_s": 5.253874322632328
+          },
+          "gunzip_cpu_s": 0.5087179000001356,
+          "gunzip_wall_s": 0.5083333000075072
+        }
+      },
+      "MICH": {
+        "timing": {
+          "assigned": 48,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 48,
+          "proposed": 48,
+          "lost": 0,
+          "rescued": 0,
+          "difference": 0.0,
+          "direct_95_s": 200.3030303030303,
+          "proposed_95_s": 109.43473946666614,
+          "extra_s_at_95": 190.56526053333386,
+          "direct_95_kbps": 10.70774647887324,
+          "proposed_95_kbps": 5.29459026630092
+        },
+        "cost": {
+          "original": 16547596,
+          "acquired": 48,
+          "legacy": {
+            "bytes": 16551820,
+            "saving": -0.0002552636648851525,
+            "recipes": {
+              "stored": 48
+            },
+            "encode_cpu_s": 11.850740800000096,
+            "encode_wall_s": 11.87683709023986,
+            "verify_cpu_s": 0.11071820000017851,
+            "verify_wall_s": 0.11033030471298844,
+            "decode_cpu_s": 0.11752189999998564,
+            "decode_wall_s": 0.11706664762459695,
+            "extract_cpu_s": 0.28779140000011694,
+            "extract_wall_s": 0.2870931839570403
+          },
+          "delivery": {
+            "bytes": 7921675,
+            "saving": 0.5212794051776464,
+            "recipes": {
+              "gzip-128k": 48
+            },
+            "encode_cpu_s": 18.726480700000025,
+            "encode_wall_s": 18.777169591514394,
+            "verify_cpu_s": 7.1053797999998665,
+            "verify_wall_s": 7.116510087158531,
+            "decode_cpu_s": 7.143472799999756,
+            "decode_wall_s": 7.156632111757062,
+            "extract_cpu_s": 2.0808552999999392,
+            "extract_wall_s": 2.0816247679758817
+          },
+          "text": {
+            "bytes": 7921195,
+            "saving": 0.5213084124122924,
+            "recipes": {
+              "compact-rinex": 48
+            },
+            "encode_cpu_s": 2.3886772000001315,
+            "encode_wall_s": 2.3883068553404883,
+            "verify_cpu_s": 2.3333541000001787,
+            "verify_wall_s": 2.336306265788153,
+            "decode_cpu_s": 2.2965853999999126,
+            "decode_wall_s": 2.29642684396822,
+            "extract_cpu_s": 2.3059183999998822,
+            "extract_wall_s": 2.307687006192282
+          },
+          "gunzip_cpu_s": 0.217811900000072,
+          "gunzip_wall_s": 0.21729139843955636
+        }
+      }
+    },
+    "by_receiver": {
+      "TRIMBLE ALLOY": {
+        "timing": {
+          "assigned": 432,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 216,
+          "proposed": 432,
+          "lost": 0,
+          "rescued": 216,
+          "difference": 0.5,
+          "direct_95_s": 416.9658181818182,
+          "proposed_95_s": 210.2379069151514,
+          "extra_s_at_95": 89.7620930848486,
+          "direct_95_kbps": 23.295549295774645,
+          "proposed_95_kbps": 11.178466517485775
+        },
+        "cost": {
+          "original": 264520778,
+          "acquired": 432,
+          "legacy": {
+            "bytes": 264558794,
+            "saving": -0.00014371649852029655,
+            "recipes": {
+              "stored": 432
+            },
+            "encode_cpu_s": 148.73604469999998,
+            "encode_wall_s": 149.35812426684424,
+            "verify_cpu_s": 1.7872815999998446,
+            "verify_wall_s": 1.7857479146914557,
+            "decode_cpu_s": 1.8381752000004643,
+            "decode_wall_s": 1.836692796787247,
+            "extract_cpu_s": 4.6116648000001055,
+            "extract_wall_s": 4.615658673341386
+          },
+          "delivery": {
+            "bytes": 118986180,
+            "saving": 0.550182103275078,
+            "recipes": {
+              "gzip-128k": 432
+            },
+            "encode_cpu_s": 263.47433659999996,
+            "encode_wall_s": 264.34414171788376,
+            "verify_cpu_s": 114.4871832999999,
+            "verify_wall_s": 114.8266372885555,
+            "decode_cpu_s": 114.33573929999973,
+            "decode_wall_s": 114.73656598245725,
+            "extract_cpu_s": 32.81546760000187,
+            "extract_wall_s": 32.95940302731469
+          },
+          "text": {
+            "bytes": 118981860,
+            "saving": 0.5501984346953644,
+            "recipes": {
+              "compact-rinex": 432
+            },
+            "encode_cpu_s": 37.39384640000061,
+            "encode_wall_s": 37.531204549828544,
+            "verify_cpu_s": 35.60742610000089,
+            "verify_wall_s": 35.73095235915389,
+            "decode_cpu_s": 35.10870100000065,
+            "decode_wall_s": 35.22354186559096,
+            "extract_cpu_s": 34.98567259999962,
+            "extract_wall_s": 35.077146167634055
+          },
+          "gunzip_cpu_s": 3.5697435000003526,
+          "gunzip_wall_s": 3.5812361815478653
+        }
+      },
+      "TRIMBLE NETR9": {
+        "timing": {
+          "assigned": 96,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 69,
+          "proposed": 96,
+          "lost": 0,
+          "rescued": 27,
+          "difference": 0.28125,
+          "direct_95_s": 342.8858181818182,
+          "proposed_95_s": 175.4101923939394,
+          "extra_s_at_95": 124.58980760606059,
+          "direct_95_kbps": 18.991605633802816,
+          "proposed_95_kbps": 9.133257520763406
+        },
+        "cost": {
+          "original": 44936695,
+          "acquired": 96,
+          "legacy": {
+            "bytes": 44945143,
+            "saving": -0.00018799780446698833,
+            "recipes": {
+              "stored": 96
+            },
+            "encode_cpu_s": 27.57609939999992,
+            "encode_wall_s": 27.849525744328275,
+            "verify_cpu_s": 0.3088934999997832,
+            "verify_wall_s": 0.3106606095097959,
+            "decode_cpu_s": 0.3205053999999734,
+            "decode_wall_s": 0.32225468079559505,
+            "extract_cpu_s": 0.7758463000006088,
+            "extract_wall_s": 0.7822623068932444
+          },
+          "delivery": {
+            "bytes": 21411957,
+            "saving": 0.5235084155610465,
+            "recipes": {
+              "gzip-128k": 96
+            },
+            "encode_cpu_s": 46.98995250000027,
+            "encode_wall_s": 47.31681733462028,
+            "verify_cpu_s": 19.598748300000096,
+            "verify_wall_s": 19.73704108025413,
+            "decode_cpu_s": 19.61259249999921,
+            "decode_wall_s": 19.748907347093336,
+            "extract_cpu_s": 5.712126699999459,
+            "extract_wall_s": 5.7441440334077924
+          },
+          "text": {
+            "bytes": 21410997,
+            "saving": 0.5235297789479177,
+            "recipes": {
+              "compact-rinex": 96
+            },
+            "encode_cpu_s": 6.5298262000000875,
+            "encode_wall_s": 6.59511882357765,
+            "verify_cpu_s": 6.351949100000496,
+            "verify_wall_s": 6.414223616127856,
+            "decode_cpu_s": 6.329783000000219,
+            "decode_wall_s": 6.416982437367551,
+            "extract_cpu_s": 6.215985799999942,
+            "extract_wall_s": 6.282320488593541
+          },
+          "gunzip_cpu_s": 0.6084684000000777,
+          "gunzip_wall_s": 0.6126881702803075
+        }
+      }
+    }
+  },
+  "repeat": {
+    "exposure": "repeat",
+    "role": "descriptive",
+    "coverage": {
+      "eligible": true,
+      "acquired": 127,
+      "by_day": {
+        "2026352": 64,
+        "2026353": 63
+      },
+      "by_site": {
+        "ALPE": 16,
+        "BAR2": 16,
+        "BEUG": 16,
+        "BLAY": 16,
+        "CBLA": 16,
+        "EBN2": 15,
+        "NGER": 16,
+        "TRBL": 16
+      }
+    },
+    "primary": {
+      "assigned": 128,
+      "missing": 1,
+      "invalid_time": 0,
+      "direct": 34,
+      "proposed": 127,
+      "lost": 0,
+      "rescued": 93,
+      "difference": 0.7265625,
+      "direct_95_s": 345.9156363636364,
+      "proposed_95_s": 175.64616273333343,
+      "extra_s_at_95": 124.35383726666657,
+      "direct_95_kbps": 19.1676338028169,
+      "proposed_95_kbps": 9.152039789076786
+    },
+    "interval": {
+      "direct": [
+        0.1796875,
+        0.3359375
+      ],
+      "proposed": [
+        0.9765625,
+        1.0
+      ],
+      "difference": [
+        0.6640625,
+        0.8125
+      ]
+    },
+    "service": {
+      "decision": "GO",
+      "checks": {
+        "on_time": true,
+        "improvement": true,
+        "lower": true,
+        "byte_saving": true
+      }
+    },
+    "writer": {
+      "literal_files": 127,
+      "literal_sites": 8,
+      "eligible": true,
+      "previous_matches": 0,
+      "recaptured": 127,
+      "unchanged_literals": [],
+      "saved_vs_legacy": 42758407,
+      "checks": {
+        "preserved": true,
+        "recaptured": true,
+        "gain": true
+      },
+      "decision": "GO"
+    },
+    "cost": {
+      "original": 77494055,
+      "acquired": 127,
+      "legacy": {
+        "bytes": 77505231,
+        "saving": -0.00014421751449189557,
+        "recipes": {
+          "stored": 127
+        },
+        "encode_cpu_s": 43.08823060000083,
+        "encode_wall_s": 43.12625102652237,
+        "verify_cpu_s": 0.5224463000000696,
+        "verify_wall_s": 0.5206776662962511,
+        "decode_cpu_s": 0.5368430999996576,
+        "decode_wall_s": 0.535418841172941,
+        "extract_cpu_s": 1.3596231999998736,
+        "extract_wall_s": 1.3581914653768763
+      },
+      "delivery": {
+        "bytes": 34746824,
+        "saving": 0.5516194887465884,
+        "recipes": {
+          "gzip-128k": 127
+        },
+        "encode_cpu_s": 76.66368689999973,
+        "encode_wall_s": 76.75637193385046,
+        "verify_cpu_s": 33.53908389999964,
+        "verify_wall_s": 33.592410631943494,
+        "decode_cpu_s": 33.31526360000015,
+        "decode_wall_s": 33.35643980873283,
+        "extract_cpu_s": 9.629560400000173,
+        "extract_wall_s": 9.632560359546915
+      },
+      "text": {
+        "bytes": 34745554,
+        "saving": 0.5516358771005079,
+        "recipes": {
+          "compact-rinex": 127
+        },
+        "encode_cpu_s": 10.758518399999673,
+        "encode_wall_s": 10.773239632486366,
+        "verify_cpu_s": 10.247423999999512,
+        "verify_wall_s": 10.260335410945117,
+        "decode_cpu_s": 10.261265999999807,
+        "decode_wall_s": 10.27137157774996,
+        "extract_cpu_s": 10.138302799999394,
+        "extract_wall_s": 10.148832701612264
+      },
+      "gunzip_cpu_s": 1.006954500000063,
+      "gunzip_wall_s": 1.0058934350963682
+    },
+    "sensitivity": {
+      "legacy": {
+        "kbps": {
+          "5.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 1005.7469090909091,
+            "proposed_95_s": 1008.9953971363636,
+            "extra_s_at_95": -708.9953971363636,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          },
+          "11": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 510.87345454545454,
+            "proposed_95_s": 513.3132153181818,
+            "extra_s_at_95": -213.31321531818185,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          },
+          "16.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 30,
+            "lost": 4,
+            "rescued": 0,
+            "difference": -0.03125,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 348.0858213787879,
+            "extra_s_at_95": -48.0858213787879,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          },
+          "22": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 263.43672727272724,
+            "proposed_95_s": 265.4721244090909,
+            "extra_s_at_95": 34.527875590909105,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          },
+          "44": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 139.71836363636362,
+            "proposed_95_s": 141.55157895454545,
+            "extra_s_at_95": 158.44842104545455,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          },
+          "128": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 58.5281875,
+            "proposed_95_s": 60.228721,
+            "extra_s_at_95": 239.771279,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.309855709657104
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 405.9156363636364,
+            "proposed_95_s": 408.0858213787879,
+            "extra_s_at_95": -108.0858213787879,
+            "direct_95_kbps": 24.30182142857143,
+            "proposed_95_kbps": 24.52007618608058
+          },
+          "120": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 465.9156363636364,
+            "proposed_95_s": 468.0858213787879,
+            "extra_s_at_95": -168.0858213787879,
+            "direct_95_kbps": 33.19273170731707,
+            "proposed_95_kbps": 33.580949103349745
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 33,
+            "lost": 1,
+            "rescued": 0,
+            "difference": -0.0078125,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 346.7842497787879,
+            "extra_s_at_95": -46.78424977878791,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.22125588550854
+          },
+          "10": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 28,
+            "lost": 6,
+            "rescued": 0,
+            "difference": -0.046875,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 349.7127858787879,
+            "extra_s_at_95": -49.712785878787884,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.421760766670033
+          },
+          "20": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 28,
+            "lost": 6,
+            "rescued": 0,
+            "difference": -0.046875,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 352.96671487878785,
+            "extra_s_at_95": -52.966714878787855,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 19.649507602440263
+          }
+        },
+        "wall": {
+          "assigned": 128,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 30,
+          "lost": 4,
+          "rescued": 0,
+          "difference": -0.03125,
+          "direct_95_s": 345.9156363636364,
+          "proposed_95_s": 348.08576587110554,
+          "extra_s_at_95": -48.08576587110554,
+          "direct_95_kbps": 19.1676338028169,
+          "proposed_95_kbps": 19.309851913754386
+        }
+      },
+      "delivery": {
+        "kbps": {
+          "5.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 1005.7469090909091,
+            "proposed_95_s": 485.4168294000001,
+            "extra_s_at_95": -185.4168294000001,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          },
+          "11": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 127,
+            "difference": 0.9921875,
+            "direct_95_s": 510.87345454545454,
+            "proposed_95_s": 253.0888294000001,
+            "extra_s_at_95": 46.911170599999906,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          },
+          "16.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 175.64616273333343,
+            "extra_s_at_95": 124.35383726666657,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          },
+          "22": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 263.43672727272724,
+            "proposed_95_s": 136.92482940000008,
+            "extra_s_at_95": 163.07517059999992,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          },
+          "44": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 139.71836363636362,
+            "proposed_95_s": 78.84282940000008,
+            "extra_s_at_95": 221.15717059999992,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          },
+          "128": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 58.5281875,
+            "proposed_95_s": 40.72651690000009,
+            "extra_s_at_95": 259.2734830999999,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.152039789076786
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 127,
+            "difference": 0.9921875,
+            "direct_95_s": 405.9156363636364,
+            "proposed_95_s": 235.64616273333343,
+            "extra_s_at_95": 64.35383726666657,
+            "direct_95_kbps": 24.30182142857143,
+            "proposed_95_kbps": 11.656712589296765
+          },
+          "120": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 123,
+            "lost": 0,
+            "rescued": 123,
+            "difference": 0.9609375,
+            "direct_95_s": 465.9156363636364,
+            "proposed_95_s": 295.6461627333334,
+            "extra_s_at_95": 4.353837266666574,
+            "direct_95_kbps": 33.19273170731707,
+            "proposed_95_kbps": 16.048865303497138
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 172.07888433333335,
+            "extra_s_at_95": 127.92111566666665,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.036597323139546
+          },
+          "10": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 180.10526073333352,
+            "extra_s_at_95": 119.89473926666648,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.300557991045533
+          },
+          "20": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 189.02345673333372,
+            "extra_s_at_95": 110.97654326666628,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.612540288523652
+          }
+        },
+        "wall": {
+          "assigned": 128,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 127,
+          "lost": 0,
+          "rescued": 93,
+          "difference": 0.7265625,
+          "direct_95_s": 345.9156363636364,
+          "proposed_95_s": 175.64612528267907,
+          "extra_s_at_95": 124.35387471732093,
+          "direct_95_kbps": 19.1676338028169,
+          "proposed_95_kbps": 9.152038561634978
+        }
+      },
+      "text": {
+        "kbps": {
+          "5.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 0,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 1005.7469090909091,
+            "proposed_95_s": 481.5918676454545,
+            "extra_s_at_95": -181.5918676454545,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          },
+          "11": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 127,
+            "difference": 0.9921875,
+            "direct_95_s": 510.87345454545454,
+            "proposed_95_s": 249.27114037272725,
+            "extra_s_at_95": 50.728859627272755,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          },
+          "16.5": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 171.83089794848482,
+            "extra_s_at_95": 128.16910205151518,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          },
+          "22": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 263.43672727272724,
+            "proposed_95_s": 133.11077673636362,
+            "extra_s_at_95": 166.88922326363638,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          },
+          "44": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 139.71836363636362,
+            "proposed_95_s": 75.0305949181818,
+            "extra_s_at_95": 224.9694050818182,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          },
+          "128": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 127,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 0,
+            "difference": 0.0,
+            "direct_95_s": 58.5281875,
+            "proposed_95_s": 36.91547559999999,
+            "extra_s_at_95": 263.0845244,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.028552304168722
+          }
+        },
+        "delay_s": {
+          "60": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 127,
+            "difference": 0.9921875,
+            "direct_95_s": 405.9156363636364,
+            "proposed_95_s": 231.83089794848482,
+            "extra_s_at_95": 68.16910205151518,
+            "direct_95_kbps": 24.30182142857143,
+            "proposed_95_kbps": 11.457219157037585
+          },
+          "120": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 0,
+            "proposed": 125,
+            "lost": 0,
+            "rescued": 125,
+            "difference": 0.9765625,
+            "direct_95_s": 465.9156363636364,
+            "proposed_95_s": 291.8308979484848,
+            "extra_s_at_95": 8.16910205151521,
+            "direct_95_kbps": 33.19273170731707,
+            "proposed_95_kbps": 15.673317845124817
+          }
+        },
+        "sender": {
+          "1": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 171.13952194848483,
+            "extra_s_at_95": 128.86047805151517,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.006552927293248
+          },
+          "10": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 172.6951179484848,
+            "extra_s_at_95": 127.3048820515152,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.056203119510517
+          },
+          "20": {
+            "assigned": 128,
+            "missing": 1,
+            "invalid_time": 0,
+            "direct": 34,
+            "proposed": 127,
+            "lost": 0,
+            "rescued": 93,
+            "difference": 0.7265625,
+            "direct_95_s": 345.9156363636364,
+            "proposed_95_s": 174.42355794848478,
+            "extra_s_at_95": 125.57644205151522,
+            "direct_95_kbps": 19.1676338028169,
+            "proposed_95_kbps": 9.112015981374569
+          }
+        },
+        "wall": {
+          "assigned": 128,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 127,
+          "lost": 0,
+          "rescued": 93,
+          "difference": 0.7265625,
+          "direct_95_s": 345.9156363636364,
+          "proposed_95_s": 171.83069788824437,
+          "extra_s_at_95": 128.16930211175563,
+          "direct_95_kbps": 19.1676338028169,
+          "proposed_95_kbps": 9.028545922767186
+        }
+      }
+    },
+    "complete_grid": 126,
+    "timed": 127,
+    "misses": [
+      635
+    ],
+    "by_group": {
+      "2026352": {
+        "timing": {
+          "assigned": 64,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 27,
+          "proposed": 64,
+          "lost": 0,
+          "rescued": 37,
+          "difference": 0.578125,
+          "direct_95_s": 340.28557575757577,
+          "proposed_95_s": 173.25210732727297,
+          "extra_s_at_95": 126.74789267272703,
+          "direct_95_kbps": 18.840535211267607,
+          "proposed_95_kbps": 9.004456851747204
+        },
+        "cost": {
+          "original": 38163409,
+          "acquired": 64,
+          "legacy": {
+            "bytes": 38169041,
+            "saving": -0.0001475759149294209,
+            "recipes": {
+              "stored": 64
+            },
+            "encode_cpu_s": 21.681843000000242,
+            "encode_wall_s": 21.698768329573795,
+            "verify_cpu_s": 0.2706599999997934,
+            "verify_wall_s": 0.26968038571067154,
+            "decode_cpu_s": 0.2760933999999793,
+            "decode_wall_s": 0.2753623122116551,
+            "extract_cpu_s": 0.6832279999999855,
+            "extract_wall_s": 0.6829201474320143
+          },
+          "delivery": {
+            "bytes": 17117793,
+            "saving": 0.5514605888588202,
+            "recipes": {
+              "gzip-128k": 64
+            },
+            "encode_cpu_s": 38.609202900000184,
+            "encode_wall_s": 38.66540435759816,
+            "verify_cpu_s": 16.769273800000008,
+            "verify_wall_s": 16.791694384999573,
+            "decode_cpu_s": 16.608029200000203,
+            "decode_wall_s": 16.624982745968737,
+            "extract_cpu_s": 4.893894600000181,
+            "extract_wall_s": 4.894708692794666
+          },
+          "text": {
+            "bytes": 17117153,
+            "saving": 0.551477358849153,
+            "recipes": {
+              "compact-rinex": 64
+            },
+            "encode_cpu_s": 5.426838000000146,
+            "encode_wall_s": 5.432502148323692,
+            "verify_cpu_s": 5.128019200000097,
+            "verify_wall_s": 5.134084005374461,
+            "decode_cpu_s": 5.168756900000233,
+            "decode_wall_s": 5.1774506497895345,
+            "extract_cpu_s": 5.054547199999718,
+            "extract_wall_s": 5.062263813568279
+          },
+          "gunzip_cpu_s": 0.49742610000004106,
+          "gunzip_wall_s": 0.49662823509424925
+        }
+      },
+      "2026353": {
+        "timing": {
+          "assigned": 64,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 7,
+          "proposed": 63,
+          "lost": 0,
+          "rescued": 56,
+          "difference": 0.875,
+          "direct_95_s": 358.4460606060606,
+          "proposed_95_s": 182.03837614242482,
+          "extra_s_at_95": 117.96162385757518,
+          "direct_95_kbps": 19.8956338028169,
+          "proposed_95_kbps": 9.52147497388766
+        },
+        "cost": {
+          "original": 39330646,
+          "acquired": 63,
+          "legacy": {
+            "bytes": 39336190,
+            "saving": -0.00014095878313313825,
+            "recipes": {
+              "stored": 63
+            },
+            "encode_cpu_s": 21.406387600000585,
+            "encode_wall_s": 21.427482696948573,
+            "verify_cpu_s": 0.25178630000027624,
+            "verify_wall_s": 0.2509972805855796,
+            "decode_cpu_s": 0.26074969999967834,
+            "decode_wall_s": 0.26005652896128595,
+            "extract_cpu_s": 0.6763951999998881,
+            "extract_wall_s": 0.675271317944862
+          },
+          "delivery": {
+            "bytes": 17629031,
+            "saving": 0.5517736728758535,
+            "recipes": {
+              "gzip-128k": 63
+            },
+            "encode_cpu_s": 38.05448399999955,
+            "encode_wall_s": 38.0909675762523,
+            "verify_cpu_s": 16.76981009999963,
+            "verify_wall_s": 16.80071624694392,
+            "decode_cpu_s": 16.707234399999948,
+            "decode_wall_s": 16.731457062764093,
+            "extract_cpu_s": 4.7356657999999925,
+            "extract_wall_s": 4.737851666752249
+          },
+          "text": {
+            "bytes": 17628401,
+            "saving": 0.5517896909193915,
+            "recipes": {
+              "compact-rinex": 63
+            },
+            "encode_cpu_s": 5.331680399999527,
+            "encode_wall_s": 5.340737484162673,
+            "verify_cpu_s": 5.1194047999994154,
+            "verify_wall_s": 5.126251405570656,
+            "decode_cpu_s": 5.092509099999575,
+            "decode_wall_s": 5.093920927960426,
+            "extract_cpu_s": 5.083755599999677,
+            "extract_wall_s": 5.086568888043985
+          },
+          "gunzip_cpu_s": 0.509528400000022,
+          "gunzip_wall_s": 0.509265200002119
+        }
+      }
+    },
+    "by_site": {
+      "ALPE": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 0,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 16,
+          "difference": 1.0,
+          "direct_95_s": 370.2729696969697,
+          "proposed_95_s": 189.60808101818142,
+          "extra_s_at_95": 110.39191898181858,
+          "direct_95_kbps": 20.58276056338028,
+          "proposed_95_kbps": 9.966811555675323
+        },
+        "cost": {
+          "original": 10684725,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 10686133,
+            "saving": -0.00013177690581644974,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.3564025000000015,
+            "encode_wall_s": 5.370154057862237,
+            "verify_cpu_s": 0.06425860000007333,
+            "verify_wall_s": 0.06414055521599948,
+            "decode_cpu_s": 0.0660650999998893,
+            "decode_wall_s": 0.0659118602052331,
+            "extract_cpu_s": 0.17369569999993928,
+            "extract_wall_s": 0.17344235302880406
+          },
+          "delivery": {
+            "bytes": 5035248,
+            "saving": 0.5287433228276816,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.855468799999983,
+            "encode_wall_s": 9.863825089880265,
+            "verify_cpu_s": 4.476668499999846,
+            "verify_wall_s": 4.480544562451541,
+            "decode_cpu_s": 4.561849299999949,
+            "decode_wall_s": 4.567670443560928,
+            "extract_cpu_s": 1.3130515999998806,
+            "extract_wall_s": 1.3130536302924156
+          },
+          "text": {
+            "bytes": 5035088,
+            "saving": 0.5287582974760698,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.4711915999999405,
+            "encode_wall_s": 1.4710756967542693,
+            "verify_cpu_s": 1.4025927999998657,
+            "verify_wall_s": 1.4035246272105724,
+            "decode_cpu_s": 1.3882446000000073,
+            "decode_wall_s": 1.3922739629633725,
+            "extract_cpu_s": 1.3807667999999467,
+            "extract_wall_s": 1.38070620293729
+          },
+          "gunzip_cpu_s": 0.1302699999998822,
+          "gunzip_wall_s": 0.13027501723263413
+        }
+      },
+      "BAR2": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 6,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 10,
+          "difference": 0.625,
+          "direct_95_s": 330.92169696969694,
+          "proposed_95_s": 160.8586934393936,
+          "extra_s_at_95": 139.1413065606064,
+          "direct_95_kbps": 18.29650704225352,
+          "proposed_95_kbps": 8.265094444249975
+        },
+        "cost": {
+          "original": 9447076,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9448484,
+            "saving": -0.00014904082490718729,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.209584300000245,
+            "encode_wall_s": 5.209729099296965,
+            "verify_cpu_s": 0.06446779999987484,
+            "verify_wall_s": 0.06428805296309292,
+            "decode_cpu_s": 0.06760720000028186,
+            "decode_wall_s": 0.06741427001543343,
+            "extract_cpu_s": 0.16758590000000595,
+            "extract_wall_s": 0.1673417208949104
+          },
+          "delivery": {
+            "bytes": 4179338,
+            "saving": 0.5576051256494602,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.488908999999751,
+            "encode_wall_s": 9.48976358200889,
+            "verify_cpu_s": 4.150958800000126,
+            "verify_wall_s": 4.154653986799531,
+            "decode_cpu_s": 3.9977764999999295,
+            "decode_wall_s": 3.9982492248527706,
+            "extract_cpu_s": 1.206252900000095,
+            "extract_wall_s": 1.2061611416283995
+          },
+          "text": {
+            "bytes": 4179178,
+            "saving": 0.557622062106836,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.3369038999999248,
+            "encode_wall_s": 1.3373031679075211,
+            "verify_cpu_s": 1.2500882999997884,
+            "verify_wall_s": 1.2500829842174426,
+            "decode_cpu_s": 1.2774471000003018,
+            "decode_wall_s": 1.2783191410126165,
+            "extract_cpu_s": 1.2434719999999402,
+            "extract_wall_s": 1.2462690661195666
+          },
+          "gunzip_cpu_s": 0.12250070000015967,
+          "gunzip_wall_s": 0.12248297408223152
+        }
+      },
+      "BEUG": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 5,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 11,
+          "difference": 0.6875,
+          "direct_95_s": 338.54884848484846,
+          "proposed_95_s": 164.90842476363653,
+          "extra_s_at_95": 135.09157523636347,
+          "direct_95_kbps": 18.7396338028169,
+          "proposed_95_kbps": 8.507252965857141
+        },
+        "cost": {
+          "original": 9689161,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9690569,
+            "saving": -0.00014531701970899036,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.561412099999927,
+            "encode_wall_s": 5.563282014220022,
+            "verify_cpu_s": 0.06542829999995092,
+            "verify_wall_s": 0.06524075986817479,
+            "decode_cpu_s": 0.06530799999995907,
+            "decode_wall_s": 0.06511725822929293,
+            "extract_cpu_s": 0.16558980000002066,
+            "extract_wall_s": 0.16532091062981635
+          },
+          "delivery": {
+            "bytes": 4295645,
+            "saving": 0.5566545957900793,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.808548199999905,
+            "encode_wall_s": 9.823582961922511,
+            "verify_cpu_s": 4.178003799999999,
+            "verify_wall_s": 4.1811653127660975,
+            "decode_cpu_s": 4.235340399999984,
+            "decode_wall_s": 4.238433321937919,
+            "extract_cpu_s": 1.2049879000002193,
+            "extract_wall_s": 1.2057456327602267
+          },
+          "text": {
+            "bytes": 4295485,
+            "saving": 0.5566711090877734,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.4022248999999078,
+            "encode_wall_s": 1.4030200202250853,
+            "verify_cpu_s": 1.2670164999999542,
+            "verify_wall_s": 1.272113801795058,
+            "decode_cpu_s": 1.211928399999863,
+            "decode_wall_s": 1.2126753758639097,
+            "extract_cpu_s": 1.218346899999517,
+            "extract_wall_s": 1.219229210051708
+          },
+          "gunzip_cpu_s": 0.13270449999998846,
+          "gunzip_wall_s": 0.13249433133751154
+        }
+      },
+      "BLAY": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 6,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 10,
+          "difference": 0.625,
+          "direct_95_s": 334.1391515151515,
+          "proposed_95_s": 164.79236402727233,
+          "extra_s_at_95": 135.20763597272767,
+          "direct_95_kbps": 18.48343661971831,
+          "proposed_95_kbps": 8.493946907456708
+        },
+        "cost": {
+          "original": 9576531,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9577939,
+            "saving": -0.0001470260995344308,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.476775400000122,
+            "encode_wall_s": 5.4851446689572185,
+            "verify_cpu_s": 0.0668485000001624,
+            "verify_wall_s": 0.06662256794515997,
+            "decode_cpu_s": 0.06973049999999148,
+            "decode_wall_s": 0.06965888466220349,
+            "extract_cpu_s": 0.17836419999991904,
+            "extract_wall_s": 0.17800488020293415
+          },
+          "delivery": {
+            "bytes": 4295143,
+            "saving": 0.5514928109145159,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.832758500000068,
+            "encode_wall_s": 9.848798199906014,
+            "verify_cpu_s": 4.299945899999955,
+            "verify_wall_s": 4.306580203119665,
+            "decode_cpu_s": 4.281689700000015,
+            "decode_wall_s": 4.284480569069274,
+            "extract_cpu_s": 1.2138886000000753,
+            "extract_wall_s": 1.2137518778908998
+          },
+          "text": {
+            "bytes": 4294983,
+            "saving": 0.5515095184258266,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.325819800000147,
+            "encode_wall_s": 1.3257548935944214,
+            "verify_cpu_s": 1.2779843000001279,
+            "verify_wall_s": 1.2824051551287994,
+            "decode_cpu_s": 1.2872955999998226,
+            "decode_wall_s": 1.2872898820787668,
+            "extract_cpu_s": 1.2576374999998734,
+            "extract_wall_s": 1.2574006135109812
+          },
+          "gunzip_cpu_s": 0.12319879999984096,
+          "gunzip_wall_s": 0.12299237807746977
+        }
+      },
+      "CBLA": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 5,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 11,
+          "difference": 0.6875,
+          "direct_95_s": 330.2996363636364,
+          "proposed_95_s": 160.77961706363598,
+          "extra_s_at_95": 139.22038293636402,
+          "direct_95_kbps": 18.2603661971831,
+          "proposed_95_kbps": 8.277618121248665
+        },
+        "cost": {
+          "original": 9467448,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9468856,
+            "saving": -0.0001487201197196697,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.593312400000116,
+            "encode_wall_s": 5.593802824034356,
+            "verify_cpu_s": 0.07003140000011854,
+            "verify_wall_s": 0.06965878000482917,
+            "decode_cpu_s": 0.06879579999991847,
+            "decode_wall_s": 0.06858037773054093,
+            "extract_cpu_s": 0.16541679999971848,
+            "extract_wall_s": 0.16517960792407393
+          },
+          "delivery": {
+            "bytes": 4197564,
+            "saving": 0.5566319455887162,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.730853799999863,
+            "encode_wall_s": 9.751301842159592,
+            "verify_cpu_s": 4.158785499999794,
+            "verify_wall_s": 4.1664287828607485,
+            "decode_cpu_s": 4.130841700000303,
+            "decode_wall_s": 4.139325136900879,
+            "extract_cpu_s": 1.212619100000154,
+            "extract_wall_s": 1.2142290701158345
+          },
+          "text": {
+            "bytes": 4197404,
+            "saving": 0.5566488456023206,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.3171991999997203,
+            "encode_wall_s": 1.3192389442119747,
+            "verify_cpu_s": 1.2959263999998711,
+            "verify_wall_s": 1.295902217971161,
+            "decode_cpu_s": 1.3344581999999718,
+            "decode_wall_s": 1.3360217380104586,
+            "extract_cpu_s": 1.296308399999873,
+            "extract_wall_s": 1.2971545252949
+          },
+          "gunzip_cpu_s": 0.12755440000006502,
+          "gunzip_wall_s": 0.1275291022611782
+        }
+      },
+      "EBN2": {
+        "timing": {
+          "assigned": 16,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 3,
+          "proposed": 15,
+          "lost": 0,
+          "rescued": 12,
+          "difference": 0.75,
+          "direct_95_s": null,
+          "proposed_95_s": null,
+          "extra_s_at_95": null,
+          "direct_95_kbps": null,
+          "proposed_95_kbps": null
+        },
+        "cost": {
+          "original": 9239865,
+          "acquired": 15,
+          "legacy": {
+            "bytes": 9241185,
+            "saving": -0.0001428592300860565,
+            "recipes": {
+              "stored": 15
+            },
+            "encode_cpu_s": 5.110684200000037,
+            "encode_wall_s": 5.114476263290271,
+            "verify_cpu_s": 0.06041619999990644,
+            "verify_wall_s": 0.060227332171052694,
+            "decode_cpu_s": 0.0633685999998761,
+            "decode_wall_s": 0.0631607462419197,
+            "extract_cpu_s": 0.16157699999990882,
+            "extract_wall_s": 0.16129628475755453
+          },
+          "delivery": {
+            "bytes": 4133480,
+            "saving": 0.5526471436541551,
+            "recipes": {
+              "gzip-128k": 15
+            },
+            "encode_cpu_s": 8.988561200000277,
+            "encode_wall_s": 8.995639189961366,
+            "verify_cpu_s": 3.9504993999999556,
+            "verify_wall_s": 3.957323230919428,
+            "decode_cpu_s": 3.8722530000000575,
+            "decode_wall_s": 3.881460008909926,
+            "extract_cpu_s": 1.1044966999998564,
+            "extract_wall_s": 1.1043881588848308
+          },
+          "text": {
+            "bytes": 4133330,
+            "saving": 0.552663377657574,
+            "recipes": {
+              "compact-rinex": 15
+            },
+            "encode_cpu_s": 1.219278299999928,
+            "encode_wall_s": 1.2282338378718123,
+            "verify_cpu_s": 1.203473999999801,
+            "verify_wall_s": 1.2033972021890804,
+            "decode_cpu_s": 1.1591316999998753,
+            "decode_wall_s": 1.1592850596643984,
+            "extract_cpu_s": 1.2244910000002847,
+            "extract_wall_s": 1.2277315346291289
+          },
+          "gunzip_cpu_s": 0.11644390000009253,
+          "gunzip_wall_s": 0.11623283813241869
+        }
+      },
+      "NGER": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 4,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 12,
+          "difference": 0.75,
+          "direct_95_s": 333.2412121212121,
+          "proposed_95_s": 161.49386799393892,
+          "extra_s_at_95": 138.50613200606108,
+          "direct_95_kbps": 18.431267605633803,
+          "proposed_95_kbps": 8.319217793810928
+        },
+        "cost": {
+          "original": 9747131,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9748539,
+            "saving": -0.00014445276256158657,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.364654900000119,
+            "encode_wall_s": 5.366625169874169,
+            "verify_cpu_s": 0.06362529999995559,
+            "verify_wall_s": 0.06341094919480383,
+            "decode_cpu_s": 0.06460500000008551,
+            "decode_wall_s": 0.06442715204320848,
+            "extract_cpu_s": 0.1659004000001687,
+            "extract_wall_s": 0.16640661505516618
+          },
+          "delivery": {
+            "bytes": 4318058,
+            "saving": 0.5569918984365758,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.456181100000038,
+            "encode_wall_s": 9.471158460015431,
+            "verify_cpu_s": 4.122402400000112,
+            "verify_wall_s": 4.137857314082794,
+            "decode_cpu_s": 4.208660699999882,
+            "decode_wall_s": 4.213425725931302,
+            "extract_cpu_s": 1.180750799999771,
+            "extract_wall_s": 1.1817295827204362
+          },
+          "text": {
+            "bytes": 4317898,
+            "saving": 0.5570083135232307,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.3464119999999298,
+            "encode_wall_s": 1.346300489967689,
+            "verify_cpu_s": 1.2855575000000954,
+            "verify_wall_s": 1.2882665696088225,
+            "decode_cpu_s": 1.3311646000000792,
+            "decode_wall_s": 1.3339406261220574,
+            "extract_cpu_s": 1.271797099999901,
+            "extract_wall_s": 1.2749149011215195
+          },
+          "gunzip_cpu_s": 0.12861989999998968,
+          "gunzip_wall_s": 0.12844440492335707
+        }
+      },
+      "TRBL": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 5,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 11,
+          "difference": 0.6875,
+          "direct_95_s": 333.6441212121212,
+          "proposed_95_s": 163.37007897878752,
+          "extra_s_at_95": 136.62992102121248,
+          "direct_95_kbps": 18.454676056338027,
+          "proposed_95_kbps": 8.42357747777368
+        },
+        "cost": {
+          "original": 9642118,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 9643526,
+            "saving": -0.00014602600797863907,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.41540480000026,
+            "encode_wall_s": 5.4230369289871305,
+            "verify_cpu_s": 0.06737020000002758,
+            "verify_wall_s": 0.06708866893313825,
+            "decode_cpu_s": 0.07136289999965584,
+            "decode_wall_s": 0.07114829204510897,
+            "extract_cpu_s": 0.18149340000019265,
+            "extract_wall_s": 0.18119909288361669
+          },
+          "delivery": {
+            "bytes": 4292348,
+            "saving": 0.5548334919775925,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.502406299999848,
+            "encode_wall_s": 9.51230260799639,
+            "verify_cpu_s": 4.201819599999851,
+            "verify_wall_s": 4.207857238943689,
+            "decode_cpu_s": 4.02685230000003,
+            "decode_wall_s": 4.033395377569832,
+            "extract_cpu_s": 1.1935128000001214,
+            "extract_wall_s": 1.1935012652538717
+          },
+          "text": {
+            "bytes": 4292188,
+            "saving": 0.5548500858421355,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.3394887000001745,
+            "encode_wall_s": 1.3423125819535926,
+            "verify_cpu_s": 1.2647842000000082,
+            "verify_wall_s": 1.2646428528241813,
+            "decode_cpu_s": 1.2715957999998864,
+            "decode_wall_s": 1.2715657920343801,
+            "extract_cpu_s": 1.2454831000000581,
+            "extract_wall_s": 1.2454266479471698
+          },
+          "gunzip_cpu_s": 0.12566230000004452,
+          "gunzip_wall_s": 0.12544238904956728
+        }
+      }
+    },
+    "by_receiver": {
+      "TRIMBLE ALLOY": {
+        "timing": {
+          "assigned": 111,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 34,
+          "proposed": 111,
+          "lost": 0,
+          "rescued": 77,
+          "difference": 0.6936936936936937,
+          "direct_95_s": 335.45745454545454,
+          "proposed_95_s": 164.79236402727233,
+          "extra_s_at_95": 135.20763597272767,
+          "direct_95_kbps": 18.560028169014085,
+          "proposed_95_kbps": 8.493946907456708
+        },
+        "cost": {
+          "original": 66809330,
+          "acquired": 111,
+          "legacy": {
+            "bytes": 66819098,
+            "saving": -0.00014620712406476777,
+            "recipes": {
+              "stored": 111
+            },
+            "encode_cpu_s": 37.731828100000826,
+            "encode_wall_s": 37.75609696866013,
+            "verify_cpu_s": 0.4581876999999963,
+            "verify_wall_s": 0.45653711108025163,
+            "decode_cpu_s": 0.4707779999997683,
+            "decode_wall_s": 0.46950698096770793,
+            "extract_cpu_s": 1.1859274999999343,
+            "extract_wall_s": 1.1847491123480722
+          },
+          "delivery": {
+            "bytes": 29711576,
+            "saving": 0.555278042752412,
+            "recipes": {
+              "gzip-128k": 111
+            },
+            "encode_cpu_s": 66.80821809999975,
+            "encode_wall_s": 66.8925468439702,
+            "verify_cpu_s": 29.062415399999793,
+            "verify_wall_s": 29.111866069491953,
+            "decode_cpu_s": 28.753414300000202,
+            "decode_wall_s": 28.788769365171902,
+            "extract_cpu_s": 8.316508800000292,
+            "extract_wall_s": 8.319506729254499
+          },
+          "text": {
+            "bytes": 29710466,
+            "saving": 0.5552946571983284,
+            "recipes": {
+              "compact-rinex": 111
+            },
+            "encode_cpu_s": 9.287326799999732,
+            "encode_wall_s": 9.302163935732096,
+            "verify_cpu_s": 8.844831199999646,
+            "verify_wall_s": 8.856810783734545,
+            "decode_cpu_s": 8.8730213999998,
+            "decode_wall_s": 8.879097614786588,
+            "extract_cpu_s": 8.757535999999448,
+            "extract_wall_s": 8.768126498674974
+          },
+          "gunzip_cpu_s": 0.8766845000001808,
+          "gunzip_wall_s": 0.8756184178637341
+        }
+      },
+      "TRIMBLE NETR9": {
+        "timing": {
+          "assigned": 16,
+          "missing": 0,
+          "invalid_time": 0,
+          "direct": 0,
+          "proposed": 16,
+          "lost": 0,
+          "rescued": 16,
+          "difference": 1.0,
+          "direct_95_s": 370.2729696969697,
+          "proposed_95_s": 189.60808101818142,
+          "extra_s_at_95": 110.39191898181858,
+          "direct_95_kbps": 20.58276056338028,
+          "proposed_95_kbps": 9.966811555675323
+        },
+        "cost": {
+          "original": 10684725,
+          "acquired": 16,
+          "legacy": {
+            "bytes": 10686133,
+            "saving": -0.00013177690581644974,
+            "recipes": {
+              "stored": 16
+            },
+            "encode_cpu_s": 5.3564025000000015,
+            "encode_wall_s": 5.370154057862237,
+            "verify_cpu_s": 0.06425860000007333,
+            "verify_wall_s": 0.06414055521599948,
+            "decode_cpu_s": 0.0660650999998893,
+            "decode_wall_s": 0.0659118602052331,
+            "extract_cpu_s": 0.17369569999993928,
+            "extract_wall_s": 0.17344235302880406
+          },
+          "delivery": {
+            "bytes": 5035248,
+            "saving": 0.5287433228276816,
+            "recipes": {
+              "gzip-128k": 16
+            },
+            "encode_cpu_s": 9.855468799999983,
+            "encode_wall_s": 9.863825089880265,
+            "verify_cpu_s": 4.476668499999846,
+            "verify_wall_s": 4.480544562451541,
+            "decode_cpu_s": 4.561849299999949,
+            "decode_wall_s": 4.567670443560928,
+            "extract_cpu_s": 1.3130515999998806,
+            "extract_wall_s": 1.3130536302924156
+          },
+          "text": {
+            "bytes": 5035088,
+            "saving": 0.5287582974760698,
+            "recipes": {
+              "compact-rinex": 16
+            },
+            "encode_cpu_s": 1.4711915999999405,
+            "encode_wall_s": 1.4710756967542693,
+            "verify_cpu_s": 1.4025927999998657,
+            "verify_wall_s": 1.4035246272105724,
+            "decode_cpu_s": 1.3882446000000073,
+            "decode_wall_s": 1.3922739629633725,
+            "extract_cpu_s": 1.3807667999999467,
+            "extract_wall_s": 1.38070620293729
+          },
+          "gunzip_cpu_s": 0.1302699999998822,
+          "gunzip_wall_s": 0.13027501723263413
+        }
+      },
+      "unavailable": {
+        "timing": {
+          "assigned": 1,
+          "missing": 1,
+          "invalid_time": 0,
+          "direct": 0,
+          "proposed": 0,
+          "lost": 0,
+          "rescued": 0,
+          "difference": 0.0,
+          "direct_95_s": null,
+          "proposed_95_s": null,
+          "extra_s_at_95": null,
+          "direct_95_kbps": null,
+          "proposed_95_kbps": null
+        },
+        "cost": {
+          "original": 0,
+          "acquired": 0,
+          "legacy": {
+            "bytes": 0,
+            "saving": null,
+            "recipes": {},
+            "encode_cpu_s": 0,
+            "encode_wall_s": 0,
+            "verify_cpu_s": 0,
+            "verify_wall_s": 0,
+            "decode_cpu_s": 0,
+            "decode_wall_s": 0,
+            "extract_cpu_s": 0,
+            "extract_wall_s": 0
+          },
+          "delivery": {
+            "bytes": 0,
+            "saving": null,
+            "recipes": {},
+            "encode_cpu_s": 0,
+            "encode_wall_s": 0,
+            "verify_cpu_s": 0,
+            "verify_wall_s": 0,
+            "decode_cpu_s": 0,
+            "decode_wall_s": 0,
+            "extract_cpu_s": 0,
+            "extract_wall_s": 0
+          },
+          "text": {
+            "bytes": 0,
+            "saving": null,
+            "recipes": {},
+            "encode_cpu_s": 0,
+            "encode_wall_s": 0,
+            "verify_cpu_s": 0,
+            "verify_wall_s": 0,
+            "decode_cpu_s": 0,
+            "decode_wall_s": 0,
+            "extract_cpu_s": 0,
+            "extract_wall_s": 0
+          },
+          "gunzip_cpu_s": 0,
+          "gunzip_wall_s": 0
+        }
+      }
+    }
+  },
+  "controls": {
+    "triples": 19,
+    "ids": [
+      0,
+      68,
+      124,
+      132,
+      200,
+      264,
+      332,
+      379,
+      387,
+      396,
+      410,
+      464,
+      472,
+      480,
+      488,
+      496,
+      504,
+      512,
+      520
+    ],
+    "timings": {
+      "generate": {
+        "seconds": 36.40599999995902,
+        "cpu_s": 33.0625
+      },
+      "restore": {
+        "seconds": 32.403611373971216,
+        "cpu_s": 31.398612
+      },
+      "web": {
+        "seconds": 59.6423417,
+        "cpu_s": 52.938
+      }
+    }
+  },
+  "physical": {
+    "triples": 38,
+    "ids": [
+      0,
+      24,
+      48,
+      72,
+      96,
+      120,
+      144,
+      168,
+      192,
+      216,
+      240,
+      264,
+      272,
+      280,
+      288,
+      296,
+      304,
+      312,
+      320,
+      328,
+      352,
+      376,
+      400,
+      424,
+      448,
+      472,
+      496,
+      520,
+      544,
+      568,
+      592,
+      600,
+      608,
+      616,
+      624,
+      632,
+      640,
+      648
+    ],
+    "timings": {
+      "generate": {
+        "seconds": 80.31300000008196,
+        "cpu_s": 71.6875
+      },
+      "restore": {
+        "seconds": 63.05741666199174,
+        "cpu_s": 61.146702399999995
+      },
+      "web": {
+        "seconds": 118.38684740000001,
+        "cpu_s": 104.765
+      }
+    }
+  },
+  "compatibility": 655,
+  "older_receivers_reject": 655,
+  "charged_bytes": 386951764,
+  "attempts": 655,
+  "record_cpu_s": 1592.7678484999997,
+  "record_wall_s": 1615.8870900522452
+}

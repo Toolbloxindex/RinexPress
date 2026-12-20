@@ -1,5 +1,9 @@
 # Offline application and evidence view
 
+**Packing with the newer writer** requires agreement on recipe 8. Version 0.6 includes a second, larger synthetic example. Choose **Try a synthetic example** below the 128 KiB writer option to see the file packed with that writer. Clear the option and pack again to see what the older receiver would require. The option starts off for every new local file. Choosing the payload also clears it. An old receiver cannot read an object tagged with the new recipe.
+
+The offline Node checks exercise the actual worker and compare the new example with a separate Python encoding. They also require the default mode to keep that same gzip literally. This validates the exported code and data. A browser layout review of the new controls is pending.
+
 **Delivery** adds a separate deadline experiment on 512 quarter-hour files from 64 French stations. Change the throughput, sender cost, queue delay or receiver assumption. Select a date and a result filter to see individual transfers. Save scenario exports the selected date and settings as JSON, including SHA-256 digests and the exact timing inputs. The outcome filter only changes the visible table. A file arriving at exactly 300 seconds counts as on time.
 
 The initial values reproduce the frozen trial. Installed software and five times the measured sender CPU are assumed. All 43 missed deadlines involve literal storage. The speed needed for 95% is the 487th smallest required rate across these 512 files. The [model](../studies/window/README.md) never optimizes the rate or packet type separately per file. The five delivery choices keep different information. Only the exact gzip selection requires byte-for-byte reconstruction of the original compressed source. All observations and archive contents stay local.

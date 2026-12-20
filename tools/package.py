@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "build" / "web"
 REF = "refs/heads/main"
 STUDY_REFS = {
+    "refs/heads/evidence-quarter": "41319289e3e503e6fe3f21aa5e9c57d5af7a2cea",
+    "refs/heads/evidence-demand": "5ca61fcc72f6fcafd9b35ff5ec13f92b38e5d19c",
     "refs/heads/evidence-high-rate": "adae69628e411377386fa851026b6b908b9b7b90",
     "refs/heads/evidence-natural": "ef7c0d5156e6c712068f67a6ed01b1bcb13b29e6",
 }
@@ -54,7 +56,7 @@ def collect():
             if (record.external_attr >> 16) & 0o170000 == 0o120000:
                 raise ValueError(record.filename)
             files[record.filename] = tree.read(record)
-    for name in ("sample.crx", "sample-6.rxp"):
+    for name in ("sample.crx", "sample-6.rxp", "dictionary.gz", "dictionary.rxp"):
         files["build/web/" + name] = (WEB / name).read_bytes()
     files["RinexPress.html"] = (WEB / "RinexPress.html").read_bytes()
     files["REVISION"] = commit + b"\n"

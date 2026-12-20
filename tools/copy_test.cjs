@@ -25,6 +25,20 @@ async function test(root) {
   for (const [file,bytes] of [["A.crx.gz",sample],["B.crx.gz",unknown],["C.CRX",exact]]) {
     fs.writeFileSync(path.join(input,file),bytes);
   }
+  const dictSrc = create("dict-input");
+  const dictBytes = fixture("dictionary.gz");
+  fs.writeFileSync(path.join(dictSrc,"lab.crx.gz"),dictBytes);
+  await assert.rejects(execute(["prepare",dictSrc,local("dict-oops"),"--guess"]),/usage/);
+  const legacy = await execute(["prepare",dictSrc,local("dict-legacy")]);
+  assert.equal(legacy.originals,1);
+  const trial = await execute(["prepare",dictSrc,local("dict-new"),"--gzip128"]);
+  assert.equal(trial.originals,0);
+  const entry = indexOf(local("dict-new"),trial.indexSHA256).records[0];
+  assert.equal(entry.objectSHA256,hash(fixture("dictionary.rxp")));
+  assert.equal(entry.recipe,"gzip-128k");
+  await execute(["restore",local("dict-new"),local("dict-restored"),trial.indexSHA256]);
+  assert.deepEqual(fs.readFileSync(local("dict-restored/lab.crx.gz")),dictBytes);
+  console.log("PASS  Recipe 8 requires explicit selection and restores exactly.");
   const dest = local("packet");
   await assert.rejects(execute(["prepare",input,path.join(input,"nested")]),/outside/);
   const stats = await execute(["prepare",input,dest]);

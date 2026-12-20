@@ -18,7 +18,7 @@ async function bytesFromAsset(encoded) {
 function stage(name) { self.postMessage({ type: "progress", name }); }
 self.onmessage = async event => {
   try {
-    const { input, open, payloadOnly } = event.data;
+    const { input, open, payloadOnly, gzip128 = false } = event.data;
     const source = new Uint8Array(input);
     stage("Starting local codec");
     const codec = await makeCodec(await bytesFromAsset(ENGINE_DATA), async kind =>
@@ -32,7 +32,7 @@ self.onmessage = async event => {
       result.profile.resultHash = hexBytes(await digest(result.bytes));
       result.profile.resultBytes = result.bytes.length;
     } else {
-      result = await codec.roundtrip(source, {payloadOnly,stage});
+      result = await codec.roundtrip(source, {payloadOnly,gzip128,stage});
     }
     const bytes = result.bytes.slice();
     self.postMessage({type:"result",profile:result.profile,buffer:bytes.buffer,sourceVerified:result.sourceVerified},[bytes.buffer]);

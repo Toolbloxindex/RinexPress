@@ -74,6 +74,7 @@ def render(study=None):
         ("NOTICES", html.escape(notice())),
         ("WORKER", worker()),
         ("EXAMPLE", b64((OUT / "sample-6.gz").read_bytes())),
+        ("DICTIONARY", b64((OUT / "dictionary.gz").read_bytes())),
         ("STUDY", safe_json(info)),
         ("APP", read(APP / "app.js")),
         ("REPORT", read(APP / "study.js")),

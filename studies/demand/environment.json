@@ -1,0 +1,165 @@
+{
+  "abi": {
+    "interpreter": "CPython",
+    "kernel": "6.18.58.1",
+    "libc": [
+      "glibc",
+      "2.43"
+    ],
+    "machine": "x86_64",
+    "os": "Linux",
+    "python": "3.14.4",
+    "python_objects": {
+      "compression.zstd": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6",
+          "libzstd.so.1"
+        ],
+        "sha256": "f7869f631b6435fbd1c62ee3e57a6aab766b4b5b75a065637b4d355bb2aa1147",
+        "zstd_symbols": [
+          "ZSTD_CCtx_loadDictionary",
+          "ZSTD_CCtx_refCDict",
+          "ZSTD_CCtx_refPrefix",
+          "ZSTD_CCtx_reset",
+          "ZSTD_CCtx_setParameter",
+          "ZSTD_CCtx_setPledgedSrcSize",
+          "ZSTD_DCtx_loadDictionary",
+          "ZSTD_DCtx_refDDict",
+          "ZSTD_DCtx_refPrefix",
+          "ZSTD_DCtx_reset",
+          "ZSTD_DCtx_setParameter",
+          "ZSTD_DStreamOutSize",
+          "ZSTD_cParam_getBounds",
+          "ZSTD_compressBound",
+          "ZSTD_compressStream2",
+          "ZSTD_createCCtx",
+          "ZSTD_createCDict",
+          "ZSTD_createDCtx",
+          "ZSTD_createDDict",
+          "ZSTD_dParam_getBounds",
+          "ZSTD_decompressStream",
+          "ZSTD_defaultCLevel",
+          "ZSTD_findFrameCompressedSize",
+          "ZSTD_freeCCtx",
+          "ZSTD_freeCDict",
+          "ZSTD_freeDCtx",
+          "ZSTD_freeDDict",
+          "ZSTD_getDictID_fromDict",
+          "ZSTD_getDictID_fromFrame",
+          "ZSTD_getErrorName",
+          "ZSTD_getFrameContentSize",
+          "ZSTD_isError",
+          "ZSTD_maxCLevel",
+          "ZSTD_minCLevel",
+          "ZSTD_versionNumber",
+          "ZSTD_versionString"
+        ]
+      },
+      "ctypes": {
+        "max_glibc_symbol": "2.34",
+        "needs": [
+          "libc.so.6",
+          "libffi.so.8"
+        ],
+        "sha256": "140e837f2bc9344f3a98dea90e8bdf6f208370e45f3eccbac759c59e59d4d045",
+        "zstd_symbols": []
+      },
+      "hashlib": {
+        "max_glibc_symbol": "2.4",
+        "needs": [
+          "libc.so.6",
+          "libcrypto.so.3"
+        ],
+        "sha256": "f57bc22cc1b6f3b48c43778634af1a7e79c5ae0632350fa5144d050c7848112c",
+        "zstd_symbols": []
+      },
+      "python": {
+        "max_glibc_symbol": "2.38",
+        "needs": [
+          "libc.so.6",
+          "libexpat.so.1",
+          "libm.so.6",
+          "libz.so.1"
+        ],
+        "sha256": "52e0a13e60a981d8c4b6478be2ba5176f69da07948a056bf49cf6f077e30cb41",
+        "zstd_symbols": []
+      },
+      "zlib": "built into Python"
+    },
+    "receiver_objects": {
+      "_classic.so": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6"
+        ],
+        "sha256": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+        "zstd_symbols": []
+      },
+      "_kp20": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+        "zstd_symbols": []
+      },
+      "_native.so": {
+        "max_glibc_symbol": "2.14",
+        "needs": [
+          "libc.so.6"
+        ],
+        "sha256": "c64e4b3a6b04aa440e240fba88a2466f6d7838368362fd8c2c25855e62dd6b4d",
+        "zstd_symbols": []
+      },
+      "_parallel": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+        "zstd_symbols": []
+      },
+      "_regzip": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+        "zstd_symbols": []
+      },
+      "_regzip27": {
+        "max_glibc_symbol": null,
+        "needs": [],
+        "sha256": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+        "zstd_symbols": []
+      }
+    },
+    "sys_zlib": "1.3.1",
+    "sys_zstd": "1.5.7"
+  },
+  "artifacts": {
+    "demand_checks.py": "8f6ac2d0c48346e7da748724e54705c08ada1a603a8d4641c9e213c5b825806a",
+    "demand_package.py": "7ca37fb0ba69a10e97641270d6d3c2f9009bad8a4db3c5a3fcce4c1e7fe6c2de",
+    "demand_trial.py": "2798ad49c87b432967c8c738ad7acef8d90bbb140603f3bc98054fbed5dba526",
+    "native_copy.py": "e90f89bdfdff07c8723f2fe6c514389e9a5312e76811f1848fb12cdcba61bdb1",
+    "native_gzip.py": "c8e3a50139a4364323b1f9746050105b486a8c91c1a040e93262d1fdd8e0a37b",
+    "native_link.py": "ef9469334af340fc383fb773ec94b32f3f3271bdc4ed3e07be57abd6a6130ad1",
+    "native_pacing.py": "6f057af4086f4ad6980e8f4041e7039f99d49ce000db054b517b6aff75539bfb",
+    "receiver_choice.py": "60c04dae23ef7a3dd222eb9580f7651bfde03ff321b9b337608777a09a3b38df"
+  },
+  "catalog": "6ab0db98d7b7d484be1964e1952110851df03d5c9817a23d40052a03775cacb1",
+  "command": "e90f89bdfdff07c8723f2fe6c514389e9a5312e76811f1848fb12cdcba61bdb1",
+  "cpu": 6,
+  "engine": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+  "prepare": {
+    "cpu_s": 12.8889556,
+    "wall_s": 13.730243655038066
+  },
+  "receipt": {
+    "action": "prepare",
+    "files": 16,
+    "indexSHA256": "363369b96209707917771f14e068351b41adbee14c14048988061f0e0e3b964c",
+    "metadataBytes": 4636,
+    "originals": 0,
+    "packed": 16,
+    "packetBytes": 4825954,
+    "savedBytes": 5863140,
+    "seconds": 13.264540586969815,
+    "sourceBytes": 10689094
+  }
+}

@@ -1,0 +1,488 @@
+{
+  "cpu_s": 41.5671047,
+  "gnu": {
+    "crx": "e8231fbe9a5d972327eb17c11e70e71aabe5ab007129c94e1f0b08ce6c37f593",
+    "gzip": "2ba6fd35db5f0b5561e56b97124a08b067464b795e8e08278367f23dc539d549",
+    "header_bytes": 33,
+    "mask": 0,
+    "original": "254fcba5083666ba51d0662c7816f2d7a6eead3aa9adb427736dd0732dcefec3",
+    "rejected": "GNU source mismatch",
+    "software_bytes": 35059,
+    "verified": true
+  },
+  "masks": [
+    {
+      "cpu_s": 0.44114430000000004,
+      "files": 1,
+      "mask": 0,
+      "recipes": [
+        "gzip-zlib"
+      ],
+      "sha256": "a9fb0a0cd7459aebf8bfa1a9fdf94c2aaf74a7b519f1ea90c99898b561cc0c55",
+      "software_bytes": 31698,
+      "verified": true,
+      "wall_s": 0.8842005589976907
+    },
+    {
+      "cpu_s": 0.44400850000000003,
+      "files": 2,
+      "mask": 1,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-zlib"
+      ],
+      "sha256": "7346832b4ed5e683e1b63a32edd120f5176c73e8c83efbfdba97654b40775bbc",
+      "software_bytes": 67801,
+      "verified": true,
+      "wall_s": 0.8851324650458992
+    },
+    {
+      "cpu_s": 0.7794268,
+      "files": 2,
+      "mask": 2,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-zlib"
+      ],
+      "sha256": "bcd37a441a3d78f3910c92be63c98e86dcf68797d402320e32b9d8fa8b43d2af",
+      "software_bytes": 835261,
+      "verified": true,
+      "wall_s": 1.2175964919151738
+    },
+    {
+      "cpu_s": 0.8149486000000001,
+      "files": 3,
+      "mask": 3,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-zlib"
+      ],
+      "sha256": "f91c469acdcf897ad24975014c674c156216afa4af54039eb21704b7184cd70f",
+      "software_bytes": 871364,
+      "verified": true,
+      "wall_s": 1.2612535320222378
+    },
+    {
+      "cpu_s": 0.8340389999999998,
+      "files": 2,
+      "mask": 4,
+      "recipes": [
+        "gzip-go-1.27.5",
+        "gzip-zlib"
+      ],
+      "sha256": "ea4f460b656956b36373a71c995b5b8f07e00414d3b313f949f390e30e0207ad",
+      "software_bytes": 842201,
+      "verified": true,
+      "wall_s": 1.2955163210863248
+    },
+    {
+      "cpu_s": 0.8541926000000002,
+      "files": 3,
+      "mask": 5,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.27.5",
+        "gzip-zlib"
+      ],
+      "sha256": "f82bb4c273e134c42519b5346f7f49754df5d6645884d16f8e2b12fffb44a9e8",
+      "software_bytes": 878304,
+      "verified": true,
+      "wall_s": 1.3106146049685776
+    },
+    {
+      "cpu_s": 1.2469375999999999,
+      "files": 3,
+      "mask": 6,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-zlib"
+      ],
+      "sha256": "c5ec97d76fb990c5355dd0a150b159ab89c643b4a03573b543e73cd5b7020bd8",
+      "software_bytes": 1645764,
+      "verified": true,
+      "wall_s": 1.7179044500226155
+    },
+    {
+      "cpu_s": 1.3885992999999992,
+      "files": 4,
+      "mask": 7,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-zlib"
+      ],
+      "sha256": "2d43b276d0f03d1154dc2eb5a3141046e85985b6d9256cc88e6b25ee3e359feb",
+      "software_bytes": 1681867,
+      "verified": true,
+      "wall_s": 1.8949706240091473
+    },
+    {
+      "cpu_s": 0.8811705999999999,
+      "files": 2,
+      "mask": 8,
+      "recipes": [
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "aac58741e087ac14dcb927ca24bd4501f8217c36a20e69acf59b96ffcdba7bc4",
+      "software_bytes": 875437,
+      "verified": true,
+      "wall_s": 1.3812031970592216
+    },
+    {
+      "cpu_s": 0.8313734999999998,
+      "files": 3,
+      "mask": 9,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "61631380071ada649ed7a6328337f48f55072da0929f4bed56437e8ae166f006",
+      "software_bytes": 911540,
+      "verified": true,
+      "wall_s": 1.2396898199804127
+    },
+    {
+      "cpu_s": 1.2600000999999992,
+      "files": 3,
+      "mask": 10,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "02d887edfb6d629169fca65914f16d965d1eb06380b78d65d547882d7e8b2eba",
+      "software_bytes": 1679000,
+      "verified": true,
+      "wall_s": 1.7149868350243196
+    },
+    {
+      "cpu_s": 1.2376705000000001,
+      "files": 4,
+      "mask": 11,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "99cd36ba2e2f778e3be773524b80409d34e61f6f36482397791363de2ebdcc1c",
+      "software_bytes": 1715103,
+      "verified": true,
+      "wall_s": 1.713905432028696
+    },
+    {
+      "cpu_s": 1.3205220999999998,
+      "files": 3,
+      "mask": 12,
+      "recipes": [
+        "gzip-go-1.27.5",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "b09e9b267097985a11471aedeb47464318bbd4c3bb62b37dec77e7fdee1afa22",
+      "software_bytes": 1685940,
+      "verified": true,
+      "wall_s": 1.911229818011634
+    },
+    {
+      "cpu_s": 1.4918465999999988,
+      "files": 4,
+      "mask": 13,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.27.5",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "2db7d3e4c3fd2420b3a4eb13550a6fce2360b5f7ba3115d9cb88a9b17d8d081b",
+      "software_bytes": 1722043,
+      "verified": true,
+      "wall_s": 2.062740452005528
+    },
+    {
+      "cpu_s": 1.9134205000000009,
+      "files": 4,
+      "mask": 14,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "7cd8328912ac07d9882787936565ef5dac01d9d4cc935079823f8c4beb9547f5",
+      "software_bytes": 2489503,
+      "verified": true,
+      "wall_s": 2.9391970760188997
+    },
+    {
+      "cpu_s": 2.7716522999999995,
+      "files": 5,
+      "mask": 15,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "76e6265b0e2aeec61e424535819f650eeadd8329fc0745489e1a8922bdbd1112",
+      "software_bytes": 2525606,
+      "verified": true,
+      "wall_s": 3.484309677965939
+    },
+    {
+      "cpu_s": 0.893783899999999,
+      "files": 2,
+      "mask": 16,
+      "recipes": [
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "1c2903df19c08105b2cfd176357012876c4427fa8b832ebfdc45054ef9016a14",
+      "software_bytes": 868555,
+      "verified": true,
+      "wall_s": 1.4360756049863994
+    },
+    {
+      "cpu_s": 0.8525388000000014,
+      "files": 3,
+      "mask": 17,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "3db377ac784939acc1d3a76f1c5c68f7ab15d172f7432b5a1e5544d52bbfae11",
+      "software_bytes": 904658,
+      "verified": true,
+      "wall_s": 1.3123686229810119
+    },
+    {
+      "cpu_s": 1.3413438999999983,
+      "files": 3,
+      "mask": 18,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "8d7a1f47382101145246a46eadda303e7c4907644edf7b345cbe65e4de1cdf03",
+      "software_bytes": 1672118,
+      "verified": true,
+      "wall_s": 1.8166249860078096
+    },
+    {
+      "cpu_s": 1.1974391000000004,
+      "files": 4,
+      "mask": 19,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "9fece56148d709cc05bf690ab10640994ff82beabdccc8850afb9e5964644f00",
+      "software_bytes": 1708221,
+      "verified": true,
+      "wall_s": 1.7768247579224408
+    },
+    {
+      "cpu_s": 1.1322255999999982,
+      "files": 3,
+      "mask": 20,
+      "recipes": [
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "c0e7e37fe9d1a9f2982bbdf23531b59cbfee2250a4b6e811aa31cdbc04f0a9dd",
+      "software_bytes": 1679058,
+      "verified": true,
+      "wall_s": 1.5819689870113507
+    },
+    {
+      "cpu_s": 1.2247416999999992,
+      "files": 4,
+      "mask": 21,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "829296c727b8af3179c50fa3cb48077ea85b8831374fec841159a74abcae3cc3",
+      "software_bytes": 1715161,
+      "verified": true,
+      "wall_s": 1.7155441209906712
+    },
+    {
+      "cpu_s": 1.6696196000000008,
+      "files": 4,
+      "mask": 22,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "9cf1b1cfd4477f343073485118c9f7810496706afcdf896d888e826fb194b745",
+      "software_bytes": 2482621,
+      "verified": true,
+      "wall_s": 2.1473558909492567
+    },
+    {
+      "cpu_s": 1.7961988000000026,
+      "files": 5,
+      "mask": 23,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-zlib"
+      ],
+      "sha256": "2c8806bb188e5385d49a58d890fab3c821aad2315b41f2a9e0e145243db8fd94",
+      "software_bytes": 2518724,
+      "verified": true,
+      "wall_s": 2.389569013961591
+    },
+    {
+      "cpu_s": 1.1256659000000013,
+      "files": 3,
+      "mask": 24,
+      "recipes": [
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "18e7a080b4c7365565b86337587b7798d29e8f2a6dd1ae218edc63f893803afd",
+      "software_bytes": 1712294,
+      "verified": true,
+      "wall_s": 1.5482303970493376
+    },
+    {
+      "cpu_s": 1.147419099999997,
+      "files": 4,
+      "mask": 25,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "ea4fd8e52439223557f198cc83e285cb0c2d6686e58829eb1464f8b0ad9ed09f",
+      "software_bytes": 1748397,
+      "verified": true,
+      "wall_s": 1.5872303110081702
+    },
+    {
+      "cpu_s": 1.528930200000005,
+      "files": 4,
+      "mask": 26,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "e0fe3b969d8bbdc8c31cc583e71e7e194fff768870d04dc53980b83df65a2b63",
+      "software_bytes": 2515857,
+      "verified": true,
+      "wall_s": 1.96163976599928
+    },
+    {
+      "cpu_s": 1.5078348999999989,
+      "files": 5,
+      "mask": 27,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "64b524d83f4d8b3be55bc3b102ee0f6cc7877558105faea5c70f2fbebc908236",
+      "software_bytes": 2551960,
+      "verified": true,
+      "wall_s": 1.9420883660204709
+    },
+    {
+      "cpu_s": 1.5809645000000003,
+      "files": 4,
+      "mask": 28,
+      "recipes": [
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "ab33304e4ef7e57454758c4c2f887b1565ffd44744ea8df5f0222a4023ffe390",
+      "software_bytes": 2522797,
+      "verified": true,
+      "wall_s": 2.0316407589707524
+    },
+    {
+      "cpu_s": 1.4882394999999988,
+      "files": 5,
+      "mask": 29,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "431cc241b09b0e73047b2ef846a0ff622ba9833dda6bc8cb43648f71dd3e7e55",
+      "software_bytes": 2558900,
+      "verified": true,
+      "wall_s": 1.9293319979915395
+    },
+    {
+      "cpu_s": 1.9694386999999978,
+      "files": 5,
+      "mask": 30,
+      "recipes": [
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "3f05e40714d6e9d1725f9bdc66efc74774ad591b835f36b32ecb72e5e20ade76",
+      "software_bytes": 3326360,
+      "verified": true,
+      "wall_s": 2.4190928880125284
+    },
+    {
+      "cpu_s": 1.9247951000000043,
+      "files": 6,
+      "mask": 31,
+      "recipes": [
+        "gzip-classic-32k",
+        "gzip-go-1.26.12",
+        "gzip-go-1.27.5",
+        "gzip-kp-1.20.4",
+        "gzip-parallel-1m",
+        "gzip-zlib"
+      ],
+      "sha256": "46526979610426f5e63c3f8ec1435f4137ffef2d813e243c1c03452e4bd3cdd6",
+      "software_bytes": 3362463,
+      "verified": true,
+      "wall_s": 2.3604139199014753
+    }
+  ],
+  "rejected": [
+    "Profile identity",
+    "Incorrect pinned index",
+    "Only the installed classic substitution is supported",
+    "Invalid writer mask",
+    "Unexpected object",
+    "Object hash"
+  ],
+  "wall_s": 58.304305205936544
+}

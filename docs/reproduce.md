@@ -1,5 +1,7 @@
 # Reproduce the studies
 
+The newer French test is described in the [quarter-hour reproduction guide](../studies/quarter/REPRODUCE.md). Its measurements belong to revision 4131928 with a purpose-built sender and receiver compared against adae696. The separate [receiver packaging measurements](../studies/demand/) are at 5ca61fc. Pin these revisions before attempting a timing rerun. Main has since integrated the 128 KiB writer as an opt-in option. Its decoder works without a switch. Main preserves the default encoder from v0.5. Run `python -m unittest tests.test_dictionary` on a native build, or run the bundled tests on the supplied WebAssembly engine with `python tools/verify_evidence.py --node`.
+
 ## Check the numbers without a network
 
 From an extracted copy of the package, run either command in this directory.
@@ -24,6 +26,8 @@ The Git bundle contains two additional historical branches. In a clone of the bu
 ~~~sh
 git worktree add --detach ../high-rate adae696
 git worktree add --detach ../natural-orders ef7c0d5
+git worktree add --detach ../quarter 4131928
+git worktree add --detach ../demand 5ca61fc
 ~~~
 
 For repackaging from a bundle clone, make the two frozen references available locally using these commands.
@@ -31,6 +35,8 @@ For repackaging from a bundle clone, make the two frozen references available lo
 ~~~sh
 git branch evidence-high-rate adae696
 git branch evidence-natural ef7c0d5
+git branch evidence-quarter 4131928
+git branch evidence-demand 5ca61fc
 ~~~
 
 ## Run a fresh comparison

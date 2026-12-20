@@ -2,6 +2,8 @@
 
 Use the extracted ZIP and Node.js 22 or later. No installation of codec libraries is required. This is a private research tool for trusted Compact RINEX 3 files. Keep the originals and the decoder. Never rely on this copy for primary custody.
 
+**Optional 128 KiB writer.** Leave this off for a v0.5 recipient or if capability is unknown. With a trusted v0.6 recipient, add `--gzip128` after the destination in the prepare command. Check and restore automatically identify recipe 8. The packing command still requires byte equality and keeps smaller outputs only. Older receivers cannot decode these new objects. This switch applies to this invocation alone.
+
 Put the selected station downloads into a flat directory named `originals`. Run from the extracted package root. The two output directories must be new.
 
 ```sh

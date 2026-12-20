@@ -2,11 +2,17 @@
 
 RinexPress is an experimental lossless compressor for archived satellite observations. It restores the bytes of a Compact RINEX observation file, down to missing values, spacing and quality flags. The default command preserves the exact download. A matched gzip recipe can recreate it from the CRX bytes. Otherwise the archive stores the input as-is.
 
+**Version 0.6 adds an optional writer.** Leave it off unless the receiver supports recipe 8. In the application try the larger synthetic file to compare. For a compatible recipient, `python rxp.py pack original.crx.gz copy.rxp --gzip128` or `node tools/copy.cjs prepare originals packet --gzip128` enables it. Unpacking is automatic. An earlier decoder rejects the new archive type.
+
 **Try it offline.** Open `RinexPress.html` in the extracted ZIP for the working compressor and field results. Run `python tools/verify_evidence.py` from this folder to recompute the comparisons. The [reproduction guide](docs/reproduce.md) explains how to rerun an earlier build and what the optional Node audit tests.
 
 **Copy a folder.** The ZIP includes a [Node command](docs/copy.md) that runs without compiling the codec. A [24-file exercise](studies/packet/) reproduced all downloads in Windows and Linux. It saved 45.56% including the index, or 35.94% charging the decoder and command once. The sample was reused, with three deliberately hard cases.
 
 **Check the link speed.** A separate [paced transfer of 16 fresh files](studies/link/) cut total time about 42% on a 1 Mb/s connection with advance preparation and the receiver already installed. At 5 and 20 Mb/s the existing downloads arrived sooner. Sending the application and including preparation also lost at 1 Mb/s.
+
+**Test a slow uplink.** On [528 new French station files](studies/quarter/) over two dates, the 128 KiB writer reduced 309,457,473 original bytes to 140,398,137. At 16.5 kb/s with five times the measured sender CPU and a ready receiver, all 528 met the modeled five-minute deadline. Direct transfer met 285. The older writer met 276. A separate set at familiar sites met 127 of 128, including one unavailable file in the denominator. This assumes a gateway that starts promptly at the source. It does not measure when a public archive first made the file available.
+
+**Include receiver setup.** A second [eight-run experiment](studies/demand/) revisited the earlier 16-file packet with trusted local runtimes on both ends. At a paced 1 Mb/s the full receiver took 86.20–86.25 seconds against 85.89 direct. Building and transferring just the required software took 60.63–60.90 seconds, including preparation and reconstruction. The matching installed GNU gzip route performed similarly. The one-packet result does not cover other writer mixtures.
 
 ## Current evidence
 

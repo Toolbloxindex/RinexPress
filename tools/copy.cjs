@@ -82,7 +82,7 @@ function workerCode() {
   }
   return code;
 }
-async function transcode(bytes, open) {
+async function transcode(bytes, open, gzip128 = false) {
   const worker = new Worker(workerCode(), {eval:true});
   let timer;
   try {
@@ -96,7 +96,7 @@ async function transcode(bytes, open) {
         else reject(new Error(m.error || "Verification failed."));
       });
       const data = new Uint8Array(bytes);
-      worker.postMessage({input:data.buffer,open,payloadOnly:false},[data.buffer]);
+      worker.postMessage({input:data.buffer,open,payloadOnly:false,gzip128},[data.buffer]);
     });
     const data = Buffer.from(result.buffer);
     const digest = open ? result.profile.originalHash : result.profile.archiveHash;
@@ -126,7 +126,7 @@ function finish(action, start, records, digest, overhead) {
     sourceBytes:source,packetBytes:packed,metadataBytes:overhead,
     savedBytes:source-packed,seconds:(performance.now()-start)/1000,indexSHA256:digest};
 }
-async function prepare(input,dest) {
+async function prepare(input,dest,gzip128) {
   const start = performance.now();
   const names = sourceNames(input);
   workerCode();
@@ -135,7 +135,7 @@ async function prepare(input,dest) {
   for (const name of names) {
     const f = path.join(input,name);
     const bytes = read(f,MAX);
-    const encoded = await transcode(bytes,false);
+    const encoded = await transcode(bytes,false,gzip128);
     const keep = encoded.data.length >= bytes.length;
     const saved = keep ? bytes : encoded.data;
     const kind = keep ? "original" : "rxp";
@@ -209,10 +209,10 @@ async function recover(input,dest,against,pin) {
 async function execute(args) {
   need(Number(process.versions.node.split(".")[0]) >= 22, "Use Node.js 22 or later.");
   const [action,input,output,pin] = args;
-  need((action === "prepare" && args.length === 3) ||
+  need((action === "prepare" && (args.length === 3 || (args.length===4 && pin==="--gzip128"))) ||
        (["restore","check"].includes(action) && [3,4].includes(args.length)),
     "Run node tools/copy.cjs --help for usage.");
-  if (action === "prepare") return prepare(input,output);
+  if (action === "prepare") return prepare(input,output,pin==="--gzip128");
   if (action === "restore") return recover(input,output,undefined,pin);
   return recover(input,undefined,output,pin);
 }
@@ -220,7 +220,8 @@ async function execute(args) {
 if (require.main === module) {
   if (process.argv[2] === "--help") {
     console.log("Prepare a verified second copy. Use trusted files and keep the originals.\n"
-      +"  node tools/copy.cjs prepare originals packet\n"
+      +"  node tools/copy.cjs prepare originals packet [--gzip128]\n"
+      +"  Use --gzip128 only with an agreed v0.6 receiver supporting recipe 8.\n"
       +"  node tools/copy.cjs check packet originals [index-sha256]\n"
       +"  node tools/copy.cjs restore packet restored [index-sha256]\n"
       +"Use new destination folders. See docs/copy.md for limits and recovery.");

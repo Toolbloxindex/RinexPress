@@ -1,0 +1,845 @@
+{
+  "platform": "linux",
+  "restored": true,
+  "controls": false,
+  "records": [
+    {
+      "id": 0,
+      "site": "ALU2",
+      "group": "2026352",
+      "source_sha256": "927dc6f1d649e03a15b0a44b920e98e91502ec60d6ac7bc295e8bff4addca151",
+      "crx_sha256": "6d002b7d570218453f1f6b18f8d0a931cbf90c9d14c5d12a9232c523177422cc",
+      "legacy": {
+        "recipe": "stored",
+        "size": 652929,
+        "sha256": "ec8c83861c57bab34ada62ddd862a68e885f5250d239000dd4c5284e68dd53da"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 289321,
+        "sha256": "425f749019c3f148c8484f3816816a7376f2bbe3c1d34f52a6518e6bb0e61b37"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 289311,
+        "sha256": "c004888a3fd55942c075d9f47f75f2c4795fdef7a6ceceae781978fc07740952"
+      }
+    },
+    {
+      "id": 24,
+      "site": "ARDN",
+      "group": "2026352",
+      "source_sha256": "369b21b5e68f5f5b35ea3cb85045dedd90414d7b848b179599dbad7376afc3de",
+      "crx_sha256": "f17166254e2afdd0177189d1db0ef98eb652c266e7de56a3e37ffa4e2f5ea63e",
+      "legacy": {
+        "recipe": "stored",
+        "size": 634802,
+        "sha256": "4e26117bc38d019307e5ccbf456886800fc7ac2a7fc11e320ce3a774b80d9519"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 286497,
+        "sha256": "0f2eeb12f5403f64f0478c86402e84d5e3e74bf11be97cbe22c329a38769dadb"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 286487,
+        "sha256": "1f7e399338f875eae574468be8ae97b6c2de32fe0faaf490406d366b3b30cddf"
+      }
+    },
+    {
+      "id": 48,
+      "site": "BRM2",
+      "group": "2026352",
+      "source_sha256": "e7965a9a1475068a3c9d5db15fbddad200d88e96628f0fef4c6e72cd2c8299cc",
+      "crx_sha256": "e77e36c8e3f910f5252cfaab20e0180a30dab086c9a484b6b34070b206b9aa25",
+      "legacy": {
+        "recipe": "stored",
+        "size": 679657,
+        "sha256": "1911ac04ec2022cebd294461603ff39839c9b567f4cf138b8bd872b097e18bc4"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 302832,
+        "sha256": "e013c0ff465de1c60af6d404a868e1e6b1d335a35310d2171115fb3e71c3ddb8"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 302822,
+        "sha256": "0f0dc70a8f716eba0c72534b9bedcfb7dc9471bdbc0ea071e9e84b8d4e111227"
+      }
+    },
+    {
+      "id": 72,
+      "site": "CHE2",
+      "group": "2026352",
+      "source_sha256": "5128cf8e242f9b28905fc5db9499b08e60d9f7cf2749be615844f01c198a495b",
+      "crx_sha256": "6df6a096d3bc9fe5a1df51e606b405f3e4ef4147cb222e93645ee3504d59012a",
+      "legacy": {
+        "recipe": "stored",
+        "size": 646552,
+        "sha256": "7094fe969f7d1f82c42bdd243a480d204bf8c9a6f442f3ff433fd21585caf17d"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 287968,
+        "sha256": "b641ae7def3f6ac37e2569f4c3d63547700ad8ae1c2b196eb225fd65e47e465e"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 287958,
+        "sha256": "4da49db72e2af3bd33df5abc92f50ec7543b9e216992d54ef5de2c3510b4d75a"
+      }
+    },
+    {
+      "id": 96,
+      "site": "CRAU",
+      "group": "2026352",
+      "source_sha256": "d614052e80ec90ead5b525b9eb4505b834d3a2963ded54d6f146881d21dc1b3e",
+      "crx_sha256": "0ada284c6a49decc292564cd09f2ff98db9122ff7eef325c184e68610dd46036",
+      "legacy": {
+        "recipe": "stored",
+        "size": 640929,
+        "sha256": "a178483e94f63229adb0d4267a06432b628105a20c7b8f7c3ec545a17e210add"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 285290,
+        "sha256": "e3a420306558a01f2799666ec02c3fe5eefa386b7f679d504ea66e7292845fbf"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 285280,
+        "sha256": "d5cd1583e44d72ab195afcc3c927b8efcf16b482c8a30d6f581541966cdc5e31"
+      }
+    },
+    {
+      "id": 120,
+      "site": "DEQU",
+      "group": "2026352",
+      "source_sha256": "32be689c6fda869ed225524af22b80f69930075ae8540246f5f641a15321b26e",
+      "crx_sha256": "fdd897bc192db48c9ef5d9bf34f90aeb952f26563472de807488b6bb0d1faa33",
+      "legacy": {
+        "recipe": "stored",
+        "size": 646136,
+        "sha256": "a798293ed08375451e0161e860bdb79eedc4bf155a0f1c03e590d4da050938d5"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 292073,
+        "sha256": "8fe554b489fe6c06736c6fd314e775817173c5cfcce960486535e220727d1fd0"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 292063,
+        "sha256": "d138d925261dc9dd24ee251e886043119584e9d288ca88cf785da64d073fbaa7"
+      }
+    },
+    {
+      "id": 144,
+      "site": "FEUR",
+      "group": "2026352",
+      "source_sha256": "228c4c554c3ff425fab106519f705e18eb939bbd4a3359f273cb0f555499f468",
+      "crx_sha256": "1347862857ca2e4715685239b17f8241d088ebfb6fa72c730fa8f673ab8b0d84",
+      "legacy": {
+        "recipe": "stored",
+        "size": 656946,
+        "sha256": "f95ec79908180b66aaa8fc4657714c0491cc6bf23d4fc0040689d3b7b9e660b2"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 292082,
+        "sha256": "f1740e3fa58a3de38d6ebfd3c45be6cf8b7b52c62e7a43040eebce8110601aaa"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 292072,
+        "sha256": "f7095f6a4f3fd1f15a077af3e59a71c519afe78dc8bb00bc76773bab1a5a3ede"
+      }
+    },
+    {
+      "id": 168,
+      "site": "FILF",
+      "group": "2026352",
+      "source_sha256": "f4b16aae657c8d9c6216a9f9a407bbef7295847f449c874fa489c96955868ba8",
+      "crx_sha256": "ed64ff9cc408bf880575e32a4f72a41682c6970bfddf524a6498006d9da55796",
+      "legacy": {
+        "recipe": "stored",
+        "size": 582827,
+        "sha256": "54c570ddf771e7b334d094e2e5034362c6477978d194a1e6d43a939974a25659"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 271805,
+        "sha256": "47fa4bd1d3089b1a2b423303bcc78b87e5230fb90031d46e9d77f45eed7ce72e"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 271795,
+        "sha256": "91d5dabbc1826e6e8b304f938bda0c163ffd8ee99a643560ecc301052fa82779"
+      }
+    },
+    {
+      "id": 192,
+      "site": "HOLA",
+      "group": "2026352",
+      "source_sha256": "2cb68df78085eeade4dc1015e052e007e9dc5c2072ffcfb4fbe84f70a4180263",
+      "crx_sha256": "dd16ea8081275215d699001e8742c1e5d71d63a2ba11c5d1d2edce36cf5243dc",
+      "legacy": {
+        "recipe": "stored",
+        "size": 745000,
+        "sha256": "baf489692512555d344608b7fb823a78a57a002005db2dda5d2b6de7603c529f"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 334512,
+        "sha256": "719494058551b4005e6ed761154e2c1e0ec87a75fbe6efe0fd55a894d9392cce"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 334502,
+        "sha256": "a728a9051e1e4ec90cb90a95a90c64d4cd360e89b149697c6b01fb5da2090c9c"
+      }
+    },
+    {
+      "id": 216,
+      "site": "MELS",
+      "group": "2026352",
+      "source_sha256": "2b0418760ba948247edf529942549b3c8554e4ae84c3249b8c6999221dd820b6",
+      "crx_sha256": "119f65e63bc76364b4f3c389049c724da27695aca5666c80093103b4f638f31a",
+      "legacy": {
+        "recipe": "stored",
+        "size": 815988,
+        "sha256": "7182106bfa83666dc77e5fbe7b6e7859c5bde0727cce1caef9835374a29ec885"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 381693,
+        "sha256": "3d46593046b807e23a25a48adbecf85d72e7772a9dfd56fb1fc0311e4cdc5fd9"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 381683,
+        "sha256": "0e160dc7be7419e32818f841a1553ea1d45405ddc1bd571b7508e6b2243d0214"
+      }
+    },
+    {
+      "id": 240,
+      "site": "MICH",
+      "group": "2026352",
+      "source_sha256": "56895154ab6c29660d0329390ad7497d044e4ed5178c77f9efe6b0eb7b3b1786",
+      "crx_sha256": "32cc36c097f1959d18d15cbd930b0a9d68f58377f3ce7d33d7a3a4eabbbaf0eb",
+      "legacy": {
+        "recipe": "stored",
+        "size": 353941,
+        "sha256": "b39579e6c994a4a45a7e4beb23593f2bf93d6784597d2ac88bb54eb00129ac67"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 168234,
+        "sha256": "e663fecc3da0684a08c42b17158ec749cbde4d55db3f647b3b08042f2367b674"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 168224,
+        "sha256": "d04f6e96aec1c07e8511b55bcbc78f64a3d228be84dbbef16bd8e007fd2d7348"
+      }
+    },
+    {
+      "id": 264,
+      "site": "ALPE",
+      "group": "2026352",
+      "source_sha256": "4f98f3f80074d1176f4192a666f9c63e5bc077495a8d3ea3db4affd3e6f1168a",
+      "crx_sha256": "f1467cc19c70861e37e043a74d4b4028885511c58357dd144c77d901896db699",
+      "legacy": {
+        "recipe": "stored",
+        "size": 636332,
+        "sha256": "79c1b0bd33503ffeff4b623af73bb64da4774c28700c42e03194aa7c2a628105"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 294527,
+        "sha256": "066f2225f288ecac3ef26f0d1b15d1466d20dfde672beaf4aed17ed000819eaf"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 294517,
+        "sha256": "560d2e841a72d9ce40974cedc00a9eba491eb6ae715e1d318ed5ca1fbf5bd49b"
+      }
+    },
+    {
+      "id": 272,
+      "site": "BAR2",
+      "group": "2026352",
+      "source_sha256": "9a99bbcd31635fe0d5fec2ee586835e1bceefa1f1a5ce8031de06efcc40e89b1",
+      "crx_sha256": "cd865584f883de7d5eeb90207635a0dd427c661c9acd2285ef0fed23f7f9b9e1",
+      "legacy": {
+        "recipe": "stored",
+        "size": 591197,
+        "sha256": "377e6427fef673fe587b1149a596ff6e64eab43b1254ae803b963fa94468c7c2"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 259508,
+        "sha256": "9743165b850f2c68da5ccab35403668ba40f2d060cb8eb132ef7364b49b04d95"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 259498,
+        "sha256": "508a0e0e0b32edc27263bc9b94bf353ab67ffc152ead8f266af5491176479c48"
+      }
+    },
+    {
+      "id": 280,
+      "site": "BEUG",
+      "group": "2026352",
+      "source_sha256": "ec02a02dadb8b0ec0f8152dcf410362ceefef5019d5ed1c149f1755016cb157b",
+      "crx_sha256": "38ff86664fff48c50820b8e33fbe8f42ecc63ad5b67088b7634d8b43e157de7a",
+      "legacy": {
+        "recipe": "stored",
+        "size": 613425,
+        "sha256": "3c1915136d2cdebf88159524b41080eba6535feafb5aac506c8e11113877ff14"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 272663,
+        "sha256": "3b0570e67974b230a38338369e101d6fb721702b95daf96fd9f8e1f221ae9a0f"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 272653,
+        "sha256": "06b294ae9a6ceb35678d0c7e2e0ff16cbd2e9b2a2813c3f705f22f44c971a594"
+      }
+    },
+    {
+      "id": 288,
+      "site": "BLAY",
+      "group": "2026352",
+      "source_sha256": "b07e31932c3f933f2c22b3ce7e0d92d40169e6012c2af68347e87ba5339bb81e",
+      "crx_sha256": "e1e7d760e0300ed18ae11e1dff376cea14c2c2d1f1cf0a4b4395a42a6eef7224",
+      "legacy": {
+        "recipe": "stored",
+        "size": 600044,
+        "sha256": "12dcbb9a7f09b0038fe10e48a090ecd20fbd331fc12037a0a09f6b129b684931"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 268349,
+        "sha256": "457bd7e3dfa1f1dd2ee68c3ce5f7ac672059d6bbd1778e1dc8581e19ddd6ebef"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 268339,
+        "sha256": "a1b1f7d1c9ae91fb70c28743211f7a2aa343252dcfb711319d564ceb51ea25a6"
+      }
+    },
+    {
+      "id": 296,
+      "site": "CBLA",
+      "group": "2026352",
+      "source_sha256": "ef6c0f96809258af90a32c9bd928d9ff790b0ddb60949e1e7d26999e850154a5",
+      "crx_sha256": "ba09ce44a6e0584471a1b6ab7c0ddd5e4d223d5966e43a72b2d29228ae8bdd77",
+      "legacy": {
+        "recipe": "stored",
+        "size": 589037,
+        "sha256": "83a96f2f3be56a4f37417868cdee6ad32a19bb72f3d59e314969559537abaaae"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 259465,
+        "sha256": "6f9af4512b55c111d4004b7f8096964693bf45eb4ba2dc35c76f28a13f20acdc"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 259455,
+        "sha256": "e56e070a52ec4e51d8715b4ed1445d8bd1439a2b426c10e3a85ef7d0548d77a6"
+      }
+    },
+    {
+      "id": 304,
+      "site": "EBN2",
+      "group": "2026352",
+      "source_sha256": "d23a0395e23a686a58160f302d8c1c3a9f2464d6494bc58147ad50a96cd5d4a8",
+      "crx_sha256": "c3abd45da9aed5816534f95c43740707d78a02678c9725a1064e4c673f260ec5",
+      "legacy": {
+        "recipe": "stored",
+        "size": 599662,
+        "sha256": "9e761eaf11ce2e9feb962ae69ab978857fe5067927d85f9e44c3ffe0f38534b7"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 263308,
+        "sha256": "c0efaa37e079dad140d16c0e48f4d924ff36eb9cb3221ff28a0d345ba1ee7769"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 263298,
+        "sha256": "ededc5d8ed7dc2ea562ee4dfe06fad9fb30c0a63ca8644ecc7608c83621b32b4"
+      }
+    },
+    {
+      "id": 312,
+      "site": "NGER",
+      "group": "2026352",
+      "source_sha256": "ca755925e83daa76fdf73f78706beb052947b2d65e972d933ab5e1d1cd47bc52",
+      "crx_sha256": "33a1c079506a4dd6a828bb4b38cc68c724beb154cdbed6e4c5ebd6ed20a2db7e",
+      "legacy": {
+        "recipe": "stored",
+        "size": 629869,
+        "sha256": "32c64abb419df0dbf2c64dec24d793446de1b194a0607ebaa5152183da0a30ae"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 279866,
+        "sha256": "05400929d5c03a6a2e86aab7e90afca1cf9a0ef6319fec31efa6611accd19dac"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 279856,
+        "sha256": "b47e6f790726c89a79e245eabd94bb73e0ca9102c20a9b6f0a9924df0083a328"
+      }
+    },
+    {
+      "id": 320,
+      "site": "TRBL",
+      "group": "2026352",
+      "source_sha256": "01d7a28d7e577fe04e8453d39a8d5204628736d1e69727011d2c439e0da12095",
+      "crx_sha256": "f86d229ef24bf2795292fd6259f6073b4ce15b7c618b876e2a26dee0a37076de",
+      "legacy": {
+        "recipe": "stored",
+        "size": 614583,
+        "sha256": "1be6e906e0de270475cebf89d59d76e51eed5a48904d1683ad36cf1b2086d901"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 274420,
+        "sha256": "e3e71c3c578088f9b78026c26d6cf6352aba631ba990f3ed26c059c0e18670f0"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 274410,
+        "sha256": "8c9d526137a40ea6294d9f009617a4b7bc3901a07d4d37b5803ab12442c9a923"
+      }
+    },
+    {
+      "id": 328,
+      "site": "ALU2",
+      "group": "2026353",
+      "source_sha256": "825128de88116f66099a64d684168c23ddce923de1c369dd813e379628426fad",
+      "crx_sha256": "e4d6ddd9fdcb1cc874a0a05a0e8da359e66c1b88a85d0a70182fe3de9e17fb41",
+      "legacy": {
+        "recipe": "stored",
+        "size": 654957,
+        "sha256": "ef4148bdb39d9fc21d015e544c344605ea8bec616067b54d6382bbc1dfe8fe7a"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 290351,
+        "sha256": "2c371b967f6628ca7260dbe90bd84e0e6088a98060caa3adb8e15bcde2ecc080"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 290341,
+        "sha256": "241fee63230b12a5cab2a65d69ee1601bf489427a60537df4025f477d132088d"
+      }
+    },
+    {
+      "id": 352,
+      "site": "ARDN",
+      "group": "2026353",
+      "source_sha256": "825830338a2a6ec0948c8e890fc1a5b91ac17d566bb9ce3fb8025270c8564d79",
+      "crx_sha256": "4e65e0bbb955a63b6ff00256fc1f986f5e15ec113c31d365573762f039e5e4c3",
+      "legacy": {
+        "recipe": "stored",
+        "size": 670854,
+        "sha256": "205aa6a0b7730fe60e56d0e5374b3efd2bb8f3fb6a15983e3ca4635b070878b1"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 302190,
+        "sha256": "855b4f9ed7831a7560f7a4e45a898702c847d237536460b67d74f3d66fc8b86e"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 302180,
+        "sha256": "8c4af3c05d98aa913623f5fd1bde366bde0ac9592a24714dc71bbaa778997203"
+      }
+    },
+    {
+      "id": 376,
+      "site": "BRM2",
+      "group": "2026353",
+      "source_sha256": "556c60c0159c2b55adb98b3ff775951b2094992ac9b69df56d5b1097fd7991d1",
+      "crx_sha256": "0bfda124436d5d5fa9e8ab9e6215b907e37ba280da03f5437e4513e985982e4d",
+      "legacy": {
+        "recipe": "stored",
+        "size": 665240,
+        "sha256": "f2e7a3e53aa615e76c2dc3ec8b38e8d204b2d26a51e093c70fbeac9c81cc97f8"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 296176,
+        "sha256": "9e7ca5ef5044de2992f5a611fbb75bd5209d2aabc98d3ab04791f03bc7f55744"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 296166,
+        "sha256": "ff7141d15aa22c12a7f96ccfb24c61874bb86d6a88df4245214c1c8598ec86be"
+      }
+    },
+    {
+      "id": 400,
+      "site": "CHE2",
+      "group": "2026353",
+      "source_sha256": "46a16a2494cb3c5c5b938f0ea5da9e770cb1a7c395827427adb9c0dcb2cba57b",
+      "crx_sha256": "98c9e146ebaf086b9c583a8c2445566027e1c34a6ba9d86a5fbf9b1a100c72f0",
+      "legacy": {
+        "recipe": "stored",
+        "size": 663438,
+        "sha256": "dbaf37e8bf14f0005d4556441bb513e6640e8fa804315e8c00b308dbc63adc92"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 295159,
+        "sha256": "13f18c6e75ca34540feaae303f2db34c4b4a614b4be4250005e23ad9f6b4a9d4"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 295149,
+        "sha256": "0201e7f614d4eb06045d147298bedb6cd1276395c606a8a67035cbec403e0650"
+      }
+    },
+    {
+      "id": 424,
+      "site": "CRAU",
+      "group": "2026353",
+      "source_sha256": "f216126090991842398239083f3e5b3d240468e190b7e528a6801a66cc1ade87",
+      "crx_sha256": "cfe333328a05b5b95efe42dae82c17b8ffe1007b1b6f04e8ba5229ce9c84b3b6",
+      "legacy": {
+        "recipe": "stored",
+        "size": 635725,
+        "sha256": "b1a2aef4193a60f2f847fde0102d5d0532f74ebb49300b653569a4c73190d851"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 282318,
+        "sha256": "f30db274454391c2210b200189aa81201db8ee789019568c9439056dc700ea0c"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 282308,
+        "sha256": "be6518e33d295d0bfd226875b0ec9c5d80f1bf1c688036e21c47619cd2bc6c62"
+      }
+    },
+    {
+      "id": 448,
+      "site": "DEQU",
+      "group": "2026353",
+      "source_sha256": "ddd18ca680022607425987f2a79cedff66286e6a73a6c4908cbb778f7abedb66",
+      "crx_sha256": "5f1c1764f39289708f6da4a234c701b78a0447327606ae32bd0fe0e58d832e47",
+      "legacy": {
+        "recipe": "stored",
+        "size": 632179,
+        "sha256": "8144a25fb8a65bedf447fe539b5698d60cd280cd01b4a9a686bc806adeffcc5f"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 285540,
+        "sha256": "adc1b4b0c9e8afb7568386daf5f6ac752cefc46b642a7f1d2061abe27519b1c0"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 285530,
+        "sha256": "436c43717fc8483ab85df2b6007627f0a14ccce345e9305b22dfe5f4889a3d07"
+      }
+    },
+    {
+      "id": 472,
+      "site": "FEUR",
+      "group": "2026353",
+      "source_sha256": "243bdf62267f2f3c6eab5079ad6306378659326a00ef183da3be6df57f7e64af",
+      "crx_sha256": "30ac851ab5bd8d641c2c4ec20b8038df46307b930c51c3fe75cdc8828d70b8e3",
+      "legacy": {
+        "recipe": "stored",
+        "size": 646090,
+        "sha256": "6902c522cafc9e16140faf070ba311fc29f7602d571c2698904ec127ce51df18"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 288244,
+        "sha256": "fdac6400bd92ced0563aa1ceeb0c3f0251850a60a6877e8f23ac5d1934ef057d"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 288234,
+        "sha256": "ed27aa3cf74dafe0dd24a36ed0a3119a52e2b4e82e434f9d3d52724cb0f8c18a"
+      }
+    },
+    {
+      "id": 496,
+      "site": "FILF",
+      "group": "2026353",
+      "source_sha256": "b8b5aa9d4c29f2f43c166e147cd3c32afd9a093c70b30f2e85b05e0be776d653",
+      "crx_sha256": "a1a76f9b55c9a76badfeae60a2271a7588f0517a73cef8aeb7421069a1c3f76e",
+      "legacy": {
+        "recipe": "stored",
+        "size": 602150,
+        "sha256": "d667ba155b97c45fe33829013f53841204a3a1684da4eb81f147307a7d6c2bad"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 289144,
+        "sha256": "c24aee9248b20a9f9fb5f280dd1d54fae5dcde603231ec9837451172c15ba112"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 289134,
+        "sha256": "99ce06bafc74183214030fd274a50d67d369da686720e38d0168450b560d0244"
+      }
+    },
+    {
+      "id": 520,
+      "site": "HOLA",
+      "group": "2026353",
+      "source_sha256": "f6934cd93349f8dee5667e5a1d345d7bd77b7e587b26a834d0a92312031fc96e",
+      "crx_sha256": "b8c504f0e420ff1eacfe6faea88933640051c57aac464791d9105a203636f3b5",
+      "legacy": {
+        "recipe": "stored",
+        "size": 746323,
+        "sha256": "a2dabdf27bc25e9bebefe79aba04633ae6a230738b360e594503449c2857a653"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 342136,
+        "sha256": "77422d80d2e75ebb3da3739d874fa353b836fab248270d4e0b38866b9cf057b7"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 342126,
+        "sha256": "e72550325c798657dbf550f0dd74b7d9b6b79a760b14781c169e6b28e77b47a3"
+      }
+    },
+    {
+      "id": 544,
+      "site": "MELS",
+      "group": "2026353",
+      "source_sha256": "18872bfa3c37e84e2c6f81596f726f4e538dcab47e7f93b74f8a3b1d34f3d426",
+      "crx_sha256": "1aebb302e33d3de2bb2e2bc8900122e44b4e7fdaf1757a16d64268eda1e82549",
+      "legacy": {
+        "recipe": "stored",
+        "size": 833655,
+        "sha256": "7a79ea631c949c1c1b3f376e4291069f565fc1d51fc3aae46823241dc2ae4bb2"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 394696,
+        "sha256": "1c5104c3386abc603da5b93c97ffa3cfaaa81976842b70b164fe5c3494d89e6b"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 394686,
+        "sha256": "0641cdc3b18df7e0620fd7772506a0b323e49c567d5bd6c665e9554301a802d6"
+      }
+    },
+    {
+      "id": 568,
+      "site": "MICH",
+      "group": "2026353",
+      "source_sha256": "a3c68bbf52cb8dd0c2697a658ece1944707513410061cd29c94cbe7cb57b1732",
+      "crx_sha256": "bec7914b8141d5a058aafd5ae70dea9ea12f618ae315bc90694ca3877e4e2404",
+      "legacy": {
+        "recipe": "stored",
+        "size": 348729,
+        "sha256": "484a5591697f09b8f82800637e1daa467b2760a72c75eb4729e7d037c3ed91b6"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 167166,
+        "sha256": "eed6b23754aca68f8cf61119951dcb74b80c646ce34480f89d4f438bd342c3dc"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 167156,
+        "sha256": "9651222e7daa10ff98849d86038ed0660659ed51dafa84dca2f22b09a0543f28"
+      }
+    },
+    {
+      "id": 592,
+      "site": "ALPE",
+      "group": "2026353",
+      "source_sha256": "12ed1ded00be883360a365f05353e6470d2b61f8b388e63520d0a2ae4c0dc6b3",
+      "crx_sha256": "88d00a12892f8cb2eebc097d4d82bfaecdfd296870523ecea62fe7d772d7dcc9",
+      "legacy": {
+        "recipe": "stored",
+        "size": 631363,
+        "sha256": "40b08d6ba34a2a7d78bd8dcb12b53a844bd3705d005965795fe35a8514a84f0a"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 297119,
+        "sha256": "19f85fd7613c3d077b4b7d219e37277d8d24f8410f6bd21628fc69ee34610f11"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 297109,
+        "sha256": "dd3608250739724dd91cde4cf8c536dfb3d10db7511edd6c3f01b12972cf613c"
+      }
+    },
+    {
+      "id": 600,
+      "site": "BAR2",
+      "group": "2026353",
+      "source_sha256": "caa26838b20d0d608e8a515bd8c99ef55a3046ba9d3283291264a9b3954d6df0",
+      "crx_sha256": "a1fd3f241f877120de25e8096846ae427b5277cb32e0543d63c2b5c9d40bdcbe",
+      "legacy": {
+        "recipe": "stored",
+        "size": 583729,
+        "sha256": "458fcb933dedacca7db0ab5d0f13665af46e42ca65d998f26c4b6b5629ce2bff"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 257321,
+        "sha256": "7869a2471872dfb65102dd47784ed20b722dadcf8e3c8741d4b060db8eb0c415"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 257311,
+        "sha256": "47154ae79ecbb785559ab472c266fbdc17922d5d0e04e1e1afeea10bbaab4b6e"
+      }
+    },
+    {
+      "id": 608,
+      "site": "BEUG",
+      "group": "2026353",
+      "source_sha256": "e4fa05313ebee0605e5adb8ad14ddfe7dc1c0184bbd687495b60792451316133",
+      "crx_sha256": "d97751416f344ac9ccb1623fc0895f1727a78c2d7a92e1b33b46b0442901cf59",
+      "legacy": {
+        "recipe": "stored",
+        "size": 594192,
+        "sha256": "9aab018ad1e5969b4e69108dd28c1f505fe6f792b1416cc258c6031396272e01"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 263593,
+        "sha256": "4df4fd654b88459e2ac9257ac1838475c88b3aac5c09fceeb840783fb62a2c79"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 263583,
+        "sha256": "9ecba08bf078775a22d071bc1a21c4187c954ccfba3d358b45d87590d69907a5"
+      }
+    },
+    {
+      "id": 616,
+      "site": "BLAY",
+      "group": "2026353",
+      "source_sha256": "e36cfc7da87ff3fb9fa0e688eeca2d29009776a50a5c027edfd12be85b3e21b9",
+      "crx_sha256": "fddd6b57aadeb407c41142a28d8008d8cc5044fe53a308c168fc3ee001c8fede",
+      "legacy": {
+        "recipe": "stored",
+        "size": 584940,
+        "sha256": "1828502bfdea41331b54b39501fcff66055a54f0ed662dba27dda9121bcad985"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 260744,
+        "sha256": "f0bbed467ed0a1700e0b5b2fb43382503321767803f076b4f056b54faa13de2a"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 260734,
+        "sha256": "9678b7500c2ca69abfca050b1c21473c291a8c512b2b5c7c1595d7f9b07e2504"
+      }
+    },
+    {
+      "id": 624,
+      "site": "CBLA",
+      "group": "2026353",
+      "source_sha256": "5e09e74a276e517a96763f8d1370e5d881222d288206107c0dffc4a174bfc105",
+      "crx_sha256": "40b87ef41f41ebb92d930b605f9d60217bcb8cd2792c38c1a6b4d38e8eda1dc4",
+      "legacy": {
+        "recipe": "stored",
+        "size": 587631,
+        "sha256": "a6abc38b6b78cf46925c13c9d8615bc6f4d6a8406ac36706b3dacf556e0a08c2"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 260795,
+        "sha256": "c40bb54424c0e8f5cbd052cd9ec03a089a40c07d935f435025021eb65b89ec60"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 260785,
+        "sha256": "4630853ec88998134127a68d9d02b815f1307b5d457cafbb35b2dbd00fefc503"
+      }
+    },
+    {
+      "id": 632,
+      "site": "EBN2",
+      "group": "2026353",
+      "source_sha256": "0cf48e644d12c710c57c54648150575c08ea334c5c80525ed3a181355cdf9449",
+      "crx_sha256": "2dbde9cb96bc5a527dd9d4b108bb7ee5a57ba88feb37b4d595ea65013628af66",
+      "legacy": {
+        "recipe": "stored",
+        "size": 624387,
+        "sha256": "075dc11c0ddbce73a8a0b7a58ff74c3bd76b70de3fa8d426050bdbfaefc2a966"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 278614,
+        "sha256": "85cf4774cfb82b9ba2a5a9c82d355b1ded39b5d45cc63d2543fd4b1e1854ee40"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 278604,
+        "sha256": "75d309932dfb3aa27dd887bd3e1ff29bd90ff791208bff08155e31a970f803fb"
+      }
+    },
+    {
+      "id": 640,
+      "site": "NGER",
+      "group": "2026353",
+      "source_sha256": "a05e3b6ba5162126b40080314529dcf91c80477ad2207a5c1b7171a813db3ebb",
+      "crx_sha256": "59c8c0798c41d8684ef6823b34c8da965157a2d177f9c40f11b157c425158e90",
+      "legacy": {
+        "recipe": "stored",
+        "size": 597989,
+        "sha256": "23abc87967fef6a172ad319b86d26e33f2207c625bfd2d240897b6734bb50aa7"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 265194,
+        "sha256": "bc27a53d8f622c282413a9f63af10d5dede158d313df0831d5b6c1d6abedc51a"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 265184,
+        "sha256": "4b9e17c25677d6cd6609911d6f157991de3ec297d28afc2c4ec7e109fbd2449c"
+      }
+    },
+    {
+      "id": 648,
+      "site": "TRBL",
+      "group": "2026353",
+      "source_sha256": "0d4b7fe07fbefd14e75381896130ac04fd2e7e03b1c7aaa15ac9984622cdc5c5",
+      "crx_sha256": "f2b86ec1bcab52f9f6ab7472d60763bf86a527c643c4f97f806aeee56085bf85",
+      "legacy": {
+        "recipe": "stored",
+        "size": 580021,
+        "sha256": "92725f3ecdc2d273da90d220025caa8e3aa3e913a06c930a9707930657788c5f"
+      },
+      "delivery": {
+        "recipe": "gzip-128k",
+        "size": 256258,
+        "sha256": "6f26e98793bbdf16405b03f27a59f0032107fd746ee1dc1102a2d530d8859d8e"
+      },
+      "text": {
+        "recipe": "compact-rinex",
+        "size": 256248,
+        "sha256": "a8ad09b43fcde3dba2b2bda01e928689efb5e76006137ea9448787810159aebd"
+      }
+    }
+  ],
+  "seconds": 63.05741666199174,
+  "cpu_s": 61.146702399999995
+}

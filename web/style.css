@@ -64,6 +64,8 @@ h3{font-size:15px;letter-spacing:-.01em}
 .plain{color:var(--muted);border-radius:8px;width:33px;height:33px}
 .plain:hover{background:var(--soft)}
 .choice{margin:19px 0 23px;font-size:14px}
+.choice .dictionary{margin-top:13px}
+.choice .dictionary .link{font-size:inherit;line-height:inherit;text-decoration:underline;text-underline-offset:2px;display:inline;margin:0;padding:0}
 .choice label{display:flex;gap:9px;align-items:center;font-weight:570;width:fit-content}
 input[type=checkbox]{width:17px;height:17px;accent-color:var(--green);margin:0}
 input[type=checkbox]:disabled+span{color:var(--muted)}
