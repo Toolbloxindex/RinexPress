@@ -1,0 +1,227 @@
+{
+  "body_bytes": 14138573,
+  "cumulative": 527930858,
+  "usability": {
+    "HTTP 404 / code_absent": 240,
+    "HTTP 404 / product_absent": 3,
+    "HTTP 404 / slot_absent": 6,
+    "ValueError / listed": 8,
+    "accepted / listed": 415
+  },
+  "by_site": {
+    "CEFT": {
+      "HTTP 404 / slot_absent": 6,
+      "accepted / listed": 31,
+      "ValueError / listed": 8,
+      "HTTP 404 / product_absent": 3
+    },
+    "MABA": {
+      "accepted / listed": 48
+    },
+    "MGMC": {
+      "accepted / listed": 48
+    },
+    "MGUB": {
+      "accepted / listed": 48
+    },
+    "MSDR": {
+      "accepted / listed": 48
+    },
+    "MTJI": {
+      "HTTP 404 / code_absent": 48
+    },
+    "PAAR": {
+      "HTTP 404 / code_absent": 48
+    },
+    "PBJP": {
+      "accepted / listed": 48
+    },
+    "PERC": {
+      "accepted / listed": 48
+    },
+    "PITN": {
+      "HTTP 404 / code_absent": 48
+    },
+    "RIOB": {
+      "HTTP 404 / code_absent": 48
+    },
+    "SCCR": {
+      "accepted / listed": 48
+    },
+    "SJSP": {
+      "accepted / listed": 48
+    },
+    "TOGU": {
+      "HTTP 404 / code_absent": 48
+    }
+  },
+  "ibge": {
+    "codes": 73,
+    "unlisted": [
+      "ALMC",
+      "AMHA",
+      "AMPT",
+      "CEEU",
+      "GOUR",
+      "MABB",
+      "MGGV",
+      "MGIN",
+      "MGT1",
+      "MTLE",
+      "RSSL",
+      "SCCH",
+      "STHA"
+    ],
+    "table_only": [
+      "PITN",
+      "RIOB",
+      "SAVO"
+    ],
+    "unprobed": [
+      "ALMC",
+      "AMHA",
+      "AMPT",
+      "CEEU",
+      "GOUR",
+      "MGGV",
+      "MGT1",
+      "RSSL"
+    ],
+    "posted_dates": {
+      "2026-02-22": 48,
+      "2026-04-06": 48,
+      "2026-04-11": 48,
+      "2026-05-21": 48,
+      "2026-06-18": 48,
+      "2026-08-01": 48,
+      "2026-08-15": 48,
+      "2026-09-16": 39,
+      "2026-11-04": 48
+    }
+  },
+  "other_sources": {
+    "BKG": {
+      "objects": 475,
+      "products": {
+        "MO.crx.gz": 475
+      },
+      "stations": 116,
+      "unprobed": [
+        "CHTI"
+      ],
+      "pairs": 0,
+      "fresh_paired_sites": []
+    },
+    "NL": {
+      "objects": 5472,
+      "products": {
+        "MO.crx.gz": 5472
+      },
+      "stations": 57,
+      "unprobed": [
+        "SCHI",
+        "TXE2"
+      ],
+      "pairs": 0,
+      "fresh_paired_sites": []
+    },
+    "GA": {
+      "objects": 1000,
+      "products": {
+        "MO.crx.gz": 980,
+        "MN.rnx.gz": 20
+      },
+      "stations": 245,
+      "unprobed": [
+        "ALTO",
+        "ALXA",
+        "ANDA",
+        "ANGS",
+        "ARMC",
+        "ARUB",
+        "ATWD",
+        "BALL",
+        "BEMM",
+        "BING",
+        "BLGO",
+        "BMSH",
+        "BNDY",
+        "BOLC",
+        "BOOL",
+        "BORT",
+        "CA07",
+        "CA10",
+        "CBG2",
+        "CCPL",
+        "CLAC",
+        "CLBN",
+        "CNBN",
+        "CNVN",
+        "CORY",
+        "CTWR",
+        "CYDN",
+        "DFRD",
+        "DUVE",
+        "EDSV",
+        "EML2",
+        "EPSM",
+        "ERMG",
+        "ESPA",
+        "FLND",
+        "FROY",
+        "FSTR",
+        "GABO",
+        "GLNG",
+        "HALL",
+        "HAMO",
+        "HOTH",
+        "HUGH",
+        "IGWD",
+        "IRYM",
+        "JAE1",
+        "KALG",
+        "KBRU",
+        "KELN",
+        "KILK",
+        "KIST",
+        "KMAN",
+        "KNDH",
+        "KOWN",
+        "KRNG",
+        "KTON",
+        "LARR",
+        "LETH",
+        "LORD",
+        "MAFF",
+        "MANY",
+        "MEDO",
+        "MENO",
+        "MGNT",
+        "MILD",
+        "MIMI",
+        "MLAP",
+        "MMAR",
+        "MNSF",
+        "MRBA",
+        "MTBU",
+        "MTCV",
+        "MTDN",
+        "MURR",
+        "MYRT",
+        "NEWH",
+        "NOOJ",
+        "OAPT",
+        "PIAN",
+        "PKVL",
+        "PLMC",
+        "QCLF",
+        "RAVN",
+        "RKLD",
+        "RNSP",
+        "RSBY"
+      ],
+      "pairs": 20,
+      "fresh_paired_sites": []
+    }
+  }
+}
