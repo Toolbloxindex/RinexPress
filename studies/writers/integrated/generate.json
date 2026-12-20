@@ -1,0 +1,1959 @@
+{
+  "summary": {
+    "BKG": {
+      "n": 144,
+      "original": 545041700,
+      "archive": 237894668,
+      "best": 272280349,
+      "saving": 0.5635294180243456,
+      "vs_best": 0.12628778068739732,
+      "wins": 137,
+      "median": 0.11749465768033246,
+      "recipes": {
+        "gzip-classic-32k": 16,
+        "gzip-parallel-1m": 36,
+        "gzip-go-1.26.12": 36,
+        "gzip-go-1.27.5": 40,
+        "gzip-kp-1.20.4": 16
+      }
+    },
+    "GA": {
+      "n": 48,
+      "original": 179423773,
+      "archive": 80637404,
+      "best": 92853598,
+      "saving": 0.5505756976808196,
+      "vs_best": 0.13156403481532297,
+      "wins": 46,
+      "median": 0.12295798893124688,
+      "recipes": {
+        "gzip-zlib": 48
+      }
+    }
+  },
+  "records": [
+    {
+      "id": 0,
+      "site": "VILL",
+      "service": "BKG",
+      "original": 3967010,
+      "archive": 1833088,
+      "best": 2034908,
+      "recipe": "gzip-classic-32k",
+      "sha256": "8816a598bb3b504a050b9c749fd03d92483d94d0f51d69392be21d23fd5b377a"
+    },
+    {
+      "id": 1,
+      "site": "ZIMM",
+      "service": "BKG",
+      "original": 608461,
+      "archive": 291284,
+      "best": 300674,
+      "recipe": "gzip-classic-32k",
+      "sha256": "6abb879310b5fa222cf89905765f6000548ee2738b3f13763a2cd212d5ce2136"
+    },
+    {
+      "id": 2,
+      "site": "TAHB",
+      "service": "BKG",
+      "original": 2342563,
+      "archive": 933291,
+      "best": 1046494,
+      "recipe": "gzip-classic-32k",
+      "sha256": "11efdb3e4bb17a7d3de7a142ee01aaffbe8a72f3db48bb783fd2a4e98692b1a6"
+    },
+    {
+      "id": 3,
+      "site": "URUM",
+      "service": "BKG",
+      "original": 7323527,
+      "archive": 3225859,
+      "best": 3857784,
+      "recipe": "gzip-classic-32k",
+      "sha256": "0a4bdd68414242fb8818f6d2fabba7d814e96dfbd027e459012b540a4ffb1153"
+    },
+    {
+      "id": 4,
+      "site": "STJO",
+      "service": "BKG",
+      "original": 2150044,
+      "archive": 1175568,
+      "best": 1077197,
+      "recipe": "gzip-classic-32k",
+      "sha256": "ec666db4cf0a0059e407a1fb5dc5f1e8ac6cf0116e303bb41407ccd250ae42d4"
+    },
+    {
+      "id": 5,
+      "site": "HKSL",
+      "service": "BKG",
+      "original": 2725800,
+      "archive": 1306611,
+      "best": 1305815,
+      "recipe": "gzip-classic-32k",
+      "sha256": "000439199132eb263dbc92e69e5d76cce4e73458075845b0957d841e325a475c"
+    },
+    {
+      "id": 6,
+      "site": "PTVL",
+      "service": "BKG",
+      "original": 6358197,
+      "archive": 3103765,
+      "best": 3558342,
+      "recipe": "gzip-classic-32k",
+      "sha256": "bb6a7a174042b3e2e441d116540a9b3e7c73c5d623add8001f40f9e899733d9c"
+    },
+    {
+      "id": 7,
+      "site": "MATG",
+      "service": "BKG",
+      "original": 2658540,
+      "archive": 1119839,
+      "best": 1338767,
+      "recipe": "gzip-classic-32k",
+      "sha256": "f781a03b5252075d4f35226103ec44bc8261bc0d133e68a2c748d062790b1d15"
+    },
+    {
+      "id": 8,
+      "site": "JOZE",
+      "service": "BKG",
+      "original": 3504210,
+      "archive": 1737110,
+      "best": 1895856,
+      "recipe": "gzip-classic-32k",
+      "sha256": "2ab961fb3d13822839d8c40ebafe46529d7b086748075752c91f16aff9a58323"
+    },
+    {
+      "id": 9,
+      "site": "THTG",
+      "service": "BKG",
+      "original": 4985546,
+      "archive": 2337232,
+      "best": 2812744,
+      "recipe": "gzip-classic-32k",
+      "sha256": "003e4b2c6971ca4667749b1b9c4794913f2047b3989038a5524ffdef28603a99"
+    },
+    {
+      "id": 10,
+      "site": "GUAM",
+      "service": "BKG",
+      "original": 4416454,
+      "archive": 1853304,
+      "best": 2445650,
+      "recipe": "gzip-classic-32k",
+      "sha256": "0f6cea180c7a099329a4fbb7c4b319649c86f2e7f2c50b1faea1619d636c38c0"
+    },
+    {
+      "id": 11,
+      "site": "GENO",
+      "service": "BKG",
+      "original": 2585510,
+      "archive": 1117251,
+      "best": 1298016,
+      "recipe": "gzip-classic-32k",
+      "sha256": "3f2bdbf07ffb6d539a681b29ecbeaea00220bcc5fc170635a6586c8b47ec052e"
+    },
+    {
+      "id": 12,
+      "site": "MBAR",
+      "service": "BKG",
+      "original": 3990857,
+      "archive": 1721304,
+      "best": 1877736,
+      "recipe": "gzip-classic-32k",
+      "sha256": "6e224eac840449bb6befe170801181b8581193d76454d90d6eb6f8e3990cc2b1"
+    },
+    {
+      "id": 13,
+      "site": "NLIB",
+      "service": "BKG",
+      "original": 2659458,
+      "archive": 1277659,
+      "best": 1572400,
+      "recipe": "gzip-classic-32k",
+      "sha256": "2f8fbec0f545539e52072e5732938ad2d79896f04123fb980b1c97fe70dd0666"
+    },
+    {
+      "id": 14,
+      "site": "IENG",
+      "service": "BKG",
+      "original": 1466162,
+      "archive": 752266,
+      "best": 773035,
+      "recipe": "gzip-classic-32k",
+      "sha256": "31b0f840728f9dd35c44b17d1703501b6b2905f0071553596aa7858e53fc0699"
+    },
+    {
+      "id": 15,
+      "site": "DRAO",
+      "service": "BKG",
+      "original": 2563069,
+      "archive": 1365156,
+      "best": 1353398,
+      "recipe": "gzip-classic-32k",
+      "sha256": "ec40dcae933768d8272e71bd4bd0f28cdb861944d87c71b26d39a32f557ac7d5"
+    },
+    {
+      "id": 16,
+      "site": "SPT0",
+      "service": "BKG",
+      "original": 3833822,
+      "archive": 1529187,
+      "best": 1958296,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "1aa256d61587df6ef13be97a11ded682a1776002724c0ef24d6a8e7b2dbfd985"
+    },
+    {
+      "id": 17,
+      "site": "KOUR",
+      "service": "BKG",
+      "original": 4590267,
+      "archive": 1974398,
+      "best": 2125724,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "81bfca8b98169cd52e31b50175e929fca89867f5e0e1c4789e43c0043585c6c3"
+    },
+    {
+      "id": 18,
+      "site": "YARR",
+      "service": "BKG",
+      "original": 6824464,
+      "archive": 3016183,
+      "best": 3482885,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "8a877f52fa35d066e635fb7af1279e7fe853b4953a92ae8af06f0fef5098cfec"
+    },
+    {
+      "id": 19,
+      "site": "OP71",
+      "service": "BKG",
+      "original": 3411763,
+      "archive": 1355532,
+      "best": 1468160,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "d3296b2a2539ac44fec9043663fb001cf229f342a50853e293ee69efde0965f4"
+    },
+    {
+      "id": 20,
+      "site": "BAIE",
+      "service": "BKG",
+      "original": 1392982,
+      "archive": 639063,
+      "best": 661063,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "f18a2aa674ea9170e2202a12662acc0a42c2d1d3011036c26478a3fe5a68129b"
+    },
+    {
+      "id": 21,
+      "site": "DARW",
+      "service": "BKG",
+      "original": 7415118,
+      "archive": 3480153,
+      "best": 3985940,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "4416539dc2ed0e3ff01af6604a6b49391133c7d41570c560be29fcf5337f8f91"
+    },
+    {
+      "id": 22,
+      "site": "MIZU",
+      "service": "BKG",
+      "original": 6865263,
+      "archive": 2671765,
+      "best": 3466860,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "54d29c3de089ef6cd0143f400871a74bb14136dd4248cc963a997ab4429558ac"
+    },
+    {
+      "id": 23,
+      "site": "ALAC",
+      "service": "BKG",
+      "original": 3045325,
+      "archive": 1377590,
+      "best": 1233524,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "c72d3fa050cc08592e7952168e1bbf097d2506131b3ecb699aebae05d7838903"
+    },
+    {
+      "id": 24,
+      "site": "MRIB",
+      "service": "BKG",
+      "original": 3173531,
+      "archive": 1205525,
+      "best": 1333787,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "952f55ba0b1b44fb2324f00234ea1da60850e725a898327945e500865346e48c"
+    },
+    {
+      "id": 25,
+      "site": "AJAC",
+      "service": "BKG",
+      "original": 3607329,
+      "archive": 1463429,
+      "best": 1710446,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "5b3035e8b5f42a1420daa17f999f8d9b514b83277c3213d3b3b21922fe4c6d1b"
+    },
+    {
+      "id": 26,
+      "site": "BOAV",
+      "service": "BKG",
+      "original": 2603240,
+      "archive": 1161991,
+      "best": 1232803,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "2ce78c1902757f7e363438660b8e5bd8cd419c096872420da07c5f8bd1aa8ac3"
+    },
+    {
+      "id": 27,
+      "site": "TLSG",
+      "service": "BKG",
+      "original": 4899933,
+      "archive": 2160133,
+      "best": 2594224,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "75493c8594e0ae69f6ced5fc911c97a83821b9f38dd6c33862972bcba3fb7c39"
+    },
+    {
+      "id": 28,
+      "site": "HOFN",
+      "service": "BKG",
+      "original": 4411701,
+      "archive": 1843051,
+      "best": 2121500,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "f8ec09cd653b6f8d8c406a5475ecd27e991705e1a9e26220833adf93880b817f"
+    },
+    {
+      "id": 29,
+      "site": "BAUT",
+      "service": "BKG",
+      "original": 5819368,
+      "archive": 2272646,
+      "best": 2650988,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "bb7a4380e04ef4407c7046a9459e938a3c2ff6173658e52c78d5c4f4e4ceb408"
+    },
+    {
+      "id": 30,
+      "site": "STR1",
+      "service": "BKG",
+      "original": 6451922,
+      "archive": 2942411,
+      "best": 3388451,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "48591e0a0530e8ebbc7f16f5bac62f0e020efcf09de5e1cb53bdfef9c5d77d04"
+    },
+    {
+      "id": 31,
+      "site": "SANT",
+      "service": "BKG",
+      "original": 3243045,
+      "archive": 1226317,
+      "best": 1618165,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "f6b7e84b00661cf2a508f957e20f9bc0d8e934841dd3a9e9d30947bea2837b85"
+    },
+    {
+      "id": 32,
+      "site": "NRMD",
+      "service": "BKG",
+      "original": 2546890,
+      "archive": 1053457,
+      "best": 1087913,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "2dacc25f61736ee26f891bc57e4618cf9fc972fd51a7894c97ca7aabc364b104"
+    },
+    {
+      "id": 33,
+      "site": "DAEJ",
+      "service": "BKG",
+      "original": 2128413,
+      "archive": 953830,
+      "best": 996172,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "acfd4e98a869b9f14e57010fcb17b76bcbcdcdf33431585562788ce9ba6c1e73"
+    },
+    {
+      "id": 34,
+      "site": "WT21",
+      "service": "BKG",
+      "original": 5563153,
+      "archive": 2021740,
+      "best": 2358316,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "15062f7e3e6431a84adf1d1a0e2d40804bf9f6e3c612fd4a3bfcb16da0f81e6a"
+    },
+    {
+      "id": 35,
+      "site": "YELL",
+      "service": "BKG",
+      "original": 2588201,
+      "archive": 1301618,
+      "best": 1276001,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "c30848ccfa1d6181b9755132eee65e3144b28ca4817caa32049d89814d9f332a"
+    },
+    {
+      "id": 36,
+      "site": "PGEN",
+      "service": "BKG",
+      "original": 2783423,
+      "archive": 1175500,
+      "best": 1374088,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "ba22aa4b8b163116c983f7b9e24895d44a54f8bbfaee160b7f786c93ce157bd9"
+    },
+    {
+      "id": 37,
+      "site": "UNBD",
+      "service": "BKG",
+      "original": 4898026,
+      "archive": 2476253,
+      "best": 2625168,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "362842489d26f50f4a2634138ecebbb87783242c94d0a579a1e400ba2ddb7d37"
+    },
+    {
+      "id": 38,
+      "site": "NTUS",
+      "service": "BKG",
+      "original": 3522324,
+      "archive": 1467283,
+      "best": 1495672,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "3c180f681c4eac1133c402f43808f85634110fc6249b3d1fb42df48d68a27cba"
+    },
+    {
+      "id": 39,
+      "site": "EUR2",
+      "service": "BKG",
+      "original": 3262379,
+      "archive": 1765953,
+      "best": 1889474,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "f4fb3298622f0ac235f0d5b2bbd689a0f8081b9b85537296b4d0f97f62bfabde"
+    },
+    {
+      "id": 40,
+      "site": "SHPB",
+      "service": "BKG",
+      "original": 2986709,
+      "archive": 1210831,
+      "best": 1295492,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "83460080299ecdcbdd6b466b198b65236a9a2b2ca161ab5f1be276ac6460c007"
+    },
+    {
+      "id": 41,
+      "site": "PIMO",
+      "service": "BKG",
+      "original": 3571299,
+      "archive": 1405217,
+      "best": 1862273,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "5612af91087090addee6ff0ed50ce16d01a3c7d5839574ad747865c2da01c3e5"
+    },
+    {
+      "id": 42,
+      "site": "LAUT",
+      "service": "BKG",
+      "original": 6884099,
+      "archive": 3244265,
+      "best": 3727833,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "4d813d9d9e4ed24c2eccae2ec685edbb64762749baf82539af20ba60b931cde7"
+    },
+    {
+      "id": 43,
+      "site": "JOG2",
+      "service": "BKG",
+      "original": 7374770,
+      "archive": 2757848,
+      "best": 3270048,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "1dbba8abea397782619a918ccc1902f965c0bc9ea5debac065b095cc9d611399"
+    },
+    {
+      "id": 44,
+      "site": "BRAZ",
+      "service": "BKG",
+      "original": 1934213,
+      "archive": 852152,
+      "best": 904488,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "9159db85b2759762de471a7331d9d9c0e7d75583d77ab35362e451ac7df3f875"
+    },
+    {
+      "id": 45,
+      "site": "CUSV",
+      "service": "BKG",
+      "original": 4486470,
+      "archive": 1693375,
+      "best": 1889868,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "fd587a453be90bb0ba50f364ab6a9de1db266892f6d5fe7c71a981110600fe45"
+    },
+    {
+      "id": 46,
+      "site": "WAB2",
+      "service": "BKG",
+      "original": 835901,
+      "archive": 389003,
+      "best": 411512,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "da8dee9117c5b4ae5ac0a25f3f3627379446f0d2f936a65d9395736c919febc8"
+    },
+    {
+      "id": 47,
+      "site": "USN9",
+      "service": "BKG",
+      "original": 1837873,
+      "archive": 914089,
+      "best": 979781,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "4958dcb4d3413a9980d700cd6a50a019024ff13c5d9e1d842e1c7667d75542e0"
+    },
+    {
+      "id": 48,
+      "site": "TWTF",
+      "service": "BKG",
+      "original": 1360629,
+      "archive": 682843,
+      "best": 699895,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "8e3c13789943db1e5414700f20e9f56a2b460ebe7fee5aec6a040c5c1b61b37a"
+    },
+    {
+      "id": 49,
+      "site": "OBE4",
+      "service": "BKG",
+      "original": 4936556,
+      "archive": 1864085,
+      "best": 2224084,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "01935d5ba90fc57ba3a38357ea34ad37f5d77249ec0b5d3edca956fdd9a7c3d6"
+    },
+    {
+      "id": 50,
+      "site": "MOBS",
+      "service": "BKG",
+      "original": 6590054,
+      "archive": 3020408,
+      "best": 3468232,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "8297040bb5e6d8ed15d3f3ccdaa91cb0431a20953c7b008b051710c8b6d6a059"
+    },
+    {
+      "id": 51,
+      "site": "MARS",
+      "service": "BKG",
+      "original": 3293392,
+      "archive": 1340749,
+      "best": 1558889,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "be61377516f02d3ed0d3545d2df982c075380e79d4b8063c3b619d9258f7e2aa"
+    },
+    {
+      "id": 52,
+      "site": "FLIN",
+      "service": "BKG",
+      "original": 3282946,
+      "archive": 1583640,
+      "best": 1706832,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "ee328e4682300f798b2b2ff2e6b8d65797cbf7a15f9dec424e98b24beca899b4"
+    },
+    {
+      "id": 53,
+      "site": "NVSK",
+      "service": "BKG",
+      "original": 521124,
+      "archive": 276000,
+      "best": 284794,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "b7d815f55916e5149ac27a19b72dad294bbad201eb589251a835234ceae0e579"
+    },
+    {
+      "id": 54,
+      "site": "SEY2",
+      "service": "BKG",
+      "original": 4327743,
+      "archive": 1819599,
+      "best": 2364481,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "5193fd541616b758b50973106df7d5c233e61832d21b446257e1f5106b2a9e92"
+    },
+    {
+      "id": 55,
+      "site": "WOSB",
+      "service": "BKG",
+      "original": 3388894,
+      "archive": 1274032,
+      "best": 1418994,
+      "recipe": "gzip-parallel-1m",
+      "sha256": "43a437e9d3b8fccf1930afa907babb75a9a43950e06879eadc087ba77897da3e"
+    },
+    {
+      "id": 56,
+      "site": "MCIL",
+      "service": "BKG",
+      "original": 2018893,
+      "archive": 848373,
+      "best": 1033600,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "2c38159765d3705b883ad111642a9576657ba82cecbeabf69e70f4e91cc5c50f"
+    },
+    {
+      "id": 57,
+      "site": "MDO1",
+      "service": "BKG",
+      "original": 3198675,
+      "archive": 1356499,
+      "best": 1779685,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "5e2ba57e6f0d4a90828d03d718ce3c390aa041d3e81c1222a492cd04d36a16aa"
+    },
+    {
+      "id": 58,
+      "site": "FAIR",
+      "service": "BKG",
+      "original": 3510368,
+      "archive": 1624497,
+      "best": 2064659,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "5d8ddf732b0c05abe697b0bbff231e875de6f93324cff4cded335068fcfd7f79"
+    },
+    {
+      "id": 59,
+      "site": "GLSV",
+      "service": "BKG",
+      "original": 1128791,
+      "archive": 561282,
+      "best": 577064,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "8becef56748edc8c847dd1e92160a0ac5988a28dde70d6b2b0db2aa8eec51bbf"
+    },
+    {
+      "id": 60,
+      "site": "MAYG",
+      "service": "BKG",
+      "original": 5216287,
+      "archive": 2145564,
+      "best": 2622906,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "88adcddd9a32fb3e0a7c3930e678d3b714a962b42071a695474b9bfc07046b8d"
+    },
+    {
+      "id": 61,
+      "site": "ANMG",
+      "service": "BKG",
+      "original": 2326612,
+      "archive": 1238489,
+      "best": 1219331,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "80245ed8f9362e2ea6bda28b0b21fb04591d631581b478ff400d000a9c78e6fa"
+    },
+    {
+      "id": 62,
+      "site": "KIR8",
+      "service": "BKG",
+      "original": 4605527,
+      "archive": 2256554,
+      "best": 2377756,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "e82f5f4e8738d203222a93d4d71d05774c647187711b59a1700793432f563b94"
+    },
+    {
+      "id": 63,
+      "site": "ULAB",
+      "service": "BKG",
+      "original": 6950053,
+      "archive": 3146382,
+      "best": 3703964,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "4b34bb7840b0229c7acaf657d4b7eafdc3eb9dac92eb17768156bf0fa20abf25"
+    },
+    {
+      "id": 64,
+      "site": "CPVG",
+      "service": "BKG",
+      "original": 4463490,
+      "archive": 1866472,
+      "best": 2313096,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "400b485f7561b9964cee2070e88e9e0aa31f1667b2a2cf764bbfc7bde191d2ec"
+    },
+    {
+      "id": 65,
+      "site": "JCTW",
+      "service": "BKG",
+      "original": 898477,
+      "archive": 447950,
+      "best": 452648,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "9ce8ce7d33f1f76947aa5c5cd41a1a16a1b2aba128d66526c78ebe62bbdf1dd8"
+    },
+    {
+      "id": 66,
+      "site": "SCUB",
+      "service": "BKG",
+      "original": 1347903,
+      "archive": 575991,
+      "best": 695544,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "efc1f1dd40711a6a6f2b1a52d703e8442b28c029518a2521c6f93428569a50ed"
+    },
+    {
+      "id": 67,
+      "site": "NKAY",
+      "service": "BKG",
+      "original": 2824124,
+      "archive": 1304457,
+      "best": 1390245,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "1226ad593c58280e5a0dcbf4ff1d04fa898ce91a76bb8ba56c6f090afce425bd"
+    },
+    {
+      "id": 68,
+      "site": "OHI3",
+      "service": "BKG",
+      "original": 3556198,
+      "archive": 1552541,
+      "best": 1826820,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "822afd58710b5de77b4a9fae56cfc9f8c7c8589f9a09e5acfe0d9c4a448b3bd9"
+    },
+    {
+      "id": 69,
+      "site": "CAS1",
+      "service": "BKG",
+      "original": 4474010,
+      "archive": 2094271,
+      "best": 2268273,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "7301d356c001a5df7a1b445cd9764382cf104ea6265d7cd08b6bfe48082be066"
+    },
+    {
+      "id": 70,
+      "site": "TONG",
+      "service": "BKG",
+      "original": 6825739,
+      "archive": 3652878,
+      "best": 4137820,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "afa0b8fcaf435e5594512ef1cf96e3ebfb39a6dac69c41cd5f79044f29fc4cb7"
+    },
+    {
+      "id": 71,
+      "site": "DLF1",
+      "service": "BKG",
+      "original": 3607329,
+      "archive": 1630828,
+      "best": 1720672,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "ef0f679e7e4857ee03242f14dc5df655965916ca1bcd2659bbf47c031b496009"
+    },
+    {
+      "id": 72,
+      "site": "FALK",
+      "service": "BKG",
+      "original": 3111329,
+      "archive": 1326799,
+      "best": 1750465,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "fb07dd049227fb43b0a5fa81f62e0c75b89def3bb0d9a1e4ecdcf6d00c4a7ee5"
+    },
+    {
+      "id": 73,
+      "site": "ARUC",
+      "service": "BKG",
+      "original": 2593578,
+      "archive": 1107234,
+      "best": 1480252,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "57e19a9bc3424d6f98c6a59d49d12bd7e311b967fcb5704bebb9c9131f22608a"
+    },
+    {
+      "id": 74,
+      "site": "GCGO",
+      "service": "BKG",
+      "original": 3589958,
+      "archive": 1548097,
+      "best": 1710994,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "bd7346beb75e3e1033dc0e34402a99f4ac9c9a1ad6d4c36351d6bc169046bc5a"
+    },
+    {
+      "id": 75,
+      "site": "MEDI",
+      "service": "BKG",
+      "original": 1796952,
+      "archive": 811759,
+      "best": 908186,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "e697bec0d7eba377f394777bd44a401d4cf4fb29eeaef7085a2645855278e804"
+    },
+    {
+      "id": 76,
+      "site": "PAD1",
+      "service": "BKG",
+      "original": 3824448,
+      "archive": 1580644,
+      "best": 1794948,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "ab877642dac137b7fccda0aea6ba62cddccfa23d183b3bc59064dd71a6d31f04"
+    },
+    {
+      "id": 77,
+      "site": "CORD",
+      "service": "BKG",
+      "original": 3015404,
+      "archive": 1270567,
+      "best": 1667706,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "32bba991ef866da4a6f682d5c2e3aab66a7edd2fecb818de79490ad3d4a300cb"
+    },
+    {
+      "id": 78,
+      "site": "SULP",
+      "service": "BKG",
+      "original": 2605388,
+      "archive": 1223642,
+      "best": 1270709,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "a4cb3342442afa2052c8f4047517f86e85bfa1c00615b01f41af1edba51bf79c"
+    },
+    {
+      "id": 79,
+      "site": "SCRZ",
+      "service": "BKG",
+      "original": 2188907,
+      "archive": 940329,
+      "best": 1142946,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "5ac48ae51e92ab9f031f3183b81ffef32f414864cb3ce3829a98c8cfc1e9ac5b"
+    },
+    {
+      "id": 80,
+      "site": "MAR7",
+      "service": "BKG",
+      "original": 4635258,
+      "archive": 1853777,
+      "best": 2314597,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "cc60c4ddaac300adaf3890d74a9a2517c03d15b17aaf4ad5e45359efcb3fd33a"
+    },
+    {
+      "id": 81,
+      "site": "MIKL",
+      "service": "BKG",
+      "original": 2812161,
+      "archive": 1263959,
+      "best": 1455036,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "9bcd7b7a060077bfb4e249406b4d41e2e03062be9456c5d685a622d77c0a5a49"
+    },
+    {
+      "id": 82,
+      "site": "MADR",
+      "service": "BKG",
+      "original": 1663666,
+      "archive": 773662,
+      "best": 815177,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "f8f8604be41e1fa0852b1650665bf91ee6afa9b5e72cf3b5030cbccb84501a85"
+    },
+    {
+      "id": 83,
+      "site": "INEG",
+      "service": "BKG",
+      "original": 2572899,
+      "archive": 1045607,
+      "best": 1155132,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "0f072ebd335bfc455d192aaf5fd504473ff3d7189446ea8847a301809c9c4a8b"
+    },
+    {
+      "id": 84,
+      "site": "SAMO",
+      "service": "BKG",
+      "original": 6441079,
+      "archive": 3167442,
+      "best": 3623486,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "60957cfe177a891309a06864d452178aadb35403366c69e003f189a639499a71"
+    },
+    {
+      "id": 85,
+      "site": "BRMG",
+      "service": "BKG",
+      "original": 5702912,
+      "archive": 2402208,
+      "best": 2710079,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "af11e662f5ed840d3fba881f5daa0f28f352b236fddf9155546d0edac943cfe5"
+    },
+    {
+      "id": 86,
+      "site": "SHLG",
+      "service": "BKG",
+      "original": 2249710,
+      "archive": 1101017,
+      "best": 1130016,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "018773409179d0dca02cc096c5089df86ee68da1c0202ba18ebb4559f444b42d"
+    },
+    {
+      "id": 87,
+      "site": "GOLD",
+      "service": "BKG",
+      "original": 1669653,
+      "archive": 753077,
+      "best": 818268,
+      "recipe": "gzip-go-1.26.12",
+      "sha256": "aef1cf17bfbe05992f3015eecb0be155a0123e35b81d1e9064176eb79de5544a"
+    },
+    {
+      "id": 88,
+      "site": "LPGS",
+      "service": "BKG",
+      "original": 4739946,
+      "archive": 1992057,
+      "best": 2421052,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "6a3e1ae5186ed78daa5846c7cdbd2c13fb80cfcdb506c5a6ba815e6b18394045"
+    },
+    {
+      "id": 89,
+      "site": "POVE",
+      "service": "BKG",
+      "original": 2641411,
+      "archive": 1161957,
+      "best": 1232638,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "1e219cfb9c14495eeaa7a3ca77f2aa467ff3deabf8e12572a5e45d3524450d41"
+    },
+    {
+      "id": 90,
+      "site": "SC04",
+      "service": "BKG",
+      "original": 3265429,
+      "archive": 1274838,
+      "best": 1408492,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "0c4a355ae926aa33bfff3e9508ef152e2bcd2cac2b0ab0c504862d75f1205595"
+    },
+    {
+      "id": 91,
+      "site": "BAMF",
+      "service": "BKG",
+      "original": 2995560,
+      "archive": 1209048,
+      "best": 1337481,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "ed46e3421bf401ab50f2de42c4c18fe98817550dcf793f187958a5ad477ce063"
+    },
+    {
+      "id": 92,
+      "site": "NAIN",
+      "service": "BKG",
+      "original": 4859627,
+      "archive": 2278580,
+      "best": 2448534,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "28287081899020ce0fd2d13df5c44d167ad6754b832acd0034e2e7551724c73b"
+    },
+    {
+      "id": 93,
+      "site": "RIGA",
+      "service": "BKG",
+      "original": 4618297,
+      "archive": 1928552,
+      "best": 2186051,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "21983306195458f233e710ccad030b0c9b71008ec0cf1ca7dca27a279fd9d8b2"
+    },
+    {
+      "id": 94,
+      "site": "RAEG",
+      "service": "BKG",
+      "original": 2853386,
+      "archive": 1033271,
+      "best": 1144000,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "946a9d144212aa94d1a11b76151b152a30b885acaf83208e0a4761fdd29685a6"
+    },
+    {
+      "id": 95,
+      "site": "KIRU",
+      "service": "BKG",
+      "original": 5575836,
+      "archive": 2495056,
+      "best": 2712092,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "332d2ca9d06180ddb0c98ff63331e0ba88cb21d03ca7f438bc989bca22c4a412"
+    },
+    {
+      "id": 96,
+      "site": "JDPR",
+      "service": "BKG",
+      "original": 4111928,
+      "archive": 1759734,
+      "best": 1844740,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "fda39291b518bb10094be144bcaafc803f8afc03c2d8e6a16fc10a3e20301b3c"
+    },
+    {
+      "id": 97,
+      "site": "OWMG",
+      "service": "BKG",
+      "original": 5012049,
+      "archive": 2128906,
+      "best": 2556008,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "fdf745b28236373d003c25b228cdeb93dcf8c90c581e9ac2338b6afdc2950a32"
+    },
+    {
+      "id": 98,
+      "site": "BAKO",
+      "service": "BKG",
+      "original": 3252701,
+      "archive": 1258417,
+      "best": 1475565,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "81e0aae9ca9b8327562ee55c27540beb6a3ba8705d527e912dedd50d957b09cc"
+    },
+    {
+      "id": 99,
+      "site": "MSGR",
+      "service": "BKG",
+      "original": 2277044,
+      "archive": 981491,
+      "best": 1050293,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "782e196b100dfbfc3d8dee80495fb3355a24b82a5908ca13c8bc023ded46ee45"
+    },
+    {
+      "id": 100,
+      "site": "DUMG",
+      "service": "BKG",
+      "original": 3544819,
+      "archive": 1597164,
+      "best": 1827090,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "8dbf9443d2a0e5f2466d628530e0b7db9456ecca7c8d48fef5bf0eed99b31d42"
+    },
+    {
+      "id": 101,
+      "site": "BZR2",
+      "service": "BKG",
+      "original": 3508589,
+      "archive": 1290891,
+      "best": 1564810,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "f4b784dd33873f33b603695670fc762511d91a5f5ebe7cdab19b5457e88bda38"
+    },
+    {
+      "id": 102,
+      "site": "KOKB",
+      "service": "BKG",
+      "original": 3713522,
+      "archive": 1553379,
+      "best": 1980821,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "5206f8ff82f284b46596167e6e16c03fc28dd58120039c24e17df079a3d9073e"
+    },
+    {
+      "id": 103,
+      "site": "TID1",
+      "service": "BKG",
+      "original": 6155630,
+      "archive": 2992512,
+      "best": 3207839,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "c60659ff07c7db69fe311241845e4f246ec68380b7a0d0f41f129cbeceefec61"
+    },
+    {
+      "id": 104,
+      "site": "PENC",
+      "service": "BKG",
+      "original": 580977,
+      "archive": 248981,
+      "best": 253493,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "9e2115819294eaf0c312768d64fbce13a4307343713050d2c697b1674b03a9d5"
+    },
+    {
+      "id": 105,
+      "site": "UTQI",
+      "service": "BKG",
+      "original": 3294094,
+      "archive": 1375902,
+      "best": 1616828,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "cc443d270086e15fc36f6bd27bc89fc918564851b3f629aba3c4e751785f7354"
+    },
+    {
+      "id": 106,
+      "site": "TOPL",
+      "service": "BKG",
+      "original": 2588623,
+      "archive": 1111654,
+      "best": 1176023,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "f53fc6bb39d159a26c5c107aa341773057d9cb9cc2eae1a8eb321390661bd366"
+    },
+    {
+      "id": 107,
+      "site": "QAQ1",
+      "service": "BKG",
+      "original": 5388896,
+      "archive": 2323096,
+      "best": 2812084,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "d814a10f7dcf6326a41285ee70ec5c0c9eef4fa7fc342eccae6ac6cc180405b3"
+    },
+    {
+      "id": 108,
+      "site": "PALM",
+      "service": "BKG",
+      "original": 3905407,
+      "archive": 1509973,
+      "best": 1989676,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "23f4f1ac82bba20d578a433ee49e81c0ee973cc23ff97c3a2d3cae215c0f5cc4"
+    },
+    {
+      "id": 109,
+      "site": "BOR1",
+      "service": "BKG",
+      "original": 2517825,
+      "archive": 1113510,
+      "best": 1124342,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "8a727b6159b2f2ca03ceaa3877d02533e5bb25d5b19c59731cbb970637c3c776"
+    },
+    {
+      "id": 110,
+      "site": "UNSA",
+      "service": "BKG",
+      "original": 4845748,
+      "archive": 1917789,
+      "best": 2288988,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "3368e3168e8bbf3bbf39cb5e4242117b2207d21e3c0930dded37327ea7807d25"
+    },
+    {
+      "id": 111,
+      "site": "NKLG",
+      "service": "BKG",
+      "original": 6836593,
+      "archive": 2845493,
+      "best": 3541772,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "62ba844fac9701eb84385995f95d7db0f478d03b11086c0d01530b1cc2524576"
+    },
+    {
+      "id": 112,
+      "site": "PNGM",
+      "service": "BKG",
+      "original": 7084876,
+      "archive": 3336616,
+      "best": 3778423,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "f662fd594e6e7184228664c7476aa326a131315d7f5833fb3ce9f347f4e69a97"
+    },
+    {
+      "id": 113,
+      "site": "WUH2",
+      "service": "BKG",
+      "original": 5341595,
+      "archive": 2112278,
+      "best": 2692600,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "e936a7d99a7bf22c16481984a2e5ec947691efa5ba0d2a928b517f78af8ef38d"
+    },
+    {
+      "id": 114,
+      "site": "CHUR",
+      "service": "BKG",
+      "original": 3357345,
+      "archive": 1428864,
+      "best": 1683152,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "c19159b237b8b7a5eba2da02f8928fe2c8b3febcf75e8a3691ae963c7ac7251b"
+    },
+    {
+      "id": 115,
+      "site": "ALBH",
+      "service": "BKG",
+      "original": 3206847,
+      "archive": 1357372,
+      "best": 1594800,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "598d04fd7e1080b057f0b19d74bd1c99acf053d07c70f68a115a45053419d2ca"
+    },
+    {
+      "id": 116,
+      "site": "DGAR",
+      "service": "BKG",
+      "original": 4729626,
+      "archive": 1878673,
+      "best": 2471219,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "84fd3a588ae027eecc69440ab4465c3b9022a0f83440fd938e07624b7f494556"
+    },
+    {
+      "id": 117,
+      "site": "AMC4",
+      "service": "BKG",
+      "original": 3658180,
+      "archive": 1482917,
+      "best": 1876495,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "90823b9384dfcbc9c8fe3957dff5c5812e8cd4c42c0643ae6769a56d1823c10d"
+    },
+    {
+      "id": 118,
+      "site": "GAMB",
+      "service": "BKG",
+      "original": 3406141,
+      "archive": 1321609,
+      "best": 1632657,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "0b2e33dfe0dc27328127965c599bf717d62a771579c5b07236f28627be74794a"
+    },
+    {
+      "id": 119,
+      "site": "RIO2",
+      "service": "BKG",
+      "original": 5007176,
+      "archive": 1920965,
+      "best": 2263654,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "1f4b19c878740045ba3fe58e13e3bb77676bcd5b1b637ec70f041d15ccdae6d1"
+    },
+    {
+      "id": 120,
+      "site": "PBR4",
+      "service": "BKG",
+      "original": 2781336,
+      "archive": 1275933,
+      "best": 1294439,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "669ec4f1ecaa49dcbd033112a23695b52da5a30a07a962bf89099d641f9ea872"
+    },
+    {
+      "id": 121,
+      "site": "BRST",
+      "service": "BKG",
+      "original": 3048196,
+      "archive": 1302964,
+      "best": 1380340,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "1743ead79aa21c051925460c8ecb719cfaa2852790eb18cc69ff08e328c13552"
+    },
+    {
+      "id": 122,
+      "site": "USP1",
+      "service": "BKG",
+      "original": 1151098,
+      "archive": 517752,
+      "best": 581280,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "3237b10ad6115b4723e8115341164ad117f870fdd3f01a8abbd945bf8b4e44ff"
+    },
+    {
+      "id": 123,
+      "site": "BHPL",
+      "service": "BKG",
+      "original": 2543645,
+      "archive": 1162798,
+      "best": 1159961,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "a26abc914516a8b92e84ca6c367ad20425b54a32999e66f5ab79ba66d4143b0d"
+    },
+    {
+      "id": 124,
+      "site": "PIUR",
+      "service": "BKG",
+      "original": 5364312,
+      "archive": 2484120,
+      "best": 2908489,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "315d7d31c643dfa9642410b7af204a35018f79b2fa7b6844fff74a8f90f84b70"
+    },
+    {
+      "id": 125,
+      "site": "PICL",
+      "service": "BKG",
+      "original": 3265531,
+      "archive": 1381250,
+      "best": 1621244,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "552a030261ef12855e5480ae31a5ae47f083dd350d43eb2ae00851c49556ef7c"
+    },
+    {
+      "id": 126,
+      "site": "VOIM",
+      "service": "BKG",
+      "original": 5658199,
+      "archive": 2584445,
+      "best": 2959942,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "d9b9232d00a090e260b0233b2a6ca7d3cb093cad2dae1e24231a9ae4e4268db5"
+    },
+    {
+      "id": 127,
+      "site": "GODN",
+      "service": "BKG",
+      "original": 3016709,
+      "archive": 1268650,
+      "best": 1332548,
+      "recipe": "gzip-go-1.27.5",
+      "sha256": "740af3d46d2c5b2edf8dc87d4d65119867c9136184ce12aad5ba60cbf24b381f"
+    },
+    {
+      "id": 128,
+      "site": "QUIN",
+      "service": "BKG",
+      "original": 3124436,
+      "archive": 1251687,
+      "best": 1382940,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "7d4d49f299cef32754856d9ba9faf55d949b400e6723e0bc817547615b55e94a"
+    },
+    {
+      "id": 129,
+      "site": "MGUE",
+      "service": "BKG",
+      "original": 4482188,
+      "archive": 1914945,
+      "best": 2056912,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "d6afa474edf96dd6a1b1cde3744006c62b87da502759a97af1c58e31326a7402"
+    },
+    {
+      "id": 130,
+      "site": "WTZ3",
+      "service": "BKG",
+      "original": 3050219,
+      "archive": 1200623,
+      "best": 1422812,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "3986ddf8fde0d5b7c83e1bd9f8dccac4b2f54426353d8f3664d80ad787f5bece"
+    },
+    {
+      "id": 131,
+      "site": "STJ3",
+      "service": "BKG",
+      "original": 4749015,
+      "archive": 2090766,
+      "best": 2537971,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "bbb722ea38dedb228179ef25a3f233a0ce1323371434fc0e162698fe1c67ae38"
+    },
+    {
+      "id": 132,
+      "site": "MRC1",
+      "service": "BKG",
+      "original": 3634674,
+      "archive": 1732399,
+      "best": 1914089,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "36c60ce29aeab79d459b82feafc9b2de2b14bb63efcad22bb2be50180f777d9e"
+    },
+    {
+      "id": 133,
+      "site": "IQAL",
+      "service": "BKG",
+      "original": 3262388,
+      "archive": 1487782,
+      "best": 1640454,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "8eef68e0465efec1b3adb4aa2317ca69c5906af62c2acd5ec9abf5448fc553fc"
+    },
+    {
+      "id": 134,
+      "site": "HERS",
+      "service": "BKG",
+      "original": 3644095,
+      "archive": 1848229,
+      "best": 1890121,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "d5a8660b36a84d84208c0b4f86ed0ab62207869b62834cb01229a9d606f4ee39"
+    },
+    {
+      "id": 135,
+      "site": "SGOC",
+      "service": "BKG",
+      "original": 6658939,
+      "archive": 2600365,
+      "best": 3056964,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "fe8fe9f0054555fb5fe818f9fd6ef5ee9f3cb397f23fe79921a10515e46d264c"
+    },
+    {
+      "id": 136,
+      "site": "ZIM3",
+      "service": "BKG",
+      "original": 3707472,
+      "archive": 1602872,
+      "best": 1660765,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "2b28271f2bcd1a4dc4a45cf9e14791d4528e88f2bc769b59dd21beb6291593c3"
+    },
+    {
+      "id": 137,
+      "site": "KAT1",
+      "service": "BKG",
+      "original": 7432039,
+      "archive": 3438575,
+      "best": 3942159,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "c4a2ab00b81d1f00b095573c1fb511f9437cec5927b20b2d6c3d53144b460d95"
+    },
+    {
+      "id": 138,
+      "site": "MAT1",
+      "service": "BKG",
+      "original": 1915879,
+      "archive": 793031,
+      "best": 909008,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "2c2ca094de0095658a62423fda8b1694c90a865599aa713ff58e921fe48953cf"
+    },
+    {
+      "id": 139,
+      "site": "WTZA",
+      "service": "BKG",
+      "original": 4584184,
+      "archive": 2156192,
+      "best": 2280106,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "c0de777b658c6448001db332f960648a85ebc41e98dd426354993bb126100a2e"
+    },
+    {
+      "id": 140,
+      "site": "MAL2",
+      "service": "BKG",
+      "original": 6180555,
+      "archive": 2491097,
+      "best": 2981688,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "a7be0bc3343e58d7cb0bd0a4e03fe7119af390ffa6aaa718c05ee1abdc977a07"
+    },
+    {
+      "id": 141,
+      "site": "HRAO",
+      "service": "BKG",
+      "original": 3362988,
+      "archive": 1371657,
+      "best": 1756153,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "d20cc587ebb69647d4f245782629aecb7b4a978a9043d3ec3d879bdae4588d71"
+    },
+    {
+      "id": 142,
+      "site": "MAUR",
+      "service": "BKG",
+      "original": 4045559,
+      "archive": 1782302,
+      "best": 1813139,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "26dbb5ecd3e1b99a52e5993d63d0d4b03fbd2c0ce5ac8b9cfb6ac86fce092059"
+    },
+    {
+      "id": 143,
+      "site": "DAV1",
+      "service": "BKG",
+      "original": 7276581,
+      "archive": 3446110,
+      "best": 3919101,
+      "recipe": "gzip-kp-1.20.4",
+      "sha256": "5e35f9698e54a9e87841ee685985e211fd3987c57e6f457a49ca5d3e6503f945"
+    },
+    {
+      "id": 144,
+      "site": "FGHD",
+      "service": "GA",
+      "original": 7385848,
+      "archive": 3732588,
+      "best": 4136418,
+      "recipe": "gzip-zlib",
+      "sha256": "7f94b6a565a33f0a67948834542b49e5f8f4c22e145cdb5d5688e122d40c6247"
+    },
+    {
+      "id": 145,
+      "site": "MRNT",
+      "service": "GA",
+      "original": 4398200,
+      "archive": 2252398,
+      "best": 2306672,
+      "recipe": "gzip-zlib",
+      "sha256": "76f6c2b9a5f0af5f1aa066eb7beb0d06d3580e38bdbc410200e9ee29651cab1d"
+    },
+    {
+      "id": 146,
+      "site": "HBRG",
+      "service": "GA",
+      "original": 2388847,
+      "archive": 975442,
+      "best": 1282785,
+      "recipe": "gzip-zlib",
+      "sha256": "d5ddd9ccb6796967892d2d28a97a74478917f66bb6582ece0abfef8eb1021acb"
+    },
+    {
+      "id": 147,
+      "site": "PACH",
+      "service": "GA",
+      "original": 3146176,
+      "archive": 1281514,
+      "best": 1696837,
+      "recipe": "gzip-zlib",
+      "sha256": "8097783844b6780571362e0f554e9f79d33891f4fbe782cf8d77ddb4524a7e2b"
+    },
+    {
+      "id": 148,
+      "site": "JAB2",
+      "service": "GA",
+      "original": 7841239,
+      "archive": 4054124,
+      "best": 4558339,
+      "recipe": "gzip-zlib",
+      "sha256": "7b4b96d200766d57d88f64e79919b07f02bb879e9d767340baabe78bf4d8a40f"
+    },
+    {
+      "id": 149,
+      "site": "MVIL",
+      "service": "GA",
+      "original": 2771469,
+      "archive": 1145516,
+      "best": 1528159,
+      "recipe": "gzip-zlib",
+      "sha256": "3f19b441ff5ba8162e0795b91b2c8d86c1258b644641d0cc09e03320012322a4"
+    },
+    {
+      "id": 150,
+      "site": "CMAK",
+      "service": "GA",
+      "original": 1605080,
+      "archive": 731299,
+      "best": 770144,
+      "recipe": "gzip-zlib",
+      "sha256": "8f6a94b3e8e863393b7c48afdce111b30d70db5e1144280c27dd1a8cb00cd7f9"
+    },
+    {
+      "id": 151,
+      "site": "ORBO",
+      "service": "GA",
+      "original": 4443315,
+      "archive": 2190704,
+      "best": 2352312,
+      "recipe": "gzip-zlib",
+      "sha256": "87b556dbfd6bd4dfcc0e52dfdbfee483ff579dbc0764fca551d8d82aac2249bd"
+    },
+    {
+      "id": 152,
+      "site": "GOOL",
+      "service": "GA",
+      "original": 3092072,
+      "archive": 1331857,
+      "best": 1711233,
+      "recipe": "gzip-zlib",
+      "sha256": "706cc7a45103bb313da01514003e817437f5575c33e6f2cc9bde09ab2ba6138b"
+    },
+    {
+      "id": 153,
+      "site": "YEEL",
+      "service": "GA",
+      "original": 3842075,
+      "archive": 1632466,
+      "best": 1740396,
+      "recipe": "gzip-zlib",
+      "sha256": "91702ab767e1b2426e58babcbd938c4e46dd6ded1398973a8821ff59cef258ac"
+    },
+    {
+      "id": 154,
+      "site": "ADMN",
+      "service": "GA",
+      "original": 3216193,
+      "archive": 1400521,
+      "best": 1788979,
+      "recipe": "gzip-zlib",
+      "sha256": "7742689785d660d44c5e9a041b38eb9ed2b37c45a414b4747420dba7d97ddfee"
+    },
+    {
+      "id": 155,
+      "site": "MSWL",
+      "service": "GA",
+      "original": 3211660,
+      "archive": 1382864,
+      "best": 1797869,
+      "recipe": "gzip-zlib",
+      "sha256": "f557686be95a4fde1dbf17ebe6b63b2c42ebdcf89feb3056173e3ac4f3793b50"
+    },
+    {
+      "id": 156,
+      "site": "HETH",
+      "service": "GA",
+      "original": 2320386,
+      "archive": 946720,
+      "best": 1246775,
+      "recipe": "gzip-zlib",
+      "sha256": "ae65dc423272da3225143f469cb19182da658ae6b8ba65defd28981cde1079ba"
+    },
+    {
+      "id": 157,
+      "site": "NMBN",
+      "service": "GA",
+      "original": 1913735,
+      "archive": 741985,
+      "best": 996226,
+      "recipe": "gzip-zlib",
+      "sha256": "d1a297432d2022b95eb6f8243d3a030c478661225330cfb796120a20d67e5896"
+    },
+    {
+      "id": 158,
+      "site": "BALM",
+      "service": "GA",
+      "original": 4280528,
+      "archive": 2080316,
+      "best": 2245692,
+      "recipe": "gzip-zlib",
+      "sha256": "84d9d05025f55f119b27a54ea0af983cfb49bcb86a1b99183cdbdbb32acd95bb"
+    },
+    {
+      "id": 159,
+      "site": "INKR",
+      "service": "GA",
+      "original": 5253269,
+      "archive": 2226356,
+      "best": 2558517,
+      "recipe": "gzip-zlib",
+      "sha256": "d2373b2b6c59573c8d67646f42730061c822f09ea3aef34e2a18ee755eb068cb"
+    },
+    {
+      "id": 160,
+      "site": "WAIM",
+      "service": "GA",
+      "original": 3896445,
+      "archive": 1679442,
+      "best": 1777428,
+      "recipe": "gzip-zlib",
+      "sha256": "8a4915997eb5db1e65c08c7518c712a191b38f4b76ee993d2809e553c2fb31f5"
+    },
+    {
+      "id": 161,
+      "site": "BMAN",
+      "service": "GA",
+      "original": 6924149,
+      "archive": 3328368,
+      "best": 3794256,
+      "recipe": "gzip-zlib",
+      "sha256": "8addc17a76e7702575ebfeb58a301caddeb4678938a97e4b09a6cdf1e2340185"
+    },
+    {
+      "id": 162,
+      "site": "DERB",
+      "service": "GA",
+      "original": 4494933,
+      "archive": 1883658,
+      "best": 1961914,
+      "recipe": "gzip-zlib",
+      "sha256": "0fb9e428e70b227653bf9673d5e969fef8ab3f0a6aac6d98465de30fe27297d6"
+    },
+    {
+      "id": 163,
+      "site": "CRDX",
+      "service": "GA",
+      "original": 1737403,
+      "archive": 687441,
+      "best": 901721,
+      "recipe": "gzip-zlib",
+      "sha256": "ee34fc2aa237bd96d1a68e04efd10b45063afa277d15c2cafafa60385937c8f8"
+    },
+    {
+      "id": 164,
+      "site": "4SPC",
+      "service": "GA",
+      "original": 3966613,
+      "archive": 1805065,
+      "best": 2220995,
+      "recipe": "gzip-zlib",
+      "sha256": "14df424711bd6e48bc7baf97779a5d9a1795b34baf1c19293af5564f508ee983"
+    },
+    {
+      "id": 165,
+      "site": "4MRB",
+      "service": "GA",
+      "original": 4236604,
+      "archive": 1975261,
+      "best": 2447405,
+      "recipe": "gzip-zlib",
+      "sha256": "d97fd12bbc0c5c44242f89bfbd2c421c55397c8a58b85bc92310d94ab6fcc048"
+    },
+    {
+      "id": 166,
+      "site": "TKBG",
+      "service": "GA",
+      "original": 833280,
+      "archive": 391302,
+      "best": 402452,
+      "recipe": "gzip-zlib",
+      "sha256": "ebb0cfcd034f801154bb642a8d7df2c2e3252fd18ad12f79bee8676bdc5b75bd"
+    },
+    {
+      "id": 167,
+      "site": "DUAR",
+      "service": "GA",
+      "original": 2065511,
+      "archive": 882322,
+      "best": 936828,
+      "recipe": "gzip-zlib",
+      "sha256": "4b2a1bbe919329fd9880bf8da103d0ddd93b54eba4a140fb7648b0015b78fbec"
+    },
+    {
+      "id": 168,
+      "site": "ECOR",
+      "service": "GA",
+      "original": 1732970,
+      "archive": 702620,
+      "best": 909085,
+      "recipe": "gzip-zlib",
+      "sha256": "77b693885c137e947638640b65e8983351ff76203ed62ef282e2089b07ca9360"
+    },
+    {
+      "id": 169,
+      "site": "5MGB",
+      "service": "GA",
+      "original": 4015316,
+      "archive": 1857563,
+      "best": 2315278,
+      "recipe": "gzip-zlib",
+      "sha256": "98073cfdff84ebb97f3476b0df24cf466964e3f524bd26b5bb29e5a436a25c8f"
+    },
+    {
+      "id": 170,
+      "site": "MOLY",
+      "service": "GA",
+      "original": 3534283,
+      "archive": 1595214,
+      "best": 1828919,
+      "recipe": "gzip-zlib",
+      "sha256": "a89083027879620b6dde7a2d399a7d87be59a8cf303a404ec6f69ab5276d79ee"
+    },
+    {
+      "id": 171,
+      "site": "1770",
+      "service": "GA",
+      "original": 967661,
+      "archive": 374096,
+      "best": 412120,
+      "recipe": "gzip-zlib",
+      "sha256": "84054098df5ed938594305e8294ac6b180d6bcfdc85a6e5b181989074f00b53c"
+    },
+    {
+      "id": 172,
+      "site": "ALBU",
+      "service": "GA",
+      "original": 4806402,
+      "archive": 2328657,
+      "best": 2488004,
+      "recipe": "gzip-zlib",
+      "sha256": "6238340a9759fd035920e861ce4dbf1f23bd6f19a7da0fdccb518e1fca0618ad"
+    },
+    {
+      "id": 173,
+      "site": "GAMG",
+      "service": "GA",
+      "original": 6900190,
+      "archive": 2942528,
+      "best": 3553280,
+      "recipe": "gzip-zlib",
+      "sha256": "902b67c1d7b887ae0c0a98d47dcdbdbf3786e1c3922f0dd0767f1e51b32228f5"
+    },
+    {
+      "id": 174,
+      "site": "BRUI",
+      "service": "GA",
+      "original": 2670993,
+      "archive": 1063965,
+      "best": 1110353,
+      "recipe": "gzip-zlib",
+      "sha256": "bd4c115640363dbd6a424679053dba5d63d29371955a57b2605246904352a2d6"
+    },
+    {
+      "id": 175,
+      "site": "GLDB",
+      "service": "GA",
+      "original": 3579701,
+      "archive": 1504237,
+      "best": 1599624,
+      "recipe": "gzip-zlib",
+      "sha256": "2c643b9325049075853f24ee1ad4e08c4cf7468630fa1629ec74e3b87a67e96b"
+    },
+    {
+      "id": 176,
+      "site": "COLE",
+      "service": "GA",
+      "original": 3449893,
+      "archive": 1488054,
+      "best": 1922164,
+      "recipe": "gzip-zlib",
+      "sha256": "505b497bf9c82bf6c9c38ff8ca7caafa7456218950a2a275f074e84c2b3385e7"
+    },
+    {
+      "id": 177,
+      "site": "MURK",
+      "service": "GA",
+      "original": 327830,
+      "archive": 165178,
+      "best": 172220,
+      "recipe": "gzip-zlib",
+      "sha256": "a8e141d81bc1eae1b0594bc630a328c1b789583a8edd1a9236d5491aca2055e3"
+    },
+    {
+      "id": 178,
+      "site": "BNLA",
+      "service": "GA",
+      "original": 2264468,
+      "archive": 831986,
+      "best": 1133222,
+      "recipe": "gzip-zlib",
+      "sha256": "f0e814d50c8bbf53efe1f57dc4f692096797ba9f73b8bc0bb6fc13fe8bace55f"
+    },
+    {
+      "id": 179,
+      "site": "MIRC",
+      "service": "GA",
+      "original": 4766164,
+      "archive": 2051639,
+      "best": 2343671,
+      "recipe": "gzip-zlib",
+      "sha256": "65471554a072e8022b7fbfb6f4522d4c9d544fa4f0222962775979a9041259ee"
+    },
+    {
+      "id": 180,
+      "site": "HKCL",
+      "service": "GA",
+      "original": 3267224,
+      "archive": 1778272,
+      "best": 1572163,
+      "recipe": "gzip-zlib",
+      "sha256": "8e7d07f531ef1c0bbd40aa6ef146b946dff2b7a1f8c151c3e9c9717180e5b183"
+    },
+    {
+      "id": 181,
+      "site": "MRNV",
+      "service": "GA",
+      "original": 2042934,
+      "archive": 882206,
+      "best": 939370,
+      "recipe": "gzip-zlib",
+      "sha256": "7d925c68f32f0ddb7a4a63bd3a885dee15a6619466156241ae0ea3641ef50a7a"
+    },
+    {
+      "id": 182,
+      "site": "HKKS",
+      "service": "GA",
+      "original": 3052047,
+      "archive": 1464419,
+      "best": 1452968,
+      "recipe": "gzip-zlib",
+      "sha256": "7e2913a26a511a0c7a285335bdf2be7c15201b6af33f22a1b066d2b88ef30976"
+    },
+    {
+      "id": 183,
+      "site": "VCRK",
+      "service": "GA",
+      "original": 5426506,
+      "archive": 2309746,
+      "best": 2638926,
+      "recipe": "gzip-zlib",
+      "sha256": "50530244910f919569fac7656fa092c7bf2193156785330ee5042b2d1202824d"
+    },
+    {
+      "id": 184,
+      "site": "MAIN",
+      "service": "GA",
+      "original": 3718172,
+      "archive": 1598677,
+      "best": 1704452,
+      "recipe": "gzip-zlib",
+      "sha256": "01ca2bb27c5de141e6782050d1a1aa1ef8318646a611ad11fa35dea20fdbe75e"
+    },
+    {
+      "id": 185,
+      "site": "GWAB",
+      "service": "GA",
+      "original": 3176418,
+      "archive": 1365337,
+      "best": 1759381,
+      "recipe": "gzip-zlib",
+      "sha256": "64f180ec410b4da8440124cda830e76ceb486efc1b0820466c220b65bd79ae58"
+    },
+    {
+      "id": 186,
+      "site": "KNOX",
+      "service": "GA",
+      "original": 5156846,
+      "archive": 2137337,
+      "best": 2809648,
+      "recipe": "gzip-zlib",
+      "sha256": "8e2a32f4fbbc0132d35d63f7642e14f2495a0a95a04d379cd08f1c815a8da9a8"
+    },
+    {
+      "id": 187,
+      "site": "JLCK",
+      "service": "GA",
+      "original": 6757267,
+      "archive": 3237114,
+      "best": 3687230,
+      "recipe": "gzip-zlib",
+      "sha256": "51ecc1ea1bc7f12cceb9f5624c6ec95afb6a6bd967027a60e5e737b49524de11"
+    },
+    {
+      "id": 188,
+      "site": "MRNI",
+      "service": "GA",
+      "original": 3779438,
+      "archive": 1613857,
+      "best": 1670704,
+      "recipe": "gzip-zlib",
+      "sha256": "44cf725ea19fdbdf84137dabe3cb63b20ecd1ed0e5bd02cb68cc52526856ab8f"
+    },
+    {
+      "id": 189,
+      "site": "HNIS",
+      "service": "GA",
+      "original": 4169765,
+      "archive": 1801814,
+      "best": 1913088,
+      "recipe": "gzip-zlib",
+      "sha256": "021d39c1b948d2d1d07e508d482165ae987ccd27e877759bfb7054ab80888d30"
+    },
+    {
+      "id": 190,
+      "site": "ANTW",
+      "service": "GA",
+      "original": 4052357,
+      "archive": 1670270,
+      "best": 2184346,
+      "recipe": "gzip-zlib",
+      "sha256": "daa6595747a91743cb252c917e349f283ca1a6857be149faf4cd607e364bf13b"
+    },
+    {
+      "id": 191,
+      "site": "WAG1",
+      "service": "GA",
+      "original": 6543898,
+      "archive": 3133089,
+      "best": 3573030,
+      "recipe": "gzip-zlib",
+      "sha256": "06b6fb1e70a955f8251b2893109153e20cc97dd57f6321c9ada9370dde58fa65"
+    }
+  ],
+  "platform": "win32",
+  "seconds": 500.6406750997994,
+  "parent_cpu_s": 401.375
+}

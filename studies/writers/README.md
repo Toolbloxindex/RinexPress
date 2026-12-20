@@ -27,3 +27,19 @@ python tools/writer_families.py --cache cache/replication
 ```
 
 On Windows use the .exe suffix. The first three probe tables were captured before this test. [Summary](summary.json) and projections were measured with the scripts at `0fdd014`. The timer for parent CPU omits helper subprocesses. No paid resources were used.
+
+## Physical archives on the same development files
+
+Version 0.5 combined all six gzip recipes and the accepted mode 129 predictor. This was an additional test on the old 192 cases, after the three header families had been identified. Downloaded files are unchanged. The reference totals are from the earlier v0.3 comparison.
+
+| Service | Files and verified gzip matches | Original bytes | Actual RXP1 bytes | Saving | Wins vs old minimum | Total saving vs old minimum |
+|---|---:|---:|---:|---:|---:|---:|
+| BKG | 144/144 | 545,041,700 | 237,894,668 | 56.35% | 137/144 | 12.63% |
+| GA | 48/48 | 179,423,773 | 80,637,404 | 55.06% | 46/48 | 13.16% |
+
+One native Windows process [created these files](integrated/generate.json) and verified both recovery modes. Another [restored them under Linux](integrated/restore.json) and checked the two sets of digests and size summaries. Elapsed times were 500.64 and 285.98 seconds. Native parent CPU times of 401.38 and 228.48 seconds omit helper processes. Three Linux comparisons on the development examples completed in another 126.00 seconds. The bundled browser engine produced the exact SPT0 and QUIN files from the Windows run as well. None of these 192 replays contributes to the subsequent date-transfer estimates. Recreate this control with the original v0.5 build, cached downloads and the same project filesystem available to both operating systems.
+
+```sh
+python tools/writer_replay.py --cache cache/replication
+python tools/writer_replay.py --cache cache/replication --restore
+```
