@@ -8,7 +8,14 @@ from unittest.mock import patch
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
 
-from history_sensitivity import BUSY, attach, clock_summary, measured, omit
+from history_sensitivity import (
+    BUSY,
+    aggregate_intervals,
+    attach,
+    clock_summary,
+    measured,
+    omit,
+)
 
 
 def synthetic(site="S1", paired=True):
@@ -49,6 +56,16 @@ def synthetic(site="S1", paired=True):
 
 
 class Diagnostics(unittest.TestCase):
+    def test_paired_bootstrap(self):
+        a = synthetic() | {"group": "A"}
+        b = synthetic("S2") | {"group": "B"}
+        bad = synthetic("S3", paired=False) | {"group": "C"}
+        ans = aggregate_intervals([a, b, bad], draws=40)
+        self.assertEqual(ans["dates"], 2)
+        self.assertEqual(ans["ci95"]["delivery_vs_minimum"], [20 / 570] * 2)
+        self.assertEqual(ans["ci95"]["text_vs_fixed"], [70 / 600] * 2)
+        self.assertIsNone(aggregate_intervals([bad], draws=1))
+
     def test_paired_and_literal(self):
         ans = measured([synthetic(), synthetic("S2", paired=False)])
         self.assertEqual(ans["keep_original"], 1)

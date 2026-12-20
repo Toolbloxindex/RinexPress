@@ -8,13 +8,23 @@ not revise the original gates or substitute unverified reference results.
 
 import argparse
 import json
+import random
+from collections import defaultdict
 from datetime import datetime
 from pathlib import Path
 from statistics import median
 
 from fetch import ROOT, write
 from history_analysis import OUT, station
-from replication_analysis import aggregate, demand, gain, group_summary
+from replication_analysis import (
+    DRAWS,
+    SEED,
+    aggregate,
+    bounds,
+    demand,
+    gain,
+    group_summary,
+)
 from west_analysis import station as western_station
 
 BUSY = ("2026-12-20T20:09:42+00:00", "2026-12-20T20:19:00+00:00")
@@ -133,15 +143,57 @@ def omit(rows, by, metric):
     }
 
 
+def aggregate_intervals(rows, draws=DRAWS):
+    """Paired files only, resampling dates and then sites within each date."""
+    data = defaultdict(list)
+    for r in rows:
+        if r["paired"]:
+            data[r["group"]].append(
+                tuple(
+                    r[k]
+                    for k in (
+                        "delivery_bytes",
+                        "rxp_bytes",
+                        "best_bytes",
+                        "fixed_bytes",
+                    )
+                )
+            )
+    dates = list(data.values())
+    if not dates:
+        return None
+    rng = random.Random(SEED)
+    values = defaultdict(list)
+    for _ in range(draws):
+        x, y, b, f = 0, 0, 0, 0
+        for date in rng.choices(dates, k=len(dates)):
+            for delivery, text, best, fixed in rng.choices(date, k=len(date)):
+                x += delivery
+                y += text
+                b += best
+                f += fixed
+        values["delivery_vs_minimum"].append(gain(x, b))
+        values["text_vs_minimum"].append(gain(y, b))
+        values["delivery_vs_fixed"].append(gain(x, f))
+        values["text_vs_fixed"].append(gain(y, f))
+    return {
+        "dates": len(dates),
+        "draws": draws,
+        "seed": SEED,
+        "ci95": {k: bounds(x) for k, x in values.items()},
+    }
+
+
 def service(rows):
     return {
         "all": measured(rows),
+        "paired_aggregate": aggregate_intervals(rows),
         "raw_standard_only": measured(
             [r for r in rows if r["direct_input"] and not r["corrected"]]
         ),
         "omit_one": {
             b: {k: omit(rows, b, k) for k in ("delivery_bytes", "rxp_bytes")}
-            for b in ("site", "group", "family")
+            for b in ("site", "group", "family", "year")
         },
         "receiver": {
             model: measured([r for r in rows if r["receiver"] == model])
