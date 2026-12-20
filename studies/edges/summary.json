@@ -1,0 +1,140 @@
+{
+  "screened": 824,
+  "screen_counts": {
+    "padded": 45,
+    "ordinary": 551,
+    "other": 221,
+    "zeros": 7
+  },
+  "prefix_bytes": 27000832,
+  "selected": 87,
+  "acquired": 87,
+  "source_bytes": 317055944,
+  "payload_bytes": 814327772,
+  "verified": 261,
+  "strata": {
+    "padded": {
+      "n": 32,
+      "dates": 13,
+      "old_mode": 128,
+      "new_mode": 129,
+      "before": 68553605,
+      "after": 48669129,
+      "aggregate": 0.2900573354238628,
+      "median": 0.2910900774007571,
+      "ci95": [
+        0.27197172662338986,
+        0.30697469630904145
+      ],
+      "wins": 32,
+      "ties": 0,
+      "old_cpu": 21.171875,
+      "new_cpu": 23.546875,
+      "cpu_ratio": 1.1121771217712177,
+      "best": [
+        "MRO1",
+        0.3466014110215507
+      ],
+      "worst": [
+        "MAN2",
+        0.020535720144626065
+      ],
+      "families": {
+        "TRIMBLE": 32
+      },
+      "sources": {
+        "IGS": 7,
+        "EUREF": 4,
+        "GA": 21
+      },
+      "selected": 32,
+      "decision": "PASS"
+    },
+    "zeros": {
+      "n": 7,
+      "dates": 4,
+      "old_mode": 127,
+      "new_mode": 128,
+      "before": 16414023,
+      "after": 11270913,
+      "aggregate": 0.3133363466104562,
+      "median": 0.30216715682792733,
+      "ci95": [
+        0.2692599915341874,
+        0.368800109557274
+      ],
+      "wins": 7,
+      "ties": 0,
+      "old_cpu": 5.78125,
+      "new_cpu": 5.5625,
+      "cpu_ratio": 0.9621621621621622,
+      "best": [
+        "TRDS",
+        0.4175463644201287
+      ],
+      "worst": [
+        "VARS",
+        0.25591035996894423
+      ],
+      "families": {
+        "TRIMBLE": 5,
+        "LEICA": 2
+      },
+      "sources": {
+        "EUREF": 4,
+        "IGS": 3
+      },
+      "selected": 7,
+      "decision": "PASS"
+    },
+    "ordinary": {
+      "n": 48,
+      "dates": 16,
+      "old_mode": 127,
+      "new_mode": 129,
+      "before": 78015115,
+      "after": 78010493,
+      "aggregate": 5.924492965241415e-05,
+      "median": 0.0,
+      "ci95": [
+        0.0,
+        0.0
+      ],
+      "wins": 3,
+      "ties": 45,
+      "old_cpu": 39.453125,
+      "new_cpu": 39.453125,
+      "cpu_ratio": 1.0,
+      "best": [
+        "JERV",
+        0.002720925456910124
+      ],
+      "worst": [
+        "NLND",
+        0.0
+      ],
+      "families": {
+        "LEICA": 21,
+        "SEPT": 5,
+        "TPS": 7,
+        "TRIMBLE": 9,
+        "JAVAD": 5,
+        "COMNAV": 1
+      },
+      "sources": {
+        "GA": 22,
+        "EUREF": 21,
+        "IGS": 5
+      },
+      "selected": 48,
+      "decision": "PASS"
+    },
+    "both": {
+      "n": 0,
+      "dates": 0,
+      "selected": 0,
+      "decision": "DESCRIPTIVE"
+    }
+  },
+  "decision": "PASS"
+}
