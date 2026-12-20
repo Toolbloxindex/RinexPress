@@ -53,7 +53,7 @@ The margin is 1,701,029 bytes. If just one of 32 larger non-literal inputs requi
 
 ## Runtime and exchange
 
-The median exact encoder used 0.763 times the CPU of the exhaustive SRNX scan. For French hourly records that ratio rose to 3.18 and for 1 Hz records to 1.21. Median exact restore took **9.44 times** the CPU of direct scan-output decoding. The two paths restore different products. Across the full sample, delivery encoding consumed 147.17 CPU seconds and decoding 124.10. Scaling by published bytes gives roughly 127 core-hours per decimal TB to encode and 107 to restore on this CPU. These are linear projections without network, extra verification or deployment overhead.
+The median exact encoder used 0.763 times the CPU of the SRNX scan preset with both margins off. For French hourly records that ratio rose to 3.18 and for 1 Hz records to 1.21. Median exact restore took **9.44 times** the CPU of direct scan-output decoding. The two paths restore different products. Across the full sample, delivery encoding consumed 147.17 CPU seconds and decoding 124.10. Scaling by published bytes gives roughly 127 core-hours per decimal TB to encode and 107 to restore on this CPU. These are linear projections without network, extra verification or deployment overhead.
 
 Median wall throughput measured on CRX byte counts was 24.26 MB/s encode and 23.79 decode in text mode, or 5.64 and 6.52 in delivery mode. Fetching took 52.68 seconds. The Linux two-worker comparison ran for 1,673.41 seconds on a shared i5-10400. The [completed receipts](measurements.jsonl) cover 3,322.95 CPU seconds including comparison work and subprocesses. No paid compute was used.
 

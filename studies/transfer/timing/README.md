@@ -5,9 +5,9 @@ This repeat used the same Linux machine and unchanged executable digests. It sch
 | Text operation | Median CPU seconds per file | Median wall MB/s of CRX |
 |---|---:|---:|
 | RinexPress encode | 0.415 | 22.54 |
-| Exhaustive SRNX encode | 2.481 | 3.93 |
+| SRNX scan (both margins off) encode | 2.481 | 3.93 |
 | RinexPress decode | 0.457 | 23.72 |
-| Exhaustive SRNX decode | 0.157 | 53.58 |
+| SRNX scan (both margins off) decode | 0.157 | 53.58 |
 
 The numerators here are always the expanded CRX bytes, which makes the throughput figures comparable even though the decoded products differ. SRNX returns RINEX observations, and RinexPress returns the original Compact RINEX byte stream. Extracting observations from CRX takes another step. Recreating the outer gzip file also costs an extra encoding pass where a recipe is available. The host was shared and some wall durations were noisy. Treat throughput as a workload estimate.
 

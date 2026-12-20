@@ -48,7 +48,7 @@ A four-character station code is a proxy for an independent unit. The 192 codes 
 
 ## Speed and costs
 
-Median BKG wall throughput on the original CRX byte count was 23.22 MB/s encode and 25.00 decode in text mode, or 13.76 and 16.82 in delivery mode including fast literal copies. Median CPU seconds per BKG text were 0.375 and 0.345 versus 2.182 and 0.150 for exhaustive SRNX. The median paired delivery-encoder CPU ratio to that preset was 0.297. This does not imply a universal speed advantage, especially on restore or random reads. Computer load was shared.
+Median BKG wall throughput on the original CRX byte count was 23.22 MB/s encode and 25.00 decode in text mode, or 13.76 and 16.82 in delivery mode including fast literal copies. Median CPU seconds per BKG text were 0.375 and 0.345 versus 2.182 and 0.150 for the SRNX scan preset with both margins off. The median paired delivery-encoder CPU ratio to that preset was 0.297. This does not imply a universal speed advantage, especially on restore or random reads. Computer load was shared.
 
 Source acquisition took 201.16 seconds, 724,465,473 bytes. The two-worker Linux comparison first ran 193.84 seconds until a host memory guard paused work. It resumed on the same nine complete receipts with the normal 1536 MiB floor and ran another 3858.65 seconds. No incomplete attempt contributed a result. Filtering to first attempts gives the same figures. Summed method CPU on completed receipts was 7962.27 seconds, excluding acquisition, compilation and cross-checks. **0 Colab CU**.
 

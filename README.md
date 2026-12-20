@@ -2,6 +2,8 @@
 
 RinexPress is an experimental lossless compressor for archived satellite observations. It restores the bytes of a Compact RINEX observation file, down to missing values, spacing and quality flags. The default command preserves the exact download. A matched gzip recipe can recreate it from the CRX bytes. Otherwise the archive stores the input as-is.
 
+**Try it offline.** Open `RinexPress.html` in the extracted ZIP for the working compressor and field results. Run `python tools/verify_evidence.py` from this folder to recompute the comparisons. The [reproduction guide](docs/reproduce.md) explains how to rerun an earlier build and what the optional Node audit tests.
+
 ## Current evidence
 
 **Go for a limited private trial of a second copy. Keep the originals.** The broad claim that earlier versions would reliably shrink exact gzip deliveries missed its targets twice. A scientist who needs the precise text inside each file can separately choose payload mode.
