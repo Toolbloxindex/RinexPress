@@ -5,10 +5,11 @@ const stationEvidence = JSON.parse($("studyData").textContent);
 const hasStudy = !!stationEvidence;
 $("navStudy").hidden = !hasStudy;
 $("fieldShortcut").hidden = !hasStudy;
+$("navDeadline").hidden = !stationEvidence?.relay;
 
 function view() {
   let tab = location.hash.slice(1);
-  if (!["archive","guide","study"].includes(tab) || (tab === "study" && !hasStudy)) tab = "archive";
+  if (!["archive","guide","study","deadline"].includes(tab) || (tab === "study" && !hasStudy) || (tab === "deadline" && !stationEvidence?.relay)) tab = "archive";
   for (const link of document.querySelectorAll("[data-tab]")) {
     if (link.dataset.tab === tab) link.setAttribute("aria-current","page");
     else link.removeAttribute("aria-current");

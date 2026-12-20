@@ -1,0 +1,51 @@
+"use strict";
+const assert=require("node:assert/strict"), fs=require("node:fs"), path=require("node:path");
+const D=require("../web/relay.js");
+const markup=fs.readFileSync(path.join(__dirname,"../web/index.html"),"utf8");
+const view=fs.readFileSync(path.join(__dirname,"../web/relay_view.js"),"utf8");
+const ids=[...markup.matchAll(/\sid="([^"]+)"/g)].map(m=>m[1]);
+assert.equal(ids.length,new Set(ids).size);
+for(const [,name] of view.matchAll(/(?:el|put)\("([A-Za-z]+)"/g))assert(ids.includes("dl"+name),name);
+for(const label of ["Rate","Product","Day","Cold","Sender","Timer","Outage","Filter","Export"])assert(ids.includes("dl"+label));
+assert(!view.includes("innerHTML"));
+const data=JSON.parse(fs.readFileSync(process.argv[2]||path.join(__dirname,"../build/web/study.json"))).relay;
+const read=(dir,name="summary")=>JSON.parse(fs.readFileSync(path.join(__dirname,"../studies",dir,name+".json")));
+const scores=read("window"), records=read("window","arrivals");
+assert.equal(data.files.length,512);
+assert.equal(new Set(data.files.map(r=>r.sha)).size,512);
+const match=(v,w)=>Number.isFinite(w)?assert(Math.abs(v-w)<1e-8,[v,w].join(" != ")):assert.equal(v,w);
+let cases=0;
+function check(s,config) {
+  const result=D.forecast(data,config);
+  for(const [key,value] of Object.entries({n:"available",missing:"unavailable",direct:"direct",via:"proposed",saved:"rescued",lost:"lost",directRate:"direct_95_kbps",viaRate:"proposed_95_kbps",directTime:"direct_95_s",viaTime:"proposed_95_s"}))match(result[key],s[value]);
+  assert.equal(result.direct,result.both+result.lost);
+  assert.equal(result.via,result.both+result.saved);
+  assert.equal(result.n,result.both+result.lost+result.saved+result.late);
+  cases++;
+  return result;
+}
+const r=check(scores.primary,{});
+assert.equal(r.goal,487);
+for(const v of r.selection){
+  const a=records.find(x=>x.id===v.record.id);
+  for(const [method,key] of [["direct","direct"],["delivery","via"]]){
+    match(v[key],a[method].seconds);
+    match(v[key+"Rate"],a[method].required_kbps);
+    assert.equal(v[key]<=300,a[method].in_time);
+  }
+}
+for(const [day,s] of Object.entries(scores.by_day))check(s,{day});
+for(const [method,s] of Object.entries(scores.other_products))check(s,{method});
+for(const [k,s] of Object.entries(scores.speed_kbps))check(s,{kbps:Number(k)});
+for(const [k,s] of Object.entries(scores.sender_factor))check(s,{sender:Number(k)});
+for(const [k,s] of Object.entries(scores.extra_downtime_s))check(s,{outage:Number(k)});
+check(scores.wall,{wall:true});check(scores.cold,{cold:true});
+assert.equal(D.forecast(data,{outage:300}).viaRate,null);
+assert.throws(()=>D.forecast(data,{kbps:0}));
+assert.throws(()=>D.forecast(data,{method:"abc"}));
+assert.equal(D.quantile(Array(19).fill(1).concat(null)),1);
+assert.equal(D.quantile(Array(18).fill(1).concat(null,null)),null);
+const boundary={source:1000,age:0,cases:{delivery:[500,0,0,0]}};
+assert.equal(D.evaluate(boundary,{...D.defaults,kbps:1},{deadline_s:8,reserve_s:0,framing_bytes:500}).status,"both");
+for(const [name,dir] of [["node","link"],["native","native-link"],["subset","receiver"]])assert.deepEqual(data[name],read(dir));
+console.log("PASS ",cases,"deadline scenarios, 1,024 individual decisions and three measured loopback studies");

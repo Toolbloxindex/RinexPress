@@ -25,6 +25,7 @@
   <nav aria-label="Main views">
    <a href="#archive" data-tab="archive" aria-current="page">Archive</a>
    <a href="#study" data-tab="study" id="navStudy">Field results</a>
+   <a href="#deadline" data-tab="deadline" id="navDeadline">Delivery</a>
    <a href="#guide" data-tab="guide">Format guide</a>
   </nav>
   <span class="offline"><span></span>Offline</span>
@@ -177,6 +178,77 @@
      <button id="evFileExport" class="link"><svg class="icon"><use href="#ico-download"/></svg>Save this record</button>
    </dialog>
  </div>
+ <div id="deadline" data-page="deadline" hidden>
+   <div class="heading ev-heading">
+    <div><p class="kicker">French 1 Hz network &nbsp;/&nbsp; 512 quarter-hour files</p>
+    <h1>Five minutes to deliver</h1>
+    <p class="lede">Change the link speed and processing costs to see which station files arrive in time.</p></div>
+    <button class="link" id="dlExport"><svg class="icon"><use href="#ico-download"/></svg>Save scenario</button>
+   </div>
+   <section class="dl-board" aria-label="Modeled transfer">
+    <form class="dl-control" id="dlForm">
+     <div class="row"><p class="kicker">Model settings</p><button class="link" id="dlReset" type="button">Reset</button></div>
+     <label for="dlRate">Link speed <output for="dlRate" id="dlRateLabel"></output></label>
+     <input id="dlRate" type="range" min="1" max="128" step="0.1" value="16.5">
+     <div id="dlSpeeds" aria-label="Preset kilobits per second"></div>
+     <label for="dlProduct">What the receiver keeps</label>
+     <select id="dlProduct">
+      <option value="delivery">RinexPress · Exact gzip</option>
+      <option value="text">RinexPress · CRX text</option>
+      <option value="xz6">XZ 6 · CRX text</option>
+      <option value="zstd19">Zstandard 19 · CRX text</option>
+      <option value="srnx_zstd19">SRNX + Zstd 19 · Observations</option>
+     </select>
+     <div class="dl-pair">
+      <div><label for="dlSender">Sender cost</label><select id="dlSender">
+       <option value="1">1 ×</option><option value="5" selected>5 ×</option><option value="20">20 ×</option><option value="100">100 ×</option>
+      </select></div>
+      <div><label for="dlOutage">Extra wait</label><select id="dlOutage">
+       <option value="0">None</option><option value="30">30 s</option><option value="60">60 s</option><option value="120">120 s</option>
+      </select></div>
+     </div>
+     <label for="dlTimer">Processing measure</label>
+     <select id="dlTimer"><option value="cpu">CPU time</option><option value="wall">Elapsed time</option></select>
+     <label class="dl-check"><input id="dlCold" type="checkbox">Include the full receiver per file</label>
+     <p class="dl-small" id="dlExtra"></p>
+    </form>
+    <div class="dl-results">
+     <div class="row dl-rowhead"><p class="kicker">Modeled arrivals</p><select aria-label="Results for date" id="dlDay"><option value="all">All eight dates</option></select></div>
+     <div class="dl-numbers" aria-live="polite">
+      <div><p id="dlType"></p><strong id="dlCount"></strong><small id="dlShare"></small></div>
+      <div><p>Direct download</p><strong id="dlDirect"></strong><small id="dlDirectShare"></small></div>
+     </div>
+     <p id="dlCallout"></p>
+     <div class="dl-key"><span class="dl-both">Both on time</span><span class="dl-saved">Only selected</span><span class="dl-lost">Only direct</span><span class="dl-late">Both late</span><span class="dl-missing" id="dlMissingKey">Unpaired</span></div>
+     <div id="dlPlot" aria-label="Each row is a date. Choose one to filter below."></div>
+     <p class="dl-small" id="dlExplain"></p>
+    </div>
+   </section>
+   <section class="dl-sheet">
+    <div class="row dl-rowhead"><h2>Which files change the result?</h2>
+      <select aria-label="Filter individual files" id="dlFilter"><option value="all">All files</option><option value="saved">Only selected on time</option><option value="lost">Only direct on time</option><option value="late">Both late</option><option value="both">Both on time</option><option value="missing">Unpaired</option></select>
+    </div>
+    <div class="dl-tablewrap"><table><thead><tr><th>Station</th><th>UTC start</th><th>Source</th><th>Direct</th><th>Selected</th><th>Minimum rate</th><th>Result</th></tr></thead><tbody id="dlRows"></tbody></table></div>
+    <div class="row dl-pagination"><p class="dl-small" id="dlPage"></p><div><button id="dlPrev" type="button" class="link">Previous</button><button id="dlNext" type="button" class="link">Next</button></div></div>
+   </section>
+   <details class="proof dl-caveats" open><summary><span>What the deadline model counts</span><svg class="icon"><use href="#ico-down"/></svg></summary>
+    <div class="dl-notes">
+     <p>The historical study assigned eight stations to each of eight dates. Each station provided eight quarter-hour files from two hours twelve hours apart. The clock starts at the last observation. Both routes pay for its age at the file boundary, a 15-second reserve, any extra wait and serialized transfer time. Direct sends the original gzip with no processing charge.</p>
+     <p>The selected route adds the sender factor times encoding and verification, then receiver decoding. RinexPress adds 1,024 bytes of framing. The full receiver option charges the historical 3,362,463-byte Linux package and its measured setup per file. Existing runtime required. No competing traffic, backlog or retries are modeled.</p>
+     <p>The locked service test used exact gzip at 16.5 kb/s, 5 × sender CPU and a ready receiver. The 95% target required 487 files. The archive reached 469. All 43 late results used the literal fallback. The last date had 64 such files after a writer change. Modeled gains were sensitive to date selection.</p>
+     <p>These are historical binaries with mode 129. CRX keeps the observation text. SRNX preserves equivalent observations and can change text. Eight unpaired SRNX cases are excluded from both columns of that comparison. Rates are in decimal kilobits per second. Saved scenarios include per-file times and source hashes.</p>
+    </div>
+   </details>
+   <section class="dl-sheet">
+    <p class="kicker">Measured separately &nbsp;/&nbsp; Paced local TCP</p><h2>What happened on a real transfer?</h2>
+    <p class="dl-small">The same 16 separate files moved between two processes on one computer. These wall times do not change with the model settings. Runs used trusted local software and verified the original bytes.</p>
+    <div class="dl-tablewrap"><table><thead><tr><th>Receiver and condition</th><th>Rate</th><th>Direct</th><th>Packet</th><th>Faster route</th></tr></thead><tbody id="dlTrials"></tbody></table></div>
+    <div class="dl-notes">
+     <p>A ready receiver uses a preverified packet. First use includes sender work, setup and software traffic. The measured trials used preinstalled runtimes. The transferred byte stream was checked against a trusted copy. It was never executed.</p>
+     <p>For this packet one prebuilt 67,801-byte Linux receiver was enough. Preparing all 32 combinations took 19.27 seconds and 54.06 MB. Charging the full build to this one shipment cut the advantage to 9.79–9.94%, below the 10% target. Loopback cannot reproduce real network jitter.</p>
+    </div>
+   </section>
+ </div>
  <div id="guide" data-page="guide" hidden>
    <div class="heading"><div><p class="kicker">RXP1 &nbsp;/&nbsp; Recovery</p><h1>What the archive keeps</h1>
    <p class="lede">Each file has a recovery recipe. You can see which one was used after packing.</p></div></div>
@@ -217,5 +289,6 @@
 <script id="studyData" type="application/json">@@STUDY@@</script>
 <script>@@APP@@</script>
 <script>@@REPORT@@</script>
+<script>@@DELIVERY@@</script>
 </body>
 </html>

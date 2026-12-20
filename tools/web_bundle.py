@@ -69,7 +69,7 @@ def render(study=None):
     info = json.loads(study.read_bytes()) if study else None
     page = read(APP / "index.html")
     for marker, val in [
-        ("STYLE", read(APP / "style.css")),
+        ("STYLE", read(APP / "style.css") + "\n" + read(APP / "relay.css")),
         ("ICONS", read(APP / "icons.svg")),
         ("NOTICES", html.escape(notice())),
         ("WORKER", worker()),
@@ -77,6 +77,7 @@ def render(study=None):
         ("STUDY", safe_json(info)),
         ("APP", read(APP / "app.js")),
         ("REPORT", read(APP / "study.js")),
+        ("DELIVERY", read(APP / "relay.js") + "\n" + read(APP / "relay_view.js")),
     ]:
         token = "@@" + marker + "@@"
         if page.count(token) != 1:

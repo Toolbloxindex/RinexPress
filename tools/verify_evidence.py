@@ -151,6 +151,7 @@ def run_checks(directory, node, demo):
             run(node, "tools/audit.cjs", trial)
         run(node, "tools/web_dataset_test.cjs", path)
         run(node, "tools/relay_audit.cjs")
+        run(node, "tools/web_relay_test.cjs", path)
         run(
             node,
             "--single-threaded",

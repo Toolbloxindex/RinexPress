@@ -1,5 +1,11 @@
 # Offline application and evidence view
 
+**Delivery** adds a separate deadline experiment on 512 quarter-hour files from 64 French stations. Change the throughput, sender cost, queue delay or receiver assumption. Select a date and a result filter to see individual transfers. Save scenario exports the selected date and settings as JSON, including SHA-256 digests and the exact timing inputs. The outcome filter only changes the visible table. A file arriving at exactly 300 seconds counts as on time.
+
+The initial values reproduce the frozen trial. Installed software and five times the measured sender CPU are assumed. All 43 missed deadlines involve literal storage. The speed needed for 95% is the 487th smallest required rate across these 512 files. The [model](../studies/window/README.md) never optimizes the rate or packet type separately per file. The five delivery choices keep different information. Only the exact gzip selection requires byte-for-byte reconstruction of the original compressed source. All observations and archive contents stay local.
+
+The [separate paced-loopback trials](../studies/receiver/README.md) use 16 different files and trusted runtimes. They compare ready and first-use scenarios. They remain fixed as the model changes. The test harness checks each of 1,024 primary decisions, all 27 stored scenario summaries and the input to the three reported transfer tables.
+
 Open the single `RinexPress.html` file from the delivery package in a current desktop browser. It contains the actual compressor, decoder, a synthetic observation sample, local license notices and selected numerical records. No runtime network requests or external scripts are needed. The browser worker verifies the recovered data before offering an output. The example runs automatically and is excluded from all trial statistics.
 
 ## What to try
@@ -23,6 +29,7 @@ python tools/web_compile.py
 python tools/web_fixture.py
 python tools/web_dataset.py --trials transfer replication west history
 node tools/web_dataset_test.cjs
+node tools/web_relay_test.cjs
 python tools/web_bundle.py --study build/web/study.json
 node --max-old-space-size=150 tools/bundle_test.cjs build/web/RinexPress.html
 ```

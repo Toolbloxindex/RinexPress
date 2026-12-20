@@ -6,6 +6,8 @@ import hashlib
 import json
 from pathlib import Path
 
+import web_relay
+
 ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "build/web/study.json"
 TRIALS = {
@@ -170,7 +172,7 @@ def build(studies):
         info.append(t)
         rows += records
     require(len({x["textHash"] for x in rows}) == len(rows), "payload duplicate")
-    return {"trials": info, "rows": rows}
+    return {"trials": info, "rows": rows, "relay": web_relay.build()}
 
 
 if __name__ == "__main__":
