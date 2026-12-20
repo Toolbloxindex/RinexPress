@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T20:08:26+00:00",
+  "sha256": "9b4d865974f45958144d2bccc550b7fe29cc806970b38da75539bd6d0e099c9b",
+  "snapshot": {
+    "run": "rxp-orders",
+    "created_utc": "2026-12-20T20:07:23+00:00",
+    "stage": "pilot",
+    "parent_run": "rxp-west",
+    "question": "Can a predictor that tracks each observation's actual order of differencing remove the concentrated text expansion and avoid literal storage on the three mixed-order Spanish examples, leaving the other 141 text sizes unharmed?",
+    "user_and_decision": "An archive running a sequential mirror needs to know whether a verified gzip recipe can be useful on mixed-order records. Decide whether to seek a new independent challenge and support this decoder mode.",
+    "closest_work_and_urls": "Y. Hatanaka, A Compression Format and Tools for GNSS Observation Data, appendix 2 https://www.gsi.go.jp/common/000045517.pdf . SRNX https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f . Spain ERGNSS https://www.ign.es/web/gds-gnss-datos-rinex .",
+    "novel_difference": "Use the initialization order carried by the CRX stream for each channel to predict the original text at orders zero through three, retaining the existing reversible code for higher orders. Keep the existing layout and gzip hypotheses. No claim to invent differencing. Mode 130 must be separately decoded, and older mode 129 must retain its original semantics.",
+    "data_version_access_and_rights": "Development only. All public files and scores were previously seen. Use all 144 original West receipts at c44473e without selection changes. The five stored cases were examined separately at 511c923. Keep raw records local.",
+    "ground_truth_and_limitations": "Byte equality on every text reconstruction plus both exact-delivery and text-from-delivery on the three targets. Compare re-encoded mode 129 against every archived text hash. Three similar TPS receivers from one service show a failure boundary without estimating prevalence or generalization.",
+    "independent_unit_and_split": "Three targeted files SPAB, TALV and SMDV plus every other West station as controls. Frozen baseline merge cdfc180. No overlap with the sealed 292-input historical trial. These data are diagnostic and there is no independent confirmation in this run.",
+    "baselines_and_budget": "Windows, one worker. Rotate native 129 and 130 text encode and decode on all 144. Prior verified per-site minimum includes both SRNX presets and eight stacked streams. On the three targets also try Brotli 11, Zstandard 22 and XZ 9 extreme on CRX, verifying the expanded bytes. Compute the per-site minimum including all three additional controls. Compare size only across platforms, report CPU on native paired runs.",
+    "primary_metric_and_minimum_effect": "Require 50% or greater text saving relative to mode 129 and 40% or greater exact delivery saving relative to the original gzip on each target, no control text file larger in bytes and exact restoration throughout. Report both text and delivery against the stronger per-file minimum regardless of result. A pass justifies a fresh test on independent mixed-order sites.",
+    "stop_condition": "STOP for incorrect reconstruction or failure of any target or control gate. INCONCLUSIVE where any required measurement is missing. No post hoc changes or counting unavailable rivals as wins.",
+    "negative_control": "Round-trip synthetic inputs with reinitializations, dropouts, arbitrary reset orders and CRLF, and compare ordinary third-order legacy paths. Verify Linux-reported compressed text hashes on Windows for mode 129. Recheck all three real targets in WebAssembly and with Linux decoding on the fixed new mode.",
+    "cost_ceiling_and_time_limit": "0 CU, no observations fetched. Up to 90 minutes from the first executable attempt, no interaction with the two Linux workers. One untimed Linux correctness process restricted to another core if needed.",
+    "command": "python tools/order_pilot.py --cache cache/west && python tools/order_pilot.py --restore --cache cache/west && node --max-old-space-size=150 tools/order_pilot.cjs cache/west"
+  }
+}
