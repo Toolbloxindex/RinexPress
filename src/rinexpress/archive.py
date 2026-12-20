@@ -15,6 +15,7 @@ from . import core
 # Stored bytes are a valid result when a gzip encoder cannot be reproduced.
 STORED, CRX, GO_GZIP, ZLIB_GZIP, GO_GZIP27, CLASSIC_GZIP = 0, 1, 2, 3, 4, 5
 PARALLEL_GZIP, KP20_GZIP = 6, 7
+DICTIONARY_GZIP = 8
 NAMES = {
     STORED: "stored",
     CRX: "compact-rinex",
@@ -24,6 +25,7 @@ NAMES = {
     CLASSIC_GZIP: "gzip-classic-32k",
     PARALLEL_GZIP: "gzip-parallel-1m",
     KP20_GZIP: "gzip-kp-1.20.4",
+    DICTIONARY_GZIP: "gzip-128k",
 }
 MAGIC = b"RXP1"
 HEAD = struct.Struct("<4sBBHQQ32s32s")
@@ -160,6 +162,49 @@ def _gzip(header: bytes, body: bytes, raw: bytes) -> bytes:
     return header + body + struct.pack("<II", zlib.crc32(raw), len(raw))
 
 
+def _align128(writer) -> bytes:
+    """Reconstruct any pending bits without direct access to deflatePending.
+
+    The copied writer ends with an empty fixed DEFLATE block, consisting of
+    two one bits followed by eight zeros in stream order (RFC 1951, §3.2).
+    Accept only this zlib representation. Each empty non-final fixed block
+    adds ten bits, so up to three will align any even residue.
+    """
+    tail = writer.copy().flush(zlib.Z_FINISH)
+    bits = int.from_bytes(tail, "little")
+    used = bits.bit_length() - 2
+    if not (0 <= used <= 7 and bits >> used == 3 and len(tail) == (used + 17) // 8):
+        raise ArchiveError("Unexpected DEFLATE alignment state")
+    if used % 2:
+        return writer.flush(zlib.Z_SYNC_FLUSH)
+    value = bits & ((1 << used) - 1)
+    while used % 8:
+        value |= 2 << used
+        used += 10
+    return value.to_bytes(used // 8, "little")
+
+
+def _deflate128(raw: bytes) -> bytes:
+    """128 KiB slices with the preceding 32 KiB dictionary, level 6."""
+    data = bytearray()
+    step = 131072
+    try:
+        for start in range(0, max(1, len(raw)), step):
+            options = {"zdict": raw[start - 32768 : start]} if start else {}
+            writer = zlib.compressobj(
+                6, zlib.DEFLATED, -15, 8, zlib.Z_DEFAULT_STRATEGY, **options
+            )
+            data.extend(writer.compress(raw[start : start + step]))
+            if start + step < len(raw):
+                data.extend(writer.flush(zlib.Z_BLOCK))
+                data.extend(_align128(writer))
+            else:
+                data.extend(writer.flush(zlib.Z_FINISH))
+    except (zlib.error, AttributeError) as err:
+        raise ArchiveError("Local zlib cannot reproduce the 128 KiB writer") from err
+    return bytes(data)
+
+
 def _recipe(source: bytes, raw: bytes, header: bytes):
     """Select by structure and then prove equality on every byte before discarding anything."""
     body = source[len(header) : -8]
@@ -230,8 +275,10 @@ def _frame(
     return head + core.digest(head + body) + body
 
 
-def encode(source: bytes, *, payload_only=False, mode=core.MODEL, stats=None) -> bytes:
-    """Encode the original byte sequence unless payload_only is explicitly true."""
+def encode(
+    source: bytes, *, payload_only=False, mode=core.MODEL, stats=None, gzip128=False
+) -> bytes:
+    """Encode original bytes. Opting into gzip128 can require a newer receiver."""
     if not isinstance(source, bytes):
         raise TypeError("Input must be bytes")
     if len(source) > MAX_FILE:
@@ -246,6 +293,13 @@ def encode(source: bytes, *, payload_only=False, mode=core.MODEL, stats=None) ->
             else:
                 header = _header(source)
                 kind, level = _recipe(source, raw, header)
+                if (
+                    kind == STORED
+                    and gzip128
+                    and len(raw) > 131072
+                    and _gzip(header, _deflate128(raw), raw) == source
+                ):
+                    kind, level = DICTIONARY_GZIP, 6
         except ArchiveError:
             if payload_only:
                 raise
@@ -283,6 +337,7 @@ def _parse(blob: bytes) -> Record:
         CLASSIC_GZIP: (6,),
         PARALLEL_GZIP: (5,),
         KP20_GZIP: (5,),
+        DICTIONARY_GZIP: (6,),
     }.get(kind, (0,))
     if level not in levels:
         raise ArchiveError("Unsupported compression level")
@@ -328,6 +383,8 @@ def decode(blob: bytes, *, payload_only=False) -> bytes:
                 body = _deflate(raw, r.level)
             elif r.kind == CLASSIC_GZIP:
                 body = _classic(raw, r.level)
+            elif r.kind == DICTIONARY_GZIP:
+                body = _deflate128(raw)
             elif r.kind in (PARALLEL_GZIP, KP20_GZIP):
                 body = _historical(raw, r.kind)
             else:

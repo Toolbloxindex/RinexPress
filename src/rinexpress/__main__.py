@@ -80,6 +80,12 @@ def parser():
                 action="store_true",
                 help="Use only the unwrapped CRX text. Discards the gzip envelope.",
             )
+        if name == "pack":
+            q.add_argument(
+                "--gzip128",
+                action="store_true",
+                help="Try the experimental 128 KiB writer. Both ends must support recipe 8.",
+            )
         if name == "verify":
             q.add_argument(
                 "--against",
@@ -97,7 +103,9 @@ def run(a):
     op = a.operation
     if op == "pack":
         source = read_limited(a.input, archive.MAX_FILE)
-        blob = archive.encode(source, payload_only=a.payload_only)
+        if a.gzip128 and a.payload_only:
+            raise ValueError("The 128 KiB writer requires an exact original archive")
+        blob = archive.encode(source, payload_only=a.payload_only, gzip128=a.gzip128)
         expected = (
             archive._inflate(source)
             if a.payload_only and source.startswith(archive.GZIP_MAGIC)

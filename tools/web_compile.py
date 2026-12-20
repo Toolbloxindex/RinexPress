@@ -58,6 +58,7 @@ def build(offline=False, only="both"):
             "layout_cap",
             "gz_unpack",
             "gz_deflate",
+            "gz_deflate128",
             "rx_deflate",
             "checksum",
         )
