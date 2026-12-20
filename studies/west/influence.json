@@ -1,0 +1,393 @@
+{
+  "analysis": "post hoc, does not alter registered decisions",
+  "draws": 10000,
+  "seed": 20261221,
+  "all": {
+    "sites": 144,
+    "exact_gross": 0.5366978055942491,
+    "exact_against_minimum": 0.011259654823922549,
+    "text_against_minimum": -0.011938724215879715,
+    "net_exact_bytes_vs_minimum": 1701029,
+    "net_text_bytes_vs_minimum": -1803618,
+    "days": 32,
+    "exact_against_minimum_ci95": [
+      -0.053776690772881136,
+      0.059310042593181254
+    ],
+    "text_against_minimum_ci95": [
+      -0.1352875842072877,
+      0.0635677752186176
+    ],
+    "delivery_encode_cpu_s": 147.16934389999997,
+    "delivery_decode_cpu_s": 124.09711780000066,
+    "encode_core_hours_per_published_TB": 126.79738987709425,
+    "decode_core_hours_per_published_TB": 106.91894256865257,
+    "median_delivery_over_scan_decoder_cpu": 9.438898181509096
+  },
+  "one_more_literal": {
+    "candidates": 139,
+    "lost_margin": [
+      "PNAV",
+      "CBON",
+      "UTI1",
+      "SINE",
+      "HKNO",
+      "MOTA",
+      "XIXO",
+      "ALMZ",
+      "ALOR",
+      "DELZ",
+      "EBRO",
+      "ZWO2",
+      "MELR",
+      "LELY",
+      "BON2",
+      "DZYL",
+      "ARNH",
+      "EBRG",
+      "WSRA",
+      "EXSG",
+      "BONK",
+      "AMEL",
+      "WARM",
+      "DHEL",
+      "STAV",
+      "BORS",
+      "RDAM",
+      "GRZC",
+      "ADR2",
+      "KERK",
+      "VLIE",
+      "EPL1"
+    ],
+    "largest_addition": [
+      2818068,
+      "EPL1"
+    ]
+  },
+  "omissions": {
+    "service": {
+      "units": 3,
+      "min": {
+        "sites": [
+          72,
+          "ERGNSS"
+        ],
+        "exact_gross": [
+          0.5323808845568876,
+          "IGN"
+        ],
+        "exact_against_minimum": [
+          -0.007762039865962578,
+          "IGN"
+        ],
+        "text_against_minimum": [
+          -0.04624421824437097,
+          "NSGI"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          -926941,
+          "IGN"
+        ],
+        "net_text_bytes_vs_minimum": [
+          -4865936,
+          "NSGI"
+        ]
+      },
+      "max": {
+        "sites": [
+          120,
+          "NSGI"
+        ],
+        "exact_gross": [
+          0.5428648023389355,
+          "ERGNSS"
+        ],
+        "exact_against_minimum": [
+          0.051133430704416005,
+          "ERGNSS"
+        ],
+        "text_against_minimum": [
+          0.07401415133455325,
+          "ERGNSS"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          3963020,
+          "ERGNSS"
+        ],
+        "net_text_bytes_vs_minimum": [
+          5736356,
+          "ERGNSS"
+        ]
+      },
+      "nonpositive_exact_omissions": [
+        "IGN"
+      ]
+    },
+    "group": {
+      "units": 32,
+      "min": {
+        "sites": [
+          138,
+          "2023304"
+        ],
+        "exact_gross": [
+          0.5344976596919114,
+          "2025226"
+        ],
+        "exact_against_minimum": [
+          0.006494004591216851,
+          "2026205"
+        ],
+        "text_against_minimum": [
+          -0.01769926607339567,
+          "2025282"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          943449,
+          "2026205"
+        ],
+        "net_text_bytes_vs_minimum": [
+          -2561238,
+          "2026205"
+        ]
+      },
+      "max": {
+        "sites": [
+          141,
+          "2026335"
+        ],
+        "exact_gross": [
+          0.541991748966522,
+          "2024048"
+        ],
+        "exact_against_minimum": [
+          0.023943730747180147,
+          "2024048"
+        ],
+        "text_against_minimum": [
+          0.012991231173126394,
+          "2024048"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          3490267,
+          "2024048"
+        ],
+        "net_text_bytes_vs_minimum": [
+          1893726,
+          "2024048"
+        ]
+      },
+      "nonpositive_exact_omissions": []
+    },
+    "site": {
+      "units": 144,
+      "min": {
+        "sites": [
+          143,
+          "ACNS"
+        ],
+        "exact_gross": [
+          0.5359179445796312,
+          "ALMZ"
+        ],
+        "exact_against_minimum": [
+          0.00918914722266495,
+          "GRIG"
+        ],
+        "text_against_minimum": [
+          -0.014255175103147444,
+          "GRIG"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          1373672,
+          "GRIG"
+        ],
+        "net_text_bytes_vs_minimum": [
+          -2130985,
+          "GRIG"
+        ]
+      },
+      "max": {
+        "sites": [
+          143,
+          "ZWO2"
+        ],
+        "exact_gross": [
+          0.5418153401528958,
+          "JOUR"
+        ],
+        "exact_against_minimum": [
+          0.02291655191021169,
+          "TALV"
+        ],
+        "text_against_minimum": [
+          0.01225849983952454,
+          "TALV"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          3432297,
+          "TALV"
+        ],
+        "net_text_bytes_vs_minimum": [
+          1836001,
+          "TALV"
+        ]
+      },
+      "nonpositive_exact_omissions": []
+    },
+    "family": {
+      "units": 5,
+      "min": {
+        "sites": [
+          74,
+          "LEICA"
+        ],
+        "exact_gross": [
+          0.4976027992997262,
+          "LEICA"
+        ],
+        "exact_against_minimum": [
+          -0.061921376021846886,
+          "LEICA"
+        ],
+        "text_against_minimum": [
+          -0.11362312939553987,
+          "LEICA"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          -4255119,
+          "LEICA"
+        ],
+        "net_text_bytes_vs_minimum": [
+          -7807965,
+          "LEICA"
+        ]
+      },
+      "max": {
+        "sites": [
+          143,
+          "STONEX"
+        ],
+        "exact_gross": [
+          0.5510293729542167,
+          "TPS"
+        ],
+        "exact_against_minimum": [
+          0.044402230908784146,
+          "TPS"
+        ],
+        "text_against_minimum": [
+          0.05644469012473974,
+          "TPS"
+        ],
+        "net_exact_bytes_vs_minimum": [
+          6551004,
+          "TPS"
+        ],
+        "net_text_bytes_vs_minimum": [
+          8327721,
+          "TPS"
+        ]
+      },
+      "nonpositive_exact_omissions": [
+        "LEICA"
+      ]
+    }
+  },
+  "service": {
+    "ERGNSS": {
+      "sites": 72,
+      "exact_gross": 0.5305560844241655,
+      "exact_against_minimum": -0.030746346889250376,
+      "text_against_minimum": -0.10248787733458231,
+      "net_exact_bytes_vs_minimum": -2261991,
+      "net_text_bytes_vs_minimum": -7539974,
+      "days": 12,
+      "exact_against_minimum_ci95": [
+        -0.1496936166063546,
+        0.04400440800940496
+      ],
+      "text_against_minimum_ci95": [
+        -0.3452996087964753,
+        0.04401065314721495
+      ]
+    },
+    "IGN": {
+      "sites": 48,
+      "exact_gross": 0.5537779695038235,
+      "exact_against_minimum": 0.08302394345613162,
+      "text_against_minimum": 0.08447934326173712,
+      "net_exact_bytes_vs_minimum": 2627970,
+      "net_text_bytes_vs_minimum": 2674038,
+      "days": 14,
+      "exact_against_minimum_ci95": [
+        0.05670839197596159,
+        0.1128779665180569
+      ],
+      "text_against_minimum_ci95": [
+        0.05910873998511277,
+        0.11461918033953761
+      ]
+    },
+    "NSGI": {
+      "sites": 24,
+      "exact_gross": 0.535456963255698,
+      "exact_against_minimum": 0.029117556258300814,
+      "text_against_minimum": 0.06678942110468311,
+      "net_exact_bytes_vs_minimum": 1335050,
+      "net_text_bytes_vs_minimum": 3062318,
+      "days": 6,
+      "exact_against_minimum_ci95": [
+        -0.09581589947106112,
+        0.07934442787469652
+      ],
+      "text_against_minimum_ci95": [
+        0.049689350141377465,
+        0.08255291237540063
+      ]
+    }
+  },
+  "family": {
+    "LEICA": {
+      "sites": 70,
+      "exact_gross": 0.5687515813655385,
+      "exact_against_minimum": 0.07232299462796543,
+      "text_against_minimum": 0.07290825476892793,
+      "net_exact_bytes_vs_minimum": 5956148,
+      "net_text_bytes_vs_minimum": 6004347
+    },
+    "SEPT": {
+      "sites": 5,
+      "exact_gross": 0.5234386788922534,
+      "exact_against_minimum": 0.13828150474358558,
+      "text_against_minimum": 0.13829064865243468,
+      "net_exact_bytes_vs_minimum": 756140,
+      "net_text_bytes_vs_minimum": 756190
+    },
+    "STONEX": {
+      "sites": 1,
+      "exact_gross": 0.45329434551206593,
+      "exact_against_minimum": 0.024999650176105503,
+      "text_against_minimum": 0.02500376575133534,
+      "net_exact_bytes_vs_minimum": 60744,
+      "net_text_bytes_vs_minimum": 60754
+    },
+    "TPS": {
+      "sites": 3,
+      "exact_gross": -3.148511344486238e-05,
+      "exact_against_minimum": -1.371908099221431,
+      "text_against_minimum": -2.865842819820299,
+      "net_exact_bytes_vs_minimum": -4849975,
+      "net_text_bytes_vs_minimum": -10131339
+    },
+    "TRIMBLE": {
+      "sites": 65,
+      "exact_gross": 0.5311075854152495,
+      "exact_against_minimum": -0.0038758504498630497,
+      "text_against_minimum": 0.026297121953930858,
+      "net_exact_bytes_vs_minimum": -222028,
+      "net_text_bytes_vs_minimum": 1506430
+    }
+  }
+}
