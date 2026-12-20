@@ -1,0 +1,1250 @@
+[
+  {
+    "id": 0,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "M0SE",
+    "station": "M0SE00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/M0SE00ITA_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 1,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "BRUX",
+    "station": "BRUX00BEL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/BRUX00BEL_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 2,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "SOLO",
+    "station": "SOLO00SLB",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/SOLO00SLB_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 3,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "LEIJ",
+    "station": "LEIJ00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/LEIJ00DEU_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 4,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "YEBE",
+    "station": "YEBE00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/YEBE00ESP_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 5,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "GANP",
+    "station": "GANP00SVK",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/GANP00SVK_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 6,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "RESO",
+    "station": "RESO00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/RESO00CAN_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 7,
+    "cohort": "BKG-daily",
+    "group": "2025018",
+    "site": "HAL1",
+    "station": "HAL100USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/018/HAL100USA_R_20250180000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 8,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "CHPI",
+    "station": "CHPI00BRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/CHPI00BRA_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 9,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "ASCG",
+    "station": "ASCG00SHN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/ASCG00SHN_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 10,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "GRAZ",
+    "station": "GRAZ00AUT",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/GRAZ00AUT_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 11,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "KLSQ",
+    "station": "KLSQ00GRL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/KLSQ00GRL_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 12,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "SABY",
+    "station": "SABY00BES",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/SABY00BES_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 13,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "HOB2",
+    "station": "HOB200AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/HOB200AUS_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 14,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "ZIM2",
+    "station": "ZIM200CHE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/ZIM200CHE_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 15,
+    "cohort": "BKG-daily",
+    "group": "2025061",
+    "site": "UFPR",
+    "station": "UFPR00BRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/061/UFPR00BRA_R_20250610000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 16,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "USUD",
+    "station": "USUD00JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/USUD00JPN_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 17,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "GOP7",
+    "station": "GOP700CZE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/GOP700CZE_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 18,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "FAA1",
+    "station": "FAA100PYF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/FAA100PYF_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 19,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "ISHI",
+    "station": "ISHI00JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/ISHI00JPN_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 20,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "BUCU",
+    "station": "BUCU00ROU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/BUCU00ROU_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 21,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "NRC1",
+    "station": "NRC100CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/NRC100CAN_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 22,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "CANT",
+    "station": "CANT00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/CANT00ESP_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 23,
+    "cohort": "BKG-daily",
+    "group": "2025150",
+    "site": "PTBB",
+    "station": "PTBB00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/150/PTBB00DEU_R_20251500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 24,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "MCM4",
+    "station": "MCM400ATA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/MCM400ATA_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 25,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "LAMA",
+    "station": "LAMA00POL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/LAMA00POL_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 26,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "BOGT",
+    "station": "BOGT00COL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/BOGT00COL_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 27,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "HLFX",
+    "station": "HLFX00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/HLFX00CAN_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 28,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "WTZR",
+    "station": "WTZR00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/WTZR00DEU_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 29,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "DYNG",
+    "station": "DYNG00GRC",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/DYNG00GRC_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 30,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "IITK",
+    "station": "IITK00IND",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/IITK00IND_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 31,
+    "cohort": "BKG-daily",
+    "group": "2025200",
+    "site": "WHIT",
+    "station": "WHIT00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/200/WHIT00CAN_R_20252000000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 32,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "QIKI",
+    "station": "QIKI00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/QIKI00CAN_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 33,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "BADG",
+    "station": "BADG00RUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/BADG00RUS_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 34,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "OUS2",
+    "station": "OUS200NZL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/OUS200NZL_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 35,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "USN7",
+    "station": "USN700USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/USN700USA_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 36,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "CCJ2",
+    "station": "CCJ200JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/CCJ200JPN_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 37,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "BAKE",
+    "station": "BAKE00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/BAKE00CAN_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 38,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "MAS1",
+    "station": "MAS100ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/MAS100ESP_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 39,
+    "cohort": "BKG-daily",
+    "group": "2025251",
+    "site": "JPRE",
+    "station": "JPRE00ZAF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/251/JPRE00ZAF_R_20252510000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 40,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "SUTH",
+    "station": "SUTH00ZAF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/SUTH00ZAF_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 41,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "LCK4",
+    "station": "LCK400IND",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/LCK400IND_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 42,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "MSSA",
+    "station": "MSSA00JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/MSSA00JPN_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 43,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "CEDU",
+    "station": "CEDU00AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/CEDU00AUS_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 44,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "AREQ",
+    "station": "AREQ00PER",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/AREQ00PER_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 45,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "PARK",
+    "station": "PARK00AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/PARK00AUS_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 46,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "DRDN",
+    "station": "DRDN00IND",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/DRDN00IND_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 47,
+    "cohort": "BKG-daily",
+    "group": "2025320",
+    "site": "MAW1",
+    "station": "MAW100ATA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2025/320/MAW100ATA_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 48,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "DUBI",
+    "station": "DUBI00ARE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/DUBI00ARE_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 49,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "SYOG",
+    "station": "SYOG00ATA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/SYOG00ATA_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 50,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "ZECK",
+    "station": "ZECK00RUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/ZECK00RUS_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 51,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "GOP6",
+    "station": "GOP600CZE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/GOP600CZE_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 52,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "BSHM",
+    "station": "BSHM00ISR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/BSHM00ISR_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 53,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "TOW2",
+    "station": "TOW200AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/TOW200AUS_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 54,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "ONS1",
+    "station": "ONS100SWE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/ONS100SWE_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 55,
+    "cohort": "BKG-daily",
+    "group": "2026045",
+    "site": "NYA2",
+    "station": "NYA200NOR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/045/NYA200NOR_R_20260450000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 56,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "GODE",
+    "station": "GODE00USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/GODE00USA_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 57,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "FRDN",
+    "station": "FRDN00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/FRDN00CAN_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 58,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "ISTA",
+    "station": "ISTA00TUR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/ISTA00TUR_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 59,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "NANO",
+    "station": "NANO00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/NANO00CAN_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 60,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "STR2",
+    "station": "STR200AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/STR200AUS_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 61,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "USN8",
+    "station": "USN800USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/USN800USA_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 62,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "RGDG",
+    "station": "RGDG00ARG",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/RGDG00ARG_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 63,
+    "cohort": "BKG-daily",
+    "group": "2026116",
+    "site": "SCOR",
+    "station": "SCOR00GRL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/116/SCOR00GRL_R_20261160000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 64,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "HKWS",
+    "station": "HKWS00HKG",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/HKWS00HKG_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 65,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "YKRO",
+    "station": "YKRO00CIV",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/YKRO00CIV_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 66,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "UNB3",
+    "station": "UNB300CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/UNB300CAN_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 67,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "LPAL",
+    "station": "LPAL00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/LPAL00ESP_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 68,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "POAL",
+    "station": "POAL00BRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/POAL00BRA_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 69,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "REYK",
+    "station": "REYK00ISL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/REYK00ISL_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 70,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "PARC",
+    "station": "PARC00CHL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/PARC00CHL_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 71,
+    "cohort": "BKG-daily",
+    "group": "2026150",
+    "site": "CIBG",
+    "station": "CIBG00IDN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/150/CIBG00IDN_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 72,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "STHL",
+    "station": "STHL00GBR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/STHL00GBR_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 73,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "NIUM",
+    "station": "NIUM00NIU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/NIUM00NIU_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 74,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "REDU",
+    "station": "REDU00BEL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/REDU00BEL_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 75,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "ALGO",
+    "station": "ALGO00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/ALGO00CAN_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 76,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "KELY",
+    "station": "KELY00GRL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/KELY00GRL_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 77,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "NIST",
+    "station": "NIST00USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/NIST00USA_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 78,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "KOKV",
+    "station": "KOKV00USA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/KOKV00USA_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 79,
+    "cohort": "BKG-daily",
+    "group": "2026176",
+    "site": "LICC",
+    "station": "LICC00GBR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/176/LICC00GBR_R_20261760000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 80,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "CYNE",
+    "station": "CYNE00GUF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/CYNE00GUF_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 81,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "VACS",
+    "station": "VACS00MUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/VACS00MUS_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 82,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "REUN",
+    "station": "REUN00REU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/REUN00REU_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 83,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "NCKU",
+    "station": "NCKU00TWN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/NCKU00TWN_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 84,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "GVDG",
+    "station": "GVDG00GRC",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/GVDG00GRC_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 85,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "WILL",
+    "station": "WILL00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/WILL00CAN_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 86,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "GRAS",
+    "station": "GRAS00FRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/GRAS00FRA_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 87,
+    "cohort": "BKG-daily",
+    "group": "2026240",
+    "site": "NNOR",
+    "station": "NNOR00AUS",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/240/NNOR00AUS_R_20262400000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 88,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "TSKB",
+    "station": "TSKB00JPN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/TSKB00JPN_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 89,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "KIT3",
+    "station": "KIT300UZB",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/KIT300UZB_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 90,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "UCLU",
+    "station": "UCLU00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/UCLU00CAN_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 91,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "TLSE",
+    "station": "TLSE00FRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/TLSE00FRA_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 92,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "POTS",
+    "station": "POTS00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/POTS00DEU_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 93,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "HOLB",
+    "station": "HOLB00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/HOLB00CAN_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 94,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "FFMJ",
+    "station": "FFMJ00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/FFMJ00DEU_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 95,
+    "cohort": "BKG-daily",
+    "group": "2026310",
+    "site": "VALD",
+    "station": "VALD00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/obs/2026/310/VALD00CAN_R_20263100000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 96,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "HKZU",
+    "station": "HKZU00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/HKZU00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 97,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "WSRT",
+    "station": "WSRT00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/WSRT00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 98,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "BRD2",
+    "station": "BRD200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/BRD200NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 99,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "HHO2",
+    "station": "HHO200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/HHO200NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 100,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "SEUS",
+    "station": "SEUS00BES",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/SEUS00BES_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 101,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "AMST",
+    "station": "AMST00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/AMST00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 102,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "KOS1",
+    "station": "KOS100NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/KOS100NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 103,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "HOOG",
+    "station": "HOOG00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/HOOG00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 104,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "TAPL",
+    "station": "TAPL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/TAPL00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 105,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "AUA2",
+    "station": "AUA200ABW",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/AUA200ABW_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 106,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "LWRD",
+    "station": "LWRD00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/LWRD00NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 107,
+    "cohort": "NSGI-daily",
+    "group": "2025320",
+    "site": "UTR2",
+    "station": "UTR200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2025/320/UTR200NLD_R_20253200000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 108,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "BOXM",
+    "station": "BOXM00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/BOXM00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 109,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "OLDE",
+    "station": "OLDE00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/OLDE00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 110,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "EHVN",
+    "station": "EHVN00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/EHVN00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 111,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "RIL2",
+    "station": "RIL200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/RIL200NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 112,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "CBW1",
+    "station": "CBW100NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/CBW100NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 113,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "ROE2",
+    "station": "ROE200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/ROE200NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 114,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "APEL",
+    "station": "APEL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/APEL00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 115,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "WIL2",
+    "station": "WIL200NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/WIL200NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 116,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "LITH",
+    "station": "LITH00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/LITH00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 117,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "AUA1",
+    "station": "AUA100ABW",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/AUA100ABW_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 118,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "HARL",
+    "station": "HARL00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/HARL00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 119,
+    "cohort": "NSGI-daily",
+    "group": "2026150",
+    "site": "HKWA",
+    "station": "HKWA00NLD",
+    "url": "https://gnss-data.kadaster.nl/data/daily/2026/150/HKWA00NLD_R_20261500000_01D_30S_MO.crx.gz"
+  },
+  {
+    "id": 120,
+    "cohort": "IGN-hourly",
+    "group": "2026150-00",
+    "site": "PUYV",
+    "station": "PUYV00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/PUYV00FRA_R_20261500000_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 121,
+    "cohort": "IGN-hourly",
+    "group": "2026150-03",
+    "site": "MLVL",
+    "station": "MLVL00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/MLVL00FRA_R_20261500300_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 122,
+    "cohort": "IGN-hourly",
+    "group": "2026150-06",
+    "site": "BRMF",
+    "station": "BRMF00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/BRMF00FRA_R_20261500600_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 123,
+    "cohort": "IGN-hourly",
+    "group": "2026150-09",
+    "site": "AUTN",
+    "station": "AUTN00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/AUTN00FRA_R_20261500900_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 124,
+    "cohort": "IGN-hourly",
+    "group": "2026150-12",
+    "site": "EGLT",
+    "station": "EGLT00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/EGLT00FRA_R_20261501200_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 125,
+    "cohort": "IGN-hourly",
+    "group": "2026150-15",
+    "site": "AXPV",
+    "station": "AXPV00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/AXPV00FRA_R_20261501500_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 126,
+    "cohort": "IGN-hourly",
+    "group": "2026150-18",
+    "site": "KOUG",
+    "station": "KOUG00GUF",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/KOUG00GUF_R_20261501800_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 127,
+    "cohort": "IGN-hourly",
+    "group": "2026150-21",
+    "site": "IGNP",
+    "station": "IGNP00FRA",
+    "url": "https://rgpdata.ign.fr/pub/data/2026/150/data_30/IGNP00FRA_R_20261502100_01H_30S_MO.crx.gz"
+  },
+  {
+    "id": 128,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "MATE",
+    "station": "MATE00ITA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/MATE00ITA_S_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 129,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "MET3",
+    "station": "MET300FIN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/MET300FIN_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 130,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "GOPE",
+    "station": "GOPE00CZE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/GOPE00CZE_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 131,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "HARB",
+    "station": "HARB00ZAF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/HARB00ZAF_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 132,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "EBRE",
+    "station": "EBRE00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/EBRE00ESP_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 133,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "ONSA",
+    "station": "ONSA00SWE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/ONSA00SWE_S_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 134,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "KITG",
+    "station": "KITG00UZB",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/KITG00UZB_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 135,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "CHPG",
+    "station": "CHPG00BRA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/CHPG00BRA_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 136,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "NRMG",
+    "station": "NRMG00NCL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/NRMG00NCL_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 137,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "NICO",
+    "station": "NICO00CYP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/NICO00CYP_S_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 138,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "KIR0",
+    "station": "KIR000SWE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/KIR000SWE_S_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 139,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "THTI",
+    "station": "THTI00PYF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/THTI00PYF_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 140,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "SOFI",
+    "station": "SOFI00BGR",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/SOFI00BGR_S_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 141,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-00",
+    "site": "KERG",
+    "station": "KERG00ATF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/a/KERG00ATF_R_20261500000_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 142,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "METG",
+    "station": "METG00FIN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/METG00FIN_R_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 143,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "ORID",
+    "station": "ORID00MKD",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/ORID00MKD_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 144,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "THU2",
+    "station": "THU200GRL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/THU200GRL_R_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 145,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "SCTB",
+    "station": "SCTB00ATA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/SCTB00ATA_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 146,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "WARN",
+    "station": "WARN00DEU",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/WARN00DEU_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 147,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "CACE",
+    "station": "CACE00ESP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/CACE00ESP_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 148,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "KRGG",
+    "station": "KRGG00ATF",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/KRGG00ATF_R_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 149,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "SIN1",
+    "station": "SIN100SGP",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/SIN100SGP_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 150,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "WROC",
+    "station": "WROC00POL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/WROC00POL_R_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 151,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "WARK",
+    "station": "WARK00NZL",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/WARK00NZL_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 152,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "MAR6",
+    "station": "MAR600SWE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/MAR600SWE_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 153,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "UCAL",
+    "station": "UCAL00CAN",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/UCAL00CAN_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 154,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "VIS0",
+    "station": "VIS000SWE",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/VIS000SWE_S_20261500700_15M_01S_MO.crx.gz"
+  },
+  {
+    "id": 155,
+    "cohort": "BKG-1Hz",
+    "group": "2026150-07",
+    "site": "CUUT",
+    "station": "CUUT00THA",
+    "url": "https://igs.bkg.bund.de/root_ftp/IGS/highrate/2026/150/h/CUUT00THA_S_20261500700_15M_01S_MO.crx.gz"
+  }
+]
