@@ -28,6 +28,7 @@ typedef uint32_t u32;
 #define F_ADAPT 32
 #define F_SHAPE 64
 #define F_ZERO 128
+#define F_PAD 256
 typedef struct {
     i64 a, d1, d2, drift, ema;
     int step, trained;
@@ -733,14 +734,14 @@ static int copybytes(u8 **dst, u8 *end, const u8 *a, const u8 *b) {
 }
 API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *out, size_t cap,
                   u8 *sym, size_t ns, u8 *tail, size_t nt, size_t *stats) {
-    if (mode < 0 || mode > 128 ||
+    if (mode < 0 || mode > 129 ||
         (!dec &&
          (memchr(in, 0, n) || memchr(in, 1, n) || memchr(in, 2, n) || memchr(in, 3, n))))
         return 1;
     Stream s = {0};
     s.dec = dec;
-    if (mode == 128)
-        mode = 127 | F_ZERO;
+    if (mode == 128 || mode == 129)
+        mode = 127 | F_ZERO | (mode == 129 ? F_PAD : 0);
     s.mode = mode;
     s.sym = sym;
     s.tail = tail;
@@ -778,6 +779,10 @@ API int transform(int dec, int mode, Workspace *w, const u8 *in, size_t n, u8 *o
             u8 *id = w->epoch + 41 + 3 * w->sv;
             int sys = id[0] - 'A';
             int sv = digit(id[1]) && digit(id[2]) ? 10 * (id[1] - '0') + (id[2] - '0') : -1;
+            /* Recognize padded IDs only in the recovered satellite list.
+               The epoch byte stream stays unchanged. */
+            if ((mode & F_PAD) && id[1] == ' ' && digit(id[2]))
+                sv = id[2] - '0';
             w->sv++;
             w->remain--;
             if (sys >= 0 && sys < SYS && sv >= 0 && sv < SAT && w->schema[sys].n > 0) {

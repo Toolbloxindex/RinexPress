@@ -29,9 +29,9 @@ def require(x):
         raise ValueError("Ablation identity check failed")
 
 
-def trial(raw, i):
+def trial(raw, i, modes=(127, 128)):
     row = {}
-    for mode in (127, 128) if i % 2 == 0 else (128, 127):
+    for mode in modes if i % 2 == 0 else modes[::-1]:
         info = {}
         before = time.process_time()
         blob = archive.encode(raw, mode=mode, stats=info)
@@ -48,7 +48,7 @@ def trial(raw, i):
         row["suffix_" + suffix] = info["suffix"]
         row["symbols_" + suffix] = info["symbols"]
         row["layout_" + suffix] = info["layout"]
-    row["gain"] = 1 - row["bytes128"] / row["bytes127"]
+    row["gain"] = 1 - row["bytes" + str(modes[1])] / row["bytes" + str(modes[0])]
     return row
 
 

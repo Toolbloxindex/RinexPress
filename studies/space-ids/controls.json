@@ -1,0 +1,40 @@
+{
+  "ordinary": {
+    "bytes128": 8384,
+    "archive_sha256_128": "c7c3e9186b10b73934986899b212c74df3ee68279201d587203c55f56ccf9f73",
+    "encode_cpu_128": 0.015625,
+    "decode_cpu_128": 0.0,
+    "zero_calls_128": 0,
+    "suffix_128": 5180,
+    "symbols_128": 2621,
+    "layout_128": 426,
+    "bytes129": 8384,
+    "archive_sha256_129": "bde8c29718f547059f99f64b4201517f21feb0be7b592baede69755f3c2efb40",
+    "encode_cpu_129": 0.0,
+    "decode_cpu_129": 0.015625,
+    "zero_calls_129": 0,
+    "suffix_129": 5180,
+    "symbols_129": 2621,
+    "layout_129": 426,
+    "gain": 0.0
+  },
+  "padded": {
+    "bytes129": 8383,
+    "archive_sha256_129": "12949bb3649c2fe19de23a50d371b4c490a457b9adc9f8b6586a1a8fa4059f3d",
+    "encode_cpu_129": 0.0,
+    "decode_cpu_129": 0.0,
+    "zero_calls_129": 0,
+    "suffix_129": 5180,
+    "symbols_129": 2621,
+    "layout_129": 425,
+    "bytes128": 17000,
+    "archive_sha256_128": "a2a41d6e9bcff6cb57997bb643cdccaf7a87ff69e5f4a2472d35cd3b0c39cd8f",
+    "encode_cpu_128": 0.015625,
+    "decode_cpu_128": 0.0,
+    "zero_calls_128": 0,
+    "suffix_128": 0,
+    "symbols_128": 5,
+    "layout_128": 16838,
+    "gain": 0.5068823529411765
+  }
+}

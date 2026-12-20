@@ -1,0 +1,19 @@
+{
+  "run": "space-ids",
+  "created_utc": "2026-12-20T18:34:12+00:00",
+  "stage": "pilot",
+  "parent_run": "",
+  "question": "Can the codec accept space-padded satellite numbers as predictors while keeping the original formatting bit-for-bit?",
+  "user_and_decision": "Archive maintainer deciding if a parser-only extension reverses the losses that became visible after the direct reference rejected a file.",
+  "closest_work_and_urls": "RINEX observation formats https://files.igs.org/pub/data/format/rinex305.pdf and SRNX reference https://github.com/entrope/srnx/tree/073cfefda0690195229fc6520d083b8011623e0f . Independent CRX2RNX 4.1.0 via https://pypi.org/project/hatanaka/2.8.1/ .",
+  "novel_difference": "Interpret a space followed by a digit in the three-character satellite field only for numeric model state. The original epoch text is unchanged. Current mode 128 already includes a predictor for explicit zeros. Test mode 129 relative to 128, never rescore the locked studies.",
+  "data_version_access_and_rights": "Reuse only the v0.2 records. GOP7 JPRE LCK4 MSSA DRDN GOPE were known losses upon narrow external PRN normalization. The remaining 150 original records are controls. No data from replication.",
+  "ground_truth_and_limitations": "Verify every byte of recovered CRX and compare all stored lengths. Reference is direct SRNX or independent CRX2RNX with single-digit ID normalization restricted to counted observations. Scope is payload only.",
+  "independent_unit_and_split": "Six known affected sources covering daily and high-rate observations. Other 150 files are controls. Inspect receiver, date and source. No independent confirmation claim.",
+  "baselines_and_budget": "Two native modes in one Windows build with identical framing and metadata compressor. Compare against strongest verified post-study normalized comparator with free normalization. Alternate order using site index parity. Same wall and hardware constraints.",
+  "primary_metric_and_minimum_effect": "All six smaller than 128, median at least 20% smaller across six, at least four beat the corrected reference. Unaffected 150 must have no aggregate regression. Require 100% CRX recovery.",
+  "stop_condition": "Any incorrect restoration stops immediately. Any other miss rejects this specified claim. Be explicit if new padded records are found among controls.",
+  "negative_control": "Use plain and space-padded synthetic epochs with otherwise identical numbers and require a byte-identical reconstructed epoch string in each case.",
+  "cost_ceiling_and_time_limit": "0 CU. 30 min cap for 156 local records. One active Windows CPU worker. No new data transfer.",
+  "command": "python tools/space_dev.py --cache ../RinexPress/cache/transfer --study ../RinexPress/studies/transfer --issues ../RinexPress/cache/alternative-issues --out ../Research-Scout/runs/space-ids"
+}
