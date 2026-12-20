@@ -1,0 +1,23 @@
+{
+  "utc": "2026-12-20T20:47:54+00:00",
+  "sha256": "e53fed50043dbb5a667313033f70d6b5a566c5458bcee6c410d5552ebeea1cfa",
+  "snapshot": {
+    "run": "rxp-link",
+    "created_utc": "2026-12-20T20:47:54+00:00",
+    "stage": "pilot",
+    "parent_run": "",
+    "question": "When does an accelerator-free, byte-identical folder transfer actually finish sooner than the original gzipped distribution on a speed-limited loopback?",
+    "user_and_decision": "Guide a private analyst who can cache a decoder or must transport it on a slow link. Decide which precise link and reuse conditions justify further testing. Keep sources intact.",
+    "closest_work_and_urls": "RinexPress 3ecc8b6 and high-rate sample 0260e1f. Compare directly sending the original gzip before any conversion. GNU/Linux SRNX comparisons are a distinct study.",
+    "novel_difference": "Measure actual bytes delivered via paced local socket including manifest and receiver read-back. Vary preinstallation and sender preparation. No field link claim.",
+    "data_version_access_and_rights": "16 independent reserved IGN 1 Hz quarter-hour downloads in the relay manifest, https://rgpdata.ign.fr/pub/data_v3/ . 4 sites, 4 distinct dates, one hour each. Sample frozen before scoring, separate from 512 timing files. Compressed source bytes 10689094. Private reuse only.",
+    "ground_truth_and_limitations": "All transferred data local. Require every original hash verified on disk after each transfer, no network external to this host, count software and manifests in first-use scenario. Same Windows host and local SSD. Paced TCP throughput, no realistic packet loss or latency simulation.",
+    "independent_unit_and_split": "One 16-file packet with physical receiver. Speeds 1, 5 and 20 decimal Mb/s. Repeat 1 and 5 twice total with reverse order. A single cold-start extra trial at 1 includes one copy of the exact software. Keep all records and any failed pacing. No substitution or timing exclusion.",
+    "baselines_and_budget": "Direct copy includes manifest, raw bytes and local digest verification. Prepared packet includes indexed object bytes and full serial restore plus original checks. Capture actual node sender preparation time, receiver time, total and byte counts separately. Charge decoder app plus command for cold use. High-speed adverse control.",
+    "primary_metric_and_minimum_effect": "Preinstalled, prepacked decisions separate at 1 and 5 Mb/s. Require both repeats save >=20% at 1 or >=10% at 5 relative to direct as applicable. Never promote a failing condition. Cold with prep at 1 must beat both direct times by >=10% to justify that claim. 20 Mb/s diagnostic only. This is a feasibility pilot on four sites.",
+    "stop_condition": "Any mismatched byte or missing receipt stops the challenge. Wall data transfer duration must be at least 99% and at most 115% of theoretical at all speeds, otherwise timing inconclusive for that configuration. Retain all retries. Only modeled network conditions, no operational guarantee.",
+    "negative_control": "Conserve bytes, reject a deliberate changed checksum on a tiny synthetic frame before real timing. Report the 20 Mb/s adverse condition even when slower. Require fixed order reversal and no extra data reuse.",
+    "cost_ceiling_and_time_limit": "0 CU. Loopback only. No acquisition or internet. 30 minutes from first paced transfer, one local receiver, 1 GB disk.",
+    "command": "python tools/link.py run --cache ../RinexRelay/cache/relay"
+  }
+}
