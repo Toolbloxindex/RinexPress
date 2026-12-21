@@ -4,6 +4,8 @@ RinexPress is an experimental lossless compressor for archived satellite observa
 
 **Version 0.6 adds an optional writer.** Leave it off unless the receiver supports recipe 8. In the application try the larger synthetic file to compare. For a compatible recipient, `python rxp.py pack original.crx.gz copy.rxp --gzip128` or `node tools/copy.cjs prepare originals packet --gzip128` enables it. Unpacking is automatic. An earlier decoder rejects the new archive type.
 
+**Recovery checks.** The [version 0.6 regression](studies/receiver6/) used 299 archive cases on each of Windows, Linux and WebAssembly. There are 121 distinct source files and 288 distinct archives. All cases recovered the intended bytes. Of the 179 checks that also repacked a file, every result matched. The older native decoders rejected all 46 new recipe 8 objects.
+
 **Try it offline.** Open `RinexPress.html` in the extracted ZIP for the working compressor and field results. Run `python tools/verify_evidence.py` from this folder to recompute the comparisons. The [reproduction guide](docs/reproduce.md) explains how to rerun an earlier build and what the optional Node audit tests.
 
 **Copy a folder.** The ZIP includes a [Node command](docs/copy.md) that runs without compiling the codec. A [24-file exercise](studies/packet/) reproduced all downloads in Windows and Linux. It saved 45.56% including the index, or 35.94% charging the decoder and command once. The sample was reused, with three deliberately hard cases.

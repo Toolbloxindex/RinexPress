@@ -1,0 +1,41 @@
+"use strict";
+const fs = require("node:fs");
+const path = require("node:path");
+const vm = require("node:vm");
+const assert = require("node:assert/strict");
+const zlib = require("node:zlib");
+const crypto = require("node:crypto");
+const root = path.resolve(__dirname, "..");
+const bin = path.join(root, "build/web");
+const read = file => new Uint8Array(fs.readFileSync(file));
+const json = file => JSON.parse(fs.readFileSync(file, "utf8"));
+const sha = bytes => crypto.createHash("sha256").update(bytes).digest("hex");
+for (const name of [path.join(bin, "wasm_exec.js"), ...["runtime.js", "archive.js"].map(x=>path.join(root,"web",x))]) {
+  vm.runInThisContext(fs.readFileSync(name, "utf8"), {filename:name});
+}
+async function main() {
+  const rows=json("build/regression-inputs.json");
+  const engine=read(path.join(bin, "engine.wasm"));
+  const codec=await makeCodec(engine,kind => startGo(read(path.join(bin,({2:"deflate.wasm",4:"deflate27.wasm",6:"parallel.wasm",7:"kp20.wasm"})[kind])),kind));
+  const start=performance.now(),counts={regenerated:0};
+  let j=0;
+  for(const d of rows) {
+    const blob = read(d.path), source=read(d.original), plain=new Uint8Array(zlib.gunzipSync(source)), raw=d.payload?plain:source;
+    assert.equal(sha(blob),d.identity);
+    assert.equal(sha(source),d.file_hash);
+    assert.equal(sha(plain),d.text_hash);
+    const decoded=await codec.decode(blob);
+    assert(decoded.sourceVerified && equalBytes(decoded.bytes,raw));
+    assert(equalBytes((await codec.decode(blob,{payloadOnly:true})).bytes,plain));
+    if (d.regenerate) {
+      const encoded=await codec.encode(raw,d.option?{gzip128:true}:{});
+      assert(equalBytes(blob,encoded.archive));
+      counts.regenerated++;
+    }
+    const label=decoded.profile.recipe;
+    counts[label]=(counts[label]||0)+1;
+    if(j++%20===0) console.log(j,"of",rows.length);
+  }
+  console.log("passed",rows.length,counts,sha(engine),(performance.now()-start)/1000);
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});

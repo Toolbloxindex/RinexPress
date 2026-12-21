@@ -143,6 +143,7 @@ def run_checks(directory, node, demo):
     py("quarter_refetch")
     py("quarter_analysis", "--check")
     py("demand_trial", "check")
+    run(sys.executable, "-B", "-I", "-S", "studies/receiver6/replay.py", "--check-source")
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())

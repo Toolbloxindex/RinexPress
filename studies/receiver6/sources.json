@@ -1,0 +1,65 @@
+{
+  "commits": {
+    "candidate": "b273ca3d2b3a0381af2c68d8379c6e0a4be5c420",
+    "base": "02aa290c3cbe980a588c5dd0e211ed7865239ea4",
+    "history": "bc261a89eb2d2675aeef5d8b378f31d5e1da42da",
+    "quarter": "41319289e3e503e6fe3f21aa5e9c57d5af7a2cea",
+    "relay": "adae69628e411377386fa851026b6b908b9b7b90"
+  },
+  "candidate": {
+    "src/rinexpress/archive.py": "70f950538d1fc3a6b9e26b1029506877053ab40b198fa9fae071f65b2cd452dc",
+    "src/rinexpress/__main__.py": "76f508c84aefd330c22443abd50172a8c2c805daea1cb62e0055380e9aa8eccc",
+    "src/rinexpress/codec.c": "e431f01f0907c7396f47ffc93bfe21bb5722eec9dbf2899d1ce37bef0c34288d",
+    "src/rinexpress/core.py": "8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a",
+    "web/engine.c": "e547cbcbe880c6780a6223cce7eeaaf6a8f19fc8a5c5119804bb4daed816c978",
+    "web/archive.js": "1b871be8cacf045f198a4f1030dbaed292bf1f25c7bf75918f53bb55f67ef272",
+    "web/runtime.js": "7e83720780baae5c8277543b61dc4f6504b0a46d1ba1272e045c26f484f40ea9",
+    "tools/web_compile.py": "cc8ccbc236bb11d21ba22d1d11dfbfa23d0e5fd4df2222c76350a3f0497a0bbf",
+    "tools/web_fixture.py": "6928e53aca585eed5c4ecbb900e52b36ae95d48b833d5860f78ee32efe736af8",
+    "tools/web_test.cjs": "aa27a4039e3b73f508e93986689b35603f2130fbc354947ce48f36640534a167",
+    "tests/test_dictionary.py": "10d74cae538a3ae209535c4891db9346412ca6678df386324e23c81298568980"
+  },
+  "binaries": {
+    "build/web/deflate.wasm": "460bb3f376cb851bad81a9bd17ab3d6ec390d76dc4cb2e304b42a6cef811f35f",
+    "build/web/deflate27.wasm": "91a32044060f4487d376866db7db75fdd07b6e2a48ef1686a36e77075095b2e0",
+    "build/web/engine.wasm": "039f6e3afd1d7b6d3f1d33776068749ebc6cc1a92bca0520f6f9331d77004c9a",
+    "build/web/kp20.wasm": "50dde2de2e82133866f5727cf2506643c0c7997db6ec756565bff88e1e095e49",
+    "build/web/parallel.wasm": "024b79a7aff6dd3241530acdbcc0c4a043bf00b98258b94a362b8003311673a6",
+    "build/web/wasm_exec.js": "0c949f4996f9a89698e4b5c586de32249c3b69b7baadb64d220073cc04acba14",
+    "src/rinexpress/_classic.dll": "42ea33ae78aa6d15130baddb1eb550488abc64ec2b66a6596782e9847f04a9f1",
+    "src/rinexpress/_classic.so": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+    "src/rinexpress/_kp20": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+    "src/rinexpress/_kp20.exe": "5762afe48bf1ca7bd9a3d21e80215c69e1ee5608046508a90aab3efb773c708a",
+    "src/rinexpress/_native.dll": "dc4a520d2b7e55500cb559382052494df0e026543b54ca0c600921b3227e5a51",
+    "src/rinexpress/_native.so": "2b23243163515fccb2bb9401a1865c662186fa0367d821bdef95c4c4fde3c0de",
+    "src/rinexpress/_parallel": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+    "src/rinexpress/_parallel.exe": "fa1a7a900d7314fd2dcc48e51bf417153825b0dd49f1d4e8d26fcc2c02ebddd8",
+    "src/rinexpress/_regzip": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+    "src/rinexpress/_regzip.exe": "6cc3bc3dc8f764557c5ac1a6ca0f576969ffda516aec3c1ef0ea7ddc53f3c2d1",
+    "src/rinexpress/_regzip27": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+    "src/rinexpress/_regzip27.exe": "7957e6cda2f89a3af177a22f71f3a8d1d115ed88d2cd9ec6d69c9ef3c156db7e"
+  },
+  "legacy_module": "fc5c90204513f2c16b5a5a231b10809a51f50cdc55d36e5d906b9361ae1a84fd",
+  "prior": {
+    "studies/history/cross/generate.json": "5a5524126ad274bcfee1c17d1cafece8bb522048afe219b64e857b347473f214",
+    "studies/history/inputs.json": "e036605ceea01e0cd5b508255f282a488a6e22da77dd6ed4cf74f2baa79d6a6f",
+    "studies/history/measurements.jsonl": "ec57607e7553e45ef72d47a141b21003aafadeadc52ebbe126a50ac3b2a71e38",
+    "studies/relay/inputs.json": "6819d519702a0b039394786ef9cea5d19be3893adc02837bd5c4beb0b4f342ad"
+  },
+  "quarter": {
+    "studies/quarter/inputs.json": "bbedd7a0fac894850cda8d53931b4ae43ef6b2b3b8e50c3f0d118cd3e04ee827",
+    "studies/quarter/controls/generate.json": "60677667f5685e791fca23e5286a1e14fc777b0f009508bea200cedf815584cd",
+    "studies/quarter/cross/generate.json": "e7085c095ab9cfbecd38925fec350477ff85ff400e5db2611e05a1af3cfd8055"
+  },
+  "evidence": {
+    "regression-inputs.json": "6ff84239117fefaf8bdbf7a41373aa461bb9d95130c86f60b52ece98e205422b",
+    "prior/quarter-controls.json": "60677667f5685e791fca23e5286a1e14fc777b0f009508bea200cedf815584cd",
+    "prior/quarter-cross.json": "e7085c095ab9cfbecd38925fec350477ff85ff400e5db2611e05a1af3cfd8055",
+    "prior/quarter-subset.json": "852e6a70342a1d4a3e8ad009790bbf4ecc9aa66485e9233d504d212a6a355b85",
+    "runner/prepare_regression.py.txt": "b0561c7e780db6a7cba137b3f86b89c1654acb70b8264da03450956b99fd37e3",
+    "runner/regression.py.txt": "287f81de3e7fe00cfd0b7fcdd1f445d8b1dd5015c1cb4f212f4cf4f18bf65e11",
+    "runner/regression.cjs.txt": "e9658d2ddacff02752eee539c1a7b50353d2032671b8acc2f75389753d5fc2ce",
+    "runner/vector.cjs.txt": "40194af0b7ea9bbcf62e5746f1b9aafd838241473961a8151c5cf710b8bd0e5f",
+    "sessions.json": "23970b2568ffe897b2e38c09739bf930df4bd0a20d6e5f7f8bf3b07648d3a587"
+  }
+}

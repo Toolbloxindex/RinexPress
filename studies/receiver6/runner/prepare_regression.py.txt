@@ -1,0 +1,40 @@
+from pathlib import Path
+import json
+from hashlib import sha256
+from collections import Counter
+
+def read(path):
+    return json.loads(path.read_bytes())
+
+records=[]
+quarter=Path("../RinexQuarter")
+for label in ("controls","cross"):
+    old=label=="controls"
+    folder=quarter/"build"/("exchange-quarter"+("-controls" if old else ""))
+    study="relay" if old else "quarter"
+    station=Path("../RinexRelay") if old else quarter
+    sources=read(quarter/"studies"/study/"inputs.json")
+    for item in read(quarter/"studies/quarter"/label/"generate.json")["records"]:
+        i=item["id"]
+        row=sources[i]
+        name=row["url"].split("/")[-1]
+        assert item["source_sha256"]==row["source_sha256"] and item["crx_sha256"]==row["crx_sha256"]
+        for key in ("legacy","delivery","text"):
+            path=folder/f"{i:04d}-{key}.rxp"
+            records.append(dict(path=path.as_posix(), original=(station/"cache"/study/name).as_posix(), file_hash=item["source_sha256"], text_hash=item["crx_sha256"], payload=key=="text", option=key=="delivery", identity=item[key]["sha256"], regenerate=True))
+history=Path("../RinexRoute")
+sources=read(history/"studies/history/inputs.json")
+seen=set()
+for row in read(history/"studies/history/cross/generate.json")["records"]:
+    i=row["id"]
+    name=sources[i]["url"].split("/")[-1]
+    for key in ("delivery","rxp"):
+        path=history/f"build/exchange-history/{i:03d}-{key}.rxp"
+        with path.open("rb") as f:
+            kind=f.read(5)[4]
+        records.append(dict(path=path.as_posix(), original=(history/"cache/history"/name).as_posix(), file_hash=row["source_sha256"], text_hash=row["crx_sha256"],payload=key=="rxp",option=False, identity=row[key+"_sha256"],regenerate=kind not in seen))
+        seen.add(kind)
+assert len(records)==299 and all(Path(r["path"]).is_file() and Path(r["original"]).is_file() for r in records)
+dest=Path("build/regression-inputs.json")
+dest.write_bytes((json.dumps(records,indent=2)+"\n").encode())
+print(len(records),sum(item["regenerate"] for item in records),sha256(dest.read_bytes()).hexdigest())

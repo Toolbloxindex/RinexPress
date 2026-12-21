@@ -1,0 +1,17 @@
+"use strict";
+const fs = require("node:fs");
+const crypto = require("node:crypto");
+async function main() {
+  const wasm=fs.readFileSync("../RinexQuarter/build/web/engine.wasm");
+  const {instance} = await WebAssembly.instantiate(wasm,{});
+  const e=instance.exports;
+  e._initialize();
+  const raw=new Uint8Array(3*131072+13);
+  for(let i=0;i<raw.length;i++) raw[i]=((i*71)^Math.floor(i/239)^(i>>>13))&255;
+  const src=e.malloc(raw.length), dst=e.malloc(raw.length+2048);
+  new Uint8Array(e.memory.buffer,src,raw.length).set(raw);
+  const bytes=e.gz_deflate128(src,raw.length,dst,raw.length+2048,6);
+  const out=new Uint8Array(e.memory.buffer,dst,bytes);
+  console.log(crypto.createHash("sha256").update(out).digest("hex"),bytes);
+}
+main().catch(e=>{console.error(e);process.exitCode=1;});
