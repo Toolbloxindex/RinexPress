@@ -1,0 +1,1072 @@
+{
+  "aligned_labels": 528,
+  "labels_sha256": "4017dedd74b2d3193c137e240e273c67ce16d5f9ae73767d537be0bec76d22ad",
+  "original_sha256": "817f653591b27a8854dce25c1d3a2e7390c70b60f28c88c405f2598fcbf1c839",
+  "prior_sha256": "eeacaa9e0f40c78ad01a58a5600a9a967ce7bf4bfa3d8b02e636cf36d1cbf61d",
+  "comparisons": [
+    {
+      "wait": "ready",
+      "product": "instant",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "direct",
+      "on_time": 285,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 32,
+        "ARDN": 30,
+        "BRM2": 26,
+        "CHE2": 28,
+        "CRAU": 32,
+        "DEQU": 34,
+        "FEUR": 34,
+        "FILF": 21,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "delivery",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "held_120",
+      "on_time": 508,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 46,
+        "MELS": 30,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "held_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "body_120",
+      "on_time": 501,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 44,
+        "MELS": 25,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "ready",
+      "product": "body_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "instant",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "direct",
+      "on_time": 136,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 12,
+        "ARDN": 9,
+        "BRM2": 9,
+        "CHE2": 7,
+        "CRAU": 12,
+        "DEQU": 15,
+        "FEUR": 13,
+        "FILF": 11,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "delivery",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "held_120",
+      "on_time": 508,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 46,
+        "MELS": 30,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "held_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "body_120",
+      "on_time": 501,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 44,
+        "MELS": 25,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait30",
+      "product": "body_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "instant",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "direct",
+      "on_time": 53,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 1,
+        "DEQU": 3,
+        "FEUR": 0,
+        "FILF": 1,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "delivery",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "held_120",
+      "on_time": 508,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 46,
+        "MELS": 30,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "held_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "body_120",
+      "on_time": 501,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 44,
+        "MELS": 25,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait60",
+      "product": "body_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "instant",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "direct",
+      "on_time": 19,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 19
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "delivery",
+      "on_time": 450,
+      "sites_44": 9,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 45,
+        "HOLA": 21,
+        "MELS": 0,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "held_120",
+      "on_time": 508,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 46,
+        "MELS": 30,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "held_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "body_120",
+      "on_time": 501,
+      "sites_44": 10,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 44,
+        "MELS": 25,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "wait120",
+      "product": "body_900",
+      "on_time": 528,
+      "sites_44": 11,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 48,
+        "HOLA": 48,
+        "MELS": 48,
+        "MICH": 48
+      }
+    },
+    {
+      "wait": "program",
+      "product": "instant",
+      "on_time": 384,
+      "sites_44": 8,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "direct",
+      "on_time": 216,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 32,
+        "ARDN": 30,
+        "BRM2": 26,
+        "CHE2": 28,
+        "CRAU": 32,
+        "DEQU": 34,
+        "FEUR": 34,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "delivery",
+      "on_time": 384,
+      "sites_44": 8,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "held_120",
+      "on_time": 366,
+      "sites_44": 7,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 30,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "held_900",
+      "on_time": 384,
+      "sites_44": 8,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "body_120",
+      "on_time": 361,
+      "sites_44": 7,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 25,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "program",
+      "product": "body_900",
+      "on_time": 384,
+      "sites_44": 8,
+      "by_site": {
+        "ALU2": 48,
+        "ARDN": 48,
+        "BRM2": 48,
+        "CHE2": 48,
+        "CRAU": 48,
+        "DEQU": 48,
+        "FEUR": 48,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "instant",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "direct",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "delivery",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "held_120",
+      "on_time": 30,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 30,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "held_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "body_120",
+      "on_time": 25,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 25,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "conversion",
+      "product": "body_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "instant",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "direct",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "delivery",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "held_120",
+      "on_time": 30,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 30,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "held_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "body_120",
+      "on_time": 25,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 25,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip",
+      "product": "body_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "instant",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "direct",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "delivery",
+      "on_time": 0,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 0,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "held_120",
+      "on_time": 30,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 30,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "held_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "body_120",
+      "on_time": 25,
+      "sites_44": 0,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 25,
+        "MICH": 0
+      }
+    },
+    {
+      "wait": "gzip_minus60",
+      "product": "body_900",
+      "on_time": 48,
+      "sites_44": 1,
+      "by_site": {
+        "ALU2": 0,
+        "ARDN": 0,
+        "BRM2": 0,
+        "CHE2": 0,
+        "CRAU": 0,
+        "DEQU": 0,
+        "FEUR": 0,
+        "FILF": 0,
+        "HOLA": 0,
+        "MELS": 48,
+        "MICH": 0
+      }
+    }
+  ]
+}
