@@ -2,3 +2,9 @@
 *.json -text whitespace=cr-at-eol
 *.png -text
 studies/preflate/** -text whitespace=cr-at-eol
+RinexPress.html -text
+*.gz -text
+*.rxp -text
+*.crx -text
+docs/wasi-notices.txt -text -whitespace
+studies/preflate/*.log -text -whitespace

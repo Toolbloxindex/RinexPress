@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 382" width="1100" height="382" role="img" aria-labelledby="title description">
+<title id="title">Elapsed time to deliver and verify 16 French observation files</title>
+<desc id="description">At 1 megabit per second the pipelined archive takes 39.77 seconds and direct transfer takes 85.57. At 5 the archive takes 13.29 and direct takes 17.15. At 20 direct wins, 4.33 seconds to 13.20. Each pair uses a separate scale.</desc>
+<rect width="1100" height="382" rx="20" fill="#0c282d"/>
+<g font-family="DejaVu Sans, Arial, sans-serif" fill="#f3f7ef">
+<g transform="translate(36 32)" fill="none" stroke="#baf58e" stroke-width="4" stroke-linecap="round"><path d="M0 10h6M13 4v12M21 0v20M29 5v10M36 8h6"/></g>
+<text x="91" y="49" font-weight="700" font-size="21">RinexPress</text>
+<text x="1065" y="47" text-anchor="end" font-size="15" fill="#aed1c9" letter-spacing="1.5">16 FILES   /   FRANCE   /   PACED TCP</text>
+<path d="M35 74H1065" stroke="#426065"/>
+<g transform="translate(36 0)">
+<text y="135" font-size="38" font-weight="700">1 <tspan font-weight="400" font-size="22" fill="#bad3cd">Mb/s</tspan></text>
+<text y="178" font-size="17">Direct</text><text x="298" y="178" text-anchor="end" font-size="17" font-weight="600">85.57 s</text>
+<rect y="189" width="298" height="13" rx="4" fill="#234549"/><rect y="189" width="298.000" height="13" rx="4" fill="#a8c3c4"/>
+<text y="239" font-size="17">RinexPress</text><text x="298" y="239" text-anchor="end" font-size="17" font-weight="600">39.77 s</text>
+<rect y="250" width="298" height="13" rx="4" fill="#234549"/><rect y="250" width="138.478" height="13" rx="4" fill="#baf58e"/>
+<text y="304" font-size="21" font-weight="600" fill="#baf58e">53.5% less time</text></g>
+<g transform="translate(390 0)">
+<text y="135" font-size="38" font-weight="700">5 <tspan font-weight="400" font-size="22" fill="#bad3cd">Mb/s</tspan></text>
+<text y="178" font-size="17">Direct</text><text x="298" y="178" text-anchor="end" font-size="17" font-weight="600">17.15 s</text>
+<rect y="189" width="298" height="13" rx="4" fill="#234549"/><rect y="189" width="298.000" height="13" rx="4" fill="#a8c3c4"/>
+<text y="239" font-size="17">RinexPress</text><text x="298" y="239" text-anchor="end" font-size="17" font-weight="600">13.29 s</text>
+<rect y="250" width="298" height="13" rx="4" fill="#234549"/><rect y="250" width="230.877" height="13" rx="4" fill="#baf58e"/>
+<text y="304" font-size="21" font-weight="600" fill="#baf58e">22.5% less time</text></g>
+<g transform="translate(744 0)">
+<text y="135" font-size="38" font-weight="700">20 <tspan font-weight="400" font-size="22" fill="#bad3cd">Mb/s</tspan></text>
+<text y="178" font-size="17">Direct</text><text x="298" y="178" text-anchor="end" font-size="17" font-weight="600">4.33 s</text>
+<rect y="189" width="298" height="13" rx="4" fill="#234549"/><rect y="189" width="97.663" height="13" rx="4" fill="#a8c3c4"/>
+<text y="239" font-size="17">RinexPress</text><text x="298" y="239" text-anchor="end" font-size="17" font-weight="600">13.20 s</text>
+<rect y="250" width="298" height="13" rx="4" fill="#234549"/><rect y="250" width="298.000" height="13" rx="4" fill="#baf58e"/>
+<text y="304" font-size="21" font-weight="600" fill="#ffae7e">3.05× as long</text></g>
+<path d="M35 328H1065" stroke="#426065"/>
+<text x="36" y="360" fill="#bad3cd" font-size="15">Seconds to verify the batch on loopback with software installed. Each pair has its own scale.</text>
+</g></svg>

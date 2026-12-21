@@ -30,6 +30,7 @@
       const remark=q.acquired===false?q.issue:choice==="stored"?"Literal":choice==="gzip-128k"?"128 KiB":choice==="gzip-classic-32k"?"Classic":choice;
       const field=make("td",null);
       field.append(make("b",q.station.slice(0,4)),make("small",["delivery","legacy"].includes(active.opts.method)?remark:q.station));
+      if(clock!=="close"&&Number.isFinite(r.wait))field.append(make("small",r.wait+" s wait"));
       row.append(field);
       const cells=[dayName(q.date)+" · "+label, q.source==null?"—":(q.source/1000).toFixed(1)+" kB",sec(r.direct),sec(r.via),["absent","missing"].includes(r.status)?"—":short(r.viaRate),status[r.status]];
       for (const [j,v] of cells.entries()) {
@@ -42,6 +43,34 @@
     put("Page", records.length?(start+1)+"–"+end+" of "+records.length+" files · direct-only arrivals shown first":"No files match this filter.");
     el("Prev").disabled=page===0;
     el("Next").disabled=end>=records.length;
+  }
+  const clockList=[
+    ["close","At close","Both routes assume the finished file exists at the boundary. This is the most optimistic scenario."],
+    ["program","Program time","Includes 144 nonstandard UTC labels interpreted after the study. A recording date can precede final packaging."],
+    ["compact","CRX conversion","Uses the beginning of each conversion minute and assumes UTC. Those labels have no time zone."],
+    ["gzip","Gzip time","The stored modification times are 183 to 13,012 seconds after close. A timestamp can be copied or changed."]
+  ];
+  let clock="close";
+  const clockButtons=clockList.map(([key,title])=>{
+    const button=make("button",null,"clock-option");
+    button.type="button";
+    button.append(make("span",title),make("strong",""),make("small",""));
+    button.onclick=()=>{clock=key;refresh();};
+    el("Options").append(button);
+    return button;
+  });
+  function clocks(settings){
+    el("Clocks").hidden=settings.group!=="fresh";
+    if(settings.group!=="fresh")return;
+    clockList.forEach(([key,title,help],i)=>{
+      const s=key===clock?active:D.forecast(study,{...settings,clock:key});
+      const b=clockButtons[i];
+      b.setAttribute("aria-pressed",String(key===clock));
+      b.setAttribute("aria-label",title+". "+s.via+" of "+s.n+" selected on time. "+s.direct+" direct.");
+      b.children[1].textContent=s.via+" / "+s.n;
+      b.children[2].textContent=s.direct+" direct";
+      if(key===clock)put("ClockHelp",help+" These markers cannot establish when a file first appeared online.");
+    });
   }
   const dayButtons=[];
   const labels={
@@ -62,6 +91,7 @@
       if(opt.value==="delivery")opt.textContent=old?"Exact gzip · Earlier writer":"Exact gzip · New writer";
     }
     if(!methods.includes(el("Product").value)) el("Product").value="delivery";
+    clock="close";
     el("Filter").value="all";
     for(const opt of el("Filter").options){
       opt.hidden=opt.disabled=(opt.value==="absent"&&group!=="repeat")||(opt.value==="missing"&&!old);
@@ -95,9 +125,10 @@
     const rxp=group==="historical" && ["delivery","text"].includes(method);
     el("Cold").disabled=!rxp;
     if (!rxp) el("Cold").checked=false;
-    const settings={group,method,kbps:Number(el("Rate").value),sender:Number(el("Sender").value),outage:Number(el("Outage").value),
+    const settings={group,method,clock,kbps:Number(el("Rate").value),sender:Number(el("Sender").value),outage:Number(el("Outage").value),
       wall:el("Timer").value==="wall",cold:el("Cold").checked,day:el("Day").value};
     active=D.forecast(study,settings);
+    clocks(settings);
     page=0;
     const a=active, share=v=>a.n?(v*100/a.n).toFixed(1)+"%":"—";
     put("RateLabel",a.opts.kbps+" kb/s");
@@ -112,7 +143,7 @@
     const call=(margin<0?(-margin)+" short of":margin===0?"Exactly at":margin+" above")+" the 95% target";
     put("Callout",call+" · "+a.saved+" rescued · "+a.lost+" lost"+(a.missing?" · "+a.missing+" excluded":"")+(a.absent?" · "+a.absent+" unavailable":""));
     el("Callout").classList.toggle("dl-under",margin<0);
-    put("Extra",method==="legacy"?"Matched v0.5 build. The original compressed file must be recoverable.":method==="delivery"&&group!=="historical"?"Recipient must have the new 128 KiB writer. Both ends are ready at the start.":method==="delivery"?(settings.cold?"Full receiver and setup for every file. An installed runtime is still required.":"Receiver ready. Each transfer must restore the original gzip exactly."):method==="srnx_zstd19"?"Requires agreement to accept equivalent observations. Text may differ.":"Requires agreement to accept CRX observation text without the original gzip.");
+    put("Extra",method==="legacy"?"Matched v0.5 build. The original compressed file must be recoverable.":method==="delivery"&&group!=="historical"?"Recipient must have the new 128 KiB writer. The receiver is already installed.":method==="delivery"?(settings.cold?"Full receiver and setup for every file. An installed runtime is still required.":"Receiver ready. Each transfer must restore the original gzip exactly."):method==="srnx_zstd19"?"Requires agreement to accept equivalent observations. Text may differ.":"Requires agreement to accept CRX observation text without the original gzip.");
     el("AbsentKey").hidden=!a.days.some(d=>d.absent>0);
     el("MissingKey").hidden=!a.days.some(d=>d.missing>0);
     for(const [j,d] of a.days.entries()) {
@@ -149,13 +180,14 @@
   };
   el("Export").onclick=()=>{
     const report={study:"IGN 1 Hz · "+labels[active.opts.group],assumptions:active.opts,
+      marker_assumption:"Wait for the selected timestamp relative to close, with 2 seconds of clock tolerance and zero minimum wait. Does not measure first availability. The program clock includes 144 alternate UTC labels, interpreted post hoc.",
       time_limit_seconds:study.model.deadline_s,reserve_seconds:study.model.reserve_s,rxp_frame_bytes:study.model.framing_bytes,
       software_bytes:active.opts.cold?study.model.software_bytes:0,software_setup_seconds:active.opts.cold?study.model.setup_cpu_s:0,method:D.methods[active.opts.method],
       stage_order:"bytes, CPU encode/verify/decode in seconds, elapsed encode/verify/decode in seconds. Later panels also include separate CPU and wall gunzip for the text sender.",
       included:active.n,unavailable:active.absent,unpaired:active.missing,on_time:active.via,direct:active.direct,required_kbps_95:active.viaRate,
       records:active.selection};
     const url=URL.createObjectURL(new Blob([JSON.stringify(report,null,2)],{type:"application/json"}));
-    const a=make("a",null);a.href=url;a.download="RinexPress-"+active.opts.group+"-"+active.opts.method+"-"+active.opts.day+".json";a.click();
+    const a=make("a",null);a.href=url;a.download="RinexPress-"+active.opts.group+"-"+active.opts.method+"-"+active.opts.clock+"-"+active.opts.day+".json";a.click();
     setTimeout(()=>URL.revokeObjectURL(url),1200);
   };
   function add(name,rate,a,b) {

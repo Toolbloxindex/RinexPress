@@ -186,9 +186,20 @@
    <div class="heading ev-heading">
     <div><p class="kicker">French 1 Hz network &nbsp;/&nbsp; Separate field trials</p>
     <h1>Five minutes to deliver</h1>
-    <p class="lede">Change the link speed and processing costs to see which station files arrive in time.</p></div>
+    <p class="lede">See when a smaller file can help and when late packaging leaves too little time.</p></div>
     <button class="link" id="dlExport"><svg class="icon"><use href="#ico-download"/></svg>Save scenario</button>
    </div>
+   <section class="clock-lab" id="dlClocks" aria-labelledby="dlClockTitle">
+     <div class="clock-note">
+       <p class="kicker">Readiness test</p>
+       <h2 id="dlClockTitle">When can the sender start?</h2>
+       <p>Each choice starts the same five-minute clock at the last observation. Choose a file timestamp to include a possible wait.</p>
+     </div>
+     <div>
+       <div class="clock-options" id="dlOptions" role="group" aria-label="Availability assumption"></div>
+       <p class="clock-help" id="dlClockHelp"></p>
+     </div>
+   </section>
    <section class="dl-board" aria-label="Modeled transfer">
     <form class="dl-control" id="dlForm">
      <div class="row"><p class="kicker">Model settings</p><button class="link" id="dlReset" type="button">Reset</button></div>
@@ -248,15 +259,16 @@
      <p>New and returning sites were tested over 18–19 December 2026. The 128 KiB writer requires an upgraded receiver. The earlier study assigned eight stations to each of eight dates. Each station provided eight quarter-hour files from two hours twelve hours apart. The clock starts at the last observation. Both routes pay for its age at the file boundary, a 15-second reserve, any extra wait and serialized transfer time. Direct sends the original gzip with no processing charge.</p>
      <p>The selected route adds the sender factor times encoding and verification, then receiver decoding. RinexPress adds 1,024 bytes of framing. The full receiver option charges the historical 3,362,463-byte Linux package and its measured setup per file. Existing runtime required. No competing traffic, backlog or retries are modeled.</p>
      <p>The earlier service test used exact gzip at 16.5 kb/s, 5 × sender CPU and a ready receiver. The 95% target required 487 files. The archive reached 469. All 43 late results used the literal fallback. The last date had 64 such files after a writer change. Modeled gains were sensitive to date selection.</p>
-     <p>The model starts at the source. It gives no guarantee that a public archive posts a file in time. The later study includes gunzip time for the CRX sender and requires preinstalled software. One missing file at a returning site counts against both routes.</p>
+     <p>The clock comparison is available for the 528 new-site files. It adds any delay after the file boundary, less two seconds of clock tolerance with a floor at zero, to both routes. The reader accepts 144 alternate UTC spellings for illustration. The strict program-clock test had insufficient coverage. First public availability remains unknown. The later study includes gunzip time for the CRX sender and requires preinstalled software. One missing file at a returning site counts against both routes.</p>
      <p>These are separate mode 129 builds. CRX keeps the observation text. SRNX preserves equivalent observations and can change text. Eight unpaired SRNX cases are excluded from both columns of that comparison. Rates are in decimal kilobits per second. Saved scenarios include per-file times and source hashes.</p>
     </div>
    </details>
    <section class="dl-sheet">
     <p class="kicker">Measured separately &nbsp;/&nbsp; Paced local TCP</p><h2>What happened on a real transfer?</h2>
-    <p class="dl-small">The same 16 separate files moved between two processes on one computer. These wall times do not change with the model settings. Runs used trusted local software and verified the original bytes.</p>
+    <p class="dl-small">The same 16 files, separate from the model above, moved between two processes on one computer. These wall times do not change with the model settings. Runs used trusted local software and verified the original bytes.</p>
     <div class="dl-tablewrap"><table><thead><tr><th>Receiver and condition</th><th>Rate</th><th>Direct</th><th>Packet</th><th>Faster route</th></tr></thead><tbody id="dlTrials"></tbody></table></div>
     <div class="dl-notes">
+     <p>This edition is <strong data-size="true">SIZE_IN_BYTES</strong> bytes. The older transfers below used their own receiver builds. Charge this file as well if a recipient needs a copy of the current application.</p>
      <p>A ready receiver uses a preverified packet. First use includes sender work, setup and software traffic. The measured trials used preinstalled runtimes. The transferred byte stream was checked against a trusted copy. It was never executed.</p>
      <p>In a second trial, building the needed receiver on demand took about a second on the sending side. Both sides already had trusted software. At 1 Mb/s the full comparison charged sender preparation, software transmission, local reconstruction and recovery. The result holds for this packet of one writer type.</p>
      <p>For this packet one prebuilt 67,801-byte Linux receiver was enough. Preparing all 32 combinations took 19.27 seconds and 54.06 MB. Charging the full build to this one shipment cut the advantage to 9.79–9.94%, below the 10% target. Loopback cannot reproduce real network jitter.</p>
@@ -297,7 +309,7 @@
    <details class="proof"><summary><span>Third-party notices</span><svg class="icon"><use href="#ico-down"/></svg></summary><pre class="license">@@NOTICES@@</pre></details>
  </div>
 </main>
-<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline research build &nbsp; / &nbsp; v0.6</span></footer>
+<footer class="wrap"><span>RinexPress &nbsp; / &nbsp; RXP1</span><span>Offline edition &nbsp; / &nbsp; v0.6</span></footer>
 <script id="workerSource" type="application/x-rxp-worker">@@WORKER@@</script>
 <script id="demoData" type="application/x-rxp-data">@@EXAMPLE@@</script>
 <script id="dictionaryData" type="application/x-rxp-data">@@DICTIONARY@@</script>

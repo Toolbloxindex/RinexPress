@@ -1,10 +1,22 @@
 # Make a verified second copy
 
-Use the extracted ZIP and Node.js 22 or later. No installation of codec libraries is required. This is a private research tool for trusted Compact RINEX 3 files. Keep the originals and the decoder. Never rely on this copy for primary custody.
+Open the repository folder in a terminal and use Node.js 22 or later. You can also use the extracted ZIP. No package install is required. Use only trusted Compact RINEX 3 inputs. Keep the originals and the decoder. Never rely on this copy for primary custody.
 
 **Optional 128 KiB writer.** Leave this off for a v0.5 recipient or if capability is unknown. With a trusted v0.6 recipient, add `--gzip128` after the destination in the prepare command. Check and restore automatically identify recipe 8. The packing command still requires byte equality and keeps smaller outputs only. Older receivers cannot decode these new objects. This switch applies to this invocation alone.
 
-Put the selected station downloads into a flat directory named `originals`. Run from the extracted package root. The two output directories must be new.
+### First round trip
+
+Use the two artificial station files included here. The first command prepares an indexed package and prints its size and digest. The second compares every recovered file directly with its original. The third writes a separate copy.
+
+```sh
+node tools/copy.cjs prepare examples/observations demo-packet --gzip128
+node tools/copy.cjs check demo-packet examples/observations
+node tools/copy.cjs restore demo-packet demo-restored
+```
+
+### Use your own trusted data
+
+Put selected station downloads into a flat directory named `originals`. Run from the repository root. Check that the output directories do not exist yet.
 
 ```sh
 node tools/copy.cjs prepare originals packet

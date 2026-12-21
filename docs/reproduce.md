@@ -4,7 +4,7 @@ The newer French test is described in the [quarter-hour reproduction guide](../s
 
 ## Check the numbers without a network
 
-From an extracted copy of the package, run either command in this directory.
+From the root of a source checkout or an extracted copy of the package, run either command.
 
 ```sh
 python tools/verify_evidence.py
@@ -15,13 +15,15 @@ The first command requires only Python 3.11 or later. It checks every listed pac
 
 The second command additionally uses Node.js to audit the receipts independently, exercise the data filters and, when present, run the embedded WebAssembly worker on the synthetic fixture. Run it on a trusted package only. The worker must pack and restore the whole download, extract the inner text, and reject a deliberately changed archive. JavaScript and native builds share codec source. These checks do not redownload station data, repeat the measurements or prove independence of the algorithm.
 
-The file `REVISION` identifies the source commit. `MANIFEST.sha256` detects accidental changes. Preserve an independent copy of the ZIP digest if provenance matters. The private Git history is supplied as `History.bundle`. To inspect it locally, use `git clone --branch main History.bundle source`. No account is needed.
+The separately assembled offline package includes `REVISION` for the source commit, `MANIFEST.sha256` for accidental changes and `History.bundle` for pinned builds. Run `git clone --branch main History.bundle source` inside that package. GitHub's automatic source ZIP has the current application and examples. Use a full clone of the [repository](https://github.com/Toolbloxindex/RinexPress) for its commit history.
+
+The extended checks replay the Australian, Brazilian, compression, rollover, file-clock, queueing and paced collection analyses from their saved measurements. The two early-transmission checks use the independent JavaScript implementation with `--node`. They otherwise depend on a quarter-specific archive implementation. They test when early byte delivery *could* finish. They do not measure producer access to those bytes. See [the source clock assessment](../studies/stamps/README.md) before interpreting any five-minute count.
 
 ### High-rate, fallback and order experiments
 
 The portable checks also cover [Preflate and missing helpers](../studies/preflate/README.md), [eight new mixed-order sites](../studies/tracks/README.md), [512 original downloads](../studies/relay/REPRODUCE.md), [deadline arithmetic](../studies/window/README.md), [native loopback](../studies/native-link/) and the [receiver package experiment](../studies/receiver/README.md). Measurements live alongside the application for offline checks. The release defaults and browser codec were unchanged by these studies. The measured Linux binaries use a different experimental interface revision.
 
-The Git bundle contains two additional historical branches. In a clone of the bundle, use these commands to obtain the exact experimental trees. The following directories must not already exist. Use the study's pre-measurement revision in a fresh directory before recreating costly physical runs.
+The Git bundle contains additional historical branches pinned in [the packaging script](../tools/package.py). In a clone of the bundle, use these commands to obtain the exact experimental trees. The following directories must not already exist. Use the study's pre-measurement revision in a fresh directory before recreating costly physical runs.
 
 ~~~sh
 git worktree add --detach ../high-rate adae696
@@ -101,4 +103,4 @@ python3 "tools/$report.py" --out build/replay
 
 A changed file must fail its manifest check. Keep completed receipts in the same environment. To resume, rerun the download, scoring and report lines in the same checkout. Do not copy previous timing results into the new output. Compare `build/replay` to the original `studies/<trial>` in the package, including every exclusion. The main release also contains the cross-platform runners for the selected records. For the European exchange use `tools/exchange.py` and `tools/exchange.cjs` from commit `a541d0d` with the 0.4 codec. The original Western study branch did not contain those two runners.
 
-The browser rebuild is described in [offline-demo.md](offline-demo.md). To package a verified local build from main with Git and Node available, run `python tools/package.py build/RinexPress.zip`. The ZIP only contains committed source and results, two synthetic test fixtures, the self-contained HTML and the main-branch history. Raw public observations, caches and credentials stay outside the package.
+The browser rebuild is described in [offline-demo.md](offline-demo.md). To package a verified local build from main with Git and Node available, run `python tools/package.py build/RinexPress.zip`. The ZIP only contains committed source and results, synthetic fixtures, the self-contained HTML and the pinned Git history. Raw public observations, caches and credentials stay outside the package.

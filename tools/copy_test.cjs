@@ -6,7 +6,9 @@ const zlib = require("node:zlib");
 const assert = require("node:assert/strict");
 const {execute,app,embedded,indexOf,hash} = require("./copy.cjs");
 const base = path.resolve(__dirname, "../build");
-const fixture = name => fs.readFileSync(path.join(base,"web",name));
+const fixture = name => fs.readFileSync(name==="dictionary.gz"
+  ? path.resolve(__dirname,"../examples/observations/long.crx.gz")
+  : path.resolve(__dirname,"../tests/expected",name));
 
 async function test(root) {
   function local(folder) {

@@ -1,0 +1,9 @@
+{
+  "http": 200,
+  "observed_bytes": 131758,
+  "charged_bytes": 131758,
+  "retryable": false,
+  "problem": null,
+  "url": "https://www.ibge.gov.br/np_download/novoportal/geociencias/rbmc/Passo_a_passo_RINEX_1s.pdf",
+  "sha256": "cc2b943b1a7fb8fe127e6b4da7b908c28ce57a352cd169af22a465f7f854b39a"
+}

@@ -92,3 +92,20 @@
  .dl-day{font-size:10px}
 }
 @media print{.dl-blocks i{print-color-adjust:exact;-webkit-print-color-adjust:exact}.dl-control,.dl-pagination{display:none}.dl-board{display:block}}
+/* Counterfactual availability is separate from network throughput. */
+.clock-lab{display:grid;grid-template-columns:30% 1fr;gap:26px;align-items:center;margin-bottom:20px;padding:24px 26px;background:#fff;border:1px solid var(--line);border-radius:18px}
+.clock-note h2{margin:6px 0 9px;font-size:20px}
+.clock-note p:last-child,.clock-help{font-size:13px;color:var(--muted);line-height:1.55}
+.clock-help{margin-top:10px;max-width:83ch}
+.clock-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+.clock-option{display:grid;gap:3px;justify-content:stretch;align-content:start;text-align:left;background:var(--paper);border:1px solid var(--line);padding:11px 12px;border-radius:10px;line-height:1.4}
+.clock-option span{font-size:12px;font-weight:600}
+.clock-option strong{font-size:clamp(16px,1.6vw,22px);font-variant-numeric:tabular-nums;letter-spacing:-.03em}
+.clock-option small{font-size:12px;color:var(--muted);font-weight:400}
+.clock-option:hover{background:#e2ebdf;border-color:#94b1a3}
+.clock-option[aria-pressed=true]{background:var(--deep);color:#fff;border-color:var(--deep)}
+.clock-option[aria-pressed=true] strong{color:var(--leaf)}
+.clock-option[aria-pressed=true] small{color:#d7e4dc}
+@media(max-width:980px){.clock-lab{grid-template-columns:1fr;gap:14px}.clock-option strong{font-size:19px}}
+@media(max-width:640px){.clock-lab{padding:18px}.clock-options{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(forced-colors:active){.clock-option[aria-pressed=true]{outline:2px solid Highlight;outline-offset:-3px}}

@@ -1,0 +1,243 @@
+{
+  "protocol": "dbbbc8c7848fbd1f28dbd7280cab9e8191c8bc221c4b9523c5a7c341f7730ea5",
+  "prior": {
+    "inventory": "4bc4c34f2b577d1f94b24329c571c037abbe896a0cbb9340fa3d626833c22c9a",
+    "excluded": "78c53451ac2c92acd16391369bafe2accf445353b2a3c71aca96bfbc2897e4c9",
+    "selection": "d8bcec6c913c8c0aa4391aed8db3d5f75ee8350fbd2cbe25c75beed699a339b5",
+    "inputs": "fd3e20fcdd0773e27e583d8330f2337f1b3f1a1439c1d3725d5b383c1b01adc3"
+  },
+  "control": {
+    "id": 224,
+    "station": "HOTH00AUS",
+    "slot": "2200",
+    "published_bytes": 1070364,
+    "source_sha256": "417f39c7bfab61e96dbdabf8de30f07f65eb660c212f431cf643b498aee6ba22",
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/HOTH00AUS_S_20263472200_15M_01S_MO.crx.gz"
+  },
+  "assignments": [
+    {
+      "id": 0,
+      "station": "GABO",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/GABO00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 1,
+      "station": "SKIP",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/SKIP00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 2,
+      "station": "DFRD",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/DFRD00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 3,
+      "station": "RUTH",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/RUTH00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 4,
+      "station": "MEDO",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MEDO00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 5,
+      "station": "HUGH",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/HUGH00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 6,
+      "station": "STHG",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/STHG00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 7,
+      "station": "MURR",
+      "slot": "0100",
+      "close_utc": 1797815700,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MURR00AUS_S_20263550100_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 8,
+      "station": "GABO",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/GABO00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 9,
+      "station": "SKIP",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/SKIP00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 10,
+      "station": "DFRD",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/DFRD00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 11,
+      "station": "RUTH",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/RUTH00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 12,
+      "station": "MEDO",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MEDO00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 13,
+      "station": "HUGH",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/HUGH00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 14,
+      "station": "STHG",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/STHG00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 15,
+      "station": "MURR",
+      "slot": "0115",
+      "close_utc": 1797816600,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MURR00AUS_S_20263550115_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 16,
+      "station": "GABO",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/GABO00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 17,
+      "station": "SKIP",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/SKIP00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 18,
+      "station": "DFRD",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/DFRD00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 19,
+      "station": "RUTH",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/RUTH00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 20,
+      "station": "MEDO",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MEDO00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 21,
+      "station": "HUGH",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/HUGH00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 22,
+      "station": "STHG",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/STHG00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 23,
+      "station": "MURR",
+      "slot": "0130",
+      "close_utc": 1797817500,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MURR00AUS_S_20263550130_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 24,
+      "station": "GABO",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/GABO00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 25,
+      "station": "SKIP",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/SKIP00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 26,
+      "station": "DFRD",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/DFRD00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 27,
+      "station": "RUTH",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/RUTH00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 28,
+      "station": "MEDO",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MEDO00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 29,
+      "station": "HUGH",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/HUGH00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 30,
+      "station": "STHG",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/STHG00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    },
+    {
+      "id": 31,
+      "station": "MURR",
+      "slot": "0145",
+      "close_utc": 1797818400,
+      "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/355/01/MURR00AUS_S_20263550145_15M_01S_MO.crx.gz"
+    }
+  ]
+}

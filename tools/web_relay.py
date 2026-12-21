@@ -17,6 +17,56 @@ def check(ok, label):
         raise ValueError(label)
 
 
+def add_readiness(fresh):
+    """Match by original digest, then check every file identifier independently."""
+    from datetime import datetime, timezone
+
+    clocks = {}
+    for line in (BASE / "stamps/labels.jsonl").read_bytes().splitlines():
+        p = json.loads(line)
+        if p["cohort"] != "quarter-fresh":
+            continue
+        key = p["gzip_sha256"]
+        check(key not in clocks, "duplicate package marker")
+        clocks[key] = p
+    check(len(clocks) == len(fresh) == 528, "clock sample")
+    extra = 0
+    for row in fresh:
+        p = clocks.pop(row["sha"])
+        check(
+            p["id"] == row["id"]
+            and p["site"] == row["station"][:4]
+            and p["date"] == row["date"]
+            and p["slot"] == row["slot"]
+            and p["published_bytes"] == row["source"],
+            "clock panel identity",
+        )
+
+        def utc(text, fmt):
+            return int(
+                datetime.strptime(text, fmt).replace(tzinfo=timezone.utc).timestamp()
+            )
+
+        close = utc(row["date"] + row["slot"], "%Y%j%H%M") + 900
+        raw = p["rnx"]
+        alternate = raw["state"] == "unparsed"
+        if alternate:
+            t = utc(raw["label"], "%Y%m%d %H:%M:%SUTC")
+            extra += 1
+        else:
+            check(raw["state"] == "utc", "unknown program label")
+            t = raw["nominal"]
+        check(p["crx"]["state"] == "unzoned", "unexpected conversion clock")
+        row["lag"] = {
+            "program": t - close,
+            "compact": p["crx"]["nominal"] - close,
+            "gzip": p["gzip_mtime"] - close,
+            "alternate": alternate,
+        }
+        check(3 <= row["lag"]["gzip"] - row["lag"]["compact"] <= 53, "minute")
+    check(extra == 144 and not clocks, "alternate spelling count")
+
+
 def add_quarters():
     """Never pool the fresh and previously seen station groups."""
     src = {r["id"]: r for r in load("quarter", "inputs")}
@@ -82,6 +132,7 @@ def add_quarters():
         == (15, 300, 1024),
         "assumptions",
     )
+    add_readiness(panels["fresh"])
     return panels
 
 

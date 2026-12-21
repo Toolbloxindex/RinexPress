@@ -1,0 +1,310 @@
+{
+  "decision": "PROMISING",
+  "primary_kbps": 2000,
+  "independent_units": 0,
+  "primary": {
+    "decision": "PROMISING",
+    "checks": {
+      "nominal": true,
+      "direct": true,
+      "saving": true,
+      "stress": true
+    },
+    "direct": 0,
+    "proposed": 32,
+    "stressed_hours": 8,
+    "raw_bytes": 10358068642,
+    "wire_bytes": 4956287615,
+    "saving": 0.5215046562924679
+  },
+  "by_date": {
+    "2026040": {
+      "direct_bytes": 1236189051,
+      "sites": 304,
+      "partial_or_repeated_codes": 3,
+      "stressed_s": 3224.326299306,
+      "spare_stressed_s": 375.673700694,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026054": {
+      "direct_bytes": 1384031014,
+      "sites": 301,
+      "partial_or_repeated_codes": 1,
+      "stressed_s": 3491.919299218,
+      "spare_stressed_s": 108.080700782,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026124": {
+      "direct_bytes": 1251629147,
+      "sites": 308,
+      "partial_or_repeated_codes": 1,
+      "stressed_s": 3165.322409202,
+      "spare_stressed_s": 434.677590798,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026145": {
+      "direct_bytes": 1228958682,
+      "sites": 305,
+      "partial_or_repeated_codes": 2,
+      "stressed_s": 3051.874776791,
+      "spare_stressed_s": 548.125223209,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026181": {
+      "direct_bytes": 1278569091,
+      "sites": 306,
+      "partial_or_repeated_codes": 3,
+      "stressed_s": 3007.209119279,
+      "spare_stressed_s": 592.790880721,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026252": {
+      "direct_bytes": 1248586792,
+      "sites": 308,
+      "partial_or_repeated_codes": 0,
+      "stressed_s": 2514.513602997,
+      "spare_stressed_s": 1085.486397003,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026269": {
+      "direct_bytes": 1219835737,
+      "sites": 307,
+      "partial_or_repeated_codes": 1,
+      "stressed_s": 2880.842746416,
+      "spare_stressed_s": 719.157253584,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    },
+    "2026347": {
+      "direct_bytes": 1510269128,
+      "sites": 306,
+      "partial_or_repeated_codes": 0,
+      "stressed_s": 3573.83501035,
+      "spare_stressed_s": 26.16498965,
+      "clear": 4,
+      "multiplicity": {
+        "4": 16777216
+      }
+    }
+  },
+  "uncertainty": {
+    "denominator": "6277101735386680763835789423207666416102355444464034512896",
+    "counts": {
+      "32": "6277101735386680763835789423207666416102355444464034512896"
+    },
+    "central": [
+      32,
+      32
+    ],
+    "counts_at_least_30": "6277101735386680763835789423207666416102355444464034512896",
+    "fraction_at_least_30": 1.0
+  },
+  "draws_per_hour": 16777216,
+  "metadata_sha256": "2c3d7de4cc6efd415a377ab92e12c911902081739607835afb54995d12928812",
+  "basis_sha256": "f0738ce261ec18cb8f9a16eb84dac5a615d99a09a878c741dcf961ac900b2143",
+  "files": 9756,
+  "assigned_quarters": 32,
+  "measured_bytes": 262504896,
+  "measured_packed": 126158323,
+  "zero_length": 0,
+  "receiver_generated": 0,
+  "receiver_bytes": 0,
+  "negative_lags": 1,
+  "objects_already_late": 3262,
+  "zero_cost_ceiling": 6,
+  "quarterly": {
+    "500": {
+      "direct": {
+        "within": 0,
+        "serial_within": 0,
+        "ideal_within": 0,
+        "limiter": {
+          "wire": 32
+        }
+      },
+      "archive": {
+        "within": 0,
+        "serial_within": 0,
+        "ideal_within": 0,
+        "limiter": {
+          "wire": 32
+        }
+      }
+    },
+    "1000": {
+      "direct": {
+        "within": 0,
+        "serial_within": 0,
+        "ideal_within": 0,
+        "limiter": {
+          "wire": 32
+        }
+      },
+      "archive": {
+        "within": 0,
+        "serial_within": 0,
+        "ideal_within": 0,
+        "limiter": {
+          "wire": 32
+        }
+      }
+    },
+    "2000": {
+      "direct": {
+        "within": 0,
+        "serial_within": 0,
+        "ideal_within": 0,
+        "limiter": {
+          "wire": 32
+        }
+      },
+      "archive": {
+        "within": 32,
+        "serial_within": 3,
+        "ideal_within": 32,
+        "limiter": {
+          "wire": 32
+        }
+      }
+    },
+    "5000": {
+      "direct": {
+        "within": 32,
+        "serial_within": 32,
+        "ideal_within": 32,
+        "limiter": {
+          "wire": 32
+        }
+      },
+      "archive": {
+        "within": 32,
+        "serial_within": 32,
+        "ideal_within": 32,
+        "limiter": {
+          "sender": 32
+        }
+      }
+    },
+    "20000": {
+      "direct": {
+        "within": 32,
+        "serial_within": 32,
+        "ideal_within": 32,
+        "limiter": {
+          "wire": 32
+        }
+      },
+      "archive": {
+        "within": 32,
+        "serial_within": 32,
+        "ideal_within": 32,
+        "limiter": {
+          "sender": 32
+        }
+      }
+    }
+  },
+  "continuous": {
+    "500": {
+      "ready": {
+        "direct": 0,
+        "archive": 0
+      },
+      "nominal": {
+        "direct": 0,
+        "archive": 0
+      },
+      "modified": {
+        "direct": 0,
+        "archive": 0
+      }
+    },
+    "1000": {
+      "ready": {
+        "direct": 0,
+        "archive": 0
+      },
+      "nominal": {
+        "direct": 0,
+        "archive": 0
+      },
+      "modified": {
+        "direct": 0,
+        "archive": 0
+      }
+    },
+    "2000": {
+      "ready": {
+        "direct": 0,
+        "archive": 8
+      },
+      "nominal": {
+        "direct": 0,
+        "archive": 8
+      },
+      "modified": {
+        "direct": 0,
+        "archive": 2
+      }
+    },
+    "5000": {
+      "ready": {
+        "direct": 8,
+        "archive": 8
+      },
+      "nominal": {
+        "direct": 8,
+        "archive": 8
+      },
+      "modified": {
+        "direct": 2,
+        "archive": 2
+      }
+    },
+    "20000": {
+      "ready": {
+        "direct": 8,
+        "archive": 8
+      },
+      "nominal": {
+        "direct": 8,
+        "archive": 8
+      },
+      "modified": {
+        "direct": 2,
+        "archive": 2
+      }
+    }
+  },
+  "isolated_primary": {
+    "direct": 0,
+    "archive": 32,
+    "stress": 31,
+    "pass_unknown": 0,
+    "supported": 32,
+    "direct_nominal": 0,
+    "direct_modified": 0,
+    "archive_nominal": 32,
+    "archive_modified": 6
+  }
+}

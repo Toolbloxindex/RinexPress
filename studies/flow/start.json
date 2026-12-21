@@ -1,0 +1,44 @@
+{
+  "identity": "33919eb93915cd2d1a69fd304d5efd0fffa6737ecb59f2d894e2207fb48019ea",
+  "python": "3.14.4 (main, Aug 20 2026, 10:41:58) [GCC 15.2.0]",
+  "kernel": "6.18.58.1-microsoft-standard-WSL2",
+  "machine": "x86_64",
+  "libc": [
+    "glibc",
+    "2.43"
+  ],
+  "zlib": "1.3.1",
+  "zstd": "1.5.7",
+  "release": {
+    "src/rinexpress/__init__.py": "d1a6ef271d53fe9516804d50be9f6b36b844172e1880e979c92a74b7480373c0",
+    "src/rinexpress/archive.py": "70f950538d1fc3a6b9e26b1029506877053ab40b198fa9fae071f65b2cd452dc",
+    "src/rinexpress/__main__.py": "76f508c84aefd330c22443abd50172a8c2c805daea1cb62e0055380e9aa8eccc",
+    "src/rinexpress/codec.c": "e431f01f0907c7396f47ffc93bfe21bb5722eec9dbf2899d1ce37bef0c34288d",
+    "src/rinexpress/core.py": "8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a",
+    "src/rinexpress/_classic.so": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+    "src/rinexpress/_kp20": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+    "src/rinexpress/_native.so": "2b23243163515fccb2bb9401a1865c662186fa0367d821bdef95c4c4fde3c0de",
+    "src/rinexpress/_parallel": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+    "src/rinexpress/_regzip": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+    "src/rinexpress/_regzip27": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b"
+  },
+  "cores": [
+    0,
+    2
+  ],
+  "go_max_procs": "1",
+  "ticks_per_s": 100,
+  "tools": {
+    "flow.py": "56c65ef000d0ff1730aee99ee3be61e64f1e8e4b402db2505f2c2c4cb53fb3be",
+    "flow_plan.py": "b860c7f5384bc3ddb0896718a88c723e0acbe5c7cd4c137fba58e066525bfb6d",
+    "flow_endpoint.py": "110ad08645e73abd133845193b3346df74028c101a0e178ecf60418bcef3dd3a",
+    "flow_wire.py": "32f7f4e2e555bab09c06b63e737ff5a927262688519e365194c9459cdac815b2",
+    "flow_report.py": "2e0ec7a1a4d2436edc032fe81e16e54bbdbe6eef3a08ff378646dc67cb21a28d",
+    "flow_host.py": "b058cc16facca1025b3b8588ee4a66a0b995a61d5bc207b78c9df002f901c946",
+    "flow_audit.cjs": "ad865a107538fe2dce75ff440e423f700bedd65815afc1ad0045e36fa752bf7c",
+    "fixture.py": "9cc82f3d0490b5b13c7c878b362e4e27575a24e4c61d830f927b90707539c9af"
+  },
+  "utc_start_ns": 1797819307775349614,
+  "mono_start_ns": 1052726637484314,
+  "limit_s": 5400
+}

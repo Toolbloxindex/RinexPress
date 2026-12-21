@@ -14,6 +14,16 @@ STUDIES = ROOT / "studies"
 CORE = ("transfer", "replication", "west", "history")
 REQUIRED = {
     "quarter",
+    "stamps",
+    "rivals",
+    "orders",
+    "guard",
+    "australia",
+    "paired",
+    "visibility",
+    "flow",
+    "early",
+    "cadence",
     "gzip128",
     "demand",
     "native-link",
@@ -143,7 +153,43 @@ def run_checks(directory, node, demo):
     py("quarter_refetch")
     py("quarter_analysis", "--check")
     py("demand_trial", "check")
-    run(sys.executable, "-B", "-I", "-S", "studies/receiver6/replay.py", "--check-source")
+    for step in [
+        "paired_select",
+        "paired_analysis",
+        "profile_sources",
+        "australia_select",
+        "australia_analysis",
+        "cadence_inventory",
+        "cadence_analysis",
+        "visibility_select",
+        "visibility_analysis",
+        "visibility_history",
+        "visibility_budget",
+        "rival_select",
+        "rival_analysis",
+        "guard_analysis",
+        "stamp_analysis",
+        "stamp_context",
+        "flow_report",
+        "flow_sensitivity",
+    ]:
+        settings = ["--check"]
+        if step == "cadence_analysis":
+            settings.extend(["--australia", "studies/australia"])
+        if step == "stamp_analysis":
+            settings.append("--combined")
+        py(step, *settings)
+    py("flow_chart", "--check")
+    py("paired_refetch")
+    py("australia_refetch")
+    run(
+        sys.executable,
+        "-B",
+        "-I",
+        "-S",
+        "studies/receiver6/replay.py",
+        "--check-source",
+    )
     path = directory / "study.json"
     py("web_dataset", "--trials", *trials, "--out", path)
     data = json.loads(path.read_bytes())
@@ -161,6 +207,24 @@ def run_checks(directory, node, demo):
         run(node, "tools/web_dataset_test.cjs", path)
         run(node, "tools/relay_audit.cjs")
         run(node, "tools/quarter_audit.cjs")
+        for stem in [
+            "paired_audit",
+            "australia_selection",
+            "australia_audit",
+            "cadence_audit",
+            "visibility_audit",
+            "visibility_history_check",
+            "visibility_budget_check",
+            "rival_audit",
+            "guard_audit",
+            "stamp_audit",
+            "stamp_context_check",
+            "early_audit",
+            "early_finish_check",
+            "flow_audit",
+            "flow_sensitivity_check",
+        ]:
+            run(node, "tools/" + stem + ".cjs")
         run(node, "tools/web_relay_test.cjs", path)
         run(
             node,

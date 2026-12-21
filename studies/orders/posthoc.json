@@ -1,0 +1,52 @@
+{
+  "windows_cpu": {
+    "old": {
+      "encode": 39.140625,
+      "decode": 37.203125
+    },
+    "new": {
+      "encode": 38.5625,
+      "decode": 37.1875
+    }
+  },
+  "target_bytes": {
+    "old": {
+      "bytes": 13666543,
+      "symbols": 1251178,
+      "suffix": 12140979,
+      "layout": 273915
+    },
+    "new": {
+      "bytes": 3224117,
+      "symbols": 1067199,
+      "suffix": 2064869,
+      "layout": 91578
+    }
+  },
+  "all": {
+    "count": 144,
+    "old_delivery": 149371897,
+    "original_downloads": 322407057,
+    "minimum": 151072926,
+    "measured_text": 142434118,
+    "text_wins": 125,
+    "measured_text_gain": 0.057183032252913435,
+    "hybrid_delivery": 144210982,
+    "hybrid_delta": 5160915,
+    "hybrid_gross_gain": 0.5527052560763271,
+    "hybrid_vs_minimum": 0.04542140131713612
+  },
+  "ERGNSS": {
+    "count": 72,
+    "old_delivery": 75831414,
+    "original_downloads": 161534555,
+    "minimum": 73569423,
+    "measured_text": 70666971,
+    "text_wins": 55,
+    "measured_text_gain": 0.039451879349386765,
+    "hybrid_delivery": 70670499,
+    "hybrid_delta": 5160915,
+    "hybrid_gross_gain": 0.5625053784931651,
+    "hybrid_vs_minimum": 0.03940392464407394
+  }
+}

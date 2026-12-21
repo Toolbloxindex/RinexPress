@@ -2,7 +2,7 @@
 "use strict";
 
 const DeliveryModel = (() => {
-  const defaults = Object.freeze({kbps:16.5,sender:5,outage:0,wall:false,cold:false,method:"delivery",day:"all"});
+  const defaults = Object.freeze({kbps:16.5,sender:5,outage:0,wall:false,cold:false,method:"delivery",day:"all",clock:"close"});
   const methods = Object.freeze({
     delivery:"Exact gzip",legacy:"v0.5 exact",text:"RXP text",xz6:"XZ 6 text",zstd19:"Zstd 19 text",srnx_zstd19:"SRNX + Zstd 19"
   });
@@ -18,7 +18,10 @@ const DeliveryModel = (() => {
     const rxp = ["delivery","legacy","text"].includes(opts.method);
     const install = rxp && opts.cold;
     const extras = (rxp ? model.framing_bytes : 0) + (install ? model.software_bytes : 0);
-    const before = record.age == null ? Infinity : record.age + model.reserve_s + opts.outage;
+    const lag=opts.clock==="close"?0:record.lag?.[opts.clock];
+    if(!Number.isFinite(lag))throw Error("Unavailable clock");
+    const wait=Math.max(0,lag-2);
+    const before = record.age == null ? Infinity : record.age + model.reserve_s + opts.outage + wait;
     const inflate = opts.method==="text" && record.gunzip ? opts.sender*record.gunzip[opts.wall?1:0] : 0;
     const send = opts.sender*(m[step]+m[step+1])+inflate, restore = m[step+2];
     const fixed = before+send+restore+(install?model.setup_cpu_s:0);
@@ -28,7 +31,7 @@ const DeliveryModel = (() => {
     const directRate = before<model.deadline_s ? original/(model.deadline_s-before) : null;
     const viaRate = fixed<model.deadline_s ? proposal/(model.deadline_s-fixed) : null;
     const raw = direct<=model.deadline_s, onTime = via<=model.deadline_s;
-    return {record,direct,via,send,inflate,restore,fixed,before,directRate,viaRate,bytes:m[0]+extras,raw,onTime,
+    return {record,direct,via,wait,send,inflate,restore,fixed,before,directRate,viaRate,bytes:m[0]+extras,raw,onTime,
       status:raw ? (onTime?"both":"lost") : (onTime?"saved":"late")};
   }
   function count(rows) {
@@ -45,6 +48,7 @@ const DeliveryModel = (() => {
     if (!(Number.isFinite(opts.kbps)&&opts.kbps>0&&Number.isFinite(opts.sender)&&opts.sender>=0&&Number.isFinite(opts.outage)&&opts.outage>=0&&Object.hasOwn(methods,opts.method))) throw new Error("Invalid transfer assumptions");
     const group=opts.group??"historical";
     const expanded=group==="historical";
+    if(opts.clock!=="close" && (group!=="fresh" || !["program","compact","gzip"].includes(opts.clock)))throw Error("Unsupported readiness test");
     const available=expanded?["delivery","text","xz6","srnx_zstd19","zstd19"]:["delivery","text","legacy"];
     if(!available.includes(opts.method)||(!expanded && (opts.cold||!["fresh","repeat"].includes(group))))throw Error("Unsupported panel setting");
     const files=expanded?study.files:study.panels[group];

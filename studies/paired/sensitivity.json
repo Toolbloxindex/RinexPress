@@ -1,0 +1,115 @@
+{
+  "paired": {
+    "direct": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.08035714285714286,
+        0.4642857142857143
+      ]
+    },
+    "proposed": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.35119047619047616,
+        0.8422619047619048
+      ]
+    },
+    "difference": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.125,
+        0.5684523809523809
+      ]
+    }
+  },
+  "observations": {
+    "direct": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.10119047619047619,
+        0.49702380952380953
+      ]
+    },
+    "proposed": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.3541666666666667,
+        0.8452380952380952
+      ]
+    },
+    "difference": {
+      "draws": "11112006825558016",
+      "interval": [
+        0.1130952380952381,
+        0.5535714285714286
+      ]
+    }
+  },
+  "conditional": {
+    "complete": 206,
+    "assigned": 336,
+    "missing": 130,
+    "goal": 320,
+    "missing_even_if_every_admitted_pair_succeeds": 114,
+    "availability_ceiling": 0.6130952380952381,
+    "route": {
+      "direct": {
+        "on_time": 88,
+        "among_complete": 0.42718446601941745,
+        "required_kbps_95_complete": 23.127661971830985,
+        "seconds_95_complete": 412.12557575757575,
+        "late_due_to_navigation": [
+          117,
+          119,
+          157,
+          158,
+          200
+        ],
+        "range_if_missing_became_available": [
+          0.2619047619047619,
+          0.6488095238095238
+        ]
+      },
+      "legacy": {
+        "on_time": 201,
+        "among_complete": 0.9757281553398058,
+        "required_kbps_95_complete": 12.181714403591213,
+        "seconds_95_complete": 226.72773701818167,
+        "late_due_to_navigation": [],
+        "range_if_missing_became_available": [
+          0.5982142857142857,
+          0.9851190476190477
+        ]
+      },
+      "delivery": {
+        "on_time": 201,
+        "among_complete": 0.9757281553398058,
+        "required_kbps_95_complete": 12.185226273624886,
+        "seconds_95_complete": 226.8084265181819,
+        "late_due_to_navigation": [],
+        "range_if_missing_became_available": [
+          0.5982142857142857,
+          0.9851190476190477
+        ]
+      },
+      "text": {
+        "on_time": 203,
+        "among_complete": 0.9854368932038835,
+        "required_kbps_95_complete": 11.806125286106981,
+        "seconds_95_complete": 219.56516262727263,
+        "late_due_to_navigation": [],
+        "range_if_missing_became_available": [
+          0.6041666666666666,
+          0.9910714285714286
+        ]
+      }
+    },
+    "difference_if_missing_became_available": [
+      -0.050595238095238096,
+      0.7232142857142857
+    ],
+    "difference_among_complete": 0.5485436893203883,
+    "navigation_total_s": 1125.722181818182,
+    "navigation_95_s": 11.878787878787879
+  }
+}

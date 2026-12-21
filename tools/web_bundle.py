@@ -39,6 +39,7 @@ def notice():
         ),
     ]:
         items.append(label + "\n" + read(p).strip())
+    items.append(read(ROOT / "docs" / "wasi-notices.txt").strip())
     return "\n\n".join(items)
 
 
@@ -86,6 +87,14 @@ def render(study=None):
         if "</script" in val.lower():
             raise ValueError("Unexpected script end")
         page = page.replace(token, val)
+    # Report the actual UTF-8 transfer cost. Placeholder width stays fixed.
+    if page.count("SIZE_IN_BYTES") != 1:
+        raise ValueError("Missing or repeated length marker")
+    size = len(page.encode("utf-8"))
+    measured = format(size, ",").rjust(len("SIZE_IN_BYTES"))
+    page = page.replace("SIZE_IN_BYTES", measured)
+    if len(page.encode("utf-8")) != size:
+        raise ValueError("Failed to include length")
     if "@@" in page:
         raise ValueError("Unresolved asset")
     return page

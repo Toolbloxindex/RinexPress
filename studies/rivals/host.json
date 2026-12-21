@@ -1,0 +1,70 @@
+{
+  "python": "3.14.4",
+  "machine": "x86_64",
+  "platform": "Linux",
+  "kernel": "6.18.58.1",
+  "zstd": "1.5.7",
+  "compiler": "15.2.0",
+  "hashing": "SHA-256",
+  "cpu": "Intel(R) Core(TM) i5-10400 CPU @ 2.90GHz",
+  "max_seconds": 120,
+  "threads_per_record": 1,
+  "mode": "rivals",
+  "artifacts": {
+    "compare.py": "ee78a393cc5c8b50ced2e41172283a17637582588609a5b8cb1e7d46833444f1",
+    "core.py": "d24a2d8882ec8af058b0648a7f4d177fee4632522778ad0e6d357b97154f16e7",
+    "archive.py": "fc5c90204513f2c16b5a5a231b10809a51f50cdc55d36e5d906b9361ae1a84fd",
+    "codec.c": "31e75ab943406ebc0871f3e5ec2dfa5aaa5050bef6e13a312c7e090f1dac0ddd",
+    "_native.so": "c64e4b3a6b04aa440e240fba88a2466f6d7838368362fd8c2c25855e62dd6b4d",
+    "_regzip": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+    "rnx2srnx": "c42b7fdcb50fbde0037982333dffa851676993b42d73a2c61950ebb2f17d17b4",
+    "srnx2rnx": "b285cc685f85eefad2c36e126292cd2cc8b7f592524dc10df8e4b6f85b9482ca",
+    "rnxcmp": "985aef207974474711cefb2d2034ccf9e1e23094c4de0f8ba1ab2e49770a538f",
+    "rival_compare.py": "212adc2f71fe77594d64c544e77b12e77a13a12ce9ff3fa389f64786f2af5546",
+    "crx2rnx": "dc2c7d3507c85e55a82933e3ef96114d2cd2c8835a2568553ac253f206fcc4ca",
+    "_regzip27": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+    "_classic.so": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+    "_parallel": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+    "_kp20": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+    "normalize.py": "519d6c3142d8574f5419ed6d90497615f289f1e9b66606ef8be35decfd45c313",
+    "fetch.py": "0312d4d544bf22193120449ddba97b61f4824d199051b55ad988595119b0d110",
+    "rival_build.py": "ee45e3e0be896a23884f3bd7ab77c75514f7bce33764f263ead36a2faf0135a2",
+    "rival_bench.py": "021c367182249ae6e066eb4b46224310f577829b6aff5f7a0807c540706235ae",
+    "rival_select.py": "9c66ade3944e21678665771c04b5c942eba0426a0024345a55c2de9b773ea4f0",
+    "rival_spec.py": "387af8b3cd11afdfe6b86f1842661d1f77dc5c6fb7fb0858e8ec48c0ef92b399",
+    "compare_headers.py": "507d8f16447e282ffeafc583fa04971c402ced87dd19c2f09d5e8456d562edf5"
+  },
+  "builds": {
+    "encoder_lf_sha256": "09e91e99802e46515ec632dfbfa44a5ed195d4e04ce9408373a9fcf49f4ff686",
+    "extended_lf_sha256": "871c30bf33fe631eaba0942506f7df6dce59fa8c0f46cce2f75bdecbee4f5efa",
+    "extended_binaries": {
+      "standard": "beabe9eb432525766f3383685b29a8ef6e56b91c8b563f36461e920464071132",
+      "corrected": "515bc23ee68abac3abdab754d567a6670b594eea4cc0f575931d7bbe92c785a9"
+    },
+    "loader": {
+      "loader_lf_sha256": "10165df248d221e250e32ef670ea21395f8e1584b14b4e96d56a26d9fcfb2115",
+      "patched_loader_sha256": "ad4eb30c7ce79352cad3afba66a159e4463d075ef287585ce1a61ee867055f89",
+      "binaries": {
+        "rnx2srnx": "0d84fe6c2391aa5c66d5eb74a9c608b0ce49370be149a5efbe06f43643b42a37",
+        "srnx2rnx": "7e5439c8994e7b1fd79251e55ca380afafc563bc7af47d6decf69d8f848c5c8e",
+        "rnxcmp": "ca889114d1640dac34824f1bd5ee3232d3c035909a2efb4a3ce1fb5c0dead4b7"
+      }
+    },
+    "ppmd": {
+      "pyppmd": "1.3.3",
+      "wheel": "9c456dbfa59321e06be0f5724f9de133b35389bdc4b0098a114bf24fd2a9de28",
+      "files": {
+        "pyppmd/__init__.py": "191f1acc3481ae2d1c3daa3d59a2c1df93e544475268471d7fa057871d8292cc",
+        "pyppmd/c/c_ppmd.py": "e9f6f7d49ab3438679350ad3fa033ff038772b13d126913690c408fafda0a052",
+        "pyppmd/c/_ppmd.cpython-314-x86_64-linux-gnu.so": "39428690160f14c9190937336cf9b266e7fc7efd834a612301a59f6e8c605822",
+        "pyppmd-1.3.3.dist-info/METADATA": "5ce11f9d54706585dad2c6fe48ab80d01e88c004aae235fb366b51a451d6e041",
+        "pyppmd-1.3.3.dist-info/licenses/LICENSE": "dc626520dcd53a22f727af3ee42c770e56c97a64fe3adb063799d8ab032fe551"
+      }
+    }
+  },
+  "study": {
+    "selection": "89de3f6231c9f43e7baf4f17844bd798505b43133c88a199ce32a431cd1fd8fb",
+    "plan": "fb3841396c0f9ac2d8fc83a8c6e073c9a644ca4912f273f203d61621c9afd6d5"
+  },
+  "fingerprint": "ec6b20a17161456e9988eea2b37f3e210e2b17b4236f25a8c856a5dc24a941dc"
+}

@@ -1,4 +1,4 @@
-"""Assemble the main branch, offline application and cloneable private history."""
+"""Assemble the main branch, offline application and pinned study history."""
 
 import argparse
 import hashlib
