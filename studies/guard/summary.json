@@ -1,0 +1,2853 @@
+{
+  "bounds_checked": 251,
+  "caught": 12,
+  "classifications": {
+    "mixed": 20,
+    "ordinary": 130
+  },
+  "distinct": 150,
+  "environment_sha256": "e0d20159f18fe0a6b9316e8705171ae5b00a075e6c13dd6f5826fbb89baadca6",
+  "lost": [
+    "tracks/1",
+    "tracks/10",
+    "tracks/21",
+    "tracks/30",
+    "tracks/34",
+    "tracks/35",
+    "tracks/39",
+    "tracks/46"
+  ],
+  "lost_tenth": [
+    "tracks/1",
+    "tracks/10",
+    "tracks/21",
+    "tracks/30",
+    "tracks/34",
+    "tracks/35",
+    "tracks/39",
+    "tracks/46"
+  ],
+  "misses": [],
+  "nonshrinking": 12,
+  "panels": {
+    "all": {
+      "assigned": 150,
+      "encode_cpu_s": 55.06863980000002,
+      "flagged": 20,
+      "lost_opportunity": 8,
+      "lost_tenth": 8,
+      "miss": 0,
+      "nonshrinking": 12,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 211700390,
+            "saving": -0.04902287142692563,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "tracks/34",
+            "worst_ratio": 2.4956045136624976
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 440751291,
+            "saving": 0.496136357318123,
+            "ties": 20,
+            "wins": 130,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 338993964,
+            "saving": 0.3448893650507594,
+            "ties": 0,
+            "wins": 130,
+            "worst_case": "tracks/21",
+            "worst_ratio": 1.2836448259306914
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 425654039,
+            "saving": 0.47826513869870735,
+            "ties": 0,
+            "wins": 130,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.033699201463268
+          }
+        },
+        "delivery": {
+          "observation_min": {
+            "assigned": 101,
+            "bytes": 157672133,
+            "control": 161698446,
+            "saving": 0.02490013416702841,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435207540269319
+          },
+          "original": {
+            "assigned": 101,
+            "bytes": 157672133,
+            "control": 331052258,
+            "saving": 0.5237243390135704,
+            "ties": 0,
+            "wins": 93,
+            "worst_case": "rivals/97",
+            "worst_ratio": 1.0010116803090223
+          }
+        },
+        "delivery_checked": {
+          "observation_min": {
+            "assigned": 101,
+            "bytes": 157671429,
+            "control": 161698446,
+            "saving": 0.024904487950366594,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 101,
+            "bytes": 157671429,
+            "control": 331052258,
+            "saving": 0.5237264655660496,
+            "ties": 8,
+            "wins": 93,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          }
+        },
+        "delivery_checked_1024": {
+          "observation_min": {
+            "assigned": 101,
+            "bytes": 157766661,
+            "control": 161698446,
+            "saving": 0.024315539804260045,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 101,
+            "bytes": 157766661,
+            "control": 331052258,
+            "saving": 0.5234388010124975,
+            "ties": 8,
+            "wins": 93,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          }
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 211600390,
+            "control": 211700390,
+            "saving": 0.00047236568624176023,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.9453768603065602
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 211600390,
+            "control": 440751291,
+            "saving": 0.5199097669801267,
+            "ties": 0,
+            "wins": 150,
+            "worst_case": "tracks/36",
+            "worst_ratio": 0.8091439189016375
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 211600390,
+            "control": 338993964,
+            "saving": 0.3757989449039275,
+            "ties": 12,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 211600390,
+            "control": 425654039,
+            "saving": 0.5028817522861565,
+            "ties": 0,
+            "wins": 150,
+            "worst_case": "tracks/36",
+            "worst_ratio": 0.8242228738357281
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 217578149,
+            "control": 211700390,
+            "saving": -0.027764516635987224,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.395633936038778
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 217578149,
+            "control": 440751291,
+            "saving": 0.5063471090320641,
+            "ties": 0,
+            "wins": 150,
+            "worst_case": "rivals/100",
+            "worst_ratio": 0.9837823909051785
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 217578149,
+            "control": 338993964,
+            "saving": 0.3581651235536454,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2323704648985376
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 217578149,
+            "control": 425654039,
+            "saving": 0.488838049061717,
+            "ties": 12,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 218295749,
+            "control": 211700390,
+            "saving": -0.03115421280045827,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 218295749,
+            "control": 440751291,
+            "saving": 0.50471897993828,
+            "ties": 12,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 218295749,
+            "control": 338993964,
+            "saving": 0.35604827170315045,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 218295749,
+            "control": 425654039,
+            "saving": 0.48715217289410007,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 218154437,
+            "control": 211700390,
+            "saving": -0.030486703401916282,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 218154437,
+            "control": 440751291,
+            "saving": 0.5050395961290559,
+            "ties": 12,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 218154437,
+            "control": 338993964,
+            "saving": 0.3564651286829402,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 218154437,
+            "control": 425654039,
+            "saving": 0.4874841608163385,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 211700390,
+            "saving": -0.04902287142692563,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "tracks/34",
+            "worst_ratio": 2.4956045136624976
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 440751291,
+            "saving": 0.496136357318123,
+            "ties": 20,
+            "wins": 130,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 338993964,
+            "saving": 0.3448893650507594,
+            "ties": 0,
+            "wins": 130,
+            "worst_case": "tracks/21",
+            "worst_ratio": 1.2836448259306914
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 222078551,
+            "control": 425654039,
+            "saving": 0.47826513869870735,
+            "ties": 0,
+            "wins": 130,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.033699201463268
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 150,
+            "bytes": 238833472,
+            "control": 211700390,
+            "saving": -0.12816736898784176,
+            "ties": 0,
+            "wins": 116,
+            "worst_case": "rivals/100",
+            "worst_ratio": 3.969336559891359
+          },
+          "original": {
+            "assigned": 150,
+            "bytes": 238833472,
+            "control": 440751291,
+            "saving": 0.45812190031679345,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/17",
+            "worst_ratio": 1.6487057553878104
+          },
+          "ppmd8": {
+            "assigned": 150,
+            "bytes": 238833472,
+            "control": 338993964,
+            "saving": 0.29546393929303116,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/17",
+            "worst_ratio": 2.061638009983347
+          },
+          "zstd9": {
+            "assigned": 150,
+            "bytes": 238833472,
+            "control": 425654039,
+            "saving": 0.4389023711343193,
+            "ties": 0,
+            "wins": 138,
+            "worst_case": "tracks/17",
+            "worst_ratio": 1.6760988567807318
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 45.78044090000003,
+      "ppmd8_selected_decode_cpu_s": 60.75350119999993,
+      "prefix_bytes": 4915200,
+      "prefix_cpu_ns": 272737900,
+      "prefix_wall_ns": 1836564458,
+      "skipped_cpu_s": 5.525905799999862,
+      "zstd9_extra_encode_cpu_s": 6.468291199999186,
+      "zstd9_selected_decode_cpu_s": 0.39977540000032263
+    },
+    "dates": {
+      "assigned": 96,
+      "encode_cpu_s": 40.755700499999506,
+      "flagged": 0,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 0,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        },
+        "delivery": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 146154769,
+            "control": 156765248,
+            "saving": 0.0676838721296189,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/53",
+            "worst_ratio": 2.1971574043159117
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 146154769,
+            "control": 319535334,
+            "saving": 0.5426021680594485,
+            "ties": 0,
+            "wins": 93,
+            "worst_case": "rivals/37",
+            "worst_ratio": 1.000050900564013
+          }
+        },
+        "delivery_checked": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 146154505,
+            "control": 156765248,
+            "saving": 0.0676855561763281,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/53",
+            "worst_ratio": 2.197093112031497
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 146154505,
+            "control": 319535334,
+            "saving": 0.5426029942591576,
+            "ties": 3,
+            "wins": 93,
+            "worst_case": "rivals/53",
+            "worst_ratio": 1.0
+          }
+        },
+        "delivery_checked_1024": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 146249737,
+            "control": 156765248,
+            "saving": 0.06707807459979909,
+            "ties": 0,
+            "wins": 87,
+            "worst_case": "rivals/53",
+            "worst_ratio": 2.197093112031497
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 146249737,
+            "control": 319535334,
+            "saving": 0.5423049614913635,
+            "ties": 3,
+            "wins": 93,
+            "worst_case": "rivals/53",
+            "worst_ratio": 1.0
+          }
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142647614,
+            "control": 156765248,
+            "saving": 0.09005589044837281,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.113811632352452
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142647614,
+            "control": 319535334,
+            "saving": 0.5535779651836563,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5387193047832515
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142647614,
+            "control": 244599586,
+            "saving": 0.41681171120216043,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6842720568640716
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142647614,
+            "control": 307029288,
+            "saving": 0.5353941152350261,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5559517415250393
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 156765248,
+            "saving": 0.09068296820478983,
+            "ties": 0,
+            "wins": 90,
+            "worst_case": "rivals/25",
+            "worst_ratio": 1.1128913541480372
+          },
+          "original": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 319535334,
+            "saving": 0.5538856119117017,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5385574088042638
+          },
+          "ppmd8": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 244599586,
+            "saving": 0.4172136088570485,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/42",
+            "worst_ratio": 0.6836160906463317
+          },
+          "zstd9": {
+            "assigned": 96,
+            "bytes": 142549310,
+            "control": 307029288,
+            "saving": 0.535714293158899,
+            "ties": 0,
+            "wins": 96,
+            "worst_case": "rivals/92",
+            "worst_ratio": 0.5557846668524502
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 0,
+      "ppmd8_selected_decode_cpu_s": 0,
+      "prefix_bytes": 3145728,
+      "prefix_cpu_ns": 184252900,
+      "prefix_wall_ns": 1178376965,
+      "skipped_cpu_s": 0,
+      "zstd9_extra_encode_cpu_s": 0,
+      "zstd9_selected_decode_cpu_s": 0
+    },
+    "deep-dates": {
+      "assigned": 24,
+      "encode_cpu_s": 8.603195400000512,
+      "flagged": 0,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 0,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        },
+        "delivery": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 28846199,
+            "control": 30069279,
+            "saving": 0.040675401628352925,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.7382063308643183
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 28846199,
+            "control": 62147821,
+            "saving": 0.5358453677724276,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.0000442544631631
+          }
+        },
+        "delivery_checked": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 28846111,
+            "control": 30069279,
+            "saving": 0.040678328203346714,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.7381294108803318
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 28846111,
+            "control": 62147821,
+            "saving": 0.5358467837512759,
+            "ties": 1,
+            "wins": 23,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.0
+          }
+        },
+        "delivery_checked_1024": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 28869663,
+            "control": 30069279,
+            "saving": 0.03989507031412365,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.7381294108803318
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 28869663,
+            "control": 62147821,
+            "saving": 0.5354678163213478,
+            "ties": 1,
+            "wins": 23,
+            "worst_case": "rivals/34",
+            "worst_ratio": 1.0
+          }
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27919513,
+            "control": 30069279,
+            "saving": 0.07149376611258285,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0302147881426897
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27919513,
+            "control": 62147821,
+            "saving": 0.5507563652151215,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.52241086245914
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27919513,
+            "control": 47773554,
+            "saving": 0.41558643512266225,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6497300644681472
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27919513,
+            "control": 60130324,
+            "saving": 0.5356833101381593,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5341003681787824
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 30069279,
+            "saving": 0.07231107869264175,
+            "ties": 0,
+            "wins": 23,
+            "worst_case": "rivals/22",
+            "worst_ratio": 1.0291429408809245
+          },
+          "original": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 62147821,
+            "saving": 0.5511518094898291,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5218959014332412
+          },
+          "ppmd8": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 47773554,
+            "saving": 0.41610086199573937,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/85",
+            "worst_ratio": 0.6493462094693729
+          },
+          "zstd9": {
+            "assigned": 24,
+            "bytes": 27894937,
+            "control": 60130324,
+            "saving": 0.5360920223879053,
+            "ties": 0,
+            "wins": 24,
+            "worst_case": "rivals/34",
+            "worst_ratio": 0.5335738843452809
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 0,
+      "ppmd8_selected_decode_cpu_s": 0,
+      "prefix_bytes": 786432,
+      "prefix_cpu_ns": 47009000,
+      "prefix_wall_ns": 308808651,
+      "skipped_cpu_s": 0,
+      "zstd9_extra_encode_cpu_s": 0,
+      "zstd9_selected_decode_cpu_s": 0
+    },
+    "fresh-mixed": {
+      "assigned": 8,
+      "encode_cpu_s": 1.5022263999997705,
+      "flagged": 8,
+      "lost_opportunity": 8,
+      "lost_tenth": 8,
+      "miss": 0,
+      "nonshrinking": 0,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 5947865,
+            "saving": -1.1647106987128995,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 2.4956045136624976
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 12875407,
+            "saving": 0.0,
+            "ties": 8,
+            "wins": 0,
+            "worst_case": "tracks/46",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 10350725,
+            "saving": -0.2439135422881007,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/21",
+            "worst_ratio": 1.2836448259306914
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 12532294,
+            "saving": -0.027378307594762674,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.033699201463268
+          }
+        },
+        "delivery": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked_1024": {
+          "observation_min": null,
+          "original": null
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 5947865,
+            "saving": -0.5049590062988989,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.7013532837413312
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12875407,
+            "saving": 0.30477591892823275,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.769175944180293
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 10350725,
+            "saving": 0.13520135063002836,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.9352577162103209
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12532294,
+            "saving": 0.28574186018936354,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7874786041495583
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 5947865,
+            "saving": -0.5049590062988989,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.7013532837413312
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12875407,
+            "saving": 0.30477591892823275,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.769175944180293
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 10350725,
+            "saving": 0.13520135063002836,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.9352577162103209
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12532294,
+            "saving": 0.28574186018936354,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7874786041495583
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 8959485,
+            "control": 5947865,
+            "saving": -0.506336307229569,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.7032500296366546
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 8959485,
+            "control": 12875407,
+            "saving": 0.30413966719653984,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7704129459971394
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 8959485,
+            "control": 10350725,
+            "saving": 0.13440990848467138,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.9367618135536209
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 8959485,
+            "control": 12532294,
+            "saving": 0.2850881889620528,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7887450406150132
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 5947865,
+            "saving": -0.5049590062988989,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.7013532837413312
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12875407,
+            "saving": 0.30477591892823275,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.769175944180293
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 10350725,
+            "saving": 0.13520135063002836,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.9352577162103209
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12532294,
+            "saving": 0.28574186018936354,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7874786041495583
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 5947865,
+            "saving": -1.1647106987128995,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 2.4956045136624976
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 12875407,
+            "saving": 0.0,
+            "ties": 8,
+            "wins": 0,
+            "worst_case": "tracks/46",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 10350725,
+            "saving": -0.2439135422881007,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/21",
+            "worst_ratio": 1.2836448259306914
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 12875407,
+            "control": 12532294,
+            "saving": -0.027378307594762674,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.033699201463268
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 5947865,
+            "saving": -0.5049590062988989,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/34",
+            "worst_ratio": 1.7013532837413312
+          },
+          "original": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12875407,
+            "saving": 0.30477591892823275,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.769175944180293
+          },
+          "ppmd8": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 10350725,
+            "saving": 0.13520135063002836,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.9352577162103209
+          },
+          "zstd9": {
+            "assigned": 8,
+            "bytes": 8951293,
+            "control": 12532294,
+            "saving": 0.28574186018936354,
+            "ties": 0,
+            "wins": 8,
+            "worst_case": "tracks/30",
+            "worst_ratio": 0.7874786041495583
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 0,
+      "ppmd8_selected_decode_cpu_s": 0,
+      "prefix_bytes": 262144,
+      "prefix_cpu_ns": 13586300,
+      "prefix_wall_ns": 116685212,
+      "skipped_cpu_s": 1.5022263999997705,
+      "zstd9_extra_encode_cpu_s": 0,
+      "zstd9_selected_decode_cpu_s": 0
+    },
+    "fresh-ordinary": {
+      "assigned": 30,
+      "encode_cpu_s": 7.838065500000165,
+      "flagged": 0,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 0,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        },
+        "delivery": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked_1024": {
+          "observation_min": null,
+          "original": null
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30188125,
+            "control": 31257123,
+            "saving": 0.034200140556762015,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1624784859897885
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30188125,
+            "control": 66274606,
+            "saving": 0.5444993667710374,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5143583695893561
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30188125,
+            "control": 50868018,
+            "saving": 0.4065401761869314,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6750932080939964
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30188125,
+            "control": 64949669,
+            "saving": 0.5352074080623875,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5015473396851865
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 31257123,
+            "saving": 0.035182956537618604,
+            "ties": 0,
+            "wins": 22,
+            "worst_case": "tracks/45",
+            "worst_ratio": 1.1615567141715215
+          },
+          "original": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 66274606,
+            "saving": 0.5449628927254581,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/7",
+            "worst_ratio": 0.5137982564289941
+          },
+          "ppmd8": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 50868018,
+            "saving": 0.4071440919911603,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/45",
+            "worst_ratio": 0.6745579019344208
+          },
+          "zstd9": {
+            "assigned": 30,
+            "bytes": 30157405,
+            "control": 64949669,
+            "saving": 0.5356803896875902,
+            "ties": 0,
+            "wins": 30,
+            "worst_case": "tracks/37",
+            "worst_ratio": 0.5011170094739885
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 0,
+      "ppmd8_selected_decode_cpu_s": 0,
+      "prefix_bytes": 983040,
+      "prefix_cpu_ns": 48448600,
+      "prefix_wall_ns": 388133209,
+      "skipped_cpu_s": 0,
+      "zstd9_extra_encode_cpu_s": 0,
+      "zstd9_selected_decode_cpu_s": 0
+    },
+    "stress": {
+      "assigned": 5,
+      "encode_cpu_s": 1.2961357000003773,
+      "flagged": 3,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 3,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 4933198,
+            "saving": -0.9752833760169366,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11516924,
+            "saving": 0.15390046856261275,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 9046804,
+            "saving": -0.07711673647400774,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.251750190383305
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11266514,
+            "saving": 0.13509502584384137,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0181796922878432
+          }
+        },
+        "delivery": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 11517364,
+            "control": 4933198,
+            "saving": -1.334664856346735,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435207540269319
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 11517364,
+            "control": 11516924,
+            "saving": -3.820464561554715e-05,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "rivals/97",
+            "worst_ratio": 1.0010116803090223
+          }
+        },
+        "delivery_checked": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 11516924,
+            "control": 4933198,
+            "saving": -1.334575664710802,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 11516924,
+            "control": 11516924,
+            "saving": 0.0,
+            "ties": 5,
+            "wins": 0,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          }
+        },
+        "delivery_checked_1024": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 11516924,
+            "control": 4933198,
+            "saving": -1.334575664710802,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 11516924,
+            "control": 11516924,
+            "saving": 0.0,
+            "ties": 5,
+            "wins": 0,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          }
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 8088671,
+            "control": 4933198,
+            "saving": -0.6396404522988941,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.9453768603065602
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 8088671,
+            "control": 11516924,
+            "saving": 0.29767088851155044,
+            "ties": 0,
+            "wins": 5,
+            "worst_case": "rivals/98",
+            "worst_ratio": 0.8076613541032011
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 8088671,
+            "control": 9046804,
+            "saving": 0.10590845120553072,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 8088671,
+            "control": 11266514,
+            "saving": 0.28206089301446746,
+            "ties": 0,
+            "wins": 5,
+            "worst_case": "rivals/98",
+            "worst_ratio": 0.8219191812677666
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 9600434,
+            "control": 4933198,
+            "saving": -0.9460873048274163,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.395633936038778
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 9600434,
+            "control": 11516924,
+            "saving": 0.16640641198986816,
+            "ties": 0,
+            "wins": 5,
+            "worst_case": "rivals/100",
+            "worst_ratio": 0.9837823909051785
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 9600434,
+            "control": 9046804,
+            "saving": -0.061196197021622156,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.2314497951113004
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 9600434,
+            "control": 11266514,
+            "saving": 0.1478789268801335,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 9746512,
+            "control": 4933198,
+            "saving": -0.9756985225405508,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 9746512,
+            "control": 11516924,
+            "saving": 0.15372264330302088,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 9746512,
+            "control": 9046804,
+            "saving": -0.07734311476185396,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.251750190383305
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 9746512,
+            "control": 11266514,
+            "saving": 0.13491324823277195,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0181796922878432
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 4933198,
+            "saving": -0.9752833760169366,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11516924,
+            "saving": 0.15390046856261275,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 9046804,
+            "saving": -0.07711673647400774,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.251750190383305
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11266514,
+            "saving": 0.13509502584384137,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0181796922878432
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 4933198,
+            "saving": -0.9752833760169366,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.435125855256013
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11516924,
+            "saving": 0.15390046856261275,
+            "ties": 3,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 9046804,
+            "saving": -0.07711673647400774,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.251750190383305
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 9744464,
+            "control": 11266514,
+            "saving": 0.13509502584384137,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.0181796922878432
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 5,
+            "bytes": 15026092,
+            "control": 4933198,
+            "saving": -2.0459130162624732,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 3.969336559891359
+          },
+          "original": {
+            "assigned": 5,
+            "bytes": 15026092,
+            "control": 11516924,
+            "saving": -0.30469663601149066,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 1.6300334339286333
+          },
+          "ppmd8": {
+            "assigned": 5,
+            "bytes": 15026092,
+            "control": 9046804,
+            "saving": -0.6609282128804825,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/100",
+            "worst_ratio": 2.0403946612513195
+          },
+          "zstd9": {
+            "assigned": 5,
+            "bytes": 15026092,
+            "control": 11266514,
+            "saving": -0.3336948766938912,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "rivals/99",
+            "worst_ratio": 1.659394184971347
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 13.53699719999986,
+      "ppmd8_selected_decode_cpu_s": 16.607127899999796,
+      "prefix_bytes": 163840,
+      "prefix_cpu_ns": 8503000,
+      "prefix_wall_ns": 24868009,
+      "skipped_cpu_s": 0.9675760999998602,
+      "zstd9_extra_encode_cpu_s": 1.5854421999993065,
+      "zstd9_selected_decode_cpu_s": 0.10359390000030544
+    },
+    "temporal-mixed": {
+      "assigned": 9,
+      "encode_cpu_s": 3.056103300000231,
+      "flagged": 9,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 9,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 10410680,
+            "saving": -1.3696863221230506,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/5",
+            "worst_ratio": 2.408961190545667
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24670046,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 19771792,
+            "saving": -0.24773950686918011,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24237788,
+            "saving": -0.017834053173499065,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "delivery": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked_1024": {
+          "observation_min": null,
+          "original": null
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 19771792,
+            "control": 10410680,
+            "saving": -0.8991835307587976,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/36",
+            "worst_ratio": 1.9377726130826674
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 19771792,
+            "control": 24670046,
+            "saving": 0.19855066342397576,
+            "ties": 0,
+            "wins": 9,
+            "worst_case": "tracks/36",
+            "worst_ratio": 0.8091439189016375
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 19771792,
+            "control": 19771792,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 19771792,
+            "control": 24237788,
+            "saving": 0.18425757333961335,
+            "ties": 0,
+            "wins": 9,
+            "worst_case": "tracks/36",
+            "worst_ratio": 0.8242228738357281
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 24237788,
+            "control": 10410680,
+            "saving": -1.3281656913861535,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/5",
+            "worst_ratio": 2.3697402976364166
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 24237788,
+            "control": 24670046,
+            "saving": 0.017521572517538053,
+            "ties": 0,
+            "wins": 9,
+            "worst_case": "tracks/5",
+            "worst_ratio": 0.9837187526875989
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 24237788,
+            "control": 19771792,
+            "saving": -0.22587714861657449,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2323704648985376
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 24237788,
+            "control": 24237788,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 10410680,
+            "saving": -1.3696863221230506,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/5",
+            "worst_ratio": 2.408961190545667
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24670046,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 19771792,
+            "saving": -0.24773950686918011,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24237788,
+            "saving": -0.017834053173499065,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 10410680,
+            "saving": -1.3696863221230506,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/5",
+            "worst_ratio": 2.408961190545667
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24670046,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 19771792,
+            "saving": -0.24773950686918011,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24237788,
+            "saving": -0.017834053173499065,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 10410680,
+            "saving": -1.3696863221230506,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/5",
+            "worst_ratio": 2.408961190545667
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24670046,
+            "saving": 0.0,
+            "ties": 9,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.0
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 19771792,
+            "saving": -0.24773950686918011,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/9",
+            "worst_ratio": 1.2535682148508858
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 24670046,
+            "control": 24237788,
+            "saving": -0.017834053173499065,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/42",
+            "worst_ratio": 1.0188462336876636
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 9,
+            "bytes": 40067453,
+            "control": 10410680,
+            "saving": -2.8486874056257614,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/17",
+            "worst_ratio": 3.946924109356044
+          },
+          "original": {
+            "assigned": 9,
+            "bytes": 40067453,
+            "control": 24670046,
+            "saving": -0.6241336963862978,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/17",
+            "worst_ratio": 1.6487057553878104
+          },
+          "ppmd8": {
+            "assigned": 9,
+            "bytes": 40067453,
+            "control": 19771792,
+            "saving": -1.026495777418658,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/17",
+            "worst_ratio": 2.061638009983347
+          },
+          "zstd9": {
+            "assigned": 9,
+            "bytes": 40067453,
+            "control": 24237788,
+            "saving": -0.6530985830885228,
+            "ties": 0,
+            "wins": 0,
+            "worst_case": "tracks/17",
+            "worst_ratio": 1.6760988567807318
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 32.24344370000017,
+      "ppmd8_selected_decode_cpu_s": 44.146373300000135,
+      "prefix_bytes": 294912,
+      "prefix_cpu_ns": 15019800,
+      "prefix_wall_ns": 105592763,
+      "skipped_cpu_s": 3.056103300000231,
+      "zstd9_extra_encode_cpu_s": 4.882848999999879,
+      "zstd9_selected_decode_cpu_s": 0.2961815000000172
+    },
+    "temporal-ordinary": {
+      "assigned": 2,
+      "encode_cpu_s": 0.6204083999999739,
+      "flagged": 0,
+      "lost_opportunity": 0,
+      "lost_tenth": 0,
+      "miss": 0,
+      "nonshrinking": 0,
+      "policies": {
+        "both": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        },
+        "delivery": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked": {
+          "observation_min": null,
+          "original": null
+        },
+        "delivery_checked_1024": {
+          "observation_min": null,
+          "original": null
+        },
+        "fallback_ppmd8": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        },
+        "fallback_zstd9": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        },
+        "post_1024": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2083967,
+            "control": 2386276,
+            "saving": 0.12668651907826256,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8740985083726087
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2083967,
+            "control": 5878974,
+            "saving": 0.645521990741922,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3557849976091235
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2083967,
+            "control": 4357039,
+            "saving": 0.5217010910391209,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47845415836606425
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2083967,
+            "control": 5638486,
+            "saving": 0.6304030904749963,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3707820951449403
+          }
+        },
+        "post_check": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        },
+        "pre_skip": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        },
+        "rxp": {
+          "observation_min": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 2386276,
+            "saving": 0.12754476011995264,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/26",
+            "worst_ratio": 0.8732409817340127
+          },
+          "original": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5878974,
+            "saving": 0.6458703508469334,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.3554347461737425
+          },
+          "ppmd8": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 4357039,
+            "saving": 0.5221711350300055,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.47798314565654065
+          },
+          "zstd9": {
+            "assigned": 2,
+            "bytes": 2081919,
+            "control": 5638486,
+            "saving": 0.6307663085445278,
+            "ties": 0,
+            "wins": 2,
+            "worst_case": "tracks/20",
+            "worst_ratio": 0.37041707986349
+          }
+        }
+      },
+      "ppmd8_extra_encode_cpu_s": 0,
+      "ppmd8_selected_decode_cpu_s": 0,
+      "prefix_bytes": 65536,
+      "prefix_cpu_ns": 2927300,
+      "prefix_wall_ns": 22908300,
+      "skipped_cpu_s": 0,
+      "zstd9_extra_encode_cpu_s": 0,
+      "zstd9_selected_decode_cpu_s": 0
+    }
+  },
+  "prefixes_sha256": "95151e09f14a76cdde5b754f9cce4ec46522aa38a47d3b136ed68d18056aeea6",
+  "recall": 1.0,
+  "verdict": "STOP"
+}
