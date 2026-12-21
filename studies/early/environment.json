@@ -1,0 +1,24 @@
+{
+  "started": "2026-12-21T02:37:39.770969+00:00",
+  "platform": "Linux-6.18.58.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+  "python": "3.14.4",
+  "zlib": "1.3.1",
+  "affinity": [
+    6
+  ],
+  "sources": {
+    "studies/quarter/inputs.json": "bbedd7a0fac894850cda8d53931b4ae43ef6b2b3b8e50c3f0d118cd3e04ee827",
+    "studies/quarter/measurements.jsonl": "032e016244563a5d353fc968897474a7503e606b2934f9703bda85897fed3c27",
+    "studies/quarter/summary.json": "a7ab07ce9bc7397451d15f03660fd1789579f4f5abb3e315bce39c15a801c1fe",
+    "src/rinexpress/archive.py": "1beed8e3ab6fd5e4906f7d2b0c3b7ce7b4646bc726a2af27a669e4dea5a442c6",
+    "tools/window_epochs.py": "414db0d461d6bb63fc1af6220b63e8d960cc90552b9d0a17ff6bf145a7e6cd90",
+    "tools/early_compare.py": "c9758d4265b36cef9202b77f28a925841ceba0ed140c13381f8c43ae7af07cdd",
+    "tools/early_model.py": "2b5b8020b90c33a4a2f88c76e282fae8dbef7b0836870afab120ac2b47438228",
+    "tools/early_analysis.py": "8a1eeb8d8959508c8ee549b0947add2db0dfe73a451c290a214c578290b2bc08",
+    "tools/early_audit.cjs": "64df8f8681dec3a8813ec1dc89a4e017d247bf737fc8d5a843d598f77ab3a07e",
+    "studies/early/plan.lock.json": "71c139dc2620779a6667a9b3ad6e50daeea96e3079282cd311fc531590f61403"
+  },
+  "finished": "2026-12-21T02:44:12.448711+00:00",
+  "elapsed_s": 392.6777755508665,
+  "cpu_s": 379.21537859999995
+}
