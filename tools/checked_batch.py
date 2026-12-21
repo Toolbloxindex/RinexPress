@@ -42,6 +42,11 @@ def choose(data, codec, writer, allow128):
     """Only return a smaller archive after a complete original-byte comparison."""
     if codec is None or not data.startswith(codec.GZIP_MAGIC):
         return data, None, {"selection": "raw" if codec is None else "non_gzip"}
+    # Keep every selected gzip recipe inside the companion browser's CRX limit.
+    # ISIZE can only veto an attempt. A single valid member and full ordinary
+    # decode are still mandatory. The native ceiling is below 2**32 bytes.
+    if len(data) >= 18 and int.from_bytes(data[-4:], "little") > packet.MAX:
+        return data, None, {"selection": "receiver_limit"}
     if writer:
         result = writer.pack(data)
         return (

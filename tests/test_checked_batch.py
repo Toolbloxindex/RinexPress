@@ -6,7 +6,9 @@ import os
 import sys
 import tempfile
 import unittest
+import zlib
 from pathlib import Path
+from types import SimpleNamespace
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -66,6 +68,11 @@ class BatchTests(unittest.TestCase):
         self.assertEqual(file.read_bytes(), b"existing")
 
     def test_invalid_profiles_and_commands(self):
+        labels = SimpleNamespace(NAMES={5: "known", 8: "dictionary", 9: "future"})
+        self.assertTrue(batch.approved(labels, "known", False))
+        self.assertFalse(batch.approved(labels, "dictionary", False))
+        self.assertTrue(batch.approved(labels, "dictionary", True))
+        self.assertFalse(batch.approved(labels, "future", True))
         for opts in ({"peer": "guess"}, {"hint": True}, {"pin": "abc"}):
             with self.assertRaises(ValueError):
                 batch.run("prepare", self.src, self.obj, **opts)
@@ -73,6 +80,30 @@ class BatchTests(unittest.TestCase):
             with self.assertRaises(ValueError):
                 batch.run("restore", self.src, self.out, **opts)
         self.assertFalse(self.obj.exists() or self.out.exists())
+
+    def test_browser_payload_limit(self):
+        gzip_writer = zlib.compressobj(6, zlib.DEFLATED, 31)
+        block = bytes(1024 * 1024)
+        data = (
+            b"".join(gzip_writer.compress(block) for _ in range(49))
+            + gzip_writer.flush()
+        )
+        self.assertLess(len(data), batch.packet.MAX)
+        self.assertEqual(int.from_bytes(data[-4:], "little"), 49 * len(block))
+        (self.src / "A.crx.gz").write_bytes(data)
+        # No archive function is available here, even if a writer was requested.
+        with patch.object(
+            batch,
+            "installed_codec",
+            return_value=SimpleNamespace(GZIP_MAGIC=b"\x1f\x8b"),
+        ):
+            result = batch.run(
+                "prepare", self.src, self.obj, peer="v06-128", hint=True, details=True
+            )
+        self.assertEqual(result["details"][0]["selection"], "receiver_limit")
+        self.assertEqual(result["packed"], 0)
+        batch.run("restore", self.obj, self.out, pin=result["indexSHA256"])
+        self.assertEqual((self.out / "A.crx.gz").read_bytes(), data)
 
     def test_reject_unsafe_names(self):
         for name in (
