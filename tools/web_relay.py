@@ -17,6 +17,74 @@ def check(ok, label):
         raise ValueError(label)
 
 
+def add_quarters():
+    """Never pool the fresh and previously seen station groups."""
+    src = {r["id"]: r for r in load("quarter", "inputs")}
+    panels = {"fresh": [], "repeat": []}
+    with (BASE / "quarter" / "by_quarter.csv").open(newline="", encoding="utf-8") as f:
+        rows = list(csv.DictReader(f))
+    check(len(src) == len(rows) == 656, "quarter count")
+    for row in rows:
+        number = int(row["id"])
+        r = src[number]
+        ok = row["acquired"] == "True"
+        check(
+            all(
+                row[k] == r[k] for k in ("site", "exposure", "source", "group", "slot")
+            ),
+            "assignment",
+        )
+        if ok:
+            check(int(row["published_bytes"]) == r["published_bytes"], "byte length")
+            check(row["receiver"] == r["receiver"], "receiver")
+        else:
+            check(r["problem"] == row["issue"] == "HTTP 404", "unresolved source")
+        ctx = {
+            "id": number,
+            "station": r["station"],
+            "date": r["group"],
+            "slot": r["slot"],
+            "model": row["receiver"],
+            "age": float(row["age_s"]) if row["age_s"] else None,
+            "source": r.get("published_bytes"),
+            "sha": r.get("source_sha256"),
+            "cases": {},
+            "recipe": row["delivery_recipe"],
+            "legacy": row["legacy_recipe"],
+            "acquired": ok,
+            "issue": row["issue"],
+            "origin": r["source"],
+            "gunzip": [],
+        }
+        if ok:
+            for m in ("delivery", "legacy", "text"):
+                rec = [int(row[m + "_bytes"])]
+                rec.extend(
+                    float(row[f"{m}_{stage}_{timer}_s"])
+                    for timer in ("cpu", "wall")
+                    for stage in ("encode", "verify", "decode")
+                )
+                check(rec[0] > 0 and min(rec[1:]) >= 0, "quarter timings")
+                ctx["cases"][m] = rec
+            ctx["gunzip"] = [
+                float(row[f"gunzip_{timer}_s"]) for timer in ("cpu", "wall")
+            ]
+        panels[r["exposure"]].append(ctx)
+    for k, n, missing in [("fresh", 528, 0), ("repeat", 128, 1)]:
+        check(len(panels[k]) == n, "assignment count")
+        check(
+            len({r["sha"] for r in panels[k] if r["acquired"]}) == n - missing,
+            "unique hashes",
+        )
+    fixed = load("quarter")["assumptions"]
+    check(
+        (fixed["reserve_s"], fixed["deadline_s"], fixed["framing_bytes"])
+        == (15, 300, 1024),
+        "assumptions",
+    )
+    return panels
+
+
 def build():
     source = {r["id"]: r for r in load("relay", "inputs") if r["role"] == "main"}
     arrivals = {r["id"]: r for r in load("window", "arrivals")}
@@ -73,6 +141,8 @@ def build():
     )
     return {
         "files": out,
+        "panels": add_quarters(),
+        "demand": load("demand"),
         "node": load("link"),
         "native": load("native-link"),
         "subset": load("receiver"),

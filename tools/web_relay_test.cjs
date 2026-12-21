@@ -48,4 +48,61 @@ assert.equal(D.quantile(Array(18).fill(1).concat(null,null)),null);
 const boundary={source:1000,age:0,cases:{delivery:[500,0,0,0]}};
 assert.equal(D.evaluate(boundary,{...D.defaults,kbps:1},{deadline_s:8,reserve_s:0,framing_bytes:500}).status,"both");
 for(const [name,dir] of [["node","link"],["native","native-link"],["subset","receiver"]])assert.deepEqual(data[name],read(dir));
+const quarter=read("quarter"), input=read("quarter","inputs");
+const demand=read("demand");
+assert.deepEqual(data.demand,demand);
+const dict=new Map(input.map(x=>[x.id,x]));
+const csv=fs.readFileSync(path.join(__dirname,"../studies/quarter/by_quarter.csv"),"utf8").trim().split(/\r?\n/);
+const header=csv.shift().split(",");
+const times=new Map(csv.map(row=>{
+  const parts=row.split(",");
+  assert.equal(parts.length,header.length);
+  const rec=Object.fromEntries(header.map((k,i)=>[k,parts[i]]));
+  return [+rec.id,rec];
+}));
+let updated=0,files=0;
+for(const group of ["fresh","repeat"]){
+ const merged=quarter[group];
+ function verify(s,opts){
+   const out=D.forecast(data,{group,...opts});
+   for(const [k,v] of Object.entries({n:"assigned",absent:"missing",direct:"direct",via:"proposed",saved:"rescued",lost:"lost",directRate:"direct_95_kbps",viaRate:"proposed_95_kbps",directTime:"direct_95_s",viaTime:"proposed_95_s"}))match(out[k],s[v]);
+   assert.equal(out.n,out.both+out.saved+out.lost+out.late+out.absent);
+   assert.equal(out.missing,0);
+   updated++;
+   return out;
+ }
+ const result=verify(merged.primary,{});
+ for(const r of result.selection){
+   const rec=r.record,t=times.get(rec.id),v=dict.get(rec.id);
+   assert.equal(rec.station,v.station);
+   assert.equal(rec.sha,v.source_sha256??null);
+   assert.equal(rec.source,v.published_bytes??null);
+   assert.equal(group,v.exposure);
+   const get=k=>t[k]===""?null:+t[k];
+   for(const method of ["delivery","legacy","text"]){
+     const x=D.evaluate(rec,{...D.defaults,method},data.model);
+     match(x.via,get(method+"_seconds"));
+     match(x.viaRate,get(method+"_required_kbps"));
+     assert.equal(x.onTime,t[method+"_on_time"]==="True");
+   }
+   match(r.direct,get("direct_seconds"));
+   match(r.directRate,get("direct_required_kbps"));
+   assert.equal(r.raw,t.direct_on_time==="True");
+   files++;
+ }
+ for(const [day,v] of Object.entries(merged.by_group))verify(v.timing,{day});
+ for(const [method,table] of Object.entries(merged.sensitivity)){
+    for(const [key,setting] of [["kbps","kbps"],["delay_s","outage"],["sender","sender"]]){
+        for(const [v,s] of Object.entries(table[key]))verify(s,{method,[setting]:+v});
+    }
+    verify(table.wall,{method,wall:true});
+ }
+}
+assert.equal(files,656);
+assert.throws(()=>D.forecast(data,{group:"fresh",cold:true}));
+assert.throws(()=>D.forecast(data,{group:"repeat",method:"xz6"}));
+assert.throws(()=>D.forecast(data,{method:"legacy"}));
+assert.throws(()=>D.forecast(data,{group:"x"}));
+assert.throws(()=>D.forecast(data,{day:"2030123"}));
+console.log("PASS ",updated,"later scenarios, all 2,624 individual decisions and on-demand loopback results.");
 console.log("PASS ",cases,"deadline scenarios, 1,024 individual decisions and three measured loopback studies");
