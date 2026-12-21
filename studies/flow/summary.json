@@ -1,0 +1,328 @@
+{
+  "decision": "PROMISING",
+  "by_panel": {
+    "FR": {
+      "1": {
+        "decision": "PROMISING",
+        "rounds": [
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.5350470306752597,
+            "gain_vs_serial": 0.2838512276683579,
+            "saved_vs_direct_s": 45.784399193,
+            "saved_vs_serial_s": 15.769652090000001,
+            "cpu_ratio": 1.0536018206120814,
+            "cpu_increment_vs_direct_s": 16.8171315,
+            "ideal_gain_vs_observed_direct": 0.5490762415797499,
+            "bounded_gain_vs_observed_direct": 0.5354638272640391,
+            "prefix_slower_ids": [],
+            "own_latency_slower_ids": [],
+            "packed_fallback_ids": []
+          },
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.5355666691359182,
+            "gain_vs_serial": 0.2936136709791287,
+            "saved_vs_direct_s": 45.83225299,
+            "saved_vs_serial_s": 16.520189815000002,
+            "cpu_ratio": 0.9763855169263642,
+            "cpu_increment_vs_direct_s": 16.2327814,
+            "ideal_gain_vs_observed_direct": 0.5491095738761259,
+            "bounded_gain_vs_observed_direct": 0.5359214903904925,
+            "prefix_slower_ids": [],
+            "own_latency_slower_ids": [],
+            "packed_fallback_ids": []
+          }
+        ]
+      },
+      "5": {
+        "decision": "PROMISING",
+        "rounds": [
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.22231713140240972,
+            "gain_vs_serial": 0.4656368695790236,
+            "saved_vs_direct_s": 3.8119939239999994,
+            "saved_vs_serial_s": 11.619640116,
+            "cpu_ratio": 1.0224120487810695,
+            "cpu_increment_vs_direct_s": 16.8830975,
+            "ideal_gain_vs_observed_direct": 0.2947074284662494,
+            "bounded_gain_vs_observed_direct": 0.2367283928788343,
+            "prefix_slower_ids": [
+              64,
+              65
+            ],
+            "own_latency_slower_ids": [
+              64
+            ],
+            "packed_fallback_ids": []
+          },
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.22813530705473983,
+            "gain_vs_serial": 0.4755458119562872,
+            "saved_vs_direct_s": 3.9142762589999993,
+            "saved_vs_serial_s": 12.008394567000002,
+            "cpu_ratio": 1.0070394547623498,
+            "cpu_increment_vs_direct_s": 16.8984297,
+            "ideal_gain_vs_observed_direct": 0.29783694979382913,
+            "bounded_gain_vs_observed_direct": 0.23962070697736793,
+            "prefix_slower_ids": [
+              64,
+              65
+            ],
+            "own_latency_slower_ids": [
+              64
+            ],
+            "packed_fallback_ids": []
+          }
+        ]
+      },
+      "20": {
+        "status": "DESCRIPTIVE",
+        "rounds": [
+          {
+            "gain_vs_direct": -2.051270213017633,
+            "gain_vs_serial": 0.30286838574344255,
+            "saved_vs_direct_s": -8.873901825,
+            "saved_vs_serial_s": 5.734711576999999,
+            "cpu_ratio": 1.0731412673838607,
+            "cpu_increment_vs_direct_s": 17.5899983,
+            "ideal_gain_vs_observed_direct": -1.8843629929223051,
+            "bounded_gain_vs_observed_direct": -2.0098985589980773,
+            "prefix_slower_ids": [
+              64,
+              65,
+              66,
+              67,
+              196,
+              197,
+              198,
+              199,
+              328,
+              329,
+              330,
+              331,
+              460,
+              461,
+              462,
+              463
+            ],
+            "own_latency_slower_ids": [
+              64,
+              65,
+              66,
+              67,
+              196,
+              197,
+              198,
+              199,
+              328,
+              329,
+              330,
+              331,
+              460,
+              461,
+              462,
+              463
+            ],
+            "packed_fallback_ids": []
+          }
+        ]
+      }
+    },
+    "AU": {
+      "1": {
+        "decision": "PROMISING",
+        "rounds": [
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.5239828726090134,
+            "gain_vs_serial": 0.23133160326807412,
+            "saved_vs_direct_s": 70.21973497900001,
+            "saved_vs_serial_s": 19.198204603,
+            "cpu_ratio": 0.9983144769946715,
+            "cpu_increment_vs_direct_s": 19.0727722,
+            "ideal_gain_vs_observed_direct": 0.5337953815763739,
+            "bounded_gain_vs_observed_direct": 0.5242578529112379,
+            "prefix_slower_ids": [],
+            "own_latency_slower_ids": [],
+            "packed_fallback_ids": []
+          },
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.5221416693875414,
+            "gain_vs_serial": 0.2245173189942813,
+            "saved_vs_direct_s": 69.971438383,
+            "saved_vs_serial_s": 18.53998397299999,
+            "cpu_ratio": 1.061043323229878,
+            "cpu_increment_vs_direct_s": 19.8364604,
+            "ideal_gain_vs_observed_direct": 0.5337850264394379,
+            "bounded_gain_vs_observed_direct": 0.5235949394049582,
+            "prefix_slower_ids": [],
+            "own_latency_slower_ids": [],
+            "packed_fallback_ids": []
+          }
+        ]
+      },
+      "5": {
+        "decision": "PROMISING",
+        "rounds": [
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.3952915706577196,
+            "gain_vs_serial": 0.5097351370540649,
+            "saved_vs_direct_s": 10.609550387000002,
+            "saved_vs_serial_s": 16.874823984,
+            "cpu_ratio": 1.008242943198063,
+            "cpu_increment_vs_direct_s": 19.6330249,
+            "ideal_gain_vs_observed_direct": 0.4942248310305546,
+            "bounded_gain_vs_observed_direct": 0.4063209800450307,
+            "prefix_slower_ids": [
+              0
+            ],
+            "own_latency_slower_ids": [
+              0
+            ],
+            "packed_fallback_ids": []
+          },
+          {
+            "decision": "PROMISING",
+            "checks": {
+              "direct": true,
+              "serial": true,
+              "cpu": true
+            },
+            "gain_vs_direct": 0.4030174020466065,
+            "gain_vs_serial": 0.5054987092048948,
+            "saved_vs_direct_s": 10.817598244,
+            "saved_vs_serial_s": 16.380280783999996,
+            "cpu_ratio": 1.027881237598529,
+            "cpu_increment_vs_direct_s": 19.4472928,
+            "ideal_gain_vs_observed_direct": 0.500916078884977,
+            "bounded_gain_vs_observed_direct": 0.41193039506108053,
+            "prefix_slower_ids": [
+              0
+            ],
+            "own_latency_slower_ids": [
+              0
+            ],
+            "packed_fallback_ids": []
+          }
+        ]
+      },
+      "20": {
+        "status": "DESCRIPTIVE",
+        "rounds": [
+          {
+            "gain_vs_direct": -1.1304469523495815,
+            "gain_vs_serial": 0.36992845880814607,
+            "saved_vs_direct_s": -7.626121727999999,
+            "saved_vs_serial_s": 8.43824537,
+            "cpu_ratio": 1.0500110748278475,
+            "cpu_increment_vs_direct_s": 19.8259195,
+            "ideal_gain_vs_observed_direct": -1.0049156818176623,
+            "bounded_gain_vs_observed_direct": -1.0967192127753562,
+            "prefix_slower_ids": [
+              0,
+              3,
+              32,
+              35,
+              64,
+              67,
+              96,
+              99,
+              128,
+              131,
+              160,
+              163,
+              192,
+              195,
+              224,
+              227
+            ],
+            "own_latency_slower_ids": [
+              0,
+              3,
+              32,
+              35,
+              64,
+              67,
+              96,
+              99,
+              128,
+              131,
+              160,
+              163,
+              192,
+              195,
+              224,
+              227
+            ],
+            "packed_fallback_ids": []
+          }
+        ]
+      }
+    }
+  },
+  "runs": 30,
+  "valid": 30,
+  "failures": [],
+  "independent_units": 0,
+  "elapsed_s": 1282.875559308,
+  "timed_s": 1266.83905164,
+  "cpu_s": 382.1154419,
+  "verified_files": 480,
+  "verified_bytes": 411481275,
+  "paced_bytes": 263507985,
+  "candidate_identities": 32,
+  "recipes": {
+    "gzip-classic-32k": 16,
+    "gzip-zlib": 16
+  },
+  "host_samples": 640,
+  "host_max_logical": 12,
+  "min_available_bytes": 6010843136,
+  "frame_bytes": 84,
+  "ack_bytes": 36,
+  "schedule_complete": true,
+  "pace_min": 1.00002359027916,
+  "pace_max": 1.0025020641267322,
+  "chunks": 51890,
+  "late_over_slot": 1
+}
