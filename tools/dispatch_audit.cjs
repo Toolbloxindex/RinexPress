@@ -263,9 +263,10 @@ if(process.argv[2]==="--synthetic") {
   if(process.argv.includes('--switches')) {
     const replay=read("switches.json");
     let prior=null, hit=0, failed=0;
-    assert.equal(replay.records.length,48);
+    assert.equal(replay.records.length,24);
     for(const [i,row] of replay.records.entries()) {
-      const panel=cohorts[i%3], index=Math.floor(i/3);
+      if(i%8===0) prior=null;
+      const panel=cohorts[(Math.floor(i/8)+i%2)%3], index=Math.floor(i/2);
       assert.equal(row.panel,panel);
       const origin=studyPlan.panels[panel][index];
       assert.equal(row.id,origin.id);

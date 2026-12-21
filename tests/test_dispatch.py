@@ -66,6 +66,16 @@ def get_function(src, name):
 
 
 class AuditChecks(unittest.TestCase):
+    def test_writer_pairs(self):
+        from dispatch_switch import sequence
+
+        paths = list(sequence())
+        self.assertEqual(len(set(paths)), 24)
+        for i, pair in enumerate((("FR", "AU"), ("AU", "FX"), ("FX", "FR"))):
+            group = paths[i * 8 : (i + 1) * 8]
+            self.assertEqual([x[0] for x in group], list(pair) * 4)
+            self.assertEqual([x[1] for x in group], [i * 4 + j // 2 for j in range(8)])
+
     def test_assignment(self):
         plan = verify()
         self.assertEqual(len(plan["schedule"]), 30)

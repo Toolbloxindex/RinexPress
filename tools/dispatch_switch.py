@@ -1,4 +1,4 @@
-"""After the primary trial, challenge one hint by alternating all three writers."""
+"""After timing, alternate each pair of writers on a fixed, disjoint subset."""
 
 import argparse
 import json
@@ -26,6 +26,14 @@ from flow_wire import Expected
 DEST = OUT / "switches.json"
 
 
+def sequence():
+    # FR/AU use indices 0..3, AU/FX 4..7, FX/FR 8..11. No file repeats.
+    for batch in range(3):
+        for i in range(4 * batch, 4 * batch + 4):
+            yield PANELS[batch], i
+            yield PANELS[(batch + 1) % 3], i
+
+
 def roster(plan):
     summary = read(OUT / "summary.json")
     require(
@@ -40,24 +48,23 @@ def roster(plan):
         if v["case"]["route"] == "release" and v["case"]["round"] == 1
     }
     rows = []
-    for i in range(16):
-        for panel in PANELS:
-            item = plan["panels"][panel][i]
-            ref = controls[panel]["sender"]["messages"][i]["source"]
-            require(ref["source_sha256"] == item["source_sha256"], "Control assignment")
-            rows.append(
-                (
-                    item,
-                    {
-                        "panel": panel,
-                        "id": item["id"],
-                        "site": item["site"],
-                        "source_sha256": item["source_sha256"],
-                        "expected_wire_sha256": ref["packet"]["body_sha256"],
-                        "expected_recipe": ref["candidate"]["recipe"],
-                    },
-                )
+    for panel, i in sequence():
+        item = plan["panels"][panel][i]
+        ref = controls[panel]["sender"]["messages"][i]["source"]
+        require(ref["source_sha256"] == item["source_sha256"], "Control assignment")
+        rows.append(
+            (
+                item,
+                {
+                    "panel": panel,
+                    "id": item["id"],
+                    "site": item["site"],
+                    "source_sha256": item["source_sha256"],
+                    "expected_wire_sha256": ref["packet"]["body_sha256"],
+                    "expected_recipe": ref["candidate"]["recipe"],
+                },
             )
+        )
     return rows
 
 
@@ -83,10 +90,11 @@ def replay(args, plan, ordered):
     )
     locations = {"FR": args.fr, "AU": args.au, "FX": args.fx}
     require(all(locations.values()), "Need all three prior original folders")
-    packer = CheckedPacker(codec, gzip128=True)
     records = []
     started = time.process_time_ns()
-    for entry, receipt in ordered:
+    for ordinal, (entry, receipt) in enumerate(ordered):
+        if ordinal % 8 == 0:
+            packer = CheckedPacker(codec, gzip128=True)
         try:
             raw = (locations[receipt["panel"]] / filename(entry)).read_bytes()
             Expected.from_row(entry).verify(raw)
@@ -119,7 +127,11 @@ def assess(data, ordered):
     misses = 0
     failed = []
     prior = None
-    for (_, expected), item in zip(ordered, data["records"], strict=True):
+    for ordinal, ((_, expected), item) in enumerate(
+        zip(ordered, data["records"], strict=True)
+    ):
+        if ordinal % 8 == 0:
+            prior = None
         require(all(item[k] == v for k, v in expected.items()), "Assignment mismatch")
         if "problem" in item:
             failed.append((item["panel"], item["id"]))
