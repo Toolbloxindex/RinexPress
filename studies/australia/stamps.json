@@ -1,0 +1,1538 @@
+[
+  {
+    "id": 0,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LETH00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:22:51.000Z",
+    "listed_bytes": 1006320
+  },
+  {
+    "id": 1,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LETH00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:37:51.000Z",
+    "listed_bytes": 1010198
+  },
+  {
+    "id": 2,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LETH00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:52:45.000Z",
+    "listed_bytes": 1015041
+  },
+  {
+    "id": 3,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LETH00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:07:51.000Z",
+    "listed_bytes": 1076167
+  },
+  {
+    "id": 4,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/WYRL00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:15:45.000Z",
+    "listed_bytes": 1082818
+  },
+  {
+    "id": 5,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/WYRL00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:30:56.000Z",
+    "listed_bytes": 1043363
+  },
+  {
+    "id": 6,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/WYRL00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:45:44.000Z",
+    "listed_bytes": 1020938
+  },
+  {
+    "id": 7,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/WYRL00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:01:04.000Z",
+    "listed_bytes": 1051466
+  },
+  {
+    "id": 8,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LORD00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:17:14.000Z",
+    "listed_bytes": 1225594
+  },
+  {
+    "id": 9,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LORD00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:32:07.000Z",
+    "listed_bytes": 1327416
+  },
+  {
+    "id": 10,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LORD00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:47:02.000Z",
+    "listed_bytes": 1385503
+  },
+  {
+    "id": 11,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/LORD00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:02:10.000Z",
+    "listed_bytes": 1379422
+  },
+  {
+    "id": 12,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/FSTR00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:22:43.000Z",
+    "listed_bytes": 653817
+  },
+  {
+    "id": 13,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/FSTR00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:37:44.000Z",
+    "listed_bytes": 660308
+  },
+  {
+    "id": 14,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/FSTR00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:52:41.000Z",
+    "listed_bytes": 656954
+  },
+  {
+    "id": 15,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/FSTR00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:07:48.000Z",
+    "listed_bytes": 682562
+  },
+  {
+    "id": 16,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/KUMR00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:17:16.000Z",
+    "listed_bytes": 1216301
+  },
+  {
+    "id": 17,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/KUMR00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:31:19.000Z",
+    "listed_bytes": 1229196
+  },
+  {
+    "id": 18,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/KUMR00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:46:05.000Z",
+    "listed_bytes": 1192061
+  },
+  {
+    "id": 19,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/KUMR00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:02:09.000Z",
+    "listed_bytes": 1054740
+  },
+  {
+    "id": 20,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/MTEM00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:15:32.000Z",
+    "listed_bytes": 1096259
+  },
+  {
+    "id": 21,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/MTEM00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:30:44.000Z",
+    "listed_bytes": 1088694
+  },
+  {
+    "id": 22,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/MTEM00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:45:30.000Z",
+    "listed_bytes": 1093505
+  },
+  {
+    "id": 23,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/MTEM00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:01:12.000Z",
+    "listed_bytes": 1161893
+  },
+  {
+    "id": 24,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/TJUK00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:17:06.000Z",
+    "listed_bytes": 1120525
+  },
+  {
+    "id": 25,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/TJUK00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:32:04.000Z",
+    "listed_bytes": 1142963
+  },
+  {
+    "id": 26,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/TJUK00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:47:05.000Z",
+    "listed_bytes": 1161757
+  },
+  {
+    "id": 27,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/TJUK00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:02:12.000Z",
+    "listed_bytes": 1120139
+  },
+  {
+    "id": 28,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/CLAC00AUS_S_20260400000_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:22:40.000Z",
+    "listed_bytes": 994861
+  },
+  {
+    "id": 29,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/CLAC00AUS_S_20260400015_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:37:41.000Z",
+    "listed_bytes": 1001056
+  },
+  {
+    "id": 30,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/CLAC00AUS_S_20260400030_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T00:52:42.000Z",
+    "listed_bytes": 994893
+  },
+  {
+    "id": 31,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/040/00/CLAC00AUS_S_20260400045_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-09T01:07:41.000Z",
+    "listed_bytes": 1059041
+  },
+  {
+    "id": 32,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/CLBN00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:35:39.000Z",
+    "listed_bytes": 882755
+  },
+  {
+    "id": 33,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/CLBN00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:50:38.000Z",
+    "listed_bytes": 840166
+  },
+  {
+    "id": 34,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/CLBN00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:05:38.000Z",
+    "listed_bytes": 855821
+  },
+  {
+    "id": 35,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/CLBN00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:20:39.000Z",
+    "listed_bytes": 843780
+  },
+  {
+    "id": 36,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/ALXA00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:35:34.000Z",
+    "listed_bytes": 1210012
+  },
+  {
+    "id": 37,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/ALXA00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:50:33.000Z",
+    "listed_bytes": 1160315
+  },
+  {
+    "id": 38,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/ALXA00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:05:33.000Z",
+    "listed_bytes": 1175918
+  },
+  {
+    "id": 39,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/ALXA00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:20:38.000Z",
+    "listed_bytes": 1117868
+  },
+  {
+    "id": 40,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MAFF00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:35:50.000Z",
+    "listed_bytes": 1223840
+  },
+  {
+    "id": 41,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MAFF00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:50:49.000Z",
+    "listed_bytes": 1166729
+  },
+  {
+    "id": 42,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MAFF00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:05:50.000Z",
+    "listed_bytes": 1152036
+  },
+  {
+    "id": 43,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MAFF00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:20:49.000Z",
+    "listed_bytes": 1147153
+  },
+  {
+    "id": 44,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/WARA00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:17:09.000Z",
+    "listed_bytes": 1193489
+  },
+  {
+    "id": 45,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/WARA00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:32:09.000Z",
+    "listed_bytes": 1162789
+  },
+  {
+    "id": 46,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/WARA00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:46:50.000Z",
+    "listed_bytes": 1133893
+  },
+  {
+    "id": 47,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/WARA00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:01:50.000Z",
+    "listed_bytes": 1120828
+  },
+  {
+    "id": 48,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MLAP00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:16:24.000Z",
+    "listed_bytes": 1595149
+  },
+  {
+    "id": 49,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MLAP00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:32:01.000Z",
+    "listed_bytes": 1561367
+  },
+  {
+    "id": 50,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MLAP00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:46:03.000Z",
+    "listed_bytes": 1511254
+  },
+  {
+    "id": 51,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MLAP00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:01:15.000Z",
+    "listed_bytes": 1495661
+  },
+  {
+    "id": 52,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/STNY00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:15:59.000Z",
+    "listed_bytes": 1236551
+  },
+  {
+    "id": 53,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/STNY00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:30:56.000Z",
+    "listed_bytes": 1178397
+  },
+  {
+    "id": 54,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/STNY00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:46:02.000Z",
+    "listed_bytes": 1181588
+  },
+  {
+    "id": 55,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/STNY00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:00:47.000Z",
+    "listed_bytes": 1181572
+  },
+  {
+    "id": 56,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/KNDH00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:17:20.000Z",
+    "listed_bytes": 1745585
+  },
+  {
+    "id": 57,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/KNDH00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:32:14.000Z",
+    "listed_bytes": 1665526
+  },
+  {
+    "id": 58,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/KNDH00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:47:08.000Z",
+    "listed_bytes": 1629829
+  },
+  {
+    "id": 59,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/KNDH00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:02:24.000Z",
+    "listed_bytes": 1694933
+  },
+  {
+    "id": 60,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MRBA00AUS_S_20260541300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:16:00.000Z",
+    "listed_bytes": 1333891
+  },
+  {
+    "id": 61,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MRBA00AUS_S_20260541315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:31:04.000Z",
+    "listed_bytes": 1316073
+  },
+  {
+    "id": 62,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MRBA00AUS_S_20260541330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T13:46:31.000Z",
+    "listed_bytes": 1303351
+  },
+  {
+    "id": 63,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/054/13/MRBA00AUS_S_20260541345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-02-23T14:00:53.000Z",
+    "listed_bytes": 1327392
+  },
+  {
+    "id": 64,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/EDSV00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:16:02.000Z",
+    "listed_bytes": 1024528
+  },
+  {
+    "id": 65,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/EDSV00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:31:34.000Z",
+    "listed_bytes": 994169
+  },
+  {
+    "id": 66,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/EDSV00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:46:08.000Z",
+    "listed_bytes": 998042
+  },
+  {
+    "id": 67,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/EDSV00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:01:09.000Z",
+    "listed_bytes": 978184
+  },
+  {
+    "id": 68,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTBU00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:35:51.000Z",
+    "listed_bytes": 1041136
+  },
+  {
+    "id": 69,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTBU00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:50:52.000Z",
+    "listed_bytes": 1012440
+  },
+  {
+    "id": 70,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTBU00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:05:42.000Z",
+    "listed_bytes": 1006698
+  },
+  {
+    "id": 71,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTBU00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:20:44.000Z",
+    "listed_bytes": 1007418
+  },
+  {
+    "id": 72,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTCV00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:16:07.000Z",
+    "listed_bytes": 839667
+  },
+  {
+    "id": 73,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTCV00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:30:39.000Z",
+    "listed_bytes": 878827
+  },
+  {
+    "id": 74,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTCV00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:47:07.000Z",
+    "listed_bytes": 897950
+  },
+  {
+    "id": 75,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MTCV00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:01:15.000Z",
+    "listed_bytes": 915732
+  },
+  {
+    "id": 76,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MILD00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:16:47.000Z",
+    "listed_bytes": 1052229
+  },
+  {
+    "id": 77,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MILD00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:31:52.000Z",
+    "listed_bytes": 1039572
+  },
+  {
+    "id": 78,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MILD00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:45:33.000Z",
+    "listed_bytes": 1016726
+  },
+  {
+    "id": 79,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/MILD00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:01:53.000Z",
+    "listed_bytes": 991751
+  },
+  {
+    "id": 80,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WNGA00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:35:48.000Z",
+    "listed_bytes": 703143
+  },
+  {
+    "id": 81,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WNGA00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:50:48.000Z",
+    "listed_bytes": 705111
+  },
+  {
+    "id": 82,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WNGA00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:05:48.000Z",
+    "listed_bytes": 678064
+  },
+  {
+    "id": 83,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WNGA00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:20:48.000Z",
+    "listed_bytes": 699555
+  },
+  {
+    "id": 84,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/ERMG00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:16:45.000Z",
+    "listed_bytes": 1096292
+  },
+  {
+    "id": 85,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/ERMG00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:31:43.000Z",
+    "listed_bytes": 1017162
+  },
+  {
+    "id": 86,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/ERMG00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:46:42.000Z",
+    "listed_bytes": 1101634
+  },
+  {
+    "id": 87,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/ERMG00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:02:07.000Z",
+    "listed_bytes": 1048628
+  },
+  {
+    "id": 88,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WEND00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:35:48.000Z",
+    "listed_bytes": 785637
+  },
+  {
+    "id": 89,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WEND00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:50:49.000Z",
+    "listed_bytes": 759393
+  },
+  {
+    "id": 90,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WEND00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:05:48.000Z",
+    "listed_bytes": 748908
+  },
+  {
+    "id": 91,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/WEND00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:20:48.000Z",
+    "listed_bytes": 746974
+  },
+  {
+    "id": 92,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/CCPL00AUS_S_20261240600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:15:46.000Z",
+    "listed_bytes": 970826
+  },
+  {
+    "id": 93,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/CCPL00AUS_S_20261240615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:30:54.000Z",
+    "listed_bytes": 962027
+  },
+  {
+    "id": 94,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/CCPL00AUS_S_20261240630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T06:45:38.000Z",
+    "listed_bytes": 1012253
+  },
+  {
+    "id": 95,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/124/06/CCPL00AUS_S_20261240645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-04T07:01:00.000Z",
+    "listed_bytes": 968504
+  },
+  {
+    "id": 96,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/HAMO00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:35:44.000Z",
+    "listed_bytes": 1033458
+  },
+  {
+    "id": 97,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/HAMO00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:50:43.000Z",
+    "listed_bytes": 1065606
+  },
+  {
+    "id": 98,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/HAMO00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:05:43.000Z",
+    "listed_bytes": 993779
+  },
+  {
+    "id": 99,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/HAMO00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:20:40.000Z",
+    "listed_bytes": 1009507
+  },
+  {
+    "id": 100,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/MYRT00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:35:50.000Z",
+    "listed_bytes": 701258
+  },
+  {
+    "id": 101,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/MYRT00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:50:51.000Z",
+    "listed_bytes": 701277
+  },
+  {
+    "id": 102,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/MYRT00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:05:51.000Z",
+    "listed_bytes": 684799
+  },
+  {
+    "id": 103,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/MYRT00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:20:42.000Z",
+    "listed_bytes": 711023
+  },
+  {
+    "id": 104,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/BING00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:15:48.000Z",
+    "listed_bytes": 1060642
+  },
+  {
+    "id": 105,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/BING00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:32:05.000Z",
+    "listed_bytes": 1099814
+  },
+  {
+    "id": 106,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/BING00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:46:00.000Z",
+    "listed_bytes": 1063439
+  },
+  {
+    "id": 107,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/BING00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:01:04.000Z",
+    "listed_bytes": 1045561
+  },
+  {
+    "id": 108,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KELN00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:16:58.000Z",
+    "listed_bytes": 1428506
+  },
+  {
+    "id": 109,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KELN00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:31:38.000Z",
+    "listed_bytes": 1345037
+  },
+  {
+    "id": 110,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KELN00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:46:39.000Z",
+    "listed_bytes": 1326285
+  },
+  {
+    "id": 111,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KELN00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:01:52.000Z",
+    "listed_bytes": 1366515
+  },
+  {
+    "id": 112,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/PLMC00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:16:53.000Z",
+    "listed_bytes": 1576457
+  },
+  {
+    "id": 113,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/PLMC00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:31:31.000Z",
+    "listed_bytes": 1548337
+  },
+  {
+    "id": 114,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/PLMC00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:47:04.000Z",
+    "listed_bytes": 1650313
+  },
+  {
+    "id": 115,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/PLMC00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:02:00.000Z",
+    "listed_bytes": 1680307
+  },
+  {
+    "id": 116,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KTON00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:35:46.000Z",
+    "listed_bytes": 738940
+  },
+  {
+    "id": 117,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KTON00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:50:47.000Z",
+    "listed_bytes": 721142
+  },
+  {
+    "id": 118,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KTON00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:05:45.000Z",
+    "listed_bytes": 692951
+  },
+  {
+    "id": 119,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KTON00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:20:41.000Z",
+    "listed_bytes": 701831
+  },
+  {
+    "id": 120,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/CA0700AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:16:08.000Z",
+    "listed_bytes": 828356
+  },
+  {
+    "id": 121,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/CA0700AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:32:02.000Z",
+    "listed_bytes": 859793
+  },
+  {
+    "id": 122,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/CA0700AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:47:04.000Z",
+    "listed_bytes": 820391
+  },
+  {
+    "id": 123,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/CA0700AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:01:45.000Z",
+    "listed_bytes": 800358
+  },
+  {
+    "id": 124,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KBRU00AUS_S_20261451900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:17:06.000Z",
+    "listed_bytes": 1007227
+  },
+  {
+    "id": 125,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KBRU00AUS_S_20261451915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:31:59.000Z",
+    "listed_bytes": 1103078
+  },
+  {
+    "id": 126,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KBRU00AUS_S_20261451930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T19:47:08.000Z",
+    "listed_bytes": 1138870
+  },
+  {
+    "id": 127,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/145/19/KBRU00AUS_S_20261451945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-05-25T20:01:20.000Z",
+    "listed_bytes": 1150429
+  },
+  {
+    "id": 128,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RSBY00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:16:52.000Z",
+    "listed_bytes": 1426533
+  },
+  {
+    "id": 129,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RSBY00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:32:02.000Z",
+    "listed_bytes": 1434489
+  },
+  {
+    "id": 130,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RSBY00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:47:05.000Z",
+    "listed_bytes": 1450137
+  },
+  {
+    "id": 131,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RSBY00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:02:03.000Z",
+    "listed_bytes": 1461249
+  },
+  {
+    "id": 132,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/STRH00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:23:06.000Z",
+    "listed_bytes": 549330
+  },
+  {
+    "id": 133,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/STRH00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:37:54.000Z",
+    "listed_bytes": 565413
+  },
+  {
+    "id": 134,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/STRH00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:53:04.000Z",
+    "listed_bytes": 541370
+  },
+  {
+    "id": 135,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/STRH00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:07:52.000Z",
+    "listed_bytes": 548997
+  },
+  {
+    "id": 136,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/EML200AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:22:48.000Z",
+    "listed_bytes": 1048023
+  },
+  {
+    "id": 137,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/EML200AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:37:45.000Z",
+    "listed_bytes": 1053287
+  },
+  {
+    "id": 138,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/EML200AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:52:46.000Z",
+    "listed_bytes": 1024316
+  },
+  {
+    "id": 139,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/EML200AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:07:43.000Z",
+    "listed_bytes": 986217
+  },
+  {
+    "id": 140,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RKLD00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:16:36.000Z",
+    "listed_bytes": 1168868
+  },
+  {
+    "id": 141,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RKLD00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:31:33.000Z",
+    "listed_bytes": 1158272
+  },
+  {
+    "id": 142,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RKLD00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:46:39.000Z",
+    "listed_bytes": 1118275
+  },
+  {
+    "id": 143,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/RKLD00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:01:29.000Z",
+    "listed_bytes": 1125970
+  },
+  {
+    "id": 144,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/ULTI00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:23:06.000Z",
+    "listed_bytes": 678710
+  },
+  {
+    "id": 145,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/ULTI00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:37:54.000Z",
+    "listed_bytes": 662996
+  },
+  {
+    "id": 146,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/ULTI00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:53:06.000Z",
+    "listed_bytes": 668790
+  },
+  {
+    "id": 147,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/ULTI00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:07:52.000Z",
+    "listed_bytes": 652058
+  },
+  {
+    "id": 148,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/SRVC00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:23:05.000Z",
+    "listed_bytes": 1091991
+  },
+  {
+    "id": 149,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/SRVC00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:37:53.000Z",
+    "listed_bytes": 1106324
+  },
+  {
+    "id": 150,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/SRVC00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:53:04.000Z",
+    "listed_bytes": 1074009
+  },
+  {
+    "id": 151,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/SRVC00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:07:52.000Z",
+    "listed_bytes": 1086246
+  },
+  {
+    "id": 152,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/MGNT00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:16:41.000Z",
+    "listed_bytes": 884227
+  },
+  {
+    "id": 153,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/MGNT00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:31:46.000Z",
+    "listed_bytes": 895668
+  },
+  {
+    "id": 154,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/MGNT00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:46:40.000Z",
+    "listed_bytes": 878015
+  },
+  {
+    "id": 155,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/MGNT00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:01:38.000Z",
+    "listed_bytes": 870266
+  },
+  {
+    "id": 156,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/CYDN00AUS_S_20261810300_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:16:49.000Z",
+    "listed_bytes": 998375
+  },
+  {
+    "id": 157,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/CYDN00AUS_S_20261810315_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:31:58.000Z",
+    "listed_bytes": 950197
+  },
+  {
+    "id": 158,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/CYDN00AUS_S_20261810330_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T03:46:51.000Z",
+    "listed_bytes": 957335
+  },
+  {
+    "id": 159,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/181/03/CYDN00AUS_S_20261810345_15M_01S_MO.crx.gz",
+    "last_modified": "2026-06-30T04:01:39.000Z",
+    "listed_bytes": 948047
+  },
+  {
+    "id": 160,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BEMM00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:51.000Z",
+    "listed_bytes": 501838
+  },
+  {
+    "id": 161,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BEMM00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:40.000Z",
+    "listed_bytes": 488709
+  },
+  {
+    "id": 162,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BEMM00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:52:44.000Z",
+    "listed_bytes": 502139
+  },
+  {
+    "id": 163,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BEMM00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:38.000Z",
+    "listed_bytes": 513582
+  },
+  {
+    "id": 164,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MMAR00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T10:42:42.000Z",
+    "listed_bytes": 976789
+  },
+  {
+    "id": 165,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MMAR00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T10:42:42.000Z",
+    "listed_bytes": 924491
+  },
+  {
+    "id": 166,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MMAR00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T10:42:42.000Z",
+    "listed_bytes": 1005343
+  },
+  {
+    "id": 167,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MMAR00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T10:42:43.000Z",
+    "listed_bytes": 990638
+  },
+  {
+    "id": 168,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/IRYM00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:51.000Z",
+    "listed_bytes": 555548
+  },
+  {
+    "id": 169,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/IRYM00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:44.000Z",
+    "listed_bytes": 544436
+  },
+  {
+    "id": 170,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/IRYM00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:52:50.000Z",
+    "listed_bytes": 559341
+  },
+  {
+    "id": 171,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/IRYM00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:45.000Z",
+    "listed_bytes": 536121
+  },
+  {
+    "id": 172,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/NEWH00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:48.000Z",
+    "listed_bytes": 1011092
+  },
+  {
+    "id": 173,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/NEWH00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:47.000Z",
+    "listed_bytes": 1052845
+  },
+  {
+    "id": 174,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/NEWH00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:52:57.000Z",
+    "listed_bytes": 1068878
+  },
+  {
+    "id": 175,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/NEWH00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:48.000Z",
+    "listed_bytes": 1070126
+  },
+  {
+    "id": 176,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/WSEA00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:53.000Z",
+    "listed_bytes": 981541
+  },
+  {
+    "id": 177,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/WSEA00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:52.000Z",
+    "listed_bytes": 972933
+  },
+  {
+    "id": 178,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/WSEA00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:53:07.000Z",
+    "listed_bytes": 1006893
+  },
+  {
+    "id": 179,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/WSEA00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:53.000Z",
+    "listed_bytes": 1038860
+  },
+  {
+    "id": 180,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/QCLF00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:48.000Z",
+    "listed_bytes": 1110752
+  },
+  {
+    "id": 181,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/QCLF00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:47.000Z",
+    "listed_bytes": 1134270
+  },
+  {
+    "id": 182,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/QCLF00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:53:00.000Z",
+    "listed_bytes": 1120789
+  },
+  {
+    "id": 183,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/QCLF00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:50.000Z",
+    "listed_bytes": 1189061
+  },
+  {
+    "id": 184,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MTDN00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T11:25:11.000Z",
+    "listed_bytes": 1042438
+  },
+  {
+    "id": 185,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MTDN00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T11:25:10.000Z",
+    "listed_bytes": 1028528
+  },
+  {
+    "id": 186,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MTDN00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T11:25:11.000Z",
+    "listed_bytes": 998163
+  },
+  {
+    "id": 187,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/MTDN00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-17T11:25:10.000Z",
+    "listed_bytes": 967180
+  },
+  {
+    "id": 188,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BORT00AUS_S_20262521600_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:22:39.000Z",
+    "listed_bytes": 553853
+  },
+  {
+    "id": 189,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BORT00AUS_S_20262521615_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:37:43.000Z",
+    "listed_bytes": 550713
+  },
+  {
+    "id": 190,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BORT00AUS_S_20262521630_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T16:52:45.000Z",
+    "listed_bytes": 547974
+  },
+  {
+    "id": 191,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/252/16/BORT00AUS_S_20262521645_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-09T17:07:44.000Z",
+    "listed_bytes": 545832
+  },
+  {
+    "id": 192,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/BLGO00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:15:16.000Z",
+    "listed_bytes": 1476456
+  },
+  {
+    "id": 193,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/BLGO00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:30:16.000Z",
+    "listed_bytes": 1424913
+  },
+  {
+    "id": 194,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/BLGO00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:45:23.000Z",
+    "listed_bytes": 1416066
+  },
+  {
+    "id": 195,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/BLGO00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:00:21.000Z",
+    "listed_bytes": 1416384
+  },
+  {
+    "id": 196,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/ESPA00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:15:23.000Z",
+    "listed_bytes": 1245682
+  },
+  {
+    "id": 197,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/ESPA00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:30:12.000Z",
+    "listed_bytes": 1282402
+  },
+  {
+    "id": 198,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/ESPA00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:45:21.000Z",
+    "listed_bytes": 1268192
+  },
+  {
+    "id": 199,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/ESPA00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:00:11.000Z",
+    "listed_bytes": 1284811
+  },
+  {
+    "id": 200,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/TOOW00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:15:02.000Z",
+    "listed_bytes": 850179
+  },
+  {
+    "id": 201,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/TOOW00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:30:06.000Z",
+    "listed_bytes": 856186
+  },
+  {
+    "id": 202,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/TOOW00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:45:16.000Z",
+    "listed_bytes": 911876
+  },
+  {
+    "id": 203,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/TOOW00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:00:07.000Z",
+    "listed_bytes": 915277
+  },
+  {
+    "id": 204,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CBG200AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:35:38.000Z",
+    "listed_bytes": 630888
+  },
+  {
+    "id": 205,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CBG200AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:50:42.000Z",
+    "listed_bytes": 650917
+  },
+  {
+    "id": 206,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CBG200AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:05:37.000Z",
+    "listed_bytes": 656421
+  },
+  {
+    "id": 207,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CBG200AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:20:40.000Z",
+    "listed_bytes": 686826
+  },
+  {
+    "id": 208,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CORY00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:35:39.000Z",
+    "listed_bytes": 533312
+  },
+  {
+    "id": 209,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CORY00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:50:38.000Z",
+    "listed_bytes": 548575
+  },
+  {
+    "id": 210,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CORY00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:05:37.000Z",
+    "listed_bytes": 515713
+  },
+  {
+    "id": 211,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/CORY00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:20:40.000Z",
+    "listed_bytes": 560868
+  },
+  {
+    "id": 212,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KIST00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:15:05.000Z",
+    "listed_bytes": 915644
+  },
+  {
+    "id": 213,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KIST00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:30:05.000Z",
+    "listed_bytes": 930256
+  },
+  {
+    "id": 214,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KIST00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:45:08.000Z",
+    "listed_bytes": 930305
+  },
+  {
+    "id": 215,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KIST00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:00:03.000Z",
+    "listed_bytes": 974568
+  },
+  {
+    "id": 216,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/GLNG00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:35:42.000Z",
+    "listed_bytes": 507096
+  },
+  {
+    "id": 217,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/GLNG00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:50:41.000Z",
+    "listed_bytes": 555280
+  },
+  {
+    "id": 218,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/GLNG00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:05:43.000Z",
+    "listed_bytes": 574816
+  },
+  {
+    "id": 219,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/GLNG00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:20:39.000Z",
+    "listed_bytes": 594802
+  },
+  {
+    "id": 220,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KILK00AUS_S_20262690900_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:15:20.000Z",
+    "listed_bytes": 1296393
+  },
+  {
+    "id": 221,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KILK00AUS_S_20262690915_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:30:29.000Z",
+    "listed_bytes": 1309373
+  },
+  {
+    "id": 222,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KILK00AUS_S_20262690930_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T09:45:21.000Z",
+    "listed_bytes": 1388471
+  },
+  {
+    "id": 223,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/269/09/KILK00AUS_S_20262690945_15M_01S_MO.crx.gz",
+    "last_modified": "2026-09-26T10:00:16.000Z",
+    "listed_bytes": 1366144
+  },
+  {
+    "id": 224,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/HOTH00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:23:03.000Z",
+    "listed_bytes": 1070364
+  },
+  {
+    "id": 225,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/HOTH00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:23:47.000Z",
+    "listed_bytes": 1090009
+  },
+  {
+    "id": 226,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/HOTH00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:23.000Z",
+    "listed_bytes": 1088090
+  },
+  {
+    "id": 227,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/HOTH00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:42.000Z",
+    "listed_bytes": 1021886
+  },
+  {
+    "id": 228,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CTWR00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:15:28.000Z",
+    "listed_bytes": 1569130
+  },
+  {
+    "id": 229,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CTWR00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:30:20.000Z",
+    "listed_bytes": 1544321
+  },
+  {
+    "id": 230,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CTWR00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:45:16.000Z",
+    "listed_bytes": 1541037
+  },
+  {
+    "id": 231,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CTWR00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T23:00:33.000Z",
+    "listed_bytes": 1574170
+  },
+  {
+    "id": 232,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CNVN00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:15:13.000Z",
+    "listed_bytes": 1027153
+  },
+  {
+    "id": 233,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CNVN00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:30:25.000Z",
+    "listed_bytes": 1023555
+  },
+  {
+    "id": 234,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CNVN00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:45:32.000Z",
+    "listed_bytes": 1023841
+  },
+  {
+    "id": 235,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/CNVN00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T23:00:22.000Z",
+    "listed_bytes": 1060645
+  },
+  {
+    "id": 236,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/TMBO00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:15:12.000Z",
+    "listed_bytes": 998951
+  },
+  {
+    "id": 237,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/TMBO00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:30:23.000Z",
+    "listed_bytes": 969755
+  },
+  {
+    "id": 238,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/TMBO00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:45:21.000Z",
+    "listed_bytes": 999039
+  },
+  {
+    "id": 239,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/TMBO00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T23:00:25.000Z",
+    "listed_bytes": 1000357
+  },
+  {
+    "id": 240,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/IGWD00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:15:14.000Z",
+    "listed_bytes": 1085414
+  },
+  {
+    "id": 241,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/IGWD00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:30:22.000Z",
+    "listed_bytes": 1146348
+  },
+  {
+    "id": 242,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/IGWD00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:45:20.000Z",
+    "listed_bytes": 1170193
+  },
+  {
+    "id": 243,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/IGWD00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T23:00:22.000Z",
+    "listed_bytes": 1103714
+  },
+  {
+    "id": 244,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/RUPA00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:23:02.000Z",
+    "listed_bytes": 1099723
+  },
+  {
+    "id": 245,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/RUPA00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:23:51.000Z",
+    "listed_bytes": 1082051
+  },
+  {
+    "id": 246,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/RUPA00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:23.000Z",
+    "listed_bytes": 1041330
+  },
+  {
+    "id": 247,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/RUPA00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:36.000Z",
+    "listed_bytes": 1067800
+  },
+  {
+    "id": 248,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/JAE100AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:15:22.000Z",
+    "listed_bytes": 1014725
+  },
+  {
+    "id": 249,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/JAE100AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:30:27.000Z",
+    "listed_bytes": 1010071
+  },
+  {
+    "id": 250,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/JAE100AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T22:45:23.000Z",
+    "listed_bytes": 995096
+  },
+  {
+    "id": 251,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/JAE100AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-13T23:00:26.000Z",
+    "listed_bytes": 981058
+  },
+  {
+    "id": 252,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/KRNG00AUS_S_20263472200_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:22:49.000Z",
+    "listed_bytes": 1203857
+  },
+  {
+    "id": 253,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/KRNG00AUS_S_20263472215_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:23:34.000Z",
+    "listed_bytes": 1189356
+  },
+  {
+    "id": 254,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/KRNG00AUS_S_20263472230_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:11.000Z",
+    "listed_bytes": 1204974
+  },
+  {
+    "id": 255,
+    "url": "https://ga-gnss-data-rinex-v1.s3.ap-southeast-2.amazonaws.com/public/highrate/2026/347/22/KRNG00AUS_S_20263472245_15M_01S_MO.crx.gz",
+    "last_modified": "2026-12-14T23:24:36.000Z",
+    "listed_bytes": 1170347
+  }
+]
