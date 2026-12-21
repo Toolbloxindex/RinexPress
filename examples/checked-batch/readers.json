@@ -1,0 +1,271 @@
+{
+  "trials": [
+    {
+      "target": "native05",
+      "case": "legacy",
+      "command": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu",
+        "--exec",
+        "taskset",
+        "-c",
+        "6",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "tools/native_copy.py",
+        "--library",
+        "../RinexRoute/src",
+        "restore",
+        "build/batch-win-final/legacy",
+        "build/batch-cross-final/native05-legacy",
+        "--pin",
+        "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990"
+      ],
+      "returncode": 0,
+      "wall_ns": 1118166700,
+      "stdout": {
+        "action": "restore",
+        "files": 7,
+        "packed": 2,
+        "originals": 5,
+        "sourceBytes": 1128258,
+        "packetBytes": 1013518,
+        "metadataBytes": 1839,
+        "savedBytes": 114740,
+        "seconds": 0.5442875090520829,
+        "indexSHA256": "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990"
+      },
+      "stderr_last": null,
+      "files": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    {
+      "target": "native05",
+      "case": "hinted",
+      "command": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu",
+        "--exec",
+        "taskset",
+        "-c",
+        "6",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "tools/native_copy.py",
+        "--library",
+        "../RinexRoute/src",
+        "restore",
+        "build/batch-win-final/hinted",
+        "build/batch-cross-final/native05-hinted",
+        "--pin",
+        "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708"
+      ],
+      "returncode": 1,
+      "wall_ns": 736079900,
+      "stdout": null,
+      "stderr_last": "rinexpress.archive.ArchiveError: Unknown format or recipe",
+      "files": {}
+    },
+    {
+      "target": "native06",
+      "case": "hinted",
+      "command": [
+        "wsl.exe",
+        "-d",
+        "Ubuntu",
+        "--exec",
+        "taskset",
+        "-c",
+        "6",
+        "python3",
+        "-I",
+        "-S",
+        "-B",
+        "tools/native_copy.py",
+        "--library",
+        "src",
+        "restore",
+        "build/batch-win-final/hinted",
+        "build/batch-cross-final/native06-hinted",
+        "--pin",
+        "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708"
+      ],
+      "returncode": 0,
+      "wall_ns": 1020138300,
+      "stdout": {
+        "action": "restore",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 0.6431027189828455,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708"
+      },
+      "stderr_last": null,
+      "files": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    {
+      "target": "node06",
+      "case": "hinted",
+      "command": [
+        "node",
+        "--max-old-space-size=150",
+        "tools/copy.cjs",
+        "restore",
+        "build/batch-linux-final/hinted",
+        "build/batch-cross-final/node06-hinted",
+        "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708"
+      ],
+      "returncode": 0,
+      "wall_ns": 2750227300,
+      "stdout": {
+        "action": "restore",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 2.5863847,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708"
+      },
+      "stderr_last": null,
+      "files": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    {
+      "target": "node06",
+      "case": "legacy",
+      "command": [
+        "node",
+        "--max-old-space-size=150",
+        "tools/copy.cjs",
+        "restore",
+        "build/batch-linux-final/legacy",
+        "build/batch-cross-final/node06-legacy",
+        "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990"
+      ],
+      "returncode": 0,
+      "wall_ns": 1133973700,
+      "stdout": {
+        "action": "restore",
+        "files": 7,
+        "packed": 2,
+        "originals": 5,
+        "sourceBytes": 1128258,
+        "packetBytes": 1013518,
+        "metadataBytes": 1839,
+        "savedBytes": 114740,
+        "seconds": 1.0002498999999998,
+        "indexSHA256": "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990"
+      },
+      "stderr_last": null,
+      "files": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    }
+  ],
+  "node": "v22.17.1",
+  "sha256": {
+    "html": "5370dfd2f1fbe10e8cff11421f891e1dd364a8d8a08c68f283d9fec3f9979e39",
+    "copy.cjs": "affe79217435406b760bc48070e47449b4d3aa2440106ed8568050d072600047",
+    "native_copy.py": "e90f89bdfdff07c8723f2fe6c514389e9a5312e76811f1848fb12cdcba61bdb1",
+    "older": {
+      "archive.py": "fc5c90204513f2c16b5a5a231b10809a51f50cdc55d36e5d906b9361ae1a84fd",
+      "codec.c": "e431f01f0907c7396f47ffc93bfe21bb5722eec9dbf2899d1ce37bef0c34288d",
+      "core.py": "8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a",
+      "_classic.so": "43730852ac773c9d8bf6b40ebf5ce43d8cf6d04000089b3e8daa9c40a5b883be",
+      "_kp20": "4c6a494888745cd6f08707f51fc623f6adf2070780dd81d5c48cef32b935f29f",
+      "_native.so": "2b23243163515fccb2bb9401a1865c662186fa0367d821bdef95c4c4fde3c0de",
+      "_parallel": "5d3bb59a500650ac32e6423d6d691f7c8f04e890330ec59b1a3d203977c4d78d",
+      "_regzip": "fe91df61ee8f887a2fd4559cd041b994ae2e2ce27b16172c16f3632423e25033",
+      "_regzip27": "5125ac1773114d67ad9ca6295df900c05f0b740f1d4b55cc3c29f3522f8d542b",
+      "__init__.py": "d1a6ef271d53fe9516804d50be9f6b36b844172e1880e979c92a74b7480373c0",
+      "__main__.py": "ed9f6b5e2fd884fc00d1cdd314bdb16346a9013dafb7df134af8fa87b3067db5"
+    }
+  },
+  "packets": {
+    "direct": {
+      "000000.original": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+      "000001.original": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+      "000002.original": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+      "000003.original": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+      "000004.original": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+      "000005.original": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+      "000006.original": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6",
+      "index.json": "74361f048ab196c8bfc36daeada68115096c2e84dceb576af991479d9ebeec7a",
+      "index.sha256": "6bee090cbcf3247ac24a4c799683c7b91ee33a6fd721f194b67182d6b7b753c9"
+    },
+    "ordinary": {
+      "000000.rxp": "c79813ba6bc91ad2631aa43644e971cd961935808f650a653b6b1a37743d6031",
+      "000001.rxp": "110490974af686f926de9dce94c27ed996a5926c612329a699a52e454801a362",
+      "000002.rxp": "9397bf440fd3de1445a8d6f6ed519ae4e048f3a9f420713743f5c0d20729d446",
+      "000003.rxp": "518b51b3654fcbc0407ac062c6d68d6ee4e149d6c6ac51cfa3bc5683a962e070",
+      "000004.rxp": "f7ad4d7493a31fb665a4151da914543bd523e55597397c2bb8a852a1c9f19ce8",
+      "000005.original": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+      "000006.original": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6",
+      "index.json": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+      "index.sha256": "979b4f5df0318802ea52dacb70517245a3145f81bbb76f43d30ac0cf9afad18c"
+    },
+    "hinted": {
+      "000000.rxp": "c79813ba6bc91ad2631aa43644e971cd961935808f650a653b6b1a37743d6031",
+      "000001.rxp": "110490974af686f926de9dce94c27ed996a5926c612329a699a52e454801a362",
+      "000002.rxp": "9397bf440fd3de1445a8d6f6ed519ae4e048f3a9f420713743f5c0d20729d446",
+      "000003.rxp": "518b51b3654fcbc0407ac062c6d68d6ee4e149d6c6ac51cfa3bc5683a962e070",
+      "000004.rxp": "f7ad4d7493a31fb665a4151da914543bd523e55597397c2bb8a852a1c9f19ce8",
+      "000005.original": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+      "000006.original": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6",
+      "index.json": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+      "index.sha256": "979b4f5df0318802ea52dacb70517245a3145f81bbb76f43d30ac0cf9afad18c"
+    },
+    "legacy": {
+      "000000.original": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+      "000001.original": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+      "000002.original": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+      "000003.rxp": "518b51b3654fcbc0407ac062c6d68d6ee4e149d6c6ac51cfa3bc5683a962e070",
+      "000004.rxp": "f7ad4d7493a31fb665a4151da914543bd523e55597397c2bb8a852a1c9f19ce8",
+      "000005.original": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+      "000006.original": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6",
+      "index.json": "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990",
+      "index.sha256": "d9e77eee3edf2dda5318efb01f7ad888c85051baae13ec468e7b47631e2d4832"
+    }
+  }
+}
