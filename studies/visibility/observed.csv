@@ -1,0 +1,33 @@
+id,station,slot,classification,checks,status_sequence,unreliable,observed_presence,observed_transition,last_absence_lower_s,first_presence_upper_s,modified_s,modified_before_absence,modified_after_presence,announced_bytes,remaining_after_check_s,at_least_30,at_least_120,at_least_300
+0,GABO,0100,present_at_first_check,1,200,0,True,False,,64.0,24.0,False,False,995901,236.0,False,False,False
+1,SKIP,0100,no_reliable_presence,4,404 404 404 404,0,False,False,600.0,,,False,False,,,False,False,False
+2,DFRD,0100,no_reliable_presence,4,404 404 404 404,0,False,False,601.0,,,False,False,,,False,False,False
+3,RUTH,0100,no_reliable_presence,4,404 404 404 404,0,False,False,597.0,,,False,False,,,False,False,False
+4,MEDO,0100,present_at_first_check,1,200,0,True,False,,68.0,28.0,False,False,1512986,232.0,False,False,False
+5,HUGH,0100,present_at_first_check,1,200,0,True,False,,69.0,23.0,False,False,1042269,231.0,False,False,False
+6,STHG,0100,present_at_first_check,1,200,0,True,False,,71.0,17.0,False,False,1469191,229.0,False,False,False
+7,MURR,0100,no_reliable_presence,4,404 404 404 404,0,False,False,598.0,,,False,False,,,False,False,False
+8,GABO,0115,present_at_first_check,1,200,0,True,False,,72.0,18.0,False,False,968809,228.0,False,False,False
+9,SKIP,0115,no_reliable_presence,4,404 404 404 404,0,False,False,599.0,,,False,False,,,False,False,False
+10,DFRD,0115,no_reliable_presence,4,404 404 404 404,0,False,False,600.0,,,False,False,,,False,False,False
+11,RUTH,0115,no_reliable_presence,4,404 404 404 404,0,False,False,601.0,,,False,False,,,False,False,False
+12,MEDO,0115,present_at_first_check,1,200,0,True,False,,67.0,25.0,False,False,1481323,233.0,False,False,False
+13,HUGH,0115,present_at_first_check,1,200,0,True,False,,68.0,12.0,False,False,1012981,232.0,False,False,False
+14,STHG,0115,present_at_first_check,1,200,0,True,False,,69.0,27.0,False,False,1453403,231.0,False,False,False
+15,MURR,0115,no_reliable_presence,4,404 404 404 404,0,False,False,597.0,,,False,False,,,False,False,False
+16,GABO,0130,present_at_first_check,1,200,0,True,False,,71.0,21.0,False,False,888893,229.0,False,False,False
+17,SKIP,0130,no_reliable_presence,4,404 404 404 404,0,False,False,599.0,,,False,False,,,False,False,False
+18,DFRD,0130,no_reliable_presence,4,404 404 404 404,0,False,False,600.0,,,False,False,,,False,False,False
+19,RUTH,0130,no_reliable_presence,4,404 404 404 404,0,False,False,601.0,,,False,False,,,False,False,False
+20,MEDO,0130,present_at_first_check,1,200,0,True,False,,66.0,23.0,False,False,1470011,234.0,False,False,False
+21,HUGH,0130,present_at_first_check,1,200,0,True,False,,67.0,16.0,False,False,1012661,233.0,False,False,False
+22,STHG,0130,present_at_first_check,1,200,0,True,False,,68.0,28.0,False,False,1435511,232.0,False,False,False
+23,MURR,0130,no_reliable_presence,4,404 404 404 404,0,False,False,597.0,,,False,False,,,False,False,False
+24,GABO,0145,present_at_first_check,1,200,0,True,False,,69.0,10.0,False,False,851383,231.0,False,False,False
+25,SKIP,0145,no_reliable_presence,4,404 404 404 404,0,False,False,599.0,,,False,False,,,False,False,False
+26,DFRD,0145,no_reliable_presence,4,404 404 404 404,0,False,False,600.0,,,False,False,,,False,False,False
+27,RUTH,0145,no_reliable_presence,4,404 404 404 404,0,False,False,601.0,,,False,False,,,False,False,False
+28,MEDO,0145,present_at_first_check,1,200,0,True,False,,65.0,13.0,False,False,1489957,235.0,False,False,False
+29,HUGH,0145,present_at_first_check,1,200,0,True,False,,66.0,26.0,False,False,1009005,234.0,False,False,False
+30,STHG,0145,present_at_first_check,1,200,0,True,False,,67.0,28.0,False,False,1422958,233.0,False,False,False
+31,MURR,0145,no_reliable_presence,4,404 404 404 404,0,False,False,598.0,,,False,False,,,False,False,False

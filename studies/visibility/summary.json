@@ -1,0 +1,75 @@
+{
+  "decision": "INCONCLUSIVE",
+  "eligible": false,
+  "complete_controls": true,
+  "present": 16,
+  "sites_with_presence": 4,
+  "quarters_with_presence": 4,
+  "repeated_sites": [],
+  "observed_transitions": 0,
+  "modified_before_absence": 0,
+  "modified_after_presence": 0,
+  "classifications": {
+    "no_reliable_presence": 16,
+    "present_at_first_check": 16
+  },
+  "at_least_s": {
+    "30": 0,
+    "120": 0,
+    "300": 0
+  },
+  "attempts": 82,
+  "halt": null,
+  "controls": 2,
+  "skips": 0,
+  "statuses": {
+    "200": 18,
+    "404": 64
+  },
+  "time_offsets_s": [
+    -1.09671525,
+    1.7181642
+  ],
+  "issues": {},
+  "body_requests": 0,
+  "assigned": 32,
+  "start_utc": "2026-12-21T01:01:35.806173+00:00",
+  "stop_utc": "2026-12-21T02:10:05.150406+00:00",
+  "elapsed_s": 4109.344232797623,
+  "markers_sha256": "603bc21ae128a916ff786706f1f5c7bdf357173790899f301883f64ca258f442",
+  "request_elapsed_s": 68.284,
+  "by_station": {
+    "DFRD": {
+      "present": 0,
+      "delayed_30": 0
+    },
+    "GABO": {
+      "present": 4,
+      "delayed_30": 0
+    },
+    "HUGH": {
+      "present": 4,
+      "delayed_30": 0
+    },
+    "MEDO": {
+      "present": 4,
+      "delayed_30": 0
+    },
+    "MURR": {
+      "present": 0,
+      "delayed_30": 0
+    },
+    "RUTH": {
+      "present": 0,
+      "delayed_30": 0
+    },
+    "SKIP": {
+      "present": 0,
+      "delayed_30": 0
+    },
+    "STHG": {
+      "present": 4,
+      "delayed_30": 0
+    }
+  }
+}
