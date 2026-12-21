@@ -1,0 +1,44 @@
+from pathlib import Path
+import json,sys,gzip,time,importlib.util
+from hashlib import sha256
+from collections import Counter
+import os
+sys.path.insert(0,str(Path("src").resolve()))
+from rinexpress import archive
+from rinexpress import core
+assert core.MODEL==129
+path=Path("../RinexRoute/src/rinexpress/archive.py")
+spec=importlib.util.spec_from_file_location('rinexpress.legacy',path.resolve())
+legacy=importlib.util.module_from_spec(spec)
+sys.modules[spec.name]=legacy
+spec.loader.exec_module(legacy)
+def sha(x):
+    return sha256(x).hexdigest()
+t=time.monotonic()
+rows=json.loads(Path("build/regression-inputs.json").read_bytes())
+counts=Counter()
+for j,d in enumerate(rows):
+    blob=Path(d["path"]).read_bytes()
+    source=Path(d["original"]).read_bytes()
+    plain=gzip.decompress(source)
+    raw=plain if d["payload"] else source
+    assert sha(source)==d["file_hash"] and sha(plain)==d["text_hash"]
+    assert sha(blob)==d["identity"]
+    assert archive.decode(blob)==raw
+    assert archive.decode(blob,payload_only=True)==plain
+    if blob[4]==8:
+        try:
+            legacy.decode(blob)
+        except legacy.ArchiveError:
+            counts["rejected"]+=1
+        else:
+            raise RuntimeError("Legacy decoder accepted type 8")
+    elif d["regenerate"]:
+        assert legacy.decode(blob)==raw
+    if d["regenerate"]:
+        assert archive.encode(raw,gzip128=d["option"])==blob
+        counts["regenerated"]+=1
+    counts[archive.inspect(blob)["recipe"]]+=1
+    if j%20==0:
+        print(j,"of",len(rows),flush=True)
+print("passed",sys.platform,len(rows),dict(counts),time.monotonic()-t)
