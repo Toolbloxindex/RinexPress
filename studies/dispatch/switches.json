@@ -1,0 +1,743 @@
+{
+  "aggregate_process_s": 39.9294893,
+  "affinity": [
+    6
+  ],
+  "records": [
+    {
+      "panel": "FR",
+      "id": 64,
+      "site": "PARD",
+      "source_sha256": "aba409a6217112aeceff2c9d6a5519bcede39a9e1f61e3910f303d042339e6a0",
+      "expected_wire_sha256": "39aed94914f82a36732af78ef8e98326752d7dc423fbdcbc31e4cfd09573626f",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": null,
+        "zstd": 7,
+        "attempted": false,
+        "rejected": false,
+        "rejected_bytes": null,
+        "reason": null,
+        "predicted_size": null,
+        "selection": "cold",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "39aed94914f82a36732af78ef8e98326752d7dc423fbdcbc31e4cfd09573626f",
+      "same_bytes": true,
+      "verified_sha256": "aba409a6217112aeceff2c9d6a5519bcede39a9e1f61e3910f303d042339e6a0"
+    },
+    {
+      "panel": "AU",
+      "id": 0,
+      "site": "LETH",
+      "source_sha256": "a9d8d1d69e6477c68b588508ea579bc77c731ce139b7ff276e7950972abbc7bf",
+      "expected_wire_sha256": "74f53896fa83b126c94c8789ec84b915102d6a67b38193d727b2497133ead88a",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 512759,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 512759,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "74f53896fa83b126c94c8789ec84b915102d6a67b38193d727b2497133ead88a",
+      "same_bytes": true,
+      "verified_sha256": "a9d8d1d69e6477c68b588508ea579bc77c731ce139b7ff276e7950972abbc7bf"
+    },
+    {
+      "panel": "FR",
+      "id": 65,
+      "site": "PARD",
+      "source_sha256": "486a500cc647deece23790c7fb2c981e5ccccc0e047e4a75cf09b6ecc17951bc",
+      "expected_wire_sha256": "33014e4a0c1cf83330df75c63ab1b2cc95515de9efe42b613994af366f874892",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 312796,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 312796,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "33014e4a0c1cf83330df75c63ab1b2cc95515de9efe42b613994af366f874892",
+      "same_bytes": true,
+      "verified_sha256": "486a500cc647deece23790c7fb2c981e5ccccc0e047e4a75cf09b6ecc17951bc"
+    },
+    {
+      "panel": "AU",
+      "id": 3,
+      "site": "LETH",
+      "source_sha256": "4037f219439e173e517be3c99fa6578d3192cca9ffc135145fe99949d7267a8c",
+      "expected_wire_sha256": "51fe3ceee5bffefdf0279f00a3c22d0e35c76ff5f000b5b38be4c7239bded04f",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 556199,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 556199,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "51fe3ceee5bffefdf0279f00a3c22d0e35c76ff5f000b5b38be4c7239bded04f",
+      "same_bytes": true,
+      "verified_sha256": "4037f219439e173e517be3c99fa6578d3192cca9ffc135145fe99949d7267a8c"
+    },
+    {
+      "panel": "FR",
+      "id": 66,
+      "site": "PARD",
+      "source_sha256": "93fe98eca8a0c9939c5b0a4f32dfa633bcc081a3d3cf6ddde3d082011747f3e1",
+      "expected_wire_sha256": "802fa0ab4f91ec664435824a83ff57345432fee533c5bad78ce0b9af71e47fab",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 310376,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 310376,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "802fa0ab4f91ec664435824a83ff57345432fee533c5bad78ce0b9af71e47fab",
+      "same_bytes": true,
+      "verified_sha256": "93fe98eca8a0c9939c5b0a4f32dfa633bcc081a3d3cf6ddde3d082011747f3e1"
+    },
+    {
+      "panel": "AU",
+      "id": 32,
+      "site": "CLBN",
+      "source_sha256": "b2e4e1429bc1cf00cc563536eb11af9168d0216e574afe019fc2e47de5e6e709",
+      "expected_wire_sha256": "aae4d5969cd9c343212ef98675de1eebf2542d0e002063e853df2a3a5d7b49bd",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 338204,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 338204,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "aae4d5969cd9c343212ef98675de1eebf2542d0e002063e853df2a3a5d7b49bd",
+      "same_bytes": true,
+      "verified_sha256": "b2e4e1429bc1cf00cc563536eb11af9168d0216e574afe019fc2e47de5e6e709"
+    },
+    {
+      "panel": "FR",
+      "id": 67,
+      "site": "PARD",
+      "source_sha256": "29166e0b8e8c5e79351912c2272a01b8aa81acf8c3ec0cf17884a05867295030",
+      "expected_wire_sha256": "23237dfc8886e4cc89b35bd9174e81f610796022c4b5550a93f8cc73b95922d4",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 308001,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 308001,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "23237dfc8886e4cc89b35bd9174e81f610796022c4b5550a93f8cc73b95922d4",
+      "same_bytes": true,
+      "verified_sha256": "29166e0b8e8c5e79351912c2272a01b8aa81acf8c3ec0cf17884a05867295030"
+    },
+    {
+      "panel": "AU",
+      "id": 35,
+      "site": "CLBN",
+      "source_sha256": "6ad7f6b806005a7f75122edd11f57c68e55bcca6f91d2e99b56755c972b75fb8",
+      "expected_wire_sha256": "ff324803ce2fd369f50efc33471aa2496e2cde4fb1038728af40322d5d0cfea5",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 320215,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 320215,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "ff324803ce2fd369f50efc33471aa2496e2cde4fb1038728af40322d5d0cfea5",
+      "same_bytes": true,
+      "verified_sha256": "6ad7f6b806005a7f75122edd11f57c68e55bcca6f91d2e99b56755c972b75fb8"
+    },
+    {
+      "panel": "AU",
+      "id": 64,
+      "site": "EDSV",
+      "source_sha256": "6501e1be5fbe653c20015bd7a24c0a1d38ae234c1f6becd87b142212639c7858",
+      "expected_wire_sha256": "e469bfff7f0bb45020ecf1c2325e63d35d483154325772740dbfa746137555eb",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": null,
+        "zstd": 7,
+        "attempted": false,
+        "rejected": false,
+        "rejected_bytes": null,
+        "reason": null,
+        "predicted_size": null,
+        "selection": "cold",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "e469bfff7f0bb45020ecf1c2325e63d35d483154325772740dbfa746137555eb",
+      "same_bytes": true,
+      "verified_sha256": "6501e1be5fbe653c20015bd7a24c0a1d38ae234c1f6becd87b142212639c7858"
+    },
+    {
+      "panel": "FX",
+      "id": 24,
+      "site": "ARDN",
+      "source_sha256": "369b21b5e68f5f5b35ea3cb85045dedd90414d7b848b179599dbad7376afc3de",
+      "expected_wire_sha256": "0f2eeb12f5403f64f0478c86402e84d5e3e74bf11be97cbe22c329a38769dadb",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 286497,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 286497,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "0f2eeb12f5403f64f0478c86402e84d5e3e74bf11be97cbe22c329a38769dadb",
+      "same_bytes": true,
+      "verified_sha256": "369b21b5e68f5f5b35ea3cb85045dedd90414d7b848b179599dbad7376afc3de"
+    },
+    {
+      "panel": "AU",
+      "id": 67,
+      "site": "EDSV",
+      "source_sha256": "e014851b67ab982fc4997ec569f1dbf4e0b30c9431aeb4e6f484025ab85d017e",
+      "expected_wire_sha256": "61f74c16d162364302b900bc9f06f88e242cbb0c7744dfd39b179ed3f8383098",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 537847,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 537847,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "61f74c16d162364302b900bc9f06f88e242cbb0c7744dfd39b179ed3f8383098",
+      "same_bytes": true,
+      "verified_sha256": "e014851b67ab982fc4997ec569f1dbf4e0b30c9431aeb4e6f484025ab85d017e"
+    },
+    {
+      "panel": "FX",
+      "id": 25,
+      "site": "ARDN",
+      "source_sha256": "f46c6eaf85082da933cad39e9eb7c79938528b487407928429bc499b3d138626",
+      "expected_wire_sha256": "385a337aa177d3af0d3ebb030f4b42d29fe506769bdf96c07a284d045647f866",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 281832,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 281832,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "385a337aa177d3af0d3ebb030f4b42d29fe506769bdf96c07a284d045647f866",
+      "same_bytes": true,
+      "verified_sha256": "f46c6eaf85082da933cad39e9eb7c79938528b487407928429bc499b3d138626"
+    },
+    {
+      "panel": "AU",
+      "id": 96,
+      "site": "HAMO",
+      "source_sha256": "606e7f70c8e5fa9637e8b1812ef3c2737fc5ba8d3446eed5e7a4a9918a39e480",
+      "expected_wire_sha256": "3573efae3823379d4bfc42bd341f67f9f2d23739375e0cb208d7f2225e493973",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 536489,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 536489,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "3573efae3823379d4bfc42bd341f67f9f2d23739375e0cb208d7f2225e493973",
+      "same_bytes": true,
+      "verified_sha256": "606e7f70c8e5fa9637e8b1812ef3c2737fc5ba8d3446eed5e7a4a9918a39e480"
+    },
+    {
+      "panel": "FX",
+      "id": 26,
+      "site": "ARDN",
+      "source_sha256": "fcb6a206724915d03bceb88e7592479da9537ce823f104b9db8e8d2584867821",
+      "expected_wire_sha256": "aedc2ab678a1c5aefdc26bc38ff4ecb6deed9015b382fe581e663b707a397e1f",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 282561,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 282561,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "aedc2ab678a1c5aefdc26bc38ff4ecb6deed9015b382fe581e663b707a397e1f",
+      "same_bytes": true,
+      "verified_sha256": "fcb6a206724915d03bceb88e7592479da9537ce823f104b9db8e8d2584867821"
+    },
+    {
+      "panel": "AU",
+      "id": 99,
+      "site": "HAMO",
+      "source_sha256": "838e5a6109f57a7e0ad0c5b87467833ae284235b12a613a1f8f9871e19bbfbe9",
+      "expected_wire_sha256": "52711b623c362215686c05dbcf0bb29d1361f6375a8aba7c9d19bc59ebabf9a6",
+      "expected_recipe": "gzip-zlib",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 524785,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 524785,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          3,
+          6
+        ]
+      },
+      "recipe": "gzip-zlib",
+      "wire_sha256": "52711b623c362215686c05dbcf0bb29d1361f6375a8aba7c9d19bc59ebabf9a6",
+      "same_bytes": true,
+      "verified_sha256": "838e5a6109f57a7e0ad0c5b87467833ae284235b12a613a1f8f9871e19bbfbe9"
+    },
+    {
+      "panel": "FX",
+      "id": 27,
+      "site": "ARDN",
+      "source_sha256": "dbddaed0b8a1085cb7eac13c435719e98d2acf57c571f1d6bb17e00e7eb64e7f",
+      "expected_wire_sha256": "5b198e5f9e09be91aefaa51630ebf6e43d5beaf8c38f1cf5233b5a3a13b8d904",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          3,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 280283,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 280283,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "5b198e5f9e09be91aefaa51630ebf6e43d5beaf8c38f1cf5233b5a3a13b8d904",
+      "same_bytes": true,
+      "verified_sha256": "dbddaed0b8a1085cb7eac13c435719e98d2acf57c571f1d6bb17e00e7eb64e7f"
+    },
+    {
+      "panel": "FX",
+      "id": 48,
+      "site": "BRM2",
+      "source_sha256": "e7965a9a1475068a3c9d5db15fbddad200d88e96628f0fef4c6e72cd2c8299cc",
+      "expected_wire_sha256": "e013c0ff465de1c60af6d404a868e1e6b1d335a35310d2171115fb3e71c3ddb8",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": null,
+        "zstd": 7,
+        "attempted": false,
+        "rejected": false,
+        "rejected_bytes": null,
+        "reason": null,
+        "predicted_size": null,
+        "selection": "cold",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "e013c0ff465de1c60af6d404a868e1e6b1d335a35310d2171115fb3e71c3ddb8",
+      "same_bytes": true,
+      "verified_sha256": "e7965a9a1475068a3c9d5db15fbddad200d88e96628f0fef4c6e72cd2c8299cc"
+    },
+    {
+      "panel": "FR",
+      "id": 328,
+      "site": "AMIY",
+      "source_sha256": "7cd0e760b66d9b35c264493b414a10e3c30aa39f4f675561467ce18098567e85",
+      "expected_wire_sha256": "5fe5471b2ea076d66653577e40e16d876db9f89043520965206691f0b72d8241",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 246096,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 246096,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "5fe5471b2ea076d66653577e40e16d876db9f89043520965206691f0b72d8241",
+      "same_bytes": true,
+      "verified_sha256": "7cd0e760b66d9b35c264493b414a10e3c30aa39f4f675561467ce18098567e85"
+    },
+    {
+      "panel": "FX",
+      "id": 49,
+      "site": "BRM2",
+      "source_sha256": "e5109c9b370d393d954b685ea7cdaa8010a96d856f22fce77fc4d893ed792459",
+      "expected_wire_sha256": "56c8f1598e0547f39cc0975b1dda61881302d7d767f5012d7f0526e41cdfe0e6",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 295160,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 295160,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "56c8f1598e0547f39cc0975b1dda61881302d7d767f5012d7f0526e41cdfe0e6",
+      "same_bytes": true,
+      "verified_sha256": "e5109c9b370d393d954b685ea7cdaa8010a96d856f22fce77fc4d893ed792459"
+    },
+    {
+      "panel": "FR",
+      "id": 329,
+      "site": "AMIY",
+      "source_sha256": "15c7cfde3c25a2003512f885372904fe55dbefa5c7148a1c14f99e0d1b57712f",
+      "expected_wire_sha256": "324ffd656288a999d31548891d2224a2e13bce4f19a803bcfcfb803518b9c893",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 246744,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 246744,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "324ffd656288a999d31548891d2224a2e13bce4f19a803bcfcfb803518b9c893",
+      "same_bytes": true,
+      "verified_sha256": "15c7cfde3c25a2003512f885372904fe55dbefa5c7148a1c14f99e0d1b57712f"
+    },
+    {
+      "panel": "FX",
+      "id": 50,
+      "site": "BRM2",
+      "source_sha256": "f6966df97e51f36be64a8658e45eb4926a2a93531d2181a25edb31655fc08b37",
+      "expected_wire_sha256": "0608b9ce8205b90167a7f4309091e9f21dee0d4b82def273fa9db3186d0594ac",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 283521,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 283521,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "0608b9ce8205b90167a7f4309091e9f21dee0d4b82def273fa9db3186d0594ac",
+      "same_bytes": true,
+      "verified_sha256": "f6966df97e51f36be64a8658e45eb4926a2a93531d2181a25edb31655fc08b37"
+    },
+    {
+      "panel": "FR",
+      "id": 330,
+      "site": "AMIY",
+      "source_sha256": "85753bbd936d850022be3b4d5bcf417120f5329fac55cd7b4da209021c9a74ee",
+      "expected_wire_sha256": "e149bc193dade3a8727851a825ab9385e045fc87e16b322d68f7c5e787d9ad27",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 242283,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 242283,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "e149bc193dade3a8727851a825ab9385e045fc87e16b322d68f7c5e787d9ad27",
+      "same_bytes": true,
+      "verified_sha256": "85753bbd936d850022be3b4d5bcf417120f5329fac55cd7b4da209021c9a74ee"
+    },
+    {
+      "panel": "FX",
+      "id": 51,
+      "site": "BRM2",
+      "source_sha256": "5a68fcea8508bae96d6f7507fc084c909d5b21404a14eb28785aa75d982c282c",
+      "expected_wire_sha256": "6b195de349be419f65f8b7349c263a0b0502d7fb76d97ab0b141533d51a5bfad",
+      "expected_recipe": "gzip-128k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          5,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 283647,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 283647,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          8,
+          6
+        ]
+      },
+      "recipe": "gzip-128k",
+      "wire_sha256": "6b195de349be419f65f8b7349c263a0b0502d7fb76d97ab0b141533d51a5bfad",
+      "same_bytes": true,
+      "verified_sha256": "5a68fcea8508bae96d6f7507fc084c909d5b21404a14eb28785aa75d982c282c"
+    },
+    {
+      "panel": "FR",
+      "id": 331,
+      "site": "AMIY",
+      "source_sha256": "2f44df991010f920796571472b782c8a46264f5e1edba7294d1c283454fed8ea",
+      "expected_wire_sha256": "2dd1c463bf58b5f2cd08ee446dbdbd3efa294ca7db1214848be52d92a17aaea2",
+      "expected_recipe": "gzip-classic-32k",
+      "trace": {
+        "strategy": "hinted",
+        "prior": [
+          8,
+          6
+        ],
+        "zstd": 7,
+        "attempted": true,
+        "rejected": true,
+        "rejected_bytes": 238368,
+        "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+        "predicted_size": 238368,
+        "selection": "fallback",
+        "mode": 129,
+        "after": [
+          5,
+          6
+        ]
+      },
+      "recipe": "gzip-classic-32k",
+      "wire_sha256": "2dd1c463bf58b5f2cd08ee446dbdbd3efa294ca7db1214848be52d92a17aaea2",
+      "same_bytes": true,
+      "verified_sha256": "2f44df991010f920796571472b782c8a46264f5e1edba7294d1c283454fed8ea"
+    }
+  ]
+}

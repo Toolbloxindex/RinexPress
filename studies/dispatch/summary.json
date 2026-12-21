@@ -1,0 +1,517 @@
+{
+  "decision": "PROMISING",
+  "by_panel": {
+    "FR": {
+      "rounds": [
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.41731897655399275,
+              "elapsed_saved_s": 5.596142552,
+              "sender_cpu_saved_s": 5.4068156,
+              "receiver_cpu_saved_s": 0.2805939,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            },
+            "direct": {
+              "gain": 0.27243686751377494,
+              "elapsed_saved_s": 2.925813932,
+              "sender_cpu_saved_s": -6.7118599,
+              "receiver_cpu_saved_s": -4.8857691,
+              "prefix_slower_ids": [
+                64,
+                65,
+                66
+              ],
+              "file_latency_slower_ids": [
+                64
+              ]
+            },
+            "plain3": {
+              "gain": 0.2739740008400221,
+              "elapsed_saved_s": 2.9485513,
+              "sender_cpu_saved_s": -6.1207903,
+              "receiver_cpu_saved_s": -4.9016718,
+              "prefix_slower_ids": [
+                64,
+                65,
+                66
+              ],
+              "file_latency_slower_ids": [
+                64
+              ]
+            },
+            "plain9": {
+              "gain": 0.3214453934510255,
+              "elapsed_saved_s": 3.701467264,
+              "sender_cpu_saved_s": -0.7648341,
+              "receiver_cpu_saved_s": -0.87518,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "direct": 10691014,
+            "release": 4823238,
+            "hinted": 4823238,
+            "plain3": 10691014,
+            "plain9": 10410680
+          },
+          "sender_fraction_saved": 0.4408624891829268,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.2690113844073221
+        },
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.39978604570078125,
+              "elapsed_saved_s": 5.135277219,
+              "sender_cpu_saved_s": 5.124252,
+              "receiver_cpu_saved_s": -0.0326572,
+              "prefix_slower_ids": [
+                64
+              ],
+              "file_latency_slower_ids": [
+                64
+              ]
+            },
+            "direct": {
+              "gain": 0.281677275395816,
+              "elapsed_saved_s": 3.023253438,
+              "sender_cpu_saved_s": -6.6282529,
+              "receiver_cpu_saved_s": -4.9220781,
+              "prefix_slower_ids": [
+                64,
+                65,
+                66
+              ],
+              "file_latency_slower_ids": [
+                64
+              ]
+            },
+            "plain3": {
+              "gain": 0.28399244050674666,
+              "elapsed_saved_s": 3.057958043,
+              "sender_cpu_saved_s": -5.9602556,
+              "receiver_cpu_saved_s": -4.9160859,
+              "prefix_slower_ids": [
+                64,
+                65,
+                66
+              ],
+              "file_latency_slower_ids": [
+                64
+              ]
+            },
+            "plain9": {
+              "gain": 0.3284199837093712,
+              "elapsed_saved_s": 3.770284829,
+              "sender_cpu_saved_s": -0.1468222,
+              "receiver_cpu_saved_s": -0.4813075,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "plain9": 10410680,
+            "plain3": 10691014,
+            "hinted": 4823238,
+            "release": 4823238,
+            "direct": 10691014
+          },
+          "sender_fraction_saved": 0.43101150203275773,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.2787240462100904
+        }
+      ],
+      "decision": "PROMISING"
+    },
+    "AU": {
+      "rounds": [
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.24458202828630382,
+              "elapsed_saved_s": 3.492524711,
+              "sender_cpu_saved_s": 4.2672687,
+              "receiver_cpu_saved_s": 0.1093994,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": [
+                160,
+                163
+              ]
+            },
+            "direct": {
+              "gain": 0.35778380246908414,
+              "elapsed_saved_s": 6.009546204,
+              "sender_cpu_saved_s": -8.3763627,
+              "receiver_cpu_saved_s": -6.189333,
+              "prefix_slower_ids": [
+                0,
+                3
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain3": {
+              "gain": 0.35979479888005705,
+              "elapsed_saved_s": 6.062307214,
+              "sender_cpu_saved_s": -7.4361885,
+              "receiver_cpu_saved_s": -6.188808,
+              "prefix_slower_ids": [
+                0,
+                3
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain9": {
+              "gain": 0.3828470988437688,
+              "elapsed_saved_s": 6.691675054,
+              "sender_cpu_saved_s": -0.7538373,
+              "receiver_cpu_saved_s": -1.4573545,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "direct": 16744911,
+            "release": 7809598,
+            "hinted": 7809598,
+            "plain3": 16744911,
+            "plain9": 16270891
+          },
+          "sender_fraction_saved": 0.33181677654382424,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.35572806394030787
+        },
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.2428538960392156,
+              "elapsed_saved_s": 3.47465421,
+              "sender_cpu_saved_s": 4.1400202,
+              "receiver_cpu_saved_s": 0.1301184,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            },
+            "direct": {
+              "gain": 0.35498325528899144,
+              "elapsed_saved_s": 5.961878024,
+              "sender_cpu_saved_s": -8.596367,
+              "receiver_cpu_saved_s": -6.1927032,
+              "prefix_slower_ids": [
+                0,
+                3
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain3": {
+              "gain": 0.35731962866059963,
+              "elapsed_saved_s": 6.022933192,
+              "sender_cpu_saved_s": -7.6766589,
+              "receiver_cpu_saved_s": -6.1930518,
+              "prefix_slower_ids": [
+                0,
+                3
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain9": {
+              "gain": 0.3790202005027544,
+              "elapsed_saved_s": 6.611973314,
+              "sender_cpu_saved_s": -1.0140636,
+              "receiver_cpu_saved_s": -1.3800262,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "plain9": 16270891,
+            "plain3": 16744911,
+            "hinted": 7809598,
+            "release": 7809598,
+            "direct": 16744911
+          },
+          "sender_fraction_saved": 0.3196562979600337,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.35298676562628506
+        }
+      ],
+      "decision": "PROMISING"
+    },
+    "FX": {
+      "rounds": [
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.5322070474079423,
+              "elapsed_saved_s": 7.658332112,
+              "sender_cpu_saved_s": 7.5664417,
+              "receiver_cpu_saved_s": 0.2230663,
+              "prefix_slower_ids": [
+                0
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "direct": {
+              "gain": 0.34508889433762846,
+              "elapsed_saved_s": 3.546956626,
+              "sender_cpu_saved_s": -5.9050729,
+              "receiver_cpu_saved_s": -4.0601097,
+              "prefix_slower_ids": [
+                0,
+                1,
+                2
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain3": {
+              "gain": 0.347370813920181,
+              "elapsed_saved_s": 3.582895026,
+              "sender_cpu_saved_s": -5.2923666,
+              "receiver_cpu_saved_s": -4.0582861,
+              "prefix_slower_ids": [
+                0,
+                1,
+                2
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain9": {
+              "gain": 0.38494962799768717,
+              "elapsed_saved_s": 4.213087399,
+              "sender_cpu_saved_s": -0.5667195,
+              "receiver_cpu_saved_s": -0.6957834,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "direct": 10237585,
+            "release": 4566246,
+            "hinted": 4566246,
+            "plain3": 10237585,
+            "plain9": 9972694
+          },
+          "sender_fraction_saved": 0.5561180215525414,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.3423555093880075
+        },
+        {
+          "decision": "PROMISING",
+          "checks": {
+            "sender": true,
+            "release": true,
+            "identical": true,
+            "direct": true,
+            "plain3": true,
+            "plain9": true
+          },
+          "different": [],
+          "vs": {
+            "release": {
+              "gain": 0.5068024932384935,
+              "elapsed_saved_s": 6.923258873,
+              "sender_cpu_saved_s": 6.8611863,
+              "receiver_cpu_saved_s": 0.1392203,
+              "prefix_slower_ids": [
+                0
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "direct": {
+              "gain": 0.34489054394570506,
+              "elapsed_saved_s": 3.546991271,
+              "sender_cpu_saved_s": -5.8859484,
+              "receiver_cpu_saved_s": -4.015639,
+              "prefix_slower_ids": [
+                0,
+                1,
+                2
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain3": {
+              "gain": 0.3465138900425646,
+              "elapsed_saved_s": 3.572539076,
+              "sender_cpu_saved_s": -5.2832973,
+              "receiver_cpu_saved_s": -4.0077464,
+              "prefix_slower_ids": [
+                0,
+                1,
+                2
+              ],
+              "file_latency_slower_ids": [
+                0
+              ]
+            },
+            "plain9": {
+              "gain": 0.3877719304715702,
+              "elapsed_saved_s": 4.267326101,
+              "sender_cpu_saved_s": -0.32171,
+              "receiver_cpu_saved_s": -0.7605327,
+              "prefix_slower_ids": [],
+              "file_latency_slower_ids": []
+            }
+          },
+          "wire_bytes": {
+            "plain9": 9972694,
+            "plain3": 10237585,
+            "hinted": 4566246,
+            "release": 4566246,
+            "direct": 10237585
+          },
+          "sender_fraction_saved": 0.53248519279678,
+          "limiter": "sender",
+          "gain_vs_zero_cost_direct": 0.34177156872562753
+        }
+      ],
+      "decision": "PROMISING"
+    }
+  },
+  "runs": 30,
+  "valid": 30,
+  "failures": [],
+  "independent_units": 0,
+  "elapsed_s": 381.635501814,
+  "timed_s": 364.858641449,
+  "cpu_s": 257.347723,
+  "verified_files": 480,
+  "verified_bytes": 376677500,
+  "paced_bytes": 292798898,
+  "repeat_differences": [],
+  "host_samples": 191,
+  "min_available_bytes": 10814160896,
+  "schedule_complete": true,
+  "pace_min": 1.0001533341682138,
+  "pace_max": 1.0021238813013167,
+  "chunks": 14890,
+  "late_over_slot": 0,
+  "by_route": {
+    "direct": {
+      "transfers": 6,
+      "verified": 96,
+      "selections": {
+        "control": 96
+      },
+      "recipes": {
+        "original": 96
+      }
+    },
+    "release": {
+      "transfers": 6,
+      "verified": 96,
+      "selections": {
+        "control": 96
+      },
+      "recipes": {
+        "gzip-128k": 32,
+        "gzip-classic-32k": 32,
+        "gzip-zlib": 32
+      }
+    },
+    "hinted": {
+      "transfers": 6,
+      "verified": 96,
+      "selections": {
+        "cold": 6,
+        "hint": 90
+      },
+      "recipes": {
+        "gzip-128k": 32,
+        "gzip-classic-32k": 32,
+        "gzip-zlib": 32
+      }
+    },
+    "plain3": {
+      "transfers": 6,
+      "verified": 96,
+      "selections": {
+        "size": 96
+      },
+      "recipes": {
+        "stored": 96
+      }
+    },
+    "plain9": {
+      "transfers": 6,
+      "verified": 96,
+      "selections": {
+        "cold": 6,
+        "hint": 90
+      },
+      "recipes": {
+        "gzip-128k": 32,
+        "gzip-classic-32k": 32,
+        "gzip-zlib": 32
+      }
+    }
+  }
+}

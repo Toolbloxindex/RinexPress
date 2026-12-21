@@ -14,6 +14,8 @@ ROOT = Path(__file__).resolve().parents[1]
 WEB = ROOT / "build" / "web"
 REF = "refs/heads/main"
 STUDY_REFS = {
+    "refs/heads/evidence-checked": "7e6f23996bf0510865b7abb7d21b090ce761acef",
+    "refs/heads/evidence-dispatch": "99d1bd6fee5640c0502da03ecffae7de0c308604",
     "refs/heads/evidence-quarter": "41319289e3e503e6fe3f21aa5e9c57d5af7a2cea",
     "refs/heads/evidence-demand": "5ca61fcc72f6fcafd9b35ff5ec13f92b38e5d19c",
     "refs/heads/evidence-high-rate": "adae69628e411377386fa851026b6b908b9b7b90",

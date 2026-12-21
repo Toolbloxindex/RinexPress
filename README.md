@@ -37,6 +37,12 @@ The two artificial files total **130,515 bytes**. The resulting packet is **64,2
 | Is the saving portable? | For [256 Australian files](studies/australia/), 262,504,896 bytes became 126,158,323. The deadline scenario missed its target. In [Brazil](studies/paired/), only 206 of 336 scheduled observation and navigation pairs could be evaluated together. |
 | Is installing the decoder free? | No. [Charging setup time](studies/demand/) changes the result. A smaller, trusted receiver helped in one specific setup. |
 
+### When consecutive files share a gzip writer
+
+An [optional Python sender](examples/checked-batch/) can try the last successful writer first. It must still match the original bytes. The default for an unknown receiver is to send the originals.
+
+In a [separate native timing study](studies/dispatch/), three 16-file batches finished **27–36% sooner than direct transfer** at 8 Mb/s. Every first file arrived later. The same 48 archived files were reused across five routes and two runs. All 480 deliveries recovered the original bytes. When the writer changed every time, all 21 hints failed and the sender had to retry. These local measurements require preinstalled software. They do not measure Node.js or browser speed.
+
 ## How strong is the compression?
 
 Exact recovery and observation equivalence are different products. In the [historical study](studies/history/), all 292 originals were recovered. Rivals received the best verified size for each file, even if they preserved only equivalent observations. One file lacked a verified specialist comparison. Against that stronger target, the results were mixed.

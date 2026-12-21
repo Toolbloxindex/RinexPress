@@ -19,6 +19,19 @@ The separately assembled offline package includes `REVISION` for the source comm
 
 The extended checks replay the Australian, Brazilian, compression, rollover, file-clock, queueing and paced collection analyses from their saved measurements. The two early-transmission checks use the independent JavaScript implementation with `--node`. They otherwise depend on a quarter-specific archive implementation. They test when early byte delivery *could* finish. They do not measure producer access to those bytes. See [the source clock assessment](../studies/stamps/README.md) before interpreting any five-minute count.
 
+### Check the writer hints separately
+
+These steps distinguish the 48 previously acquired files in the [native timing study](../studies/dispatch/) from the [seven artificial files](../examples/checked-batch/) used to check receiver compatibility. All four commands run offline.
+
+~~~sh
+python -I examples/checked-batch/check.py --check-source
+python tools/dispatch_report.py --check --check-source
+python tools/dispatch_switch.py --check
+node tools/dispatch_audit.cjs --switches
+~~~
+
+The artificial example's inventory predates the package version change. Main checks its source digest by restoring the single version string in memory. Use the checked-batch worktree below to check those original bytes directly. Keep the archived inventories intact when updating the package.
+
 ### High-rate, fallback and order experiments
 
 The portable checks also cover [Preflate and missing helpers](../studies/preflate/README.md), [eight new mixed-order sites](../studies/tracks/README.md), [512 original downloads](../studies/relay/REPRODUCE.md), [deadline arithmetic](../studies/window/README.md), [native loopback](../studies/native-link/) and the [receiver package experiment](../studies/receiver/README.md). Measurements live alongside the application for offline checks. The release defaults and browser codec were unchanged by these studies. The measured Linux binaries use a different experimental interface revision.
@@ -30,15 +43,19 @@ git worktree add --detach ../high-rate adae696
 git worktree add --detach ../natural-orders ef7c0d5
 git worktree add --detach ../quarter 4131928
 git worktree add --detach ../demand 5ca61fc
+git worktree add --detach ../checked-batch 7e6f239
+git worktree add --detach ../dispatch 99d1bd6
 ~~~
 
-For repackaging from a bundle clone, make the two frozen references available locally using these commands.
+For repackaging from a bundle clone, make the six frozen references available locally using these commands.
 
 ~~~sh
 git branch evidence-high-rate adae696
 git branch evidence-natural ef7c0d5
 git branch evidence-quarter 4131928
 git branch evidence-demand 5ca61fc
+git branch evidence-checked 7e6f239
+git branch evidence-dispatch 99d1bd6
 ~~~
 
 ## Run a fresh comparison

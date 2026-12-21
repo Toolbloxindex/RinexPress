@@ -22,6 +22,7 @@ REQUIRED = {
     "paired",
     "visibility",
     "flow",
+    "dispatch",
     "early",
     "cadence",
     "gzip128",
@@ -180,6 +181,12 @@ def run_checks(directory, node, demo):
             settings.append("--combined")
         py(step, *settings)
     py("flow_chart", "--check")
+    py("dispatch_report", "--check", "--check-source")
+    py("dispatch_switch", "--check")
+    run(
+        sys.executable, "-B", "-I", "-S", "examples/checked-batch/check.py",
+        "--check-source",
+    )
     py("paired_refetch")
     py("australia_refetch")
     run(
@@ -207,6 +214,7 @@ def run_checks(directory, node, demo):
         run(node, "tools/web_dataset_test.cjs", path)
         run(node, "tools/relay_audit.cjs")
         run(node, "tools/quarter_audit.cjs")
+        run(node, "tools/dispatch_audit.cjs", "--switches")
         for stem in [
             "paired_audit",
             "australia_selection",

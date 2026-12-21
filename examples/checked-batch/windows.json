@@ -1,0 +1,678 @@
+{
+  "utc": "2026-12-21T03:19:32.704863+00:00",
+  "platform": "win32",
+  "python": "3.12.14",
+  "no_site": false,
+  "zlib": "1.3.2",
+  "zstd": [
+    1,
+    6,
+    0
+  ],
+  "tool_sha256": "f8da5b1b248d65e6dd7c3a90a998f3466cdb164d8b059c13b6484ed46f180ea3",
+  "trusted_inventory": {
+    "files": [
+      {
+        "name": "tools/checked_batch.py",
+        "bytes": 7748,
+        "sha256": "fef0117bc4a8ee69e79898abc0a5174736cdeac4e7e39729a5047f8a3f4978b6"
+      },
+      {
+        "name": "tools/native_copy.py",
+        "bytes": 7762,
+        "sha256": "e90f89bdfdff07c8723f2fe6c514389e9a5312e76811f1848fb12cdcba61bdb1"
+      },
+      {
+        "name": "tools/dispatch_codec.py",
+        "bytes": 5974,
+        "sha256": "cb9d6589fca4e4e08b7da3768ea3dd6443ea987e4e559c590b115fc5794d603d"
+      },
+      {
+        "name": "src/rinexpress/__init__.py",
+        "bytes": 108,
+        "sha256": "d1a6ef271d53fe9516804d50be9f6b36b844172e1880e979c92a74b7480373c0"
+      },
+      {
+        "name": "src/rinexpress/archive.py",
+        "bytes": 14338,
+        "sha256": "70f950538d1fc3a6b9e26b1029506877053ab40b198fa9fae071f65b2cd452dc"
+      },
+      {
+        "name": "src/rinexpress/core.py",
+        "bytes": 5007,
+        "sha256": "8cf6a7b01cc978d19d4002495642bf44e1edb1db0916fc3474e722dff3b54e8a"
+      },
+      {
+        "name": "src/rinexpress/_native.dll",
+        "bytes": 190976,
+        "sha256": "dc4a520d2b7e55500cb559382052494df0e026543b54ca0c600921b3227e5a51"
+      },
+      {
+        "name": "src/rinexpress/_classic.dll",
+        "bytes": 217600,
+        "sha256": "42ea33ae78aa6d15130baddb1eb550488abc64ec2b66a6596782e9847f04a9f1"
+      },
+      {
+        "name": "src/rinexpress/_regzip.exe",
+        "bytes": 1887232,
+        "sha256": "6cc3bc3dc8f764557c5ac1a6ca0f576969ffda516aec3c1ef0ea7ddc53f3c2d1"
+      },
+      {
+        "name": "src/rinexpress/_regzip27.exe",
+        "bytes": 1926144,
+        "sha256": "7957e6cda2f89a3af177a22f71f3a8d1d115ed88d2cd9ec6d69c9ef3c156db7e"
+      },
+      {
+        "name": "src/rinexpress/_parallel.exe",
+        "bytes": 2008064,
+        "sha256": "fa1a7a900d7314fd2dcc48e51bf417153825b0dd49f1d4e8d26fcc2c02ebddd8"
+      },
+      {
+        "name": "src/rinexpress/_kp20.exe",
+        "bytes": 1997312,
+        "sha256": "5762afe48bf1ca7bd9a3d21e80215c69e1ee5608046508a90aab3efb773c708a"
+      }
+    ],
+    "zipBytes": 3662807,
+    "sha256": "a306ea569da49f865709a6c3fa2d6de9987ba1dc7b971bd684f04e2bdf07f0a8"
+  },
+  "sources": [
+    {
+      "name": "R0-128k.crx.gz",
+      "bytes": 113411,
+      "sha256": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212"
+    },
+    {
+      "name": "R1-128k.crx.gz",
+      "bytes": 113946,
+      "sha256": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d"
+    },
+    {
+      "name": "R2-128k.crx.gz",
+      "bytes": 113556,
+      "sha256": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c"
+    },
+    {
+      "name": "R3-zlib6.crx.gz",
+      "bytes": 113685,
+      "sha256": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50"
+    },
+    {
+      "name": "R4-zlib6.crx.gz",
+      "bytes": 113634,
+      "sha256": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c"
+    },
+    {
+      "name": "R5-level0.crx.gz",
+      "bytes": 279833,
+      "sha256": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005"
+    },
+    {
+      "name": "R6-crx.crx",
+      "bytes": 280193,
+      "sha256": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+    }
+  ],
+  "runs": {
+    "direct": {
+      "send": {
+        "action": "prepare",
+        "files": 7,
+        "packed": 0,
+        "originals": 7,
+        "sourceBytes": 1128258,
+        "packetBytes": 1130095,
+        "metadataBytes": 1837,
+        "savedBytes": -1837,
+        "seconds": 0.13223129999823868,
+        "indexSHA256": "74361f048ab196c8bfc36daeada68115096c2e84dceb576af991479d9ebeec7a",
+        "details": [
+          {
+            "name": "R0-128k.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R1-128k.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R2-128k.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R3-zlib6.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R4-zlib6.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R5-level0.crx.gz",
+            "recipe": null,
+            "selection": "raw"
+          },
+          {
+            "name": "R6-crx.crx",
+            "recipe": null,
+            "selection": "raw"
+          }
+        ],
+        "peer": "raw",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": -1901,
+        "process_ns": 346829700
+      },
+      "receive": {
+        "action": "restore",
+        "files": 7,
+        "packed": 0,
+        "originals": 7,
+        "sourceBytes": 1128258,
+        "packetBytes": 1130095,
+        "metadataBytes": 1837,
+        "savedBytes": -1837,
+        "seconds": 0.0856067999266088,
+        "indexSHA256": "74361f048ab196c8bfc36daeada68115096c2e84dceb576af991479d9ebeec7a",
+        "peer": "raw",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": -1901,
+        "process_ns": 487573000
+      },
+      "object_bytes": [
+        113411,
+        113946,
+        113556,
+        113685,
+        113634,
+        279833,
+        280193
+      ],
+      "recovered_sha256": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    "ordinary": {
+      "send": {
+        "action": "prepare",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 1.6958272000774741,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+        "details": [
+          {
+            "name": "R0-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "selection": "ordinary",
+            "encoding_ns": 264154800,
+            "verification_ns": 76900900
+          },
+          {
+            "name": "R1-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "selection": "ordinary",
+            "encoding_ns": 260095300,
+            "verification_ns": 55110300
+          },
+          {
+            "name": "R2-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "selection": "ordinary",
+            "encoding_ns": 249374400,
+            "verification_ns": 88569000
+          },
+          {
+            "name": "R3-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "selection": "ordinary",
+            "encoding_ns": 92124300,
+            "verification_ns": 48608800
+          },
+          {
+            "name": "R4-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "selection": "ordinary",
+            "encoding_ns": 77789600,
+            "verification_ns": 50832300
+          },
+          {
+            "name": "R5-level0.crx.gz",
+            "recipe": null,
+            "selection": "ordinary",
+            "encoding_ns": 298680100,
+            "verification_ns": 11036100
+          },
+          {
+            "name": "R6-crx.crx",
+            "recipe": null,
+            "selection": "non_gzip"
+          }
+        ],
+        "peer": "v06-128",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 289694,
+        "process_ns": 2090638100
+      },
+      "receive": {
+        "action": "restore",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 0.42689190013334155,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+        "peer": "v06-128",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 289694,
+        "process_ns": 939831600
+      },
+      "object_bytes": [
+        55271,
+        55307,
+        55314,
+        55417,
+        55323,
+        279833,
+        280193
+      ],
+      "recovered_sha256": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    "hinted": {
+      "send": {
+        "action": "prepare",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 1.2509761999826878,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+        "details": [
+          {
+            "name": "R0-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "strategy": "hinted",
+            "prior": null,
+            "zstd": 7,
+            "attempted": false,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": null,
+            "selection": "cold",
+            "mode": 129,
+            "after": [
+              8,
+              6
+            ],
+            "encoding_ns": 280391100,
+            "verification_ns": 59463700
+          },
+          {
+            "name": "R1-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "strategy": "hinted",
+            "prior": [
+              8,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": 55307,
+            "selection": "hint",
+            "mode": 129,
+            "after": [
+              8,
+              6
+            ],
+            "encoding_ns": 45216300,
+            "verification_ns": 55658500
+          },
+          {
+            "name": "R2-128k.crx.gz",
+            "recipe": "gzip-128k",
+            "strategy": "hinted",
+            "prior": [
+              8,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": 55314,
+            "selection": "hint",
+            "mode": 129,
+            "after": [
+              8,
+              6
+            ],
+            "encoding_ns": 19041500,
+            "verification_ns": 52907500
+          },
+          {
+            "name": "R3-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "strategy": "hinted",
+            "prior": [
+              8,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": true,
+            "rejected_bytes": 55417,
+            "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+            "predicted_size": 55417,
+            "selection": "fallback",
+            "mode": 129,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 177893500,
+            "verification_ns": 55758100
+          },
+          {
+            "name": "R4-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "strategy": "hinted",
+            "prior": [
+              3,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": 55323,
+            "selection": "hint",
+            "mode": 129,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 18714200,
+            "verification_ns": 48488000
+          },
+          {
+            "name": "R5-level0.crx.gz",
+            "recipe": null,
+            "strategy": "hinted",
+            "prior": [
+              3,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": true,
+            "rejected_bytes": 55417,
+            "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+            "predicted_size": 55417,
+            "selection": "fallback",
+            "mode": null,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 305818300,
+            "verification_ns": 1272000
+          },
+          {
+            "name": "R6-crx.crx",
+            "recipe": null,
+            "selection": "non_gzip"
+          }
+        ],
+        "peer": "v06-128",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 289694,
+        "process_ns": 1638606600
+      },
+      "receive": {
+        "action": "restore",
+        "files": 7,
+        "packed": 5,
+        "originals": 2,
+        "sourceBytes": 1128258,
+        "packetBytes": 838500,
+        "metadataBytes": 1842,
+        "savedBytes": 289758,
+        "seconds": 0.3517074999399483,
+        "indexSHA256": "af00053d92bc2698f881d1ac90ce165ec2911171921cd12f04c1bdb852aff708",
+        "peer": "v06-128",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 289694,
+        "process_ns": 778002000
+      },
+      "object_bytes": [
+        55271,
+        55307,
+        55314,
+        55417,
+        55323,
+        279833,
+        280193
+      ],
+      "recovered_sha256": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    },
+    "legacy": {
+      "send": {
+        "action": "prepare",
+        "files": 7,
+        "packed": 2,
+        "originals": 5,
+        "sourceBytes": 1128258,
+        "packetBytes": 1013518,
+        "metadataBytes": 1839,
+        "savedBytes": 114740,
+        "seconds": 1.1727908998727798,
+        "indexSHA256": "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990",
+        "details": [
+          {
+            "name": "R0-128k.crx.gz",
+            "recipe": null,
+            "strategy": "hinted",
+            "prior": null,
+            "zstd": 7,
+            "attempted": false,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": null,
+            "selection": "cold",
+            "mode": null,
+            "after": null,
+            "encoding_ns": 174162900,
+            "verification_ns": 585000
+          },
+          {
+            "name": "R1-128k.crx.gz",
+            "recipe": null,
+            "strategy": "hinted",
+            "prior": null,
+            "zstd": 7,
+            "attempted": false,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": null,
+            "selection": "cold",
+            "mode": null,
+            "after": null,
+            "encoding_ns": 168647700,
+            "verification_ns": 753300
+          },
+          {
+            "name": "R2-128k.crx.gz",
+            "recipe": null,
+            "strategy": "hinted",
+            "prior": null,
+            "zstd": 7,
+            "attempted": false,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": null,
+            "selection": "cold",
+            "mode": null,
+            "after": null,
+            "encoding_ns": 176760200,
+            "verification_ns": 548500
+          },
+          {
+            "name": "R3-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "strategy": "hinted",
+            "prior": null,
+            "zstd": 7,
+            "attempted": false,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": null,
+            "selection": "cold",
+            "mode": 129,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 91540300,
+            "verification_ns": 55282400
+          },
+          {
+            "name": "R4-zlib6.crx.gz",
+            "recipe": "gzip-zlib",
+            "strategy": "hinted",
+            "prior": [
+              3,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": false,
+            "rejected_bytes": null,
+            "reason": null,
+            "predicted_size": 55323,
+            "selection": "hint",
+            "mode": 129,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 17378600,
+            "verification_ns": 49250700
+          },
+          {
+            "name": "R5-level0.crx.gz",
+            "recipe": null,
+            "strategy": "hinted",
+            "prior": [
+              3,
+              6
+            ],
+            "zstd": 7,
+            "attempted": true,
+            "rejected": true,
+            "rejected_bytes": 55417,
+            "reason": "Restored bytes do not match the recorded source. Check the codec versions.",
+            "predicted_size": 55417,
+            "selection": "fallback",
+            "mode": null,
+            "after": [
+              3,
+              6
+            ],
+            "encoding_ns": 321708700,
+            "verification_ns": 1447800
+          },
+          {
+            "name": "R6-crx.crx",
+            "recipe": null,
+            "selection": "non_gzip"
+          }
+        ],
+        "peer": "v05",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 114676,
+        "process_ns": 1649084400
+      },
+      "receive": {
+        "action": "restore",
+        "files": 7,
+        "packed": 2,
+        "originals": 5,
+        "sourceBytes": 1128258,
+        "packetBytes": 1013518,
+        "metadataBytes": 1839,
+        "savedBytes": 114740,
+        "seconds": 0.2345849999692291,
+        "indexSHA256": "11153bdb2b8cebd18bf9031edd5056b7d38939c7eeeaa47e0848f6c72f85b990",
+        "peer": "v05",
+        "pinBytesExtra": 64,
+        "netSavedBytesWithPin": 114676,
+        "process_ns": 737320200
+      },
+      "object_bytes": [
+        113411,
+        113946,
+        113556,
+        55417,
+        55323,
+        279833,
+        280193
+      ],
+      "recovered_sha256": {
+        "R0-128k.crx.gz": "44bc801e7b8f9146eecffafb0a23f6898a2091724499e9e58d3f8064a8254212",
+        "R1-128k.crx.gz": "9d59af4e024a542b48f8dd98f4f06acedc9135ae7648e155649501732aec017d",
+        "R2-128k.crx.gz": "e8849b444e1a11cfef46d8da8a413aaf41915bbf0038a0f34aeb0666ed0d133c",
+        "R3-zlib6.crx.gz": "c80a7987086d11a85d0e90a40dab850eb2bafd93c8766256c91fa88022fa7e50",
+        "R4-zlib6.crx.gz": "c0d0d089ad70d546cda531520672e5d2686d7d830941be373630eef9d55d017c",
+        "R5-level0.crx.gz": "cbc9298eee8db378b74ba33d241be4c4d75e6be9dde3d7e77ff4792c1c42e005",
+        "R6-crx.crx": "8ea752876aa11d5fb141f05d9800c0b1b7581e3d9e2f86e7d1f6b3295c2eb3b6"
+      }
+    }
+  }
+}
