@@ -1,6 +1,6 @@
 # Components and data
 
-Original RinexPress code and documentation are published for inspection. No separate license for the original work is granted here. Third-party components retain their own licenses. The downloadable application carries the license texts with it. See **Third-party notices** in the application and the [assembly code](tools/web_bundle.py).
+Original RinexPress code and documentation are licensed under the [MIT License](LICENSE). Third-party components retain their own licenses. The downloadable application carries the license texts with it. See **Third-party notices** in the application and the [assembly code](tools/web_bundle.py).
 
 | Component | Use | Where to check |
 |---|---|---|

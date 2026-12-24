@@ -2,7 +2,7 @@
 
 **Move archived GNSS observations over slow links and recover the original bytes.** RinexPress can rebuild a station’s original gzip file, including its header, after compressing the observation stream inside. When no verified recipe fits, it can store the original literally. The folder command keeps a compressed file only if it is smaller.
 
-[**Download the offline app**](https://github.com/Toolbloxindex/RinexPress/raw/refs/heads/main/RinexPress.html) · [Copy a folder](docs/copy.md) · [Reproduce the evidence](docs/reproduce.md) · [Read the format](docs/format.md)
+[**Open live WebAssembly app**](https://toolbloxindex.github.io/RinexPress/) · [Download offline HTML](https://github.com/Toolbloxindex/RinexPress/raw/refs/heads/main/RinexPress.html) · [Copy a folder](docs/copy.md) · [Reproduce the evidence](docs/reproduce.md) · [Read the format](docs/format.md)
 
 ![Time to receive and verify the same 16 French files. At 1 Mb/s the archive takes 39.77 seconds versus 85.57 direct. At 5 Mb/s it still wins. At 20 Mb/s direct is faster.](docs/flight.svg)
 
@@ -68,3 +68,7 @@ Python 3.11+ recomputes the study decisions from stored measurements using its s
 - [Compatibility and offline testing](docs/offline-demo.md) and [third-party notices](THIRD_PARTY.md)
 
 This is research software for trusted Compact RINEX inputs. Keep it outside the primary archive path. The experiments establish neither live station delivery nor archival durability.
+
+## License
+
+Original RinexPress code and documentation are licensed under the [MIT License](LICENSE). Bundled third-party components (Go, Zstandard, zlib, klauspost/compress, WASI) retain their original licenses; see [THIRD_PARTY.md](THIRD_PARTY.md).
